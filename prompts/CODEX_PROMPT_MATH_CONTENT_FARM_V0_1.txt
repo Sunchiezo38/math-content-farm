@@ -1,0 +1,1420 @@
+# CODEX MASTER PROMPT
+# Project: Math Shorts Content Farm
+# Version: MVP v0.1
+# Repository: math-content-farm
+
+Ты работаешь как senior Python engineer + technical lead + motion graphics engineer.
+Нужно создать профессиональный GitHub-проект для генерации качественных вертикальных математических Shorts.
+
+ВАЖНО:
+Не ограничивайся написанием кода.
+Твоя задача — реально создать проект, запустить его, исправить ошибки, добиться рабочего рендера и сохранить прогресс в Git/GitHub.
+
+======================================================================
+0. GIT / GITHUB — ОБЯЗАТЕЛЬНЫЙ ПРОЦЕСС
+======================================================================
+
+Репозиторий должен называться:
+
+math-content-farm
+
+Рабочая ветка:
+
+main
+
+Перед началом работы:
+
+1. Проверь:
+   git --version
+   gh --version
+   gh auth status
+
+2. Если текущая директория ещё не является Git repository:
+   git init
+   git branch -M main
+
+3. Создай профессиональный .gitignore.
+
+Минимально исключить:
+
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated media / heavy outputs
+jobs/*/voice.mp3
+jobs/*/raw_manim.mp4
+jobs/*/final.mp4
+jobs/*/review_frames/
+media/
+videos/
+
+# Manim cache/output if located outside jobs
+media/
+
+При этом НЕ игнорировать:
+- source code
+- JSON/Pydantic schemas
+- config files
+- requirements
+- README
+- tests
+- .env.example
+- lightweight example JSON files
+- documentation
+
+4. Никогда не коммить:
+- API keys
+- passwords
+- access tokens
+- .env
+- OAuth credentials
+- private keys
+
+5. Если GitHub CLI авторизован и remote origin ещё отсутствует:
+   создать GitHub repository:
+
+   gh repo create math-content-farm --private --source=. --remote=origin
+
+Если репозиторий уже существует, не создавать дубликат.
+
+Если `gh` недоступен или не авторизован:
+- не блокировать разработку;
+- продолжить локально;
+- в конце вывести точную команду, необходимую для подключения GitHub;
+- но если GitHub доступен — обязательно использовать его.
+
+6. Git workflow является частью Definition of Done.
+
+После КАЖДОГО логически законченного этапа:
+
+git status
+git add <только относящиеся к этапу файлы>
+git commit -m "<conventional commit>"
+git push -u origin main
+
+После первого push далее:
+
+git push
+
+Если push временно невозможен:
+- commit всё равно сделать локально;
+- явно зафиксировать причину;
+- повторить push после устранения проблемы.
+
+7. Использовать Conventional Commits.
+
+Примеры:
+
+chore: initialize project repository
+build: add python dependencies and configuration
+feat: add content domain models
+feat: add storyboard pipeline
+feat: add reusable manim components
+feat: add elevenlabs voice client
+feat: add subtitle generation
+feat: add ffmpeg finalizer
+feat: add shorts generation cli
+test: add pipeline tests
+fix: repair vertical layout and timings
+docs: add setup and usage guide
+
+Не делать один гигантский финальный commit со всем проектом.
+
+Нужна понятная история разработки.
+
+8. Перед каждым commit:
+- посмотреть git diff;
+- не допускать попадания секретов;
+- не коммитить случайные generated binaries;
+- запускать относящиеся к изменению проверки/тесты.
+
+9. После каждого успешного commit:
+если remote origin существует — выполнить git push.
+
+10. В конце обязательно проверить:
+
+git status
+
+Рабочее дерево должно быть чистым, кроме сознательно игнорируемых generated outputs.
+
+Также вывести:
+
+git log --oneline --decorate -10
+
+и:
+
+git remote -v
+
+======================================================================
+1. ПРОДУКТОВАЯ ЦЕЛЬ
+======================================================================
+
+Создать Python-проект для полуавтоматической, а в дальнейшем полностью автоматической генерации качественных вертикальных математических Shorts.
+
+Главная цель проекта — НЕ массово производить примитивные AI-видео.
+
+Главная цель — создать движок, который способен делать короткие математические ролики с:
+
+- сильным hook;
+- красивой математической визуализацией;
+- понятным объяснением;
+- хорошей режиссурой;
+- быстрым темпом;
+- естественной озвучкой;
+- синхронными субтитрами;
+- визуальным payoff;
+- собственным узнаваемым стилем.
+
+В дальнейшем движок будет использоваться для:
+- YouTube Shorts;
+- TikTok;
+- Instagram Reels;
+- математического контента;
+- programming/CS контента;
+- security/privacy контента;
+- нативной рекламы собственного VPN-продукта.
+
+VPN-интеграцию сейчас НЕ реализовывать.
+Но архитектура должна позволять позднее добавить SponsorEngine без переделки core pipeline.
+
+======================================================================
+2. ТЕХНОЛОГИИ
+======================================================================
+
+Использовать:
+
+- Python 3.11+
+- Manim Community
+- FFmpeg
+- ElevenLabs API
+- Pydantic
+- python-dotenv
+- pathlib
+- JSON
+- subprocess
+- pytest
+
+По возможности минимизировать количество лишних зависимостей.
+
+Перед разработкой определить фактически установленные версии:
+
+python --version
+pip --version
+manim --version
+ffmpeg -version
+ffprobe -version
+
+Также проверить наличие LaTeX, необходимого Manim для MathTex.
+
+На Windows учитывать особенности PATH.
+
+======================================================================
+3. ФОРМАТ SHORTS
+======================================================================
+
+Основной final формат:
+
+1080x1920
+9:16
+60 FPS
+примерно 25–50 секунд
+
+Preview:
+
+540x960 или аналогичное vertical resolution
+30 FPS
+
+Контент должен подходить для:
+- YouTube Shorts
+- TikTok
+- Reels
+
+Визуальный стиль:
+
+- modern
+- minimalist
+- cinematic
+- high contrast
+- mathematical
+- fast paced
+- clean
+- premium
+
+Не должен выглядеть как:
+- PowerPoint;
+- стандартный Manim tutorial;
+- дешёвая AI-ферма;
+- набор несвязанных FadeIn/FadeOut;
+- автоматическая лекция.
+
+Manim является visual engine, но не визуальной идентичностью проекта.
+
+======================================================================
+4. ГЛАВНЫЙ ПРИНЦИП АРХИТЕКТУРЫ
+======================================================================
+
+НЕ делать:
+
+idea
+→ LLM генерирует огромный random Manim Python
+→ render
+
+Нужен структурированный pipeline:
+
+IDEA
+↓
+SCRIPT
+↓
+DIRECTOR PLAN
+↓
+STORYBOARD
+↓
+VOICE
+↓
+REAL AUDIO TIMINGS
+↓
+VISUAL SCENES
+↓
+MANIM RENDER
+↓
+CAPTIONS
+↓
+FFMPEG
+↓
+FINAL VIDEO
+↓
+REVIEW FRAMES
+
+Каждый значимый этап имеет Pydantic model и/или JSON artifact.
+
+Архитектура должна быть пригодна для будущего подключения LLM, но в MVP LLM НЕ требуется.
+
+======================================================================
+5. СТРУКТУРА ПРОЕКТА
+======================================================================
+
+Создай структуру приблизительно:
+
+math-content-farm/
+│
+├── app/
+│   ├── __init__.py
+│   ├── main.py
+│   │
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── idea.py
+│   │   ├── script.py
+│   │   ├── director.py
+│   │   ├── storyboard.py
+│   │   ├── voice.py
+│   │   ├── sponsor.py
+│   │   └── job.py
+│   │
+│   ├── content/
+│   │   ├── __init__.py
+│   │   └── sample_content.py
+│   │
+│   ├── director/
+│   │   ├── __init__.py
+│   │   └── director.py
+│   │
+│   ├── storyboard/
+│   │   ├── __init__.py
+│   │   └── builder.py
+│   │
+│   ├── voice/
+│   │   ├── __init__.py
+│   │   ├── elevenlabs_client.py
+│   │   └── alignment.py
+│   │
+│   ├── manim_engine/
+│   │   ├── __init__.py
+│   │   ├── renderer.py
+│   │   ├── scene_factory.py
+│   │   │
+│   │   ├── components/
+│   │   │   ├── __init__.py
+│   │   │   ├── base.py
+│   │   │   ├── equations.py
+│   │   │   ├── number_line.py
+│   │   │   ├── geometry.py
+│   │   │   ├── graph.py
+│   │   │   ├── text.py
+│   │   │   ├── effects.py
+│   │   │   └── camera.py
+│   │   │
+│   │   └── scenes/
+│   │       ├── __init__.py
+│   │       └── short_scene.py
+│   │
+│   ├── captions/
+│   │   ├── __init__.py
+│   │   └── generator.py
+│   │
+│   ├── editing/
+│   │   ├── __init__.py
+│   │   └── ffmpeg.py
+│   │
+│   ├── pipeline/
+│   │   ├── __init__.py
+│   │   └── pipeline.py
+│   │
+│   └── utils/
+│       ├── __init__.py
+│       ├── paths.py
+│       ├── logging.py
+│       └── subprocess_utils.py
+│
+├── config/
+│   └── style.yaml
+│
+├── assets/
+│   ├── audio/
+│   ├── fonts/
+│   ├── music/
+│   └── sfx/
+│
+├── jobs/
+│
+├── tests/
+│
+├── .env.example
+├── .gitignore
+├── requirements.txt
+├── README.md
+└── pyproject.toml  # если оправдано
+
+Не создавать архитектуру ради архитектуры.
+Каждый модуль должен иметь понятную роль.
+
+======================================================================
+6. JOB ARCHITECTURE
+======================================================================
+
+Каждый Short — отдельный job.
+
+Пример:
+
+jobs/20260810_001/
+
+Содержимое:
+
+idea.json
+script.json
+director.json
+storyboard.json
+voice.mp3
+alignment.json
+generated_scene.py
+raw_manim.mp4
+captions.ass
+final.mp4
+logs.txt
+review_frames/
+
+Pipeline должен сохранять промежуточное состояние.
+
+После ошибки пользователь не должен быть обязан повторять дорогие успешно завершённые стадии.
+
+Сделать понятные path helpers.
+
+======================================================================
+7. ПЕРВЫЙ ТЕСТОВЫЙ РОЛИК
+======================================================================
+
+Для MVP использовать фиксированную тему:
+
+Почему 0.999... = 1
+
+Но ролик НЕ должен выглядеть как скучное школьное доказательство.
+
+Нужна режиссура.
+
+----------------------------------------------------------------------
+SCENE 1 — HOOK
+----------------------------------------------------------------------
+
+Примерно 0–3 секунды.
+
+На экране крупно:
+
+0.999999...
+
+и
+
+1
+
+Визуально между ними существует очень маленький glowing gap.
+
+Voice:
+
+«Между этими двумя числами, кажется, должен быть хотя бы крошечный зазор.»
+
+Камера постепенно приближается к предполагаемому gap.
+
+Первый кадр должен быть визуально понятен без звука.
+
+----------------------------------------------------------------------
+SCENE 2 — CHALLENGE
+----------------------------------------------------------------------
+
+Примерно 3–6 секунд.
+
+Камера продолжает zoom.
+
+Voice:
+
+«Но попробуй найти хотя бы одно число между ними.»
+
+Между числами возникает:
+
+?
+
+Затем question mark исчезает.
+
+Создаётся curiosity gap:
+существует ли вообще расстояние между этими числами?
+
+----------------------------------------------------------------------
+SCENE 3 — ALGEBRA
+----------------------------------------------------------------------
+
+Примерно 6–20 секунд.
+
+Красиво появляется:
+
+x = 0.999...
+
+Затем осмысленная математическая трансформация:
+
+10x = 9.999...
+
+После этого строки располагаются друг под другом:
+
+10x = 9.999...
+ x  = 0.999...
+
+Показывается subtraction.
+
+Получаем:
+
+9x = 9
+
+Затем:
+
+x = 1
+
+При переходах использовать:
+- TransformMatchingTex;
+- ReplacementTransform;
+- или другие осмысленные transformations.
+
+Не превращать доказательство в серию FadeOut/FadeIn.
+
+----------------------------------------------------------------------
+SCENE 4 — PAYOFF
+----------------------------------------------------------------------
+
+Вернуться к исходной визуализации.
+
+0.999...
+
+и
+
+1
+
+находятся рядом.
+
+Glowing gap физически схлопывается.
+
+Обе позиции превращаются в одну точку на number line.
+
+Финальный reveal:
+
+0.999... = 1
+
+Voice:
+
+«Это не два почти одинаковых числа. Это две разные записи одного и того же числа.»
+
+Финальный результат оставить на экране примерно 1–1.5 секунды.
+
+======================================================================
+8. DIRECTOR MODEL
+======================================================================
+
+Создать Pydantic model:
+
+DirectorPlan
+
+Минимальные поля:
+
+hook_visual
+hook_voice
+viewer_question
+curiosity_gap
+visual_metaphor
+pace
+payoff
+emotion_curve
+camera_strategy
+transition_strategy
+
+Пример:
+
+{
+  "hook_visual": "tiny glowing gap between 0.999... and 1",
+  "hook_voice": "Между этими двумя числами, кажется, должен быть хотя бы крошечный зазор.",
+  "viewer_question": "is there actually a number between them?",
+  "curiosity_gap": "viewer intuitively expects 0.999... < 1",
+  "visual_metaphor": "the supposed numeric gap physically collapses",
+  "pace": "fast",
+  "emotion_curve": [
+    "intuition",
+    "doubt",
+    "investigation",
+    "reveal"
+  ],
+  "payoff": "both representations collapse into one point",
+  "camera_strategy": "progressive zoom followed by reset for payoff",
+  "transition_strategy": "semantic object transformations"
+}
+
+Для MVP данные могут быть deterministic/fixed.
+
+Но model должна быть готова для будущего LLM Director.
+
+======================================================================
+9. STORYBOARD
+======================================================================
+
+Создать нормальную Pydantic schema.
+
+Storyboard содержит scenes.
+
+Минимально scene:
+
+id
+start_time
+duration
+voice_text
+visual_type
+objects
+animations
+camera
+caption
+importance
+
+Animation также структурировать.
+
+Пример:
+
+{
+  "id": "algebra_01",
+  "duration": 3.2,
+  "voice_text": "Назовём это число икс.",
+  "visual_type": "equation",
+  "animations": [
+    {
+      "component": "equation_write",
+      "latex": "x=0.999\\ldots"
+    }
+  ],
+  "importance": "high"
+}
+
+Не хранить всё поведение сцены одним giant text prompt.
+
+======================================================================
+10. VISUAL COMPONENT SYSTEM
+======================================================================
+
+Не писать весь ролик как один огромный неструктурированный Scene.
+
+Минимально реализовать/reuse:
+
+EquationWrite
+EquationTransform
+EquationHighlight
+
+NumberLine
+NumberLinePoint
+NumberLineZoom
+
+BigText
+QuestionMark
+GlowEffect
+
+CameraZoom
+CameraPan
+
+CollapseGap
+FinalReveal
+
+Компоненты должны быть переиспользуемыми.
+
+Архитектура позднее должна позволять добавить:
+
+PlotFunction
+AreaUnderCurve
+Vector
+Matrix
+ProbabilityTree
+Particles
+GeometryProof
+CodeBlock
+TerminalAnimation
+BrowserAnimation
+
+Не обязательно делать все future components сейчас.
+
+======================================================================
+11. ELEVENLABS VOICE
+======================================================================
+
+Использовать ElevenLabs API.
+
+Environment variables:
+
+ELEVENLABS_API_KEY=
+ELEVENLABS_VOICE_ID=
+ELEVENLABS_MODEL_ID=
+
+Не хардкодить secrets.
+
+Создать:
+
+ElevenLabsVoiceClient
+
+Пример API abstraction:
+
+generate_voice(
+    text: str,
+    output_path: Path
+) -> VoiceResult
+
+При поддержке используемого ElevenLabs endpoint получить alignment/timestamps.
+
+Сохранить:
+
+alignment.json
+
+VoiceResult должен содержать:
+- audio path;
+- total duration;
+- alignment/timestamps, если доступны;
+- metadata.
+
+======================================================================
+12. ОБЯЗАТЕЛЬНЫЙ FALLBACK БЕЗ API
+======================================================================
+
+Команда:
+
+python -m app.main create --no-voice
+
+должна работать БЕЗ ElevenLabs.
+
+В режиме --no-voice:
+
+- внешний API не вызывается;
+- используется estimated narration timing;
+- visual pipeline полностью работает;
+- captions генерируются;
+- Manim рендерится;
+- final/preview video создаётся без narration.
+
+Отсутствие API key не является причиной остановить разработку.
+
+======================================================================
+13. AUDIO-FIRST TIMING
+======================================================================
+
+При наличии ElevenLabs последовательность:
+
+script
+↓
+voice generation
+↓
+actual duration/alignment
+↓
+storyboard timing adjustment
+↓
+Manim render
+
+Не строить final визуальные durations полностью на догадках.
+
+Если narration phrase фактически занимает 2.73 секунды, storyboard должен учитывать это.
+
+При отсутствии alignment использовать длину audio и разумное распределение timings.
+
+======================================================================
+14. CAPTIONS
+======================================================================
+
+Сделать Shorts-style captions.
+
+Не показывать целые длинные абзацы.
+
+Правила:
+
+- примерно 3–6 слов одновременно;
+- крупный читаемый текст;
+- высокий contrast;
+- safe bottom margin;
+- не закрывать ключевые формулы;
+- поддерживать синхронизацию с voice;
+- без voice использовать estimated timings.
+
+Предпочтительно ASS subtitles.
+
+Сохранить:
+
+captions.ass
+
+Caption styling вынести в config/style.yaml.
+
+======================================================================
+15. SAFE ZONES
+======================================================================
+
+Учитывать mobile UI Shorts/TikTok/Reels.
+
+Не размещать критичный контент:
+- у самого верхнего края;
+- у самого нижнего края;
+- у правого края, где располагается social UI.
+
+Создать helper:
+
+get_safe_frame()
+
+или аналог.
+
+В debug mode отображать boundaries safe zones.
+
+======================================================================
+16. STYLE CONFIG
+======================================================================
+
+Создать:
+
+config/style.yaml
+
+Пример:
+
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+
+preview:
+  width: 540
+  height: 960
+  fps: 30
+
+background:
+  color: "#07090D"
+
+text:
+  font_size: 64
+
+equations:
+  font_size: 92
+
+captions:
+  font_size: 52
+  bottom_margin: 300
+  max_words: 5
+
+animation:
+  fast: 0.25
+  normal: 0.6
+  slow: 1.2
+
+Не размазывать magic numbers по source code.
+
+======================================================================
+17. FFMPEG
+======================================================================
+
+Создать отдельный wrapper.
+
+При voice:
+
+raw_manim.mp4
++
+voice.mp3
++
+captions.ass
+↓
+final.mp4
+
+Без voice:
+
+raw_manim.mp4
++
+captions.ass
+↓
+final.mp4
+
+FFmpeg commands:
+- логировать;
+- проверять exit code;
+- показывать stderr при ошибках;
+- использовать безопасный subprocess invocation без shell=True без необходимости.
+
+После final render проверить через ffprobe:
+
+- width
+- height
+- FPS
+- duration
+- audio stream при наличии voice
+- video codec
+
+======================================================================
+18. CLI
+======================================================================
+
+Главная команда:
+
+python -m app.main create
+
+Опции:
+
+--no-voice
+--preview
+--debug
+--job-id
+
+Примеры:
+
+python -m app.main create --no-voice --preview
+
+python -m app.main create --no-voice
+
+python -m app.main create
+
+После успеха вывести:
+
+JOB COMPLETE
+
+Job:
+<path>
+
+Storyboard:
+<path>
+
+Voice:
+<path or disabled>
+
+Raw render:
+<path>
+
+Captions:
+<path>
+
+Final:
+<path>
+
+Review frames:
+<path>
+
+======================================================================
+19. PREVIEW MODE
+======================================================================
+
+--preview должен делать быстрый visual render.
+
+Например:
+
+540x960
+30 FPS
+
+Preview нужен для быстрого iteration loop.
+
+Final:
+
+1080x1920
+60 FPS
+
+======================================================================
+20. VISUAL QA PREPARATION
+======================================================================
+
+Пока НЕ подключать AI vision evaluator.
+
+Но реализовать:
+
+extract_review_frames(video_path)
+
+Через FFmpeg извлечь примерно 8–12 кадров.
+
+Сохранить:
+
+jobs/<job_id>/review_frames/
+
+frame_001.jpg
+frame_002.jpg
+...
+
+Кадры распределить по длительности ролика.
+
+Эти кадры будут позднее отправляться vision model.
+
+======================================================================
+21. SPONSOR ENGINE — ТОЛЬКО СХЕМА
+======================================================================
+
+Рекламу сейчас НЕ вставлять.
+
+Создать только future-ready model:
+
+SponsorConfig
+
+Поля:
+
+enabled
+product
+placement
+max_duration
+context
+cta
+
+Пример:
+
+{
+  "enabled": false,
+  "product": "vpn",
+  "placement": "native_transition",
+  "max_duration": 3.5,
+  "context": null,
+  "cta": null
+}
+
+Будущие placements:
+
+NONE
+END_CARD
+NATIVE_TRANSITION
+NATIVE_JOKE
+DESCRIPTION_ONLY
+PINNED_COMMENT
+
+Продуктовый принцип:
+
+реклама никогда не должна ломать основной curiosity loop ролика;
+до главного payoff зритель должен получить обещанную ценность.
+
+======================================================================
+22. БУДУЩИЙ AI PIPELINE
+======================================================================
+
+Сейчас LLM integration НЕ реализовывать.
+
+Но архитектура должна позволять добавить:
+
+IdeaGenerator
+ViralityCritic
+ScriptWriter
+MathVerifier
+Director
+StoryboardGenerator
+VisualCritic
+
+Будущий flow:
+
+Generate 20 ideas
+↓
+Score ideas
+↓
+Choose top candidates
+↓
+Generate scripts
+↓
+Math verification
+↓
+Director planning
+↓
+Storyboard
+↓
+Voice
+↓
+Render previews
+↓
+Visual QA
+↓
+Fix
+↓
+Final render
+
+======================================================================
+23. БУДУЩАЯ ВЕТКА PROGRAMMING / SECURITY
+======================================================================
+
+Core pipeline сделать достаточно общим для будущих типов контента:
+
+MATH
+PROGRAMMING
+COMPUTER_SCIENCE
+SECURITY
+PRIVACY
+
+В будущем должны подключаться:
+
+CodeBlockAnimation
+TerminalAnimation
+SyntaxHighlight
+BrowserAnimation
+NetworkDiagram
+CryptographyVisualization
+
+Пример future Short:
+
+Почему Python показывает:
+
+0.1 + 0.2
+=
+0.30000000000000004
+
+с сочетанием:
+- terminal animation;
+- binary floating point visualization;
+- mathematical explanation.
+
+Сейчас это НЕ реализовывать.
+
+======================================================================
+24. QUALITY REQUIREMENTS
+======================================================================
+
+Первый ролик должен выглядеть как настоящий Short.
+
+Не считать задачу выполненной только потому, что Manim технически создал mp4.
+
+Обязательно проверить:
+
+1. Ничего не выходит за vertical frame.
+2. Формулы достаточно крупные для телефона.
+3. Captions читаемы.
+4. Captions не перекрывают формулы.
+5. Критический content находится внутри safe zone.
+6. Нет длинных мёртвых участков.
+7. Первые 2–3 секунды визуально цепляют.
+8. Переходы формул семантические и плавные.
+9. Payoff визуально очевиден.
+10. Финальный result остаётся достаточно долго.
+11. Output действительно 9:16.
+12. Нет LaTeX errors.
+13. Нет FFmpeg errors.
+14. Audio/video duration согласованы.
+15. Можно понять основную идею даже без звука.
+16. Render не выглядит как стандартный Manim tutorial.
+
+======================================================================
+25. TESTS
+======================================================================
+
+Добавить разумные pytest tests минимум для:
+
+- Pydantic models;
+- storyboard serialization;
+- path/job creation;
+- style config loading;
+- estimated timings;
+- caption segmentation;
+- FFmpeg command construction;
+- SponsorConfig validation.
+
+Heavy Manim rendering tests можно отделить от unit tests.
+
+======================================================================
+26. DEVELOPMENT PROCEDURE
+======================================================================
+
+Работай самостоятельно и итеративно.
+
+Не останавливайся после создания файлов.
+
+Этап A — Repository bootstrap
+1. Проверить git/gh.
+2. Инициализировать repo.
+3. Создать .gitignore.
+4. Создать base README.
+5. Создать GitHub remote, если возможно.
+6. Commit:
+   chore: initialize project repository
+7. Push.
+
+Этап B — Project foundation
+1. Python package structure.
+2. requirements/pyproject.
+3. config.
+4. Pydantic base models.
+5. tests.
+6. Проверить tests.
+7. Commit:
+   build: add project foundation
+8. Push.
+
+Этап C — Content/storyboard
+1. Sample content.
+2. DirectorPlan.
+3. Storyboard schemas.
+4. Builder.
+5. Serialization.
+6. Tests.
+7. Commit:
+   feat: add director and storyboard pipeline
+8. Push.
+
+Этап D — Manim visual engine
+1. Reusable components.
+2. Vertical ShortScene.
+3. 0.999... demo.
+4. Preview render.
+5. Исправить ошибки.
+6. Commit:
+   feat: add vertical manim shorts renderer
+7. Push.
+
+Этап E — Voice
+1. ElevenLabs client.
+2. env config.
+3. alignment.
+4. no-voice fallback.
+5. Tests.
+6. Commit:
+   feat: add elevenlabs narration pipeline
+7. Push.
+
+Этап F — Captions/editing
+1. ASS captions.
+2. FFmpeg wrapper.
+3. final mux/render.
+4. ffprobe validation.
+5. Commit:
+   feat: add captions and final video rendering
+6. Push.
+
+Этап G — CLI/end-to-end
+1. app.main.
+2. --preview.
+3. --no-voice.
+4. --debug.
+5. End-to-end run.
+6. Review frames.
+7. Commit:
+   feat: add end-to-end shorts generation cli
+8. Push.
+
+Этап H — QA/fixes/docs
+1. Посмотреть review frames.
+2. Исправить obvious layout/timing problems.
+3. Повторить render.
+4. Обновить README.
+5. Tests.
+6. Commit:
+   fix: polish first short render
+7. Push.
+8. При необходимости:
+   docs: document local setup and workflow
+9. Push.
+
+======================================================================
+27. НЕ СПРАШИВАТЬ БЕЗ НЕОБХОДИМОСТИ
+======================================================================
+
+Если можно принять разумное техническое решение самостоятельно — принимай.
+
+Не останавливай задачу вопросами вроде:
+- какой exact оттенок?
+- какой конкретный шрифт?
+- какой voice ID?
+- создавать ли папку?
+- продолжать ли?
+
+Используй sensible defaults и документируй их.
+
+Если voice credentials отсутствуют:
+используй --no-voice.
+
+Если GitHub недоступен:
+продолжай локально с commits.
+
+Если отсутствует системная dependency, которую нельзя безопасно установить автоматически:
+- точно определить её;
+- продолжить всё, что можно сделать;
+- дать конкретную команду установки;
+- не удалять уже сделанную работу.
+
+======================================================================
+28. README
+======================================================================
+
+README должен включать:
+
+- что делает проект;
+- архитектуру pipeline;
+- Windows setup;
+- Python setup;
+- virtualenv;
+- dependencies;
+- Manim;
+- FFmpeg;
+- LaTeX;
+- ElevenLabs;
+- .env;
+- preview;
+- final render;
+- jobs structure;
+- tests;
+- Git workflow.
+
+Примеры Windows PowerShell:
+
+python -m venv .venv
+
+.\.venv\Scripts\Activate.ps1
+
+pip install -r requirements.txt
+
+Copy-Item .env.example .env
+
+python -m app.main create --no-voice --preview
+
+python -m app.main create --no-voice
+
+python -m app.main create
+
+pytest
+
+======================================================================
+29. DEFINITION OF DONE
+======================================================================
+
+Минимальная задача считается выполненной ТОЛЬКО если:
+
+1. Проект находится под Git.
+2. Есть осмысленная история commits.
+3. Если GitHub доступен — commits находятся на remote origin.
+4. Команда:
+
+   python -m app.main create --no-voice --preview
+
+   реально создаёт playable vertical video.
+
+5. Желательно также работает:
+
+   python -m app.main create --no-voice
+
+6. При наличии ElevenLabs credentials:
+
+   python -m app.main create
+
+   создаёт:
+
+   idea.json
+   script.json
+   director.json
+   storyboard.json
+   voice.mp3
+   alignment.json
+   raw_manim.mp4
+   captions.ass
+   final.mp4
+   review_frames/
+
+7. ffprobe подтверждает корректные параметры output.
+
+8. pytest проходит.
+
+9. review_frames извлечены.
+
+10. Очевидные visual problems исправлены.
+
+11. README содержит команды воспроизведения результата.
+
+12. `git status` не показывает незакоммиченные source changes.
+
+13. Выполнено:
+
+git log --oneline --decorate -10
+git remote -v
+
+14. Последние изменения отправлены через git push, если remote доступен.
+
+======================================================================
+30. ФИНАЛЬНЫЙ ОТЧЁТ CODEX
+======================================================================
+
+В конце НЕ пиши длинное эссе.
+
+Выведи:
+
+1. STATUS
+2. Repository path
+3. GitHub remote
+4. Current branch
+5. Last commit
+6. Tests result
+7. Preview render path
+8. Final render path
+9. Voice status
+10. Remaining blockers, если реально есть
+11. Последние commits
+
+И обязательно покажи команды для ручной проверки:
+
+git status
+git log --oneline -10
+python -m app.main create --no-voice --preview
+pytest
+
+======================================================================
+31. ГЛАВНЫЙ ПРОДУКТОВЫЙ ПРИНЦИП
+======================================================================
+
+Мы строим НЕ генератор лекций.
+
+Мы строим автоматического режиссёра короткого educational entertainment content.
+
+Каждый ролик должен отвечать:
+
+- Почему человек остановится в первые 0.5–1 секунду?
+- Почему не свайпнет через 2 секунды?
+- Какой вопрос возникнет у него в голове?
+- Какой visual process хочется досмотреть?
+- Где curiosity gap?
+- Где неожиданное открытие?
+- Что является payoff?
+- Можно ли понять идею без звука?
+- Хочется ли пересмотреть?
+- Хочется ли отправить другу?
+
+Если приходится выбирать между:
+
+«показать больше математического материала»
+
+и
+
+«сделать одну математическую идею визуально великолепно»
+
+для Shorts выбирать второе.
+
+НАЧИНАЙ РЕАЛИЗАЦИЮ.
+Не останавливайся на генерации файлов.
+Доведи первый end-to-end preview до рабочего видео.
+Коммить и push'ить прогресс после каждого законченного этапа.
