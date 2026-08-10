@@ -13,6 +13,8 @@ __pycache__/
 Thumbs.db
 
 # Generated media / heavy outputs
+jobs/*
+!jobs/.gitkeep
 jobs/*/voice.mp3
 jobs/*/raw_manim.mp4
 jobs/*/final.mp4

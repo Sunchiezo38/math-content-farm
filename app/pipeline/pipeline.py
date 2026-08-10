@@ -24,7 +24,8 @@ def create(*, job_id=None, preview=False, no_voice=True, debug=False) -> JobPath
     shutil.copy2(ROOT / "app" / "manim_engine" / "short_scene.py", paths.scene)
     style = yaml.safe_load((ROOT / "config" / "style.yaml").read_text(encoding="utf-8"))
     mode = style["preview"] if preview else style["video"]
-    generate_ass(storyboard, paths.captions, mode["width"], mode["height"], style["captions"]["font_size"], style["captions"]["bottom_margin"], style["captions"]["max_words"])
+    scale = mode["width"] / style["video"]["width"]
+    generate_ass(storyboard, paths.captions, mode["width"], mode["height"], round(style["captions"]["font_size"] * scale), round(style["captions"]["bottom_margin"] * scale), style["captions"]["max_words"])
     render(ROOT / "app" / "manim_engine" / "short_scene.py", paths.raw_video, preview, debug)
     run(final_command(paths.raw_video, paths.captions, paths.final_video), paths.logs)
     extract_review_frames(paths.final_video, paths.review_frames)
@@ -34,4 +35,3 @@ def create(*, job_id=None, preview=False, no_voice=True, debug=False) -> JobPath
     if (video["width"], video["height"]) != expected:
         raise RuntimeError(f"wrong output dimensions: {video['width']}x{video['height']}, expected {expected}")
     return paths
-

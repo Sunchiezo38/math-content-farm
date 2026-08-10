@@ -5,7 +5,8 @@ from app.manim_engine.components import big_text, glowing_gap, safe_frame
 class MathShort(Scene):
     def construct(self):
         self.camera.background_color = "#07090D"
-        debug = bool(self.renderer.file_writer.output_name and "debug" in self.renderer.file_writer.output_name)
+        output_name = str(self.renderer.file_writer.output_name or "")
+        debug = "debug" in output_name
         if debug:
             self.add(safe_frame())
         left = big_text("0.999...", 70, BLUE_B).shift(LEFT*1.6)
@@ -41,4 +42,3 @@ class MathShort(Scene):
         reveal = big_text("0.999... = 1", 76, GREEN).shift(DOWN*2.2)
         self.play(Write(reveal), Flash(point_b, color=GREEN), run_time=.7)
         self.wait(2.3)
-
