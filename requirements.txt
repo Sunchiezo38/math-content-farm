@@ -1,0 +1,7 @@
+manim>=0.19
+pydantic>=2.10
+python-dotenv>=1.0
+PyYAML>=6.0
+requests>=2.32
+pytest>=8.3
+

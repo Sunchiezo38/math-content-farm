@@ -3,6 +3,7 @@
 venv/
 __pycache__/
 *.pyc
+*.egg-info/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -18,4 +19,3 @@ jobs/*/final.mp4
 jobs/*/review_frames/
 media/
 videos/
-

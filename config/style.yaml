@@ -1,0 +1,9 @@
+video: {width: 1080, height: 1920, fps: 60}
+preview: {width: 540, height: 960, fps: 30}
+background: {color: "#07090D"}
+text: {font_size: 64}
+equations: {font_size: 92}
+captions: {font_size: 52, bottom_margin: 300, max_words: 5}
+animation: {fast: 0.25, normal: 0.6, slow: 1.2}
+safe_zone: {top: 180, bottom: 340, left: 90, right: 180}
+
