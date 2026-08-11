@@ -13,14 +13,12 @@ def main():
     command.add_argument("--job-id")
     args = parser.parse_args()
     load_dotenv()
-    if not args.no_voice:
-        print("Voice credentials are optional in MVP; using deterministic no-voice pipeline.")
     paths = create(job_id=args.job_id, preview=args.preview, no_voice=args.no_voice, debug=args.debug)
     print(f"""JOB COMPLETE
 
 Job: {paths.root}
 Storyboard: {paths.storyboard}
-Voice: disabled
+Voice: {'disabled' if args.no_voice else paths.voice}
 Raw render: {paths.raw_video}
 Captions: {paths.captions}
 Final: {paths.final_video}
@@ -29,4 +27,3 @@ Review frames: {paths.review_frames}""")
 
 if __name__ == "__main__":
     main()
-

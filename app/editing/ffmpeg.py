@@ -10,7 +10,7 @@ def final_command(raw: Path, captions: Path, output: Path, voice: Path | None = 
         command += ["-i", str(voice)]
     command += ["-vf", f"ass='{escaped}'", "-c:v", "libx264", "-pix_fmt", "yuv420p"]
     if voice:
-        command += ["-c:a", "aac", "-shortest"]
+        command += ["-c:a", "aac", "-b:a", "192k", "-af", "apad=pad_dur=0.15", "-shortest"]
     else:
         command += ["-an"]
     return command + [str(output)]
@@ -37,4 +37,3 @@ def extract_review_frames(video: Path, output_dir: Path, count: int = 10) -> lis
         subprocess.run(["ffmpeg", "-y", "-ss", str(at), "-i", str(video), "-frames:v", "1", "-q:v", "2", str(target)], check=True, capture_output=True)
         outputs.append(target)
     return outputs
-
