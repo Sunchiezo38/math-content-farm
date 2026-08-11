@@ -35,6 +35,10 @@ def _scene_durations(script: Script, voice: VoiceResult | None) -> list[float]:
                     durations.append(max(0.35, float(ends[last]) - float(starts[offset])))
                     offset = last + 2
                 scale = voice.total_duration / sum(durations)
-                return [duration * scale for duration in durations]
+                scaled = [duration * scale for duration in durations]
+                scaled[-1] += 1.2
+                return scaled
     total_weight = sum(len(line.text) for line in script.lines)
-    return [voice.total_duration * len(line.text) / total_weight for line in script.lines]
+    durations = [voice.total_duration * len(line.text) / total_weight for line in script.lines]
+    durations[-1] += 1.2
+    return durations

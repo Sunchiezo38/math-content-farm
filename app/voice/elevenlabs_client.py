@@ -32,6 +32,7 @@ class ElevenLabsVoiceClient:
                     "stability": 0.45,
                     "similarity_boost": 0.75,
                     "style": 0.22,
+                    "speed": 1.1,
                     "use_speaker_boost": True,
                 },
             },

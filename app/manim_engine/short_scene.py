@@ -104,7 +104,8 @@ class MathShort(MovingCameraScene):
         bottom = VGroup(bottom_head, bottom_tail).arrange(RIGHT, buff=0.02)
         pair = VGroup(top, bottom).arrange(DOWN, aligned_edge=LEFT, buff=0.5).shift(UP * 0.55)
         rule = Line(pair.get_left() + DOWN * 0.75, pair.get_right() + DOWN * 0.75, color=YELLOW, stroke_width=6)
-        self.play(FadeOut(self.algebra_group), FadeIn(pair), Create(rule), run_time=0.55)
+        self.play(FadeOut(self.algebra_group), run_time=0.2)
+        self.play(FadeIn(pair), Create(rule), run_time=0.35)
         tail_top = SurroundingRectangle(top_tail, color=CYAN, buff=0.08, stroke_width=6)
         tail_bottom = SurroundingRectangle(bottom_tail, color=CYAN, buff=0.08, stroke_width=6)
         cancel_word = big_text("СОКРАЩАЮТСЯ", 34, CYAN).next_to(rule, DOWN, buff=0.35)
@@ -127,23 +128,23 @@ class MathShort(MovingCameraScene):
     def payoff(self):
         started = self.time
         anchor = big_text("1", 120, GREEN).move_to(self.final_x)
-        self.play(TransformMatchingShapes(self.final_x, anchor), run_time=0.35)
+        self.play(TransformMatchingShapes(self.final_x, anchor), run_time=0.2)
         axis = NumberLine(x_range=[0.9985, 1.0005, 0.0005], length=6.1, include_ticks=False, color=MUTED, stroke_width=7).shift(UP * 0.55)
         point_a = Dot(axis.n2p(0.999), radius=0.16, color=BLUE)
         point_b = Dot(axis.n2p(1), radius=0.18, color=YELLOW)
         label_a = big_text("0.999...", 50, BLUE).next_to(point_a, UP, buff=0.35)
         label_b = big_text("1", 62, YELLOW).next_to(point_b, UP, buff=0.35)
-        self.play(FadeOut(anchor), Create(axis), FadeIn(point_a, point_b, label_a, label_b), run_time=0.55)
+        self.play(FadeOut(anchor), Create(axis), FadeIn(point_a, point_b, label_a, label_b), run_time=0.3)
         self.play(
             point_a.animate.move_to(point_b),
             label_a.animate.move_to(label_b),
-            run_time=0.75,
+            run_time=0.35,
         )
         merged = Dot(point_b.get_center(), radius=0.25, color=GREEN)
-        self.play(ReplacementTransform(VGroup(point_a, point_b), merged), FadeOut(label_a, label_b), Flash(merged, color=GREEN, flash_radius=0.7), run_time=0.45)
+        self.play(ReplacementTransform(VGroup(point_a, point_b), merged), FadeOut(label_a, label_b), Flash(merged, color=GREEN, flash_radius=0.7), run_time=0.25)
         reveal = big_text("0.999... = 1", 96, GREEN)
         reveal.set_width(min(reveal.width, 6.4)).shift(DOWN * 0.7)
         tag = big_text("ОДНО ЧИСЛО · ДВЕ ЗАПИСИ", 34, WHITE).next_to(reveal, DOWN, buff=0.45)
-        self.play(FadeOut(axis, merged), GrowFromCenter(reveal), run_time=0.5)
-        self.play(FadeIn(tag, shift=UP * 0.2), run_time=0.3)
+        self.play(FadeOut(axis, merged), GrowFromCenter(reveal), run_time=0.3)
+        self.play(FadeIn(tag, shift=UP * 0.2), run_time=0.2)
         self._finish("payoff", started, minimum=1.2)

@@ -28,7 +28,7 @@ def test_voice_duration_controls_storyboard(tmp_path: Path):
     _, script, _ = sample_content()
     voice = VoiceResult(audio_path=tmp_path/"voice.mp3", total_duration=18.0)
     storyboard = build_storyboard(script, voice)
-    assert storyboard.duration == pytest.approx(18.0)
+    assert storyboard.duration == pytest.approx(19.2)
 
 
 def test_voice_client_requires_local_credentials(monkeypatch):

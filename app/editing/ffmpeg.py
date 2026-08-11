@@ -10,7 +10,7 @@ def final_command(raw: Path, captions: Path, output: Path, voice: Path | None = 
         command += ["-i", str(voice)]
     command += ["-vf", f"ass='{escaped}'", "-c:v", "libx264", "-pix_fmt", "yuv420p"]
     if voice:
-        command += ["-c:a", "aac", "-b:a", "192k", "-af", "apad=pad_dur=0.15", "-shortest"]
+        command += ["-c:a", "aac", "-b:a", "192k", "-af", "apad=pad_dur=1.4", "-shortest"]
     else:
         command += ["-an"]
     return command + [str(output)]
