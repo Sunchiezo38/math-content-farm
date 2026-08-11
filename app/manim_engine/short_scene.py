@@ -116,8 +116,9 @@ class MathShort(MovingCameraScene):
             run_time=0.7,
         )
         result = big_text("9x = 9", 108, YELLOW).shift(DOWN * 0.55)
-        self.play(FadeOut(pair, rule, tail_top, tail_bottom, cancel_word), run_time=0.25)
-        self.play(FadeIn(result, scale=0.85), Flash(result, color=YELLOW), run_time=0.35)
+        self.play(FadeOut(pair, rule, tail_top, tail_bottom, cancel_word), run_time=0.18)
+        self.add(result)
+        self.play(Flash(result, color=YELLOW), run_time=0.32)
         final_x = big_text("x = 1", 126, GREEN).move_to(result)
         self.play(TransformMatchingShapes(result, final_x), run_time=0.55)
         self.final_x = final_x
