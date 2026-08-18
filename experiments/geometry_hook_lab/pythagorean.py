@@ -18,4 +18,4 @@ class PythagoreanHook(PortraitHook):
         self.add(box,tris,center,c2);self.wait(.25)
         targets=[self.p(pts,COLORS[i]) for i,pts in enumerate(ARR2)];self.play(FadeOut(center,c2),*[Transform(tris[i],targets[i],path_arc=.25*(-1 if i%2 else 1)) for i in range(4)],run_time=1.8)
         a2=self.p([(4,4),(7,4),(7,7),(4,7)],YELLOW).set_fill("#111827",1);b2=self.p([(0,0),(4,0),(4,4),(0,4)],YELLOW).set_fill("#111827",1);la=title("a²",58,YELLOW).move_to(a2);lb=title("b²",58,YELLOW).move_to(b2)
-        self.play(GrowFromCenter(a2),GrowFromCenter(b2),FadeIn(la,lb),run_time=.38);eq=title("a² + b² = c²",66,WHITE2).to_edge(DOWN,buff=.7);self.play(GrowFromCenter(eq),run_time=.32);self.wait(.75)
+        self.play(GrowFromCenter(a2),GrowFromCenter(b2),FadeIn(la,lb),run_time=.38);eq=title("a² + b² = c²",66,WHITE2).to_edge(DOWN,buff=.7);self.play(GrowFromCenter(eq),run_time=.32);self.wait(.9)
