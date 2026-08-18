@@ -5,11 +5,13 @@ from manim import *
 from app.manim_engine.reuleaux_geometry import ARC_SPECS, SIDE, VERTICES, arc_angles, support_corrected
 
 BG="#07090D"; BLUE="#53B8FF"; YELLOW="#FFD84D"; WHITE2="#E8EDF5"; CYAN="#68F5D2"; SCALE=3.05
+config.frame_width=8.0
+config.frame_height=8.0*16/9
 
 
 def headline(text, size=48):
     mob=Text(text, font="Arial", font_size=size, weight=BOLD, color=YELLOW)
-    if mob.width > 6.7: mob.set_width(6.7)
+    if mob.width > 5.8: mob.set_width(5.8)
     return mob
 
 
@@ -31,13 +33,14 @@ class ReuleauxShort(Scene):
         self.add(rails, hero_m, contact_m)
 
         # 0.00–1.55: the paradox is already visible on frame zero.
-        not_circle=headline("ЭТО НЕ КРУГ", 54).move_to(UP*6.15)
-        self.play(angle.animate.set_value(2*pi/3), FadeIn(not_circle, shift=DOWN*.2), run_time=1.15, rate_func=linear)
+        not_circle=headline("ЭТО НЕ КРУГ", 54).move_to(UP*5.72)
+        self.play(angle.animate.set_value(pi/6), run_time=.25, rate_func=linear)
+        self.play(angle.animate.set_value(2*pi/3), FadeIn(not_circle, shift=DOWN*.2), run_time=.90, rate_func=linear)
         self.play(angle.animate.set_value(pi), FadeOut(not_circle, shift=UP*.15), run_time=.40, rate_func=linear)
 
         # 1.55–2.75: fixed bracket and continuously moving contacts.
         bracket=DoubleArrow(LEFT*3.0+DOWN*5.0, RIGHT*3.0+DOWN*5.0, color=CYAN, stroke_width=5, buff=0, tip_length=.18)
-        width_text=headline("ШИРИНА НЕ МЕНЯЕТСЯ", 43).move_to(UP*6.15)
+        width_text=headline("ШИРИНА НЕ МЕНЯЕТСЯ", 43).move_to(UP*5.72)
         self.play(angle.animate.set_value(4*pi/3), GrowFromCenter(bracket), FadeIn(width_text), run_time=.85, rate_func=linear)
         self.play(angle.animate.set_value(3*pi/2), FadeOut(width_text), run_time=.35, rate_func=linear)
 
@@ -76,11 +79,12 @@ class ReuleauxShort(Scene):
         self.play(angle.animate.set_value(13*pi/6), run_time=.40, rate_func=linear)
 
         # 7.15–9.65: return to lively support-correct motion.
-        payoff=headline("ВОТ ПОЧЕМУ", 52).move_to(UP*6.15)
+        payoff=headline("ВОТ ПОЧЕМУ", 52).move_to(UP*5.72)
         self.play(angle.animate.set_value(19*pi/6), FadeIn(payoff), run_time=1.75, rate_func=linear)
         self.play(angle.animate.set_value(7*pi/2), FadeOut(payoff), run_time=.75, rate_func=linear)
 
         # 9.65–11.40: finish at an equivalent boundary state modulo 120°; clear text before end.
-        final=headline("НЕ КРУГ.\nНО ШИРИНА ПОСТОЯННА.", 43).set_line_spacing(.85).move_to(UP*6.0)
+        final=headline("НЕ КРУГ.\nНО ШИРИНА ПОСТОЯННА.", 43).set_line_spacing(.85).move_to(UP*5.6)
         self.play(angle.animate.set_value(23*pi/6), FadeIn(final), run_time=1.05, rate_func=linear)
-        self.play(angle.animate.set_value(4*pi), FadeOut(final), run_time=.70, rate_func=linear)
+        self.play(angle.animate.set_value(47*pi/12), FadeOut(final), run_time=.45, rate_func=linear)
+        self.play(angle.animate.set_value(4*pi), run_time=.25, rate_func=linear)

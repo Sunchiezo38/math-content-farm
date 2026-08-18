@@ -48,7 +48,10 @@ def create(*, content="sample", job_id=None, preview=False, no_voice=True, debug
     style = yaml.safe_load((ROOT / "config" / "style.yaml").read_text(encoding="utf-8"))
     mode = style["preview"] if preview else style["video"]
     scale = mode["width"] / style["video"]["width"]
-    generate_ass(storyboard, paths.captions, mode["width"], mode["height"], round(style["captions"]["font_size"] * scale), round(style["captions"]["bottom_margin"] * scale), style["captions"]["max_words"])
+    if content == "reuleaux":
+        paths.captions.write_text("; silent-first short: no subtitle track\n", encoding="utf-8")
+    else:
+        generate_ass(storyboard, paths.captions, mode["width"], mode["height"], round(style["captions"]["font_size"] * scale), round(style["captions"]["bottom_margin"] * scale), style["captions"]["max_words"])
     render(scene_source, paths.raw_video, preview, debug, paths.storyboard, scene_name="ReuleauxShort" if content == "reuleaux" else "MathShort")
     run(final_command(paths.raw_video, paths.captions, paths.final_video, paths.voice if voice else None, burn_captions=content != "reuleaux"), paths.logs)
     extract_review_frames(paths.final_video, paths.review_frames)
