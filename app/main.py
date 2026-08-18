@@ -1,5 +1,4 @@
 import argparse
-from dotenv import load_dotenv
 from app.pipeline.pipeline import create
 
 
@@ -11,9 +10,12 @@ def main():
     command.add_argument("--preview", action="store_true")
     command.add_argument("--debug", action="store_true")
     command.add_argument("--job-id")
+    command.add_argument("--content", default="sample", choices=("sample", "missing_square"))
     args = parser.parse_args()
-    load_dotenv()
-    paths = create(job_id=args.job_id, preview=args.preview, no_voice=args.no_voice, debug=args.debug)
+    if not args.no_voice:
+        from dotenv import load_dotenv
+        load_dotenv()
+    paths = create(job_id=args.job_id, preview=args.preview, no_voice=args.no_voice, debug=args.debug, content=args.content)
     print(f"""JOB COMPLETE
 
 Job: {paths.root}
