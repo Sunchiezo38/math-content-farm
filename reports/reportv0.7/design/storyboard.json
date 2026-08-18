@@ -1,0 +1,106 @@
+{
+  "scenes": [
+    {
+      "id": "impossible_motion",
+      "start_time": 0.0,
+      "duration": 1.35,
+      "voice_text": "",
+      "visual_type": "support_rotation",
+      "objects": [
+        "rails",
+        "hero",
+        "contacts"
+      ],
+      "animations": [
+        {
+          "component": "support_rotation",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "constant_width",
+      "start_time": 1.35,
+      "duration": 1.0,
+      "voice_text": "",
+      "visual_type": "fixed_width",
+      "objects": [
+        "width_bracket"
+      ],
+      "animations": [
+        {
+          "component": "fixed_width",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "hidden_construction",
+      "start_time": 2.35,
+      "duration": 1.4,
+      "voice_text": "",
+      "visual_type": "fast_construction",
+      "objects": [
+        "equilateral_triangle",
+        "three_exact_arcs"
+      ],
+      "animations": [
+        {
+          "component": "fast_construction",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "active_radius_proof",
+      "start_time": 3.75,
+      "duration": 2.8,
+      "voice_text": "",
+      "visual_type": "dynamic_active_radius",
+      "objects": [
+        "active_vertex",
+        "opposite_arc",
+        "radius_s"
+      ],
+      "animations": [
+        {
+          "component": "dynamic_active_radius",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "payoff_loop",
+      "start_time": 6.55,
+      "duration": 3.65,
+      "voice_text": "",
+      "visual_type": "payoff_symmetry_loop",
+      "objects": [
+        "hero",
+        "rails",
+        "contacts"
+      ],
+      "animations": [
+        {
+          "component": "payoff_symmetry_loop",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿4029623 (HEAD -> feat/reuleaux-short-v01, origin/feat/reuleaux-short-v01) fix: tighten reuleaux silent pacing QA
+30c483d test: verify active support transitions
+f445853 fix: animate dynamic constant width proof
+6607a40 feat: model active reuleaux support pair

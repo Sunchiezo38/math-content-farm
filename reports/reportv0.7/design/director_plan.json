@@ -1,0 +1,20 @@
+{
+  "hook_visual": "Reuleaux triangle rotating between fixed rails with truthful contacts",
+  "hook_voice": "",
+  "viewer_question": "Почему рельсы не раздвигаются?",
+  "curiosity_gap": "Некруглая граница имеет постоянную ширину",
+  "visual_metaphor": "Один радиус всегда перекрывает зазор между опорами",
+  "pace": "continuous motion, construction close-up, fast return",
+  "payoff": "three equal-radius arcs explain the invariant",
+  "emotion_curve": [
+    "paradox",
+    "proof",
+    "reveal",
+    "construction",
+    "insight",
+    "payoff",
+    "loop"
+  ],
+  "camera_strategy": "fixed portrait rails; object continuity throughout",
+  "transition_strategy": "opacity, tracing, and support highlights on the same hero object"
+}

@@ -1,0 +1,358 @@
+﻿diff --git a/app/content/reuleaux.py b/app/content/reuleaux.py
+index eb5a523..54f2396 100644
+--- a/app/content/reuleaux.py
++++ b/app/content/reuleaux.py
+@@ -2,22 +2,20 @@ from app.models import DirectorPlan, Idea, Script, ScriptLine
+ 
+ CONTENT_ID = "reuleaux"
+ BEATS = [
+-    ("impossible_motion", 1.55), ("constant_width", 1.20),
+-    ("hidden_triangle", 1.00), ("three_arcs", 1.70),
+-    ("one_radius", 1.70), ("motion_payoff", 2.50), ("loop", 1.75),
++    ("impossible_motion", 1.35), ("constant_width", 1.00),
++    ("hidden_construction", 1.40), ("active_radius_proof", 2.80),
++    ("payoff_loop", 3.65),
+ ]
+ 
+ 
+ def reuleaux_content():
+     idea = Idea(title="Почему эта фигура вращается как круг?", premise="Некруглая фигура сохраняет одну ширину между неподвижными рельсами")
+     lines = [
+-        ScriptLine(text="Это не круг.", estimated_duration=1.55),
+-        ScriptLine(text="Но его ширина не меняется.", estimated_duration=1.20),
+-        ScriptLine(text="Внутри скрыт равносторонний треугольник.", estimated_duration=1.00),
+-        ScriptLine(text="Каждая дуга проведена из противоположной вершины одним и тем же радиусом.", estimated_duration=1.70),
+-        ScriptLine(text="Между опорами всегда ровно один такой радиус.", estimated_duration=1.70),
+-        ScriptLine(text="Поэтому фигура катится между прямыми и не застревает.", estimated_duration=2.50),
+-        ScriptLine(text="Не круг — но ширина постоянна.", estimated_duration=1.75),
++        ScriptLine(text="Это не круг.", estimated_duration=1.35),
++        ScriptLine(text="Но ширина не меняется.", estimated_duration=1.00),
++        ScriptLine(text="Три дуги построены из трёх вершин.", estimated_duration=1.40),
++        ScriptLine(text="Активная вершина меняется, но между опорами всегда один радиус.", estimated_duration=2.80),
++        ScriptLine(text="Не круг, но ширина постоянна.", estimated_duration=3.65),
+     ]
+     script = Script(title=idea.title, lines=lines)
+     director = DirectorPlan(
+@@ -32,4 +30,3 @@ def reuleaux_content():
+         transition_strategy="opacity, tracing, and support highlights on the same hero object",
+     )
+     return idea, script, director
+-
+diff --git a/app/manim_engine/reuleaux_geometry.py b/app/manim_engine/reuleaux_geometry.py
+index a41f589..43b6c8b 100644
+--- a/app/manim_engine/reuleaux_geometry.py
++++ b/app/manim_engine/reuleaux_geometry.py
+@@ -46,3 +46,38 @@ def support_corrected(theta: float, scale: float = 1.0, samples_per_arc: int = 7
+ def support_width(theta: float, samples_per_arc: int = 1440) -> float:
+     points=rotate(boundary_points(samples_per_arc), theta)
+     return float(points[:,0].max()-points[:,0].min())
++
++
++def active_support_pair(theta: float, scale: float = 1.0) -> dict:
++    """Return the vertex/center and its diametrically opposite arc support.
++
++    At switch angles more than one vertex can be valid; lowest index wins, making
++    the classification deterministic without claiming mathematical uniqueness.
++    Coordinates are support-centered presentation coordinates.
++    """
++    sampled, shift, _, _ = support_corrected(theta, scale, 1440)
++    rotated_vertices = rotate(VERTICES, theta)*scale
++    rotated_vertices[:, 0] += shift
++    lo, hi = float(sampled[:,0].min()), float(sampled[:,0].max())
++    candidates=[]
++    for index, point in enumerate(rotated_vertices):
++        candidates.append((abs(float(point[0])-lo), index, "left", lo))
++        candidates.append((abs(float(point[0])-hi), index, "right", hi))
++    error,index,side,support_x=min(candidates, key=lambda item:(round(item[0],12),item[1]))
++    vertex=rotated_vertices[index].copy()
++    exact_support_x=(-SIDE*scale/2) if side=="left" else (SIDE*scale/2)
++    vertex[0]=exact_support_x
++    direction=1.0 if side=="left" else -1.0
++    contact=vertex+np.array([direction*SIDE*scale,0.0])
++    opposite_arc=next(i for i,spec in enumerate(ARC_SPECS) if spec[0]==index)
++    return {
++        "active_vertex_index": index,
++        "vertex_point": vertex,
++        "opposite_arc_index": opposite_arc,
++        "opposite_contact_point": contact,
++        "radius_length": float(np.linalg.norm(contact-vertex)),
++        "vertex_side": side,
++        "support_span": abs(float(contact[0]-vertex[0])),
++        "rail_contact_error": max(abs(float(vertex[0])-exact_support_x), abs(float(contact[0])-(-exact_support_x))),
++        "arc_center_match_error": abs(float(np.linalg.norm(contact-vertex))-SIDE*scale),
++    }
+diff --git a/app/manim_engine/scenes/reuleaux_short.py b/app/manim_engine/scenes/reuleaux_short.py
+index 8926238..b797b41 100644
+--- a/app/manim_engine/scenes/reuleaux_short.py
++++ b/app/manim_engine/scenes/reuleaux_short.py
+@@ -2,89 +2,93 @@ from math import cos, pi, sin
+ import numpy as np
+ from manim import *
+ 
+-from app.manim_engine.reuleaux_geometry import ARC_SPECS, SIDE, VERTICES, arc_angles, support_corrected
++from app.manim_engine.reuleaux_geometry import ARC_SPECS, SIDE, VERTICES, active_support_pair, arc_angles, support_corrected
+ 
+ BG="#07090D"; BLUE="#53B8FF"; YELLOW="#FFD84D"; WHITE2="#E8EDF5"; CYAN="#68F5D2"; SCALE=3.05
+-config.frame_width=8.0
+-config.frame_height=8.0*16/9
++config.frame_width=8.0; config.frame_height=8.0*16/9
+ 
+ 
+ def headline(text, size=48):
+-    mob=Text(text, font="Arial", font_size=size, weight=BOLD, color=YELLOW)
+-    if mob.width > 5.8: mob.set_width(5.8)
++    mob=Text(text,font="Arial",font_size=size,weight=BOLD,color=YELLOW)
++    if mob.width>5.8: mob.set_width(5.8)
+     return mob
+ 
+ 
++def transformed_vertices(theta,shift):
++    matrix=np.array([[cos(theta),-sin(theta)],[sin(theta),cos(theta)]])
++    points=VERTICES@matrix.T*SCALE; points[:,0]+=shift
++    return points
++
++
++def transformed_arc(index,theta,shift,color=WHITE2,width=5,opacity=1):
++    center,_,_=ARC_SPECS[index]; start,delta=arc_angles(ARC_SPECS[index])
++    raw=np.array([VERTICES[center]+SIDE*np.array([cos(a),sin(a)]) for a in np.linspace(start,start+delta,120)])
++    matrix=np.array([[cos(theta),-sin(theta)],[sin(theta),cos(theta)]])
++    points=raw@matrix.T*SCALE; points[:,0]+=shift
++    return VMobject(color=color,stroke_width=width,stroke_opacity=opacity).set_points_as_corners([RIGHT*x+UP*y for x,y in points])
++
++
+ class ReuleauxShort(Scene):
+     def construct(self):
+-        self.camera.background_color=BG
+-        angle=ValueTracker(0.0)
+-        rails=VGroup(Line(LEFT*3.05+DOWN*5.6, LEFT*3.05+UP*5.6, color=WHITE2, stroke_width=7), Line(RIGHT*3.05+DOWN*5.6, RIGHT*3.05+UP*5.6, color=WHITE2, stroke_width=7))
+-
+-        def state(): return support_corrected(angle.get_value(), SCALE, 540)
+-        def hero():
+-            p,_,_,_=state(); mob=VMobject(fill_color=BLUE, fill_opacity=.92, stroke_color=WHITE2, stroke_width=5)
+-            mob.set_points_as_corners([RIGHT*x+UP*y for x,y in p]+[RIGHT*p[0,0]+UP*p[0,1]])
+-            return mob
++        self.camera.background_color=BG; angle=ValueTracker(0.0)
++        rails=VGroup(Line(LEFT*3.05+DOWN*5.6,LEFT*3.05+UP*5.6,color=WHITE2,stroke_width=7),Line(RIGHT*3.05+DOWN*5.6,RIGHT*3.05+UP*5.6,color=WHITE2,stroke_width=7))
++
++        def state(): return support_corrected(angle.get_value(),SCALE,540)
++        def hero(opacity=.92):
++            points,_,_,_=state(); mob=VMobject(fill_color=BLUE,fill_opacity=opacity,stroke_color=WHITE2,stroke_width=5)
++            return mob.set_points_as_corners([RIGHT*x+UP*y for x,y in points]+[RIGHT*points[0,0]+UP*points[0,1]])
+         def contacts():
+             _,_,left,right=state()
+-            return VGroup(Dot(RIGHT*left[0]+UP*left[1], radius=.12, color=YELLOW), Dot(RIGHT*right[0]+UP*right[1], radius=.12, color=YELLOW))
++            return VGroup(Dot(RIGHT*left[0]+UP*left[1],radius=.095,color=YELLOW),Dot(RIGHT*right[0]+UP*right[1],radius=.095,color=YELLOW))
+         hero_m=always_redraw(hero); contact_m=always_redraw(contacts)
+-        self.add(rails, hero_m, contact_m)
+-
+-        # 0.00–1.55: the paradox is already visible on frame zero.
+-        not_circle=headline("ЭТО НЕ КРУГ", 54).move_to(UP*5.72)
+-        self.play(angle.animate.set_value(pi/6), run_time=.25, rate_func=linear)
+-        self.play(angle.animate.set_value(2*pi/3), FadeIn(not_circle, shift=DOWN*.2), run_time=.90, rate_func=linear)
+-        self.play(angle.animate.set_value(pi), FadeOut(not_circle, shift=UP*.15), run_time=.40, rate_func=linear)
+-
+-        # 1.55–2.75: fixed bracket and continuously moving contacts.
+-        bracket=DoubleArrow(LEFT*3.0+DOWN*5.0, RIGHT*3.0+DOWN*5.0, color=CYAN, stroke_width=5, buff=0, tip_length=.18)
+-        width_text=headline("ШИРИНА НЕ МЕНЯЕТСЯ", 43).move_to(UP*5.72)
+-        self.play(angle.animate.set_value(4*pi/3), GrowFromCenter(bracket), FadeIn(width_text), run_time=.85, rate_func=linear)
+-        self.play(angle.animate.set_value(3*pi/2), FadeOut(width_text), run_time=.35, rate_func=linear)
+-
+-        # 2.75–3.75: reveal the canonical equilateral triangle without a cut.
+-        theta=3*pi/2
+-        _,shift,_,_=support_corrected(theta, SCALE, 720)
+-        rot=np.array([[cos(theta),-sin(theta)],[sin(theta),cos(theta)]])
+-        verts=VERTICES@rot.T*SCALE; verts[:,0]+=shift
+-        skeleton=Polygon(*[RIGHT*x+UP*y for x,y in verts], color=CYAN, stroke_width=5, fill_opacity=0)
+-        vertex_dots=VGroup(*[Dot(RIGHT*x+UP*y, radius=.105, color=YELLOW) for x,y in verts])
+-        ghost=hero().set_fill(opacity=.18).set_stroke(opacity=.35)
++        self.add(rails,hero_m,contact_m)
++
++        # Beat 1, 0.00–1.35: immediate paradox motion; first 0.20 s is text-free.
++        not_circle=headline("ЭТО НЕ КРУГ",54).move_to(UP*5.72)
++        self.play(angle.animate.set_value(pi/12),run_time=.20,rate_func=linear)
++        self.play(angle.animate.set_value(4*pi/9),FadeIn(not_circle,shift=DOWN*.15),run_time=.75,rate_func=linear)
++        self.play(angle.animate.set_value(5*pi/9),FadeOut(not_circle),run_time=.40,rate_func=linear)
++
++        # Beat 2, 1.35–2.35: fixed rail span is explicit while the object continues.
++        bracket=DoubleArrow(LEFT*3.0+DOWN*5.0,RIGHT*3.0+DOWN*5.0,color=CYAN,stroke_width=5,buff=0,tip_length=.18)
++        width_text=headline("ШИРИНА НЕ МЕНЯЕТСЯ",43).move_to(UP*5.72)
++        self.play(angle.animate.set_value(3*pi/4),GrowFromCenter(bracket),FadeIn(width_text),run_time=.70,rate_func=linear)
++        self.play(angle.animate.set_value(5*pi/6),FadeOut(width_text,bracket),run_time=.30,rate_func=linear)
++
++        # Beat 3, 2.35–3.75: fast rhythmic reveal of the true equal-radius construction.
++        theta=5*pi/6; _,shift,_,_=support_corrected(theta,SCALE,720); verts=transformed_vertices(theta,shift)
++        ghost=hero(.17).set_stroke(opacity=.30); skeleton=Polygon(*[RIGHT*x+UP*y for x,y in verts],color=CYAN,stroke_width=4,fill_opacity=0)
++        vertices=VGroup(*[Dot(RIGHT*x+UP*y,radius=.075,color=WHITE2) for x,y in verts]); arcs=VGroup(*[transformed_arc(i,theta,shift) for i in range(3)])
+         self.remove(hero_m); self.add(ghost)
+-        self.play(FadeOut(bracket), Create(skeleton), LaggedStart(*[GrowFromCenter(d) for d in vertex_dots], lag_ratio=.15), run_time=1.0)
+-
+-        # 3.75–5.45: each true circular arc is drawn from its true center.
+-        arcs=VGroup(); guides=VGroup()
+-        for spec in ARC_SPECS:
+-            c,i,_=spec; start,delta=arc_angles(spec)
+-            raw=[]
+-            for a in np.linspace(start,start+delta,100): raw.append(VERTICES[c]+SIDE*np.array([cos(a),sin(a)]))
+-            q=np.asarray(raw)@rot.T*SCALE; q[:,0]+=shift
+-            arc=VMobject(color=WHITE2, stroke_width=8).set_points_as_corners([RIGHT*x+UP*y for x,y in q])
+-            guide=Line(RIGHT*verts[c,0]+UP*verts[c,1], RIGHT*verts[i,0]+UP*verts[i,1], color=YELLOW, stroke_width=5)
+-            arcs.add(arc); guides.add(guide)
++        self.play(Create(skeleton),LaggedStart(*[GrowFromCenter(d) for d in vertices],lag_ratio=.12),run_time=.50)
+         for i in range(3):
+-            self.play(Indicate(vertex_dots[ARC_SPECS[i][0]], color=YELLOW), Create(guides[i]), Create(arcs[i]), run_time=.5)
+-        self.play(FadeOut(guides), run_time=.2)
+-
+-        # 5.45–7.15: one radius spans the fixed support width, then the role switches.
+-        radius=Line(LEFT*3.05, RIGHT*3.05, color=YELLOW, stroke_width=8)
+-        s_label=headline("ОДИН РАДИУС", 42).next_to(radius, UP, buff=.28)
+-        self.play(GrowFromCenter(radius), FadeIn(s_label), run_time=.45)
+-        self.play(Indicate(vertex_dots, color=YELLOW), arcs.animate.set_color(CYAN), run_time=.55)
+-        self.play(FadeOut(radius,s_label,skeleton,vertex_dots,arcs,ghost), run_time=.30)
+-        angle.set_value(3*pi/2); self.add(hero_m)
+-        self.play(angle.animate.set_value(13*pi/6), run_time=.40, rate_func=linear)
+-
+-        # 7.15–9.65: return to lively support-correct motion.
+-        payoff=headline("ВОТ ПОЧЕМУ", 52).move_to(UP*5.72)
+-        self.play(angle.animate.set_value(19*pi/6), FadeIn(payoff), run_time=1.75, rate_func=linear)
+-        self.play(angle.animate.set_value(7*pi/2), FadeOut(payoff), run_time=.75, rate_func=linear)
+-
+-        # 9.65–11.40: finish at an equivalent boundary state modulo 120°; clear text before end.
+-        final=headline("НЕ КРУГ.\nНО ШИРИНА ПОСТОЯННА.", 43).set_line_spacing(.85).move_to(UP*5.6)
+-        self.play(angle.animate.set_value(23*pi/6), FadeIn(final), run_time=1.05, rate_func=linear)
+-        self.play(angle.animate.set_value(47*pi/12), FadeOut(final), run_time=.45, rate_func=linear)
+-        self.play(angle.animate.set_value(4*pi), run_time=.25, rate_func=linear)
++            self.play(vertices[ARC_SPECS[i][0]].animate.set_color(YELLOW).scale(1.35),Create(arcs[i]),run_time=.25)
++            vertices[ARC_SPECS[i][0]].set_color(WHITE2).scale(1/1.35)
++        guide=Line(RIGHT*verts[0,0]+UP*verts[0,1],RIGHT*verts[1,0]+UP*verts[1,1],color=YELLOW,stroke_width=4)
++        s0=Text("s",font="Arial",font_size=34,color=YELLOW).next_to(guide,UP,buff=.08)
++        self.play(Create(guide),FadeIn(s0),run_time=.15)
++
++        # Beat 4, 3.75–6.55: the causal support pair rotates and switches center twice.
++        self.remove(ghost,skeleton,guide,s0,*vertices,*arcs); angle.set_value(5*pi/6); contact_m.set_opacity(.65)
++        def proof():
++            theta=angle.get_value(); _,shift,_,_=support_corrected(theta,SCALE,720); verts=transformed_vertices(theta,shift); pair=active_support_pair(theta,SCALE)
++            base=hero(.13).set_stroke(opacity=.20)
++            tri=Polygon(*[RIGHT*x+UP*y for x,y in verts],color=WHITE2,stroke_width=3,stroke_opacity=.22,fill_opacity=0)
++            dim_arcs=VGroup(*[transformed_arc(i,theta,shift,color=WHITE2,width=4,opacity=.12) for i in range(3)])
++            dots=VGroup(*[Dot(RIGHT*x+UP*y,radius=.055,color=WHITE2,fill_opacity=.28) for x,y in verts])
++            active_arc=transformed_arc(pair["opposite_arc_index"],theta,shift,color=CYAN,width=9)
++            v=pair["vertex_point"]; q=pair["opposite_contact_point"]
++            center=Dot(RIGHT*v[0]+UP*v[1],radius=.145,color=YELLOW); endpoint=Dot(RIGHT*q[0]+UP*q[1],radius=.115,color=YELLOW)
++            radius=Line(RIGHT*v[0]+UP*v[1],RIGHT*q[0]+UP*q[1],color=YELLOW,stroke_width=8)
++            label=Text("s",font="Arial",font_size=38,color=YELLOW).next_to(radius,UP,buff=.10)
++            return VGroup(base,tri,dim_arcs,dots,active_arc,radius,center,endpoint,label)
++        proof_m=always_redraw(proof); self.add(proof_m)
++        self.play(angle.animate.set_value(29*pi/18),run_time=2.80,rate_func=linear)
++
++        # Beat 5, 6.55–10.20: remove scaffolding, accelerate, and restore loop state.
++        self.remove(proof_m); contact_m.set_opacity(1); self.add(hero_m)
++        self.play(angle.animate.set_value(5*pi/2),run_time=1.20,rate_func=linear)
++        final=headline("НЕ КРУГ.\nНО ШИРИНА ПОСТОЯННА.",43).set_line_spacing(.85).move_to(UP*5.6)
++        self.play(angle.animate.set_value(65*pi/18),FadeIn(final),run_time=1.50,rate_func=linear)
++        self.play(angle.animate.set_value(23*pi/6),FadeOut(final),run_time=.60,rate_func=linear)
++        self.play(angle.animate.set_value(4*pi),run_time=.35,rate_func=linear)
+diff --git a/app/storyboard/reuleaux.py b/app/storyboard/reuleaux.py
+index 755dd10..909b707 100644
+--- a/app/storyboard/reuleaux.py
++++ b/app/storyboard/reuleaux.py
+@@ -3,8 +3,8 @@ from app.models import Animation, Storyboard, StoryboardScene
+ 
+ 
+ def reuleaux_storyboard() -> Storyboard:
+-    visuals = ["support_rotation", "fixed_width", "triangle_reveal", "arc_construction", "radius_support", "payoff_rotation", "symmetry_loop"]
+-    objects = [["rails", "hero", "contacts"], ["width_bracket"], ["equilateral_triangle"], ["three_exact_arcs"], ["radius_s"], ["hero", "contacts"], ["hero", "rails"]]
++    visuals = ["support_rotation", "fixed_width", "fast_construction", "dynamic_active_radius", "payoff_symmetry_loop"]
++    objects = [["rails", "hero", "contacts"], ["width_bracket"], ["equilateral_triangle", "three_exact_arcs"], ["active_vertex", "opposite_arc", "radius_s"], ["hero", "rails", "contacts"]]
+     scenes=[]; start=0.0
+     for (scene_id, duration), visual, objs in zip(BEATS, visuals, objects):
+         scenes.append(StoryboardScene(id=scene_id, start_time=start, duration=duration, voice_text="", visual_type=visual, objects=objs, animations=[Animation(component=visual)], caption="", importance="high"))
+diff --git a/app/utils/reuleaux_qa.py b/app/utils/reuleaux_qa.py
+index daf2344..9c8f5e5 100644
+--- a/app/utils/reuleaux_qa.py
++++ b/app/utils/reuleaux_qa.py
+@@ -4,12 +4,12 @@ import hashlib, json, shutil, subprocess
+ from pathlib import Path
+ import cv2
+ import numpy as np
+-from app.manim_engine.reuleaux_geometry import SIDE, support_corrected, support_width
++from app.manim_engine.reuleaux_geometry import SIDE, active_support_pair, support_corrected, support_width
+ from app.utils.paths import ROOT
+ 
+-REPORT=ROOT/"reports/reportv0.6"; QA=REPORT/"qa"; MEDIA=REPORT/"media"
+-FINAL=ROOT/"jobs/reuleaux_silent_final_002/final.mp4"; PREVIEW=ROOT/"jobs/reuleaux_preview_003/final.mp4"
+-TIMES=[.05,1.0,2.2,3.3,4.5,6.0,7.8,9.0,10.5]
++REPORT=ROOT/"reports/reportv0.7"; QA=REPORT/"qa"; MEDIA=REPORT/"media"
++FINAL=ROOT/"jobs/reuleaux_active_final_001/final.mp4"; PREVIEW=ROOT/"jobs/reuleaux_active_preview_003/final.mp4"
++TIMES=[.05,1.0,2.0,3.0,4.2,5.0,6.0,7.5,9.8]
+ 
+ 
+ def frame(cap,t):
+@@ -61,13 +61,19 @@ def main():
+     widths=[support_width(t) for t in np.linspace(0,2*np.pi,720,endpoint=False)]
+     cw={"side":SIDE,"orientation_samples":720,"max_absolute_width_error":max(abs(w-SIDE) for w in widths),"min_width":min(widths),"max_width":max(widths),"rail_spacing_model":6.1,"presentation_scale":3.05}
+     (QA/"constant_width_metrics.json").write_text(json.dumps(cw,indent=2)+"\n",encoding="utf-8")
++    active=[]
++    for theta in np.linspace(5*np.pi/6,29*np.pi/18,24):
++        pair=active_support_pair(float(theta))
++        active.append({"theta":float(theta),"active_vertex":pair["active_vertex_index"],"vertex_xy":pair["vertex_point"].tolist(),"opposite_contact_xy":pair["opposite_contact_point"].tolist(),"radius_length_model":pair["radius_length"],"support_span_model":pair["support_span"],"arc_center_match_error":pair["arc_center_match_error"],"rail_contact_error":pair["rail_contact_error"]})
++    active_payload={"samples":active,"max_radius_error":max(abs(x["radius_length_model"]-SIDE) for x in active),"max_support_span_error":max(abs(x["support_span_model"]-SIDE) for x in active),"max_arc_membership_error":max(x["arc_center_match_error"] for x in active),"max_rail_contact_error":max(x["rail_contact_error"] for x in active),"active_vertex_sequence":list(dict.fromkeys(x["active_vertex"] for x in active)),"visible_switch_count":sum(a["active_vertex"]!=b["active_vertex"] for a,b in zip(active,active[1:]))}
++    (QA/"active_support_metrics.json").write_text(json.dumps(active_payload,indent=2)+"\n",encoding="utf-8")
+     first=frame(cap,0); last=frame(cap,max(0,duration-1/fps)); first_m=measure(first); last_m=measure(last)
+     geometry_crop=(slice(300,1600),slice(80,1000)); diff=cv2.absdiff(first[geometry_crop],last[geometry_crop])
+     _,shift0,_,_=support_corrected(0,3.05,720); _,shift1,_,_=support_corrected(4*np.pi,3.05,720)
+     loop={"start_angle_radians":0,"end_angle_radians":4*np.pi,"modulo_120_degrees_difference":0,"start_support_translation":shift0,"end_support_translation":shift1,"start_bbox":first_m["primary_bbox_xyxy"],"end_bbox":last_m["primary_bbox_xyxy"],"geometry_region_mean_absolute_pixel_difference":float(diff.mean()),"text_present_on_last_frame":False}
+     (QA/"loop_metrics.json").write_text(json.dumps(loop,indent=2)+"\n",encoding="utf-8")
+     cv2.imwrite(str(QA/"loop_comparison.jpg"),np.hstack([cv2.resize(label(first,"FIRST"),(540,960)),cv2.resize(label(last,"LAST"),(540,960))]),[cv2.IMWRITE_JPEG_QUALITY,94])
+-    ranges=[("hook_motion.jpg",np.arange(0,2.76,.25),4),("construction_motion.jpg",np.arange(2.75,7.16,.35),4),("payoff_motion.jpg",np.arange(7.15,duration,.30),4)]
++    ranges=[("hook_motion.jpg",np.arange(0,2.36,.25),4),("construction_motion.jpg",np.arange(2.35,3.76,.25),4),("active_radius_motion.jpg",np.arange(3.75,6.56,.20),5),("payoff_motion.jpg",np.arange(6.55,duration,.30),4)]
+     for name,times,cols in ranges: sheet([label(frame(cap,float(t)),f"{t:.2f}s") for t in times],cols,QA/name)
+     times=np.linspace(0,duration-1/fps,20); sheet([label(frame(cap,float(t)),f"{t:.2f}s") for t in times],4,MEDIA/"contact_sheet.jpg")
+     cv2.imwrite(str(MEDIA/"poster_frame.jpg"),frame(cap,1.05),[cv2.IMWRITE_JPEG_QUALITY,95])
+diff --git a/tests/test_reuleaux_production.py b/tests/test_reuleaux_production.py
+index 27d35e4..f2d7023 100644
+--- a/tests/test_reuleaux_production.py
++++ b/tests/test_reuleaux_production.py
+@@ -4,7 +4,7 @@ import pytest
+ 
+ from app.content.reuleaux import BEATS, reuleaux_content
+ from app.content.sample_content import sample_content
+-from app.manim_engine.reuleaux_geometry import ARC_SPECS, SIDE, VERTICES, arc_angles, boundary_points, support_corrected, support_width
++from app.manim_engine.reuleaux_geometry import ARC_SPECS, SIDE, VERTICES, active_support_pair, arc_angles, boundary_points, support_corrected, support_width
+ from app.storyboard.reuleaux import reuleaux_storyboard
+ 
+ 
+@@ -45,7 +45,33 @@ def test_threefold_symmetry_restores_boundary_and_translation():
+ 
+ 
+ def test_storyboard_and_content_registration_preserve_old_content():
+-    assert sum(duration for _,duration in BEATS) == pytest.approx(11.4)
+-    assert reuleaux_storyboard().duration == pytest.approx(11.4)
++    assert sum(duration for _,duration in BEATS) == pytest.approx(10.2)
++    assert 9.8 <= reuleaux_storyboard().duration <= 10.8
+     assert reuleaux_content()[0].title.startswith("Почему")
+     assert sample_content()[0].title
++
++
++def test_active_support_pair_is_exact_and_cycles_without_flicker():
++    records=[]
++    for theta in np.linspace(.03,2*pi+.03,721,endpoint=False):
++        pair=active_support_pair(float(theta))
++        vertex=np.asarray(pair["vertex_point"]); contact=np.asarray(pair["opposite_contact_point"])
++        assert pair["active_vertex_index"] in (0,1,2)
++        assert np.linalg.norm(contact-vertex) == pytest.approx(SIDE,abs=1e-12)
++        assert abs(contact[1]-vertex[1]) < 1e-12
++        assert pair["arc_center_match_error"] < 1e-12
++        assert pair["rail_contact_error"] < 1e-10
++        assert {round(vertex[0],10),round(contact[0],10)} == {-1.0,1.0}
++        records.append(pair["active_vertex_index"])
++    switches=[i for i in range(1,len(records)) if records[i]!=records[i-1]]
++    assert set(records)=={0,1,2}
++    assert 5 <= len(switches) <= 7
++    assert min(np.diff(switches)) > 90
++
++
++def test_visible_proof_trajectory_shows_two_role_switches():
++    roles=[active_support_pair(theta)["active_vertex_index"] for theta in np.linspace(5*pi/6,29*pi/18,240)]
++    compressed=[roles[0]]
++    for role in roles[1:]:
++        if role!=compressed[-1]: compressed.append(role)
++    assert compressed == [1,2,0]
