@@ -1,0 +1,14 @@
+﻿Final render commands:
+python -m experiments.geometry_hook_lab.render --all --pass-id final_001
+python -m experiments.geometry_hook_lab.render --hook pythagorean --pass-id final_002
+
+Final master probes:
+hook_A_circle_slices.mp4
+stream|codec_name=h264|codec_type=video|width=1080|height=1920|r_frame_rate=60/1
+format|duration=3.866667
+hook_B_pythagorean.mp4
+stream|codec_name=h264|codec_type=video|width=1080|height=1920|r_frame_rate=60/1
+format|duration=3.666667
+hook_C_reuleaux.mp4
+stream|codec_name=h264|codec_type=video|width=1080|height=1920|r_frame_rate=60/1
+format|duration=4.200000

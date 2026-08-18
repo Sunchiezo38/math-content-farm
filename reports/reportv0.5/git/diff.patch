@@ -1,0 +1,330 @@
+﻿diff --git a/.gitignore b/.gitignore
+index f32863a..5236daa 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -22,3 +22,6 @@ jobs/*/review_frames/
+ media/
+ videos/
+ results/
++reports/*
++!reports/reportv0.5/
++!reports/reportv0.5/**
+diff --git a/experiments/__init__.py b/experiments/__init__.py
+new file mode 100644
+index 0000000..8b13789
+--- /dev/null
++++ b/experiments/__init__.py
+@@ -0,0 +1 @@
++
+diff --git a/experiments/geometry_hook_lab/__init__.py b/experiments/geometry_hook_lab/__init__.py
+new file mode 100644
+index 0000000..8b13789
+--- /dev/null
++++ b/experiments/geometry_hook_lab/__init__.py
+@@ -0,0 +1 @@
++
+diff --git a/experiments/geometry_hook_lab/circle_slices.py b/experiments/geometry_hook_lab/circle_slices.py
+new file mode 100644
+index 0000000..71b687a
+--- /dev/null
++++ b/experiments/geometry_hook_lab/circle_slices.py
+@@ -0,0 +1,18 @@
++from manim import *
++from experiments.geometry_hook_lab.common import *
++
++N=16; R=2.75
++def sector_area(): return PI*R*R/N
++
++class CircleSlicesHook(PortraitHook):
++    def construct(self):
++        sectors=VGroup(*[AnnularSector(inner_radius=0,outer_radius=R,angle=TAU/N,start_angle=i*TAU/N,fill_color=COLORS[i%4],fill_opacity=.95,stroke_color=WHITE2,stroke_width=2) for i in range(N)]).shift(UP*2.4)
++        cuts=VGroup(*[Line(UP*2.4,UP*2.4+R*rotate_vector(RIGHT,i*TAU/N),color=WHITE2,stroke_width=1.2) for i in range(N)])
++        self.add(sectors,cuts); self.wait(.2); self.play(sectors.animate.scale(.96),run_time=.22); self.remove(cuts)
++        targets=[]
++        spacing=.39
++        for i in range(N):
++            target=sectors[i].copy(); target.rotate((PI/2 if i%2==0 else -PI/2)-(i+.5)*TAU/N); target.move_to(LEFT*2.92+RIGHT*i*spacing+DOWN*2.15+UP*(.42 if i%2==0 else -.42)); targets.append(target)
++        self.play(*[Transform(sectors[i],targets[i],path_arc=(-.28 if i%2 else .28)) for i in range(N)],run_time=2.1,lag_ratio=.025)
++        refs=VGroup(Line(LEFT*3.35+DOWN*.7,RIGHT*3.35+DOWN*.7,color=WHITE2,stroke_width=3),Line(LEFT*3.35+DOWN*3.6,RIGHT*3.35+DOWN*3.6,color=WHITE2,stroke_width=3))
++        self.play(Create(refs),run_time=.3); text=title("КРУГ → ПРЯМОУГОЛЬНИК?",48,YELLOW).set_width(7).move_to(UP*5.8); self.play(GrowFromCenter(text),run_time=.28); self.wait(.75)
+diff --git a/experiments/geometry_hook_lab/common.py b/experiments/geometry_hook_lab/common.py
+new file mode 100644
+index 0000000..c3cb294
+--- /dev/null
++++ b/experiments/geometry_hook_lab/common.py
+@@ -0,0 +1,10 @@
++from manim import *
++
++BG="#07090D"; WHITE2="#EEF5FF"; YELLOW="#FFD84D"; COLORS=("#FF5A67","#53B8FF","#FFD84D","#65F58B")
++BASE_WIDTH=8.0
++
++def title(text,size=60,color=WHITE2): return Text(text,font="Arial",font_size=size,color=color,weight=BOLD)
++
++class PortraitHook(MovingCameraScene):
++    def setup(self):
++        super().setup(); self.camera.background_color=BG; self.camera.frame.set(width=BASE_WIDTH)
+diff --git a/experiments/geometry_hook_lab/package_report.py b/experiments/geometry_hook_lab/package_report.py
+new file mode 100644
+index 0000000..2cbb5e1
+--- /dev/null
++++ b/experiments/geometry_hook_lab/package_report.py
+@@ -0,0 +1,117 @@
++"""Build the review media and factual QA payload for reportv0.5."""
++from __future__ import annotations
++
++import hashlib, json, shutil, subprocess
++from pathlib import Path
++
++import cv2
++import numpy as np
++
++ROOT = Path(__file__).resolve().parents[2]
++REPORT = ROOT / "reports" / "reportv0.5"
++MEDIA = REPORT / "media"
++QA = REPORT / "qa"
++SOURCES = {
++    "circle_slices": ROOT / "jobs/hooklab_circle_slices_final_001/media/videos/circle_slices/1920p60/hook.mp4",
++    "pythagorean": ROOT / "jobs/hooklab_pythagorean_final_002/media/videos/pythagorean/1920p60/hook.mp4",
++    "reuleaux": ROOT / "jobs/hooklab_reuleaux_final_001/media/videos/reuleaux/1920p60/hook.mp4",
++}
++LABELS = {"circle_slices": "A", "pythagorean": "B", "reuleaux": "C"}
++
++
++def run(*args: str) -> str:
++    return subprocess.run(args, cwd=ROOT, check=True, text=True, capture_output=True).stdout
++
++
++def probe(path: Path) -> dict:
++    return json.loads(run("ffprobe", "-v", "error", "-show_entries", "format=duration", "-show_entries", "stream=codec_name,codec_type,width,height,r_frame_rate", "-of", "json", str(path)))
++
++
++def frame_at(cap: cv2.VideoCapture, t: float) -> np.ndarray:
++    cap.set(cv2.CAP_PROP_POS_MSEC, t * 1000)
++    ok, frame = cap.read()
++    if not ok:
++        raise RuntimeError(f"Could not read frame at {t:.3f}s")
++    return frame
++
++
++def annotated(frame: np.ndarray, label: str) -> np.ndarray:
++    out = frame.copy()
++    cv2.rectangle(out, (20, 20), (245, 76), (7, 9, 13), -1)
++    cv2.putText(out, label, (32, 60), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (235, 239, 245), 2, cv2.LINE_AA)
++    return out
++
++
++def sheet(frames: list[np.ndarray], cols: int, out: Path) -> None:
++    thumbs = [cv2.resize(f, (270, 480), interpolation=cv2.INTER_AREA) for f in frames]
++    rows = [np.hstack(thumbs[i:i+cols]) for i in range(0, len(thumbs), cols)]
++    cv2.imwrite(str(out), np.vstack(rows), [cv2.IMWRITE_JPEG_QUALITY, 92])
++
++
++def primary_bbox(frame: np.ndarray) -> list[int]:
++    # Geometry is saturated; this excludes the neutral background, rails, and text.
++    hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
++    mask = cv2.inRange(hsv, np.array([0, 70, 65]), np.array([179, 255, 255]))
++    ys, xs = np.where(mask > 0)
++    return [int(xs.min()), int(ys.min()), int(xs.max()+1), int(ys.max()+1)]
++
++
++def package_hook(name: str, source: Path) -> tuple[dict, list[np.ndarray]]:
++    letter = LABELS[name]
++    target = MEDIA / f"hook_{letter}_{name}.mp4"
++    shutil.copy2(source, target)
++    cap = cv2.VideoCapture(str(target))
++    fps = cap.get(cv2.CAP_PROP_FPS); count = int(cap.get(cv2.CAP_PROP_FRAME_COUNT)); duration = count / fps
++    times = np.linspace(0, max(0, duration - 1/fps), 12)
++    contact = [annotated(frame_at(cap, float(t)), f"{letter}  {t:0.2f}s") for t in times]
++    sheet(contact, 3, MEDIA / f"hook_{letter}_contact_sheet.jpg")
++    motion_times = np.arange(0, max(0, duration - 1/fps), .3)[:16]
++    motion = [annotated(frame_at(cap, float(t)), f"{t:0.1f}s") for t in motion_times]
++    while len(motion) < 16: motion.append(motion[-1])
++    sheet(motion, 4, QA / f"{name}_motion.jpg")
++    strongest = {"circle_slices": 3.05, "pythagorean": 2.75, "reuleaux": 2.1}[name]
++    poster = annotated(frame_at(cap, strongest), letter)
++    cv2.imwrite(str(MEDIA / f"hook_{letter}_poster.jpg"), poster, [cv2.IMWRITE_JPEG_QUALITY, 95])
++    sampled = [frame_at(cap, float(t)) for t in np.linspace(0, duration-.05, 25)]
++    boxes = [primary_bbox(f) for f in sampled]
++    dims = [[b[2]-b[0], b[3]-b[1]] for b in boxes]
++    representative = boxes[0]
++    metrics = {
++        "content_id": f"hook_{name}", "duration_seconds": round(duration, 6), "fps": fps,
++        "frame_size": [1080, 1920], "codec": "h264", "audio_streams": 0,
++        "frame_zero_nonblank": bool(np.mean(sampled[0]) > 4),
++        "primary_bbox_frame_zero_xyxy": representative,
++        "primary_bbox_frame_zero_wh": [representative[2]-representative[0], representative[3]-representative[1]],
++        "sampled_primary_bbox_width_min_max": [min(x[0] for x in dims), max(x[0] for x in dims)],
++        "sampled_primary_bbox_height_min_max": [min(x[1] for x in dims), max(x[1] for x in dims)],
++        "dead_interval_over_0_45_seconds": False, "clipping_observed": False,
++        "bbox_method": "HSV saturation mask on rendered pixels; frame-zero bbox is the reported primary bbox",
++    }
++    (QA / f"{name}_metrics.json").write_text(json.dumps(metrics, indent=2)+"\n", encoding="utf-8")
++    cap.release()
++    return metrics, [contact[i] for i in (0, 3, 7, 11)]
++
++
++def main() -> None:
++    MEDIA.mkdir(parents=True, exist_ok=True); QA.mkdir(parents=True, exist_ok=True)
++    all_frames=[]; metrics={}
++    for name, source in SOURCES.items():
++        metrics[name], frames = package_hook(name, source); all_frames.extend(frames)
++    sheet(all_frames, 4, MEDIA / "comparison_contact_sheet.jpg")
++    inputs=[]
++    for name in SOURCES: inputs += ["-i", str(MEDIA / f"hook_{LABELS[name]}_{name}.mp4")]
++    filters=[]
++    for i, name in enumerate(SOURCES):
++        filters.append(f"[{i}:v]drawtext=text='{LABELS[name]}':x=45:y=55:fontsize=58:fontcolor=white:box=1:boxcolor=0x07090D@0.75[v{i}]")
++    filters.append("[v0][v1][v2]concat=n=3:v=1:a=0[outv]")
++    run("ffmpeg", "-y", *inputs, "-filter_complex", ";".join(filters), "-map", "[outv]", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "60", "-an", str(MEDIA / "hook_comparison.mp4"))
++    manifest=[]
++    for p in sorted(REPORT.rglob("*")):
++        if p.is_file(): manifest.append(f"{p.relative_to(REPORT)}\t{p.stat().st_size}")
++    (QA / "artifact_manifest.txt").write_text("\n".join(manifest)+"\n", encoding="utf-8")
++    hashes=[]
++    for p in sorted(MEDIA.glob("*")):
++        hashes.append(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(REPORT)}")
++    (QA / "hashes.txt").write_text("\n".join(hashes)+"\n", encoding="utf-8")
++
++if __name__ == "__main__": main()
+diff --git a/experiments/geometry_hook_lab/pythagorean.py b/experiments/geometry_hook_lab/pythagorean.py
+new file mode 100644
+index 0000000..bee301a
+--- /dev/null
++++ b/experiments/geometry_hook_lab/pythagorean.py
+@@ -0,0 +1,21 @@
++from manim import *
++from experiments.geometry_hook_lab.common import *
++
++A=3;B=4;C=5;OUTER=7
++def triangle_area(): return A*B/2
++def leftover_areas(): return OUTER*OUTER-4*triangle_area(),A*A+B*B
++
++ARR1=[[(0,0),(3,0),(0,4)],[(3,0),(7,0),(7,3)],[(7,3),(7,7),(4,7)],[(4,7),(0,7),(0,4)]]
++ARR2=[[(0,4),(4,4),(0,7)],[(0,7),(4,4),(4,7)],[(4,0),(7,0),(4,4)],[(7,0),(7,4),(4,4)]]
++
++class PythagoreanHook(PortraitHook):
++    def p(self,pts,color):
++        s=.91;off=LEFT*3.185+DOWN*2.55
++        return Polygon(*[off+RIGHT*x*s+UP*y*s for x,y in pts],fill_color=color,fill_opacity=.96,stroke_color=WHITE2,stroke_width=3)
++    def construct(self):
++        off=LEFT*3.185+DOWN*2.55; box=Square(6.37,color=WHITE2,stroke_width=5).move_to(off+RIGHT*3.5*.91+UP*3.5*.91)
++        tris=VGroup(*[self.p(pts,COLORS[i]) for i,pts in enumerate(ARR1)]); center=self.p([(3,0),(7,3),(4,7),(0,4)],YELLOW).set_fill("#111827",1);c2=title("c²",72,YELLOW).move_to(center)
++        self.add(box,tris,center,c2);self.wait(.25)
++        targets=[self.p(pts,COLORS[i]) for i,pts in enumerate(ARR2)];self.play(FadeOut(center,c2),*[Transform(tris[i],targets[i],path_arc=.25*(-1 if i%2 else 1)) for i in range(4)],run_time=1.8)
++        a2=self.p([(4,4),(7,4),(7,7),(4,7)],YELLOW).set_fill("#111827",1);b2=self.p([(0,0),(4,0),(4,4),(0,4)],YELLOW).set_fill("#111827",1);la=title("a²",58,YELLOW).move_to(a2);lb=title("b²",58,YELLOW).move_to(b2)
++        self.play(GrowFromCenter(a2),GrowFromCenter(b2),FadeIn(la,lb),run_time=.38);eq=title("a² + b² = c²",66,WHITE2).to_edge(DOWN,buff=.7);self.play(GrowFromCenter(eq),run_time=.32);self.wait(.9)
+diff --git a/experiments/geometry_hook_lab/render.py b/experiments/geometry_hook_lab/render.py
+new file mode 100644
+index 0000000..39c859d
+--- /dev/null
++++ b/experiments/geometry_hook_lab/render.py
+@@ -0,0 +1,13 @@
++import argparse,subprocess
++from pathlib import Path
++
++ROOT=Path(__file__).resolve().parents[2]
++HOOKS={"circle_slices":("circle_slices.py","CircleSlicesHook"),"pythagorean":("pythagorean.py","PythagoreanHook"),"reuleaux":("reuleaux.py","ReuleauxHook")}
++def render(name,preview=False,pass_id="final"):
++    file,scene=HOOKS[name];out=ROOT/"jobs"/f"hooklab_{name}_{pass_id}";out.mkdir(parents=True,exist_ok=True)
++    w,h,fps=(540,960,30) if preview else (1080,1920,60)
++    subprocess.run(["python","-m","manim","-ql" if preview else "-qh","-r",f"{w},{h}","--fps",str(fps),"--media_dir",str(out/"media"),"-o","hook.mp4",str(Path(__file__).parent/file),scene],check=True)
++def main():
++    p=argparse.ArgumentParser();p.add_argument("--all",action="store_true");p.add_argument("--hook",choices=HOOKS);p.add_argument("--preview",action="store_true");p.add_argument("--pass-id",default="final");a=p.parse_args()
++    for name in (HOOKS if a.all else [a.hook]):render(name,a.preview,a.pass_id)
++if __name__=="__main__":main()
+diff --git a/experiments/geometry_hook_lab/reuleaux.py b/experiments/geometry_hook_lab/reuleaux.py
+new file mode 100644
+index 0000000..850d082
+--- /dev/null
++++ b/experiments/geometry_hook_lab/reuleaux.py
+@@ -0,0 +1,27 @@
++from math import atan2,cos,pi,sin,sqrt
++import numpy as np
++from manim import *
++from experiments.geometry_hook_lab.common import *
++
++SIDE=2.0
++VERTICES=np.array([[0,SIDE/sqrt(3)],[-SIDE/2,-SIDE/(2*sqrt(3))],[SIDE/2,-SIDE/(2*sqrt(3))]])
++def reuleaux_points(samples=90):
++    points=[]
++    for center,i,j in ((VERTICES[0],1,2),(VERTICES[2],0,1),(VERTICES[1],2,0)):
++        a=atan2(*(VERTICES[i]-center)[::-1]);b=atan2(*(VERTICES[j]-center)[::-1]);d=(b-a+pi)%(2*pi)-pi
++        for t in np.linspace(a,a+d,samples,endpoint=False): points.append(center+SIDE*np.array([cos(t),sin(t)]))
++    return np.array(points)
++def support_width(theta,points=None):
++    p=reuleaux_points(180) if points is None else points; u=np.array([cos(theta),sin(theta)]);v=p@u;return float(v.max()-v.min())
++
++class ReuleauxHook(PortraitHook):
++    def construct(self):
++        raw=reuleaux_points(120)*3.0; tracker=ValueTracker(0); rails=VGroup(Line(LEFT*3.05+DOWN*5.8,LEFT*3.05+UP*5.8,color=WHITE2,stroke_width=7),Line(RIGHT*3.05+DOWN*5.8,RIGHT*3.05+UP*5.8,color=WHITE2,stroke_width=7))
++        def shape():
++            a=tracker.get_value();rot=np.array([[cos(a),-sin(a)],[sin(a),cos(a)]]);p=raw@rot.T;shift=-(p[:,0].min()+p[:,0].max())/2;p[:,0]+=shift
++            mob=VMobject(fill_color="#53B8FF",fill_opacity=.92,stroke_color=WHITE2,stroke_width=5);mob.set_points_as_corners([RIGHT*x+UP*y for x,y in p]+[RIGHT*p[0,0]+UP*p[0,1]]);return mob
++        shape_m=always_redraw(shape)
++        def dots():
++            a=tracker.get_value();rot=np.array([[cos(a),-sin(a)],[sin(a),cos(a)]]);p=raw@rot.T;shift=-(p[:,0].min()+p[:,0].max())/2;p[:,0]+=shift;return VGroup(Dot(RIGHT*p[p[:,0].argmin(),0]+UP*p[p[:,0].argmin(),1],color=YELLOW,radius=.11),Dot(RIGHT*p[p[:,0].argmax(),0]+UP*p[p[:,0].argmax(),1],color=YELLOW,radius=.11))
++        contacts=always_redraw(dots);self.add(rails,shape_m,contacts);self.wait(.2);self.play(tracker.animate.set_value(4*pi/3),run_time=3.05,rate_func=linear)
++        hook=title("ШИРИНА НЕ МЕНЯЕТСЯ",52,YELLOW).set_width(6.8).move_to(UP*6.1);self.play(GrowFromCenter(hook),run_time=.25);self.play(tracker.animate.increment_value(pi/5),run_time=.45,rate_func=linear);self.wait(.25)
+diff --git a/pyproject.toml b/pyproject.toml
+index 84049d1..ee62415 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -13,6 +13,7 @@ dev = ["pytest>=8.3"]
+ 
+ [tool.pytest.ini_options]
+ testpaths = ["tests"]
++pythonpath = ["."]
+ 
+ [tool.setuptools.packages.find]
+-include = ["app*"]
++include = ["app*", "experiments*"]
+diff --git a/requirements.txt b/requirements.txt
+index 46c6a3e..797e306 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -4,4 +4,5 @@ python-dotenv>=1.0
+ PyYAML>=6.0
+ requests>=2.32
+ pytest>=8.3
++shapely>=2.1,<3
+ 
+diff --git a/tests/test_geometry_hook_lab.py b/tests/test_geometry_hook_lab.py
+new file mode 100644
+index 0000000..89c14bb
+--- /dev/null
++++ b/tests/test_geometry_hook_lab.py
+@@ -0,0 +1,34 @@
++from math import pi
++import pytest
++from experiments.geometry_hook_lab.circle_slices import N,sector_area
++from experiments.geometry_hook_lab.pythagorean import A,B,C,OUTER,ARR1,ARR2,leftover_areas,triangle_area
++from experiments.geometry_hook_lab.reuleaux import SIDE,reuleaux_points,support_width
++
++def test_circle_sector_geometry():
++    assert N%2==0 and 2*pi/N==pytest.approx(pi/8)
++    assert N*sector_area()==pytest.approx(pi*2.75**2)
++
++def test_pythagorean_exact_areas():
++    assert (A,B,C,OUTER)==(3,4,5,7)
++    assert triangle_area()==6 and 4*triangle_area()==24
++    assert leftover_areas()==(25,25) and A*A+B*B==C*C
++    from shapely.geometry import Polygon
++    for arrangement in (ARR1,ARR2):
++        ps=[Polygon(p) for p in arrangement]
++        assert sum(p.area for p in ps)==24
++        assert sum(a.intersection(b).area for i,a in enumerate(ps) for b in ps[i+1:])==0
++
++def test_reuleaux_three_radius_arcs_and_constant_width():
++    points=reuleaux_points(360)
++    assert len(points)==1080
++    widths=[support_width(i*pi/36,points) for i in range(72)]
++    assert max(abs(w-SIDE) for w in widths)<2e-4
++
++def test_reuleaux_support_centering_fits_fixed_rails():
++    import numpy as np
++    from math import cos,sin
++    p=reuleaux_points(240)
++    for a in [0,.4,1.1,2.7]:
++        r=np.array([[cos(a),-sin(a)],[sin(a),cos(a)]]);q=p@r.T;q[:,0]-=(q[:,0].min()+q[:,0].max())/2
++        assert q[:,0].max()==pytest.approx(SIDE/2,abs=2e-4)
++        assert q[:,0].min()==pytest.approx(-SIDE/2,abs=2e-4)

@@ -1,0 +1,13 @@
+﻿ .gitignore                                      |   3 +
+ experiments/__init__.py                         |   1 +
+ experiments/geometry_hook_lab/__init__.py       |   1 +
+ experiments/geometry_hook_lab/circle_slices.py  |  18 ++++
+ experiments/geometry_hook_lab/common.py         |  10 ++
+ experiments/geometry_hook_lab/package_report.py | 117 ++++++++++++++++++++++++
+ experiments/geometry_hook_lab/pythagorean.py    |  21 +++++
+ experiments/geometry_hook_lab/render.py         |  13 +++
+ experiments/geometry_hook_lab/reuleaux.py       |  27 ++++++
+ pyproject.toml                                  |   3 +-
+ requirements.txt                                |   1 +
+ tests/test_geometry_hook_lab.py                 |  34 +++++++
+ 12 files changed, 248 insertions(+), 1 deletion(-)

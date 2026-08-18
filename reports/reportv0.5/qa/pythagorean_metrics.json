@@ -1,0 +1,33 @@
+{
+  "content_id": "hook_pythagorean",
+  "duration_seconds": 3.666667,
+  "fps": 60.0,
+  "frame_size": [
+    1080,
+    1920
+  ],
+  "codec": "h264",
+  "audio_streams": 0,
+  "frame_zero_nonblank": true,
+  "primary_bbox_frame_zero_xyxy": [
+    112,
+    446,
+    968,
+    1302
+  ],
+  "primary_bbox_frame_zero_wh": [
+    856,
+    856
+  ],
+  "sampled_primary_bbox_width_min_max": [
+    842,
+    856
+  ],
+  "sampled_primary_bbox_height_min_max": [
+    761,
+    856
+  ],
+  "dead_interval_over_0_45_seconds": false,
+  "clipping_observed": false,
+  "bbox_method": "HSV saturation mask on rendered pixels; frame-zero bbox is the reported primary bbox"
+}

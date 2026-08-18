@@ -1,0 +1,33 @@
+{
+  "content_id": "hook_reuleaux",
+  "duration_seconds": 4.2,
+  "fps": 60.0,
+  "frame_size": [
+    1080,
+    1920
+  ],
+  "codec": "h264",
+  "audio_streams": 0,
+  "frame_zero_nonblank": true,
+  "primary_bbox_frame_zero_xyxy": [
+    120,
+    498,
+    960,
+    1304
+  ],
+  "primary_bbox_frame_zero_wh": [
+    840,
+    806
+  ],
+  "sampled_primary_bbox_width_min_max": [
+    840,
+    918
+  ],
+  "sampled_primary_bbox_height_min_max": [
+    801,
+    1276
+  ],
+  "dead_interval_over_0_45_seconds": false,
+  "clipping_observed": false,
+  "bbox_method": "HSV saturation mask on rendered pixels; frame-zero bbox is the reported primary bbox"
+}

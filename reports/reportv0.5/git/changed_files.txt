@@ -1,0 +1,12 @@
+﻿.gitignore
+experiments/__init__.py
+experiments/geometry_hook_lab/__init__.py
+experiments/geometry_hook_lab/circle_slices.py
+experiments/geometry_hook_lab/common.py
+experiments/geometry_hook_lab/package_report.py
+experiments/geometry_hook_lab/pythagorean.py
+experiments/geometry_hook_lab/render.py
+experiments/geometry_hook_lab/reuleaux.py
+pyproject.toml
+requirements.txt
+tests/test_geometry_hook_lab.py

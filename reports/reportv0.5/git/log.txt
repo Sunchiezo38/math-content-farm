@@ -1,0 +1,7 @@
+﻿bacc4df (HEAD -> feat/geometry-hook-lab-v01, origin/feat/geometry-hook-lab-v01) fix: finalize hook timing and report packaging
+3422568 fix: polish hook layouts and exact tilings
+728a675 test: verify geometry hook prototypes
+1d125bc feat: prototype reuleaux constant width
+37cf41d feat: prototype pythagorean rearrangement
+e8997a0 feat: prototype circle slice rearrangement
+3834b84 chore: initialize geometry hook lab

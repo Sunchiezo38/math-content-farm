@@ -25,3 +25,4 @@ results/
 reports/*
 !reports/reportv0.5/
 !reports/reportv0.5/**
+!reports/reportv0.5.zip

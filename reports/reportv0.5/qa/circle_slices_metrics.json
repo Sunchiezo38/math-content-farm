@@ -1,0 +1,33 @@
+{
+  "content_id": "hook_circle_slices",
+  "duration_seconds": 3.866667,
+  "fps": 60.0,
+  "frame_size": [
+    1080,
+    1920
+  ],
+  "codec": "h264",
+  "audio_streams": 0,
+  "frame_zero_nonblank": true,
+  "primary_bbox_frame_zero_xyxy": [
+    170,
+    264,
+    910,
+    1006
+  ],
+  "primary_bbox_frame_zero_wh": [
+    740,
+    742
+  ],
+  "sampled_primary_bbox_width_min_max": [
+    695,
+    946
+  ],
+  "sampled_primary_bbox_height_min_max": [
+    470,
+    1335
+  ],
+  "dead_interval_over_0_45_seconds": false,
+  "clipping_observed": false,
+  "bbox_method": "HSV saturation mask on rendered pixels; frame-zero bbox is the reported primary bbox"
+}

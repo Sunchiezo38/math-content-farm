@@ -1,0 +1,10 @@
+{
+  "format": {"width": 1080, "height": 1920, "fps": 60, "codec": "h264", "audio": false},
+  "shared_style": {"background": "#07090D", "purpose": "silent geometry hook comparison"},
+  "hooks": {
+    "A": {"content_id": "hook_circle_slices", "sector_count": 16, "radius": 2.75, "transform": "rigid sectors alternate up/down"},
+    "B": {"content_id": "hook_pythagorean", "legs": [3, 4], "hypotenuse": 5, "outer_side": 7, "pieces": 4},
+    "C": {"content_id": "hook_reuleaux", "construction": "three circular arcs centered at equilateral vertices", "rotation_degrees": 240, "support_correction": true}
+  }
+}
+
