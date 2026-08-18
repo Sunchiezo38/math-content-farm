@@ -7,13 +7,14 @@ def main():
     parser = argparse.ArgumentParser(prog="math-content-farm")
     sub = parser.add_subparsers(dest="command", required=True)
     command = sub.add_parser("create")
+    command.add_argument("--content", choices=["sample", "reuleaux"], default="sample")
     command.add_argument("--no-voice", action="store_true")
     command.add_argument("--preview", action="store_true")
     command.add_argument("--debug", action="store_true")
     command.add_argument("--job-id")
     args = parser.parse_args()
     load_dotenv()
-    paths = create(job_id=args.job_id, preview=args.preview, no_voice=args.no_voice, debug=args.debug)
+    paths = create(content=args.content, job_id=args.job_id, preview=args.preview, no_voice=args.no_voice, debug=args.debug)
     print(f"""JOB COMPLETE
 
 Job: {paths.root}

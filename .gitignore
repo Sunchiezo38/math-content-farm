@@ -22,3 +22,7 @@ jobs/*/review_frames/
 media/
 videos/
 results/
+reports/*
+!reports/reportv0.6/
+!reports/reportv0.6/**
+!reports/reportv0.6.zip

@@ -3,12 +3,14 @@ import subprocess
 from pathlib import Path
 
 
-def final_command(raw: Path, captions: Path, output: Path, voice: Path | None = None) -> list[str]:
+def final_command(raw: Path, captions: Path, output: Path, voice: Path | None = None, burn_captions: bool = True) -> list[str]:
     escaped = str(captions.resolve()).replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
     command = ["ffmpeg", "-y", "-i", str(raw)]
     if voice:
         command += ["-i", str(voice)]
-    command += ["-vf", f"ass='{escaped}'", "-c:v", "libx264", "-pix_fmt", "yuv420p"]
+    if burn_captions:
+        command += ["-vf", f"ass='{escaped}'"]
+    command += ["-c:v", "libx264", "-pix_fmt", "yuv420p"]
     if voice:
         command += ["-c:a", "aac", "-b:a", "192k", "-af", "apad=pad_dur=1.4", "-shortest"]
     else:
