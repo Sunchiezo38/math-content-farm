@@ -33,7 +33,7 @@ class MissingSquareShort(MovingCameraScene):
         self.play(*[p.animate.move_to(t) for p,t in zip(self.pieces,self.targets())],run_time=self.d["rearrange"],rate_func=smooth)
 
     def hole_mark(self):
-        return Square(.48,color=WHITE,stroke_width=8,fill_color=BG,fill_opacity=1).move_to(RIGHT*.05+DOWN*.15)
+        return Square(.62,color=WHITE,stroke_width=10,fill_color=BG,fill_opacity=1).move_to(RIGHT*.05+DOWN*.15)
 
     def hole(self):
         h=self.hole_mark(); self.wait(.2); self.play(Create(h),Flash(h,color="#FFD84D",flash_radius=.65),self.camera.frame.animate.scale(.94).move_to(h),run_time=.45)
@@ -47,7 +47,7 @@ class MissingSquareShort(MovingCameraScene):
         self.play(*[p.animate.rotate(.05).rotate(-.05) for p in self.pieces],Flash(self.h,color=WHITE),run_time=.55); self.wait(max(.05,self.d["same_pieces"]-1.35))
 
     def compare(self):
-        a=self.make_pieces().scale(.28).shift(UP*3.3); b=self.pieces.copy().scale(.58).shift(DOWN*2.3)
+        a=self.make_pieces().scale(.38).shift(UP*3.1); b=self.pieces.copy().scale(.76).shift(DOWN*2.15)
         ah=big_text("A",38,WHITE).next_to(a,LEFT); bh=big_text("B",38,WHITE).next_to(b,LEFT); hh=Square(.28,color="#FFD84D",stroke_width=6).move_to(b.get_center())
         self.play(FadeOut(self.pieces,self.h,self.q),FadeIn(a,b,ah,bh,hh),self.camera.frame.animate.set(width=config.frame_width).move_to(ORIGIN),run_time=.55)
         self.play(Indicate(a),Indicate(b),run_time=.55); self.wait(max(.05,self.d["compare"]-1.1)); self.ab=VGroup(a,b,ah,bh,hh)
