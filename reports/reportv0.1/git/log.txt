@@ -1,0 +1,12 @@
+﻿510b4b0 (HEAD -> feat/missing-square-visual-v01, origin/feat/missing-square-visual-v01) fix: enlarge comparison and hole reveal
+321aee1 fix: support captionless visual content
+5193def feat: animate missing square visual storyboard
+3ef325d feat: add verified missing square geometry
+c8b7ae7 (tag: v0.2.0, origin/main, origin/HEAD, main) fix: synchronize voiced pacing and final hold
+92dd1cd fix: remove cancellation reveal dead frame
+c7b668b docs: document voiced render workflow
+e8e5eb5 fix: redesign hook algebra and payoff pacing
+fd9e095 feat: add production elevenlabs narration timing
+0f8b332 chore: ignore collected render results
+a3e425f fix: polish first short render
+e3db364 feat: add end-to-end shorts generation cli

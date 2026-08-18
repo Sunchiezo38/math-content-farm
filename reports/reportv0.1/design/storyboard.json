@@ -1,0 +1,224 @@
+{
+  "scenes": [
+    {
+      "id": "cold_open",
+      "start_time": 0.0,
+      "duration": 0.45,
+      "voice_text": "",
+      "visual_type": "cold_open",
+      "objects": [
+        "red_triangle",
+        "blue_triangle",
+        "yellow_piece",
+        "green_piece"
+      ],
+      "animations": [
+        {
+          "component": "cold_open",
+          "params": {}
+        }
+      ],
+      "camera": "dynamic",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "rearrange",
+      "start_time": 0.45,
+      "duration": 1.75,
+      "voice_text": "",
+      "visual_type": "rearrange",
+      "objects": [
+        "red_triangle",
+        "blue_triangle",
+        "yellow_piece",
+        "green_piece"
+      ],
+      "animations": [
+        {
+          "component": "rearrange",
+          "params": {}
+        }
+      ],
+      "camera": "dynamic",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "hole_reveal",
+      "start_time": 2.2,
+      "duration": 1.2,
+      "voice_text": "",
+      "visual_type": "hole_reveal",
+      "objects": [
+        "red_triangle",
+        "blue_triangle",
+        "yellow_piece",
+        "green_piece"
+      ],
+      "animations": [
+        {
+          "component": "hole_reveal",
+          "params": {}
+        }
+      ],
+      "camera": "dynamic",
+      "caption": "ОТКУДА ВЗЯЛАСЬ ДЫРКА?",
+      "importance": "critical"
+    },
+    {
+      "id": "same_pieces",
+      "start_time": 3.4000000000000004,
+      "duration": 2.2,
+      "voice_text": "",
+      "visual_type": "same_pieces",
+      "objects": [
+        "red_triangle",
+        "blue_triangle",
+        "yellow_piece",
+        "green_piece"
+      ],
+      "animations": [
+        {
+          "component": "same_pieces",
+          "params": {}
+        }
+      ],
+      "camera": "dynamic",
+      "caption": "ТЕ ЖЕ 4 ДЕТАЛИ",
+      "importance": "high"
+    },
+    {
+      "id": "compare",
+      "start_time": 5.6000000000000005,
+      "duration": 1.9,
+      "voice_text": "",
+      "visual_type": "compare",
+      "objects": [
+        "red_triangle",
+        "blue_triangle",
+        "yellow_piece",
+        "green_piece"
+      ],
+      "animations": [
+        {
+          "component": "compare",
+          "params": {}
+        }
+      ],
+      "camera": "dynamic",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "kink",
+      "start_time": 7.5,
+      "duration": 2.7,
+      "voice_text": "",
+      "visual_type": "kink",
+      "objects": [
+        "red_triangle",
+        "blue_triangle",
+        "yellow_piece",
+        "green_piece"
+      ],
+      "animations": [
+        {
+          "component": "kink",
+          "params": {}
+        }
+      ],
+      "camera": "dynamic",
+      "caption": "ЭТА ЛИНИЯ НЕ ПРЯМАЯ",
+      "importance": "high"
+    },
+    {
+      "id": "slopes",
+      "start_time": 10.2,
+      "duration": 2.6,
+      "voice_text": "",
+      "visual_type": "slopes",
+      "objects": [
+        "red_triangle",
+        "blue_triangle",
+        "yellow_piece",
+        "green_piece"
+      ],
+      "animations": [
+        {
+          "component": "slopes",
+          "params": {}
+        }
+      ],
+      "camera": "dynamic",
+      "caption": "2/5 ≠ 3/8",
+      "importance": "high"
+    },
+    {
+      "id": "sliver",
+      "start_time": 12.799999999999999,
+      "duration": 3.4,
+      "voice_text": "",
+      "visual_type": "sliver",
+      "objects": [
+        "red_triangle",
+        "blue_triangle",
+        "yellow_piece",
+        "green_piece"
+      ],
+      "animations": [
+        {
+          "component": "sliver",
+          "params": {}
+        }
+      ],
+      "camera": "dynamic",
+      "caption": "",
+      "importance": "critical"
+    },
+    {
+      "id": "reconstruct",
+      "start_time": 16.2,
+      "duration": 2.6,
+      "voice_text": "",
+      "visual_type": "reconstruct",
+      "objects": [
+        "red_triangle",
+        "blue_triangle",
+        "yellow_piece",
+        "green_piece"
+      ],
+      "animations": [
+        {
+          "component": "reconstruct",
+          "params": {}
+        }
+      ],
+      "camera": "dynamic",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "final",
+      "start_time": 18.8,
+      "duration": 2.2,
+      "voice_text": "",
+      "visual_type": "final",
+      "objects": [
+        "red_triangle",
+        "blue_triangle",
+        "yellow_piece",
+        "green_piece"
+      ],
+      "animations": [
+        {
+          "component": "final",
+          "params": {}
+        }
+      ],
+      "camera": "dynamic",
+      "caption": "ЭТО НЕ ТРЕУГОЛЬНИК",
+      "importance": "critical"
+    }
+  ]
+}

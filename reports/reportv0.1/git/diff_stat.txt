@@ -1,0 +1,9 @@
+﻿ .gitignore                               |  1 +
+ app/content/missing_square.py            | 30 ++++++++++++
+ app/editing/ffmpeg.py                    |  6 ++-
+ app/main.py                              |  8 ++--
+ app/manim_engine/missing_square_scene.py | 80 ++++++++++++++++++++++++++++++++
+ app/manim_engine/renderer.py             |  4 +-
+ app/pipeline/pipeline.py                 | 27 +++++++----
+ tests/test_missing_square.py             | 20 ++++++++
+ 8 files changed, 161 insertions(+), 15 deletions(-)

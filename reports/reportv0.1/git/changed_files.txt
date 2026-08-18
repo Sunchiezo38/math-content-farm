@@ -1,0 +1,8 @@
+﻿.gitignore
+app/content/missing_square.py
+app/editing/ffmpeg.py
+app/main.py
+app/manim_engine/missing_square_scene.py
+app/manim_engine/renderer.py
+app/pipeline/pipeline.py
+tests/test_missing_square.py

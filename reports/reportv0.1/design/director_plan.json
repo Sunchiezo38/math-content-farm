@@ -1,0 +1,18 @@
+{
+  "hook_visual": "assembled geometry on frame zero",
+  "hook_voice": "",
+  "viewer_question": "Откуда взялась дырка?",
+  "curiosity_gap": "same four pieces, different apparent area",
+  "visual_metaphor": "thin sliver folds into the unit square",
+  "pace": "visual event every 1.5–3 seconds",
+  "payoff": "the outer boundary is not a triangle",
+  "emotion_curve": [
+    "recognition",
+    "shock",
+    "verification",
+    "inspection",
+    "reveal"
+  ],
+  "camera_strategy": "wide, hole push, macro kink, composed reset",
+  "transition_strategy": "continuous piece transforms with stable colors"
+}

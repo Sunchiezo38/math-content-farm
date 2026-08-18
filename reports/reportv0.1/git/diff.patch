@@ -1,0 +1,274 @@
+﻿diff --git a/.gitignore b/.gitignore
+index f32863a..b7ec588 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -22,3 +22,4 @@ jobs/*/review_frames/
+ media/
+ videos/
+ results/
++reports/
+diff --git a/app/content/missing_square.py b/app/content/missing_square.py
+new file mode 100644
+index 0000000..2dc2132
+--- /dev/null
++++ b/app/content/missing_square.py
+@@ -0,0 +1,30 @@
++from fractions import Fraction
++
++from app.models import Animation, DirectorPlan, Idea, Script, ScriptLine, Storyboard, StoryboardScene
++
++PIECES = {
++    "red_triangle": ((0, 0), (8, 0), (8, 3)),
++    "blue_triangle": ((0, 0), (5, 0), (5, 2)),
++    "yellow_piece": ((0, 0), (5, 0), (5, 1), (3, 1), (3, 2), (0, 2)),
++    "green_piece": ((0, 0), (2, 0), (2, 1), (5, 1), (5, 2), (0, 2)),
++}
++
++def polygon_area(points):
++    return abs(sum(Fraction(x1*y2-x2*y1, 2) for (x1,y1),(x2,y2) in zip(points, points[1:]+points[:1])))
++
++def geometry_verification():
++    areas = {name: polygon_area(points) for name, points in PIECES.items()}
++    return {"areas": areas, "total": sum(areas.values()), "hole": Fraction(1),
++            "slopes": (Fraction(2, 5), Fraction(3, 8))}
++
++def missing_square_content():
++    idea = Idea(title="Куда исчез квадрат?", premise="Те же четыре детали создают клетку из-за ломаной псевдогипотенузы")
++    durations = [0.45, 1.75, 1.2, 2.2, 1.9, 2.7, 2.6, 3.4, 2.6, 2.2]
++    ids = ["cold_open","rearrange","hole_reveal","same_pieces","compare","kink","slopes","sliver","reconstruct","final"]
++    captions = ["","","ОТКУДА ВЗЯЛАСЬ ДЫРКА?","ТЕ ЖЕ 4 ДЕТАЛИ","","ЭТА ЛИНИЯ НЕ ПРЯМАЯ","2/5 ≠ 3/8","","","ЭТО НЕ ТРЕУГОЛЬНИК"]
++    script = Script(title=idea.title, lines=[ScriptLine(text=c or i, estimated_duration=d) for i,c,d in zip(ids,captions,durations)])
++    start=0; scenes=[]
++    for i,d,c in zip(ids,durations,captions):
++        scenes.append(StoryboardScene(id=i,start_time=start,duration=d,voice_text="",visual_type=i,objects=list(PIECES),animations=[Animation(component=i)],camera="dynamic",caption=c,importance="critical" if i in {"hole_reveal","sliver","final"} else "high")); start += d
++    director = DirectorPlan(hook_visual="assembled geometry on frame zero",hook_voice="",viewer_question="Откуда взялась дырка?",curiosity_gap="same four pieces, different apparent area",visual_metaphor="thin sliver folds into the unit square",pace="visual event every 1.5–3 seconds",payoff="the outer boundary is not a triangle",emotion_curve=["recognition","shock","verification","inspection","reveal"],camera_strategy="wide, hole push, macro kink, composed reset",transition_strategy="continuous piece transforms with stable colors")
++    return idea, script, director, Storyboard(scenes=scenes)
+diff --git a/app/editing/ffmpeg.py b/app/editing/ffmpeg.py
+index dd9070d..e95d86d 100644
+--- a/app/editing/ffmpeg.py
++++ b/app/editing/ffmpeg.py
+@@ -3,12 +3,14 @@ import subprocess
+ from pathlib import Path
+ 
+ 
+-def final_command(raw: Path, captions: Path, output: Path, voice: Path | None = None) -> list[str]:
++def final_command(raw: Path, captions: Path, output: Path, voice: Path | None = None, burn_captions: bool = True) -> list[str]:
+     escaped = str(captions.resolve()).replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
+     command = ["ffmpeg", "-y", "-i", str(raw)]
+     if voice:
+         command += ["-i", str(voice)]
+-    command += ["-vf", f"ass='{escaped}'", "-c:v", "libx264", "-pix_fmt", "yuv420p"]
++    if burn_captions:
++        command += ["-vf", f"ass='{escaped}'"]
++    command += ["-c:v", "libx264", "-pix_fmt", "yuv420p"]
+     if voice:
+         command += ["-c:a", "aac", "-b:a", "192k", "-af", "apad=pad_dur=1.4", "-shortest"]
+     else:
+diff --git a/app/main.py b/app/main.py
+index 4e64f8f..d9ef7ef 100644
+--- a/app/main.py
++++ b/app/main.py
+@@ -1,5 +1,4 @@
+ import argparse
+-from dotenv import load_dotenv
+ from app.pipeline.pipeline import create
+ 
+ 
+@@ -11,9 +10,12 @@ def main():
+     command.add_argument("--preview", action="store_true")
+     command.add_argument("--debug", action="store_true")
+     command.add_argument("--job-id")
++    command.add_argument("--content", default="sample", choices=("sample", "missing_square"))
+     args = parser.parse_args()
+-    load_dotenv()
+-    paths = create(job_id=args.job_id, preview=args.preview, no_voice=args.no_voice, debug=args.debug)
++    if not args.no_voice:
++        from dotenv import load_dotenv
++        load_dotenv()
++    paths = create(job_id=args.job_id, preview=args.preview, no_voice=args.no_voice, debug=args.debug, content=args.content)
+     print(f"""JOB COMPLETE
+ 
+ Job: {paths.root}
+diff --git a/app/manim_engine/missing_square_scene.py b/app/manim_engine/missing_square_scene.py
+new file mode 100644
+index 0000000..42b2d8a
+--- /dev/null
++++ b/app/manim_engine/missing_square_scene.py
+@@ -0,0 +1,80 @@
++import json, os
++from pathlib import Path
++from manim import *
++
++from app.manim_engine.components import big_text
++
++BG="#07090D"; COLORS=["#FF5A67","#53B8FF","#FFD84D","#65F58B"]
++
++class MissingSquareShort(MovingCameraScene):
++    def construct(self):
++        self.camera.background_color=BG
++        data=json.loads(Path(os.environ["MCF_STORYBOARD"]).read_text(encoding="utf-8"))
++        self.d={s["id"]:s["duration"] for s in data["scenes"]}
++        self.pieces=self.make_pieces().scale(.48).shift(DOWN*.5)
++        self.add(self.pieces)
++        self.play(self.camera.frame.animate.scale(.985),run_time=self.d["cold_open"])
++        self.rearrange(); self.hole(); self.same(); self.compare(); self.kink(); self.slopes(); self.sliver(); self.reconstruct(); self.final()
++
++    def poly(self, pts, color):
++        return Polygon(*[RIGHT*x+UP*y for x,y in pts],fill_color=color,fill_opacity=.94,stroke_color=WHITE,stroke_width=3)
++
++    def make_pieces(self):
++        red=self.poly([(0,0),(8,0),(8,3)],COLORS[0]).shift(LEFT*3.25+DOWN*1.25)
++        blue=self.poly([(0,0),(5,0),(5,2)],COLORS[1]).rotate(PI).shift(RIGHT*3.25+UP*1.25)
++        yellow=self.poly([(0,0),(5,0),(5,1),(3,1),(3,2),(0,2)],COLORS[2]).shift(LEFT*3.25+UP*.25)
++        green=self.poly([(0,0),(2,0),(2,1),(5,1),(5,2),(0,2)],COLORS[3]).shift(RIGHT*.6+DOWN*1.25)
++        return VGroup(red,blue,yellow,green)
++
++    def targets(self):
++        return [LEFT*1.15+UP*1.45, RIGHT*.9+DOWN*1.5, RIGHT*.65+UP*.35, LEFT*.55+DOWN*.25]
++
++    def rearrange(self):
++        self.play(*[p.animate.move_to(t) for p,t in zip(self.pieces,self.targets())],run_time=self.d["rearrange"],rate_func=smooth)
++
++    def hole_mark(self):
++        return Square(.62,color=WHITE,stroke_width=10,fill_color=BG,fill_opacity=1).move_to(RIGHT*.05+DOWN*.15)
++
++    def hole(self):
++        h=self.hole_mark(); self.wait(.2); self.play(Create(h),Flash(h,color="#FFD84D",flash_radius=.65),self.camera.frame.animate.scale(.94).move_to(h),run_time=.45)
++        q=big_text("ОТКУДА ВЗЯЛАСЬ ДЫРКА?",38,"#FFD84D").set_width(6.3).to_edge(UP,buff=.75)
++        self.play(GrowFromCenter(q),run_time=.3); self.wait(max(.05,self.d["hole_reveal"]-.95)); self.h=h; self.q=q
++
++    def same(self):
++        label=big_text("ТЕ ЖЕ 4 ДЕТАЛИ",44,WHITE).to_edge(UP,buff=.75)
++        self.play(FadeOut(self.q),Transform(self.q,label),*[p.animate.shift((p.get_center()-ORIGIN)*.08) for p in self.pieces],run_time=.45)
++        self.play(*[p.animate.shift((ORIGIN-p.get_center())*.08) for p in self.pieces],run_time=.35)
++        self.play(*[p.animate.rotate(.05).rotate(-.05) for p in self.pieces],Flash(self.h,color=WHITE),run_time=.55); self.wait(max(.05,self.d["same_pieces"]-1.35))
++
++    def compare(self):
++        a=self.make_pieces().scale(.38).shift(UP*3.1); b=self.pieces.copy().scale(.76).shift(DOWN*2.15)
++        ah=big_text("A",38,WHITE).next_to(a,LEFT); bh=big_text("B",38,WHITE).next_to(b,LEFT); hh=Square(.28,color="#FFD84D",stroke_width=6).move_to(b.get_center())
++        self.play(FadeOut(self.pieces,self.h,self.q),FadeIn(a,b,ah,bh,hh),self.camera.frame.animate.set(width=config.frame_width).move_to(ORIGIN),run_time=.55)
++        self.play(Indicate(a),Indicate(b),run_time=.55); self.wait(max(.05,self.d["compare"]-1.1)); self.ab=VGroup(a,b,ah,bh,hh)
++
++    def kink(self):
++        self.play(FadeOut(self.ab),self.camera.frame.animate.scale(.55).move_to(UP*.5),run_time=.45)
++        left=Line(LEFT*3+DOWN*.58,ORIGIN,color=COLORS[0],stroke_width=12); right=Line(ORIGIN,RIGHT*3+UP*.62,color=COLORS[1],stroke_width=12)
++        ref=DashedLine(left.get_start(),right.get_end(),color=WHITE,stroke_width=3); dot=Dot(ORIGIN,color="#FFD84D",radius=.12)
++        text=big_text("ЭТА ЛИНИЯ НЕ ПРЯМАЯ",34,"#FFD84D").next_to(VGroup(left,right),UP,buff=.6)
++        self.play(Create(left),Create(right),run_time=.45); self.play(FadeIn(ref),GrowFromCenter(dot),FadeIn(text),run_time=.55); self.play(dot.animate.scale(1.7),rate_func=there_and_back,run_time=.5); self.wait(max(.05,self.d["kink"]-1.5)); self.k=VGroup(left,right,ref,dot,text)
++
++    def slopes(self):
++        self.play(FadeOut(self.k),self.camera.frame.animate.set(width=config.frame_width).move_to(ORIGIN),run_time=.4)
++        r=Polygon(LEFT*2+DOWN,RIGHT*1+DOWN,RIGHT*1+UP*.2,color=COLORS[0],fill_opacity=.75); b=Polygon(LEFT*2+UP*.5,RIGHT*1+UP*.5,RIGHT*1+UP*1.625,color=COLORS[1],fill_opacity=.75)
++        eq=big_text("2/5  ≠  3/8",72,"#FFD84D").shift(DOWN*2.7)
++        self.play(GrowFromEdge(r,LEFT),GrowFromEdge(b,LEFT),run_time=.65); self.play(GrowFromCenter(eq),run_time=.45); self.play(r.animate.shift(UP*.15),b.animate.shift(DOWN*.15),rate_func=there_and_back,run_time=.55); self.wait(max(.05,self.d["slopes"]-1.65)); self.s=VGroup(r,b,eq)
++
++    def sliver(self):
++        self.play(FadeOut(self.s),run_time=.3)
++        sl=Polygon(LEFT*3+DOWN*.58,ORIGIN,RIGHT*3+UP*.62,ORIGIN+UP*.16,fill_color="#FFD84D",fill_opacity=.8,stroke_width=2)
++        unit=Square(1.2,color="#FFD84D",fill_color="#FFD84D",fill_opacity=.85).shift(DOWN*1.8)
++        self.play(GrowFromCenter(sl),run_time=.55); self.play(sl.animate.scale(1.5),rate_func=there_and_back,run_time=.65); self.play(Transform(sl,unit),run_time=.8); one=big_text("1",72,BG).move_to(unit); self.play(FadeIn(one),run_time=.25); self.wait(max(.05,self.d["sliver"]-2.25)); self.unit=VGroup(sl,one)
++
++    def reconstruct(self):
++        p=self.make_pieces().scale(.48).shift(DOWN*.5); h=self.hole_mark()
++        self.play(FadeOut(self.unit),FadeIn(p),run_time=.35); self.play(*[x.animate.move_to(t) for x,t in zip(p,self.targets())],run_time=.75); self.play(Create(h),Flash(h,color="#FFD84D"),run_time=.45); self.wait(max(.05,self.d["reconstruct"]-1.55)); self.pieces=p; self.h=h
++
++    def final(self):
++        title=big_text("ЭТО НЕ ТРЕУГОЛЬНИК",52,"#FFD84D").set_width(6.3).to_edge(UP,buff=.65); sub=big_text("2/5 ≠ 3/8",54,WHITE).to_edge(DOWN,buff=1.0)
++        self.play(FadeIn(title,shift=DOWN*.2),run_time=.35); self.play(GrowFromCenter(sub),Indicate(self.h),run_time=.45); self.wait(max(1.2,self.d["final"]-.8))
+diff --git a/app/manim_engine/renderer.py b/app/manim_engine/renderer.py
+index 801e38a..0e9e4eb 100644
+--- a/app/manim_engine/renderer.py
++++ b/app/manim_engine/renderer.py
+@@ -4,11 +4,11 @@ import subprocess
+ from pathlib import Path
+ 
+ 
+-def render(scene_file: Path, output: Path, preview: bool, debug: bool = False, storyboard: Path | None = None) -> None:
++def render(scene_file: Path, output: Path, preview: bool, debug: bool = False, storyboard: Path | None = None, scene_name: str = "MathShort") -> None:
+     quality = "l" if preview else "h"
+     width, height, fps = (540, 960, 30) if preview else (1080, 1920, 60)
+     name = "debug" if debug else "raw_manim"
+-    command = ["python", "-m", "manim", f"-q{quality}", "-r", f"{width},{height}", "--fps", str(fps), "--format=mp4", "--media_dir", str(output.parent / "media"), "-o", name, str(scene_file), "MathShort"]
++    command = ["python", "-m", "manim", f"-q{quality}", "-r", f"{width},{height}", "--fps", str(fps), "--format=mp4", "--media_dir", str(output.parent / "media"), "-o", name, str(scene_file), scene_name]
+     environment = os.environ.copy()
+     if storyboard:
+         environment["MCF_STORYBOARD"] = str(storyboard.resolve())
+diff --git a/app/pipeline/pipeline.py b/app/pipeline/pipeline.py
+index 1acd4df..e183551 100644
+--- a/app/pipeline/pipeline.py
++++ b/app/pipeline/pipeline.py
+@@ -16,14 +16,21 @@ def _save(path: Path, model) -> None:
+     path.write_text(model.model_dump_json(indent=2), encoding="utf-8")
+ 
+ 
+-def create(*, job_id=None, preview=False, no_voice=True, debug=False) -> JobPaths:
++def create(*, job_id=None, preview=False, no_voice=True, debug=False, content="sample") -> JobPaths:
+     paths = create_job(job_id)
+-    idea, script, director = sample_content()
++    if content == "missing_square":
++        if not no_voice:
++            raise ValueError("missing_square is a silent-first content item; use --no-voice")
++        from app.content.missing_square import missing_square_content
++        idea, script, director, storyboard = missing_square_content()
++    else:
++        idea, script, director = sample_content()
++        storyboard = None
+     voice = None
+     if not no_voice:
+         client = ElevenLabsVoiceClient()
+         voice = client.generate_voice(" ".join(line.text for line in script.lines), paths.voice)
+-    storyboard = build_storyboard(script, voice)
++    storyboard = storyboard or build_storyboard(script, voice)
+     _save(paths.idea, idea); _save(paths.script, script); _save(paths.director, director); _save(paths.storyboard, storyboard)
+     alignment_payload = {
+         "mode": "voice" if voice else "estimated",
+@@ -31,14 +38,18 @@ def create(*, job_id=None, preview=False, no_voice=True, debug=False) -> JobPath
+         "alignment": voice.alignment if voice else [],
+     }
+     paths.alignment.write_text(json.dumps(alignment_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+-    shutil.copy2(ROOT / "app" / "manim_engine" / "short_scene.py", paths.scene)
++    scene_source = ROOT / "app" / "manim_engine" / ("missing_square_scene.py" if content == "missing_square" else "short_scene.py")
++    shutil.copy2(scene_source, paths.scene)
+     style = yaml.safe_load((ROOT / "config" / "style.yaml").read_text(encoding="utf-8"))
+     mode = style["preview"] if preview else style["video"]
+     scale = mode["width"] / style["video"]["width"]
+-    generate_ass(storyboard, paths.captions, mode["width"], mode["height"], round(style["captions"]["font_size"] * scale), round(style["captions"]["bottom_margin"] * scale), style["captions"]["max_words"])
+-    render(ROOT / "app" / "manim_engine" / "short_scene.py", paths.raw_video, preview, debug, paths.storyboard)
+-    run(final_command(paths.raw_video, paths.captions, paths.final_video, paths.voice if voice else None), paths.logs)
+-    extract_review_frames(paths.final_video, paths.review_frames)
++    if content == "missing_square":
++        paths.captions.write_text("", encoding="utf-8")
++    else:
++        generate_ass(storyboard, paths.captions, mode["width"], mode["height"], round(style["captions"]["font_size"] * scale), round(style["captions"]["bottom_margin"] * scale), style["captions"]["max_words"])
++    render(scene_source, paths.raw_video, preview, debug, paths.storyboard, scene_name="MissingSquareShort" if content == "missing_square" else "MathShort")
++    run(final_command(paths.raw_video, paths.captions, paths.final_video, paths.voice if voice else None, burn_captions=content != "missing_square"), paths.logs)
++    extract_review_frames(paths.final_video, paths.review_frames, count=16 if content == "missing_square" else 10)
+     info = probe(paths.final_video)
+     video = next(s for s in info["streams"] if s["codec_type"] == "video")
+     expected = (mode["width"], mode["height"])
+diff --git a/tests/test_missing_square.py b/tests/test_missing_square.py
+new file mode 100644
+index 0000000..5036504
+--- /dev/null
++++ b/tests/test_missing_square.py
+@@ -0,0 +1,20 @@
++from fractions import Fraction
++from app.content.missing_square import PIECES, geometry_verification, missing_square_content, polygon_area
++
++def test_exact_piece_areas_and_total():
++    check=geometry_verification()
++    assert check["areas"] == {"red_triangle":12,"blue_triangle":5,"yellow_piece":8,"green_piece":7}
++    assert check["total"] == 32
++
++def test_hole_and_slopes():
++    check=geometry_verification()
++    assert check["hole"] == 1
++    assert check["slopes"] == (Fraction(2,5),Fraction(3,8))
++    assert check["slopes"][0] != check["slopes"][1]
++
++def test_same_shapes_are_reused_and_storyboard_serializes():
++    before={k:polygon_area(v) for k,v in PIECES.items()}; after={k:polygon_area(tuple(v)) for k,v in PIECES.items()}
++    assert before == after
++    _,_,_,storyboard=missing_square_content()
++    assert len(storyboard.scenes)==10 and storyboard.duration == 21.0
++    assert storyboard.model_dump_json()
