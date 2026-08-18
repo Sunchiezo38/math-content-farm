@@ -1,0 +1,5 @@
+﻿app/content/missing_square.py
+app/manim_engine/missing_square_scene.py
+app/utils/screen_space.py
+tests/test_missing_square.py
+tests/test_screen_space.py

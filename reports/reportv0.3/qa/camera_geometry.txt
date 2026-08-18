@@ -1,0 +1,8 @@
+render command pixel_width=1080
+render command pixel_height=1920
+config.frame_width before scene override=14.2222222222
+config.frame_height before scene override=25.2839506173
+camera.frame.get_width after override=8.0
+camera.frame.get_height after override=14.2222222222
+target puzzle fraction=0.88
+derived geometry scale=0.5415384615
