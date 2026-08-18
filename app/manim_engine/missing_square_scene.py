@@ -1,7 +1,7 @@
 import json, os
 from pathlib import Path
 from manim import *
-from app.content.missing_square import ARRANGEMENT_A, ARRANGEMENT_B, PIECES, arrangement_polygons, discrepancy_region
+from app.content.missing_square import ARRANGEMENT_A, ARRANGEMENT_B, PIECES, arrangement_polygons, discrepancy_region, magnified_discrepancy_points
 
 BG="#07090D"; COLORS={"red":"#FF5A67","blue":"#53B8FF","yellow":"#FFD84D","green":"#65F58B"}
 BASE_FRAME_WIDTH=8.0; TARGET_PUZZLE_FRACTION=.88
@@ -51,7 +51,7 @@ class MissingSquareShort(MovingCameraScene):
         st=self.time; context=self.arrangement(ARRANGEMENT_B).set_opacity(.3); grid=self.grid().set_opacity(.4); self.play(FadeOut(self.sg),FadeIn(context,grid),run_time=.22)
         a=VMobject(color=COLORS["green"],stroke_width=10).set_points_as_corners([self.gp(0,0),self.gp(8,3),self.gp(13,5)]); b=VMobject(color=COLORS["blue"],stroke_width=10).set_points_as_corners([self.gp(0,0),self.gp(5,2),self.gp(13,5)]); region=self.polygon(list(discrepancy_region().exterior.coords)[:-1],"#FFD84D",.78)
         self.play(Create(a),run_time=.28); self.play(Create(b),run_time=.28); self.play(FadeIn(region),run_time=.25); self.wait(.2)
-        inset=region.copy().stretch(5.0,1).move_to(UP*3.55); frame=RoundedRectangle(width=7,height=3.2,corner_radius=.2,color="#8293A6",stroke_width=3).move_to(UP*3.55); callout=Line(self.gp(6.5,2.5),frame.get_bottom(),color="#AAB7C4",stroke_width=2); area=txt("ПЛОЩАДЬ = 1",54).next_to(frame,UP,buff=.2); zoom=txt("×5",28,"#B9C4D0").move_to(frame.get_corner(DR)+UL*.35)
+        inset=self.polygon(magnified_discrepancy_points(5),"#FFD84D",.9).move_to(UP*3.55); frame=RoundedRectangle(width=7,height=3.2,corner_radius=.2,color="#8293A6",stroke_width=3).move_to(UP*3.55); callout=Line(self.gp(6.5,2.5),frame.get_bottom(),color="#AAB7C4",stroke_width=2); area=txt("ПЛОЩАДЬ = 1",54).next_to(frame,UP,buff=.2); zoom=txt("×5",28,"#B9C4D0").move_to(frame.get_corner(DR)+UL*.35)
         self.play(Create(frame),Create(callout),FadeIn(inset,area,zoom),run_time=.38); self.play(inset.animate.set_fill(opacity=1),rate_func=there_and_back,run_time=.42); self.bounds=VGroup(a,b,frame,callout,inset,area,zoom); self.context=VGroup(context,grid); self.region=region; self.finish("boundaries",st)
     def sliver(self):
         st=self.time; x0,y0,x1,y1=ARRANGEMENT_B.expected_hole; unit=Polygon(self.gp(x0,y0),self.gp(x1,y0),self.gp(x1,y1),self.gp(x0,y1),fill_color="#FFD84D",fill_opacity=.9,color="#FFD84D")

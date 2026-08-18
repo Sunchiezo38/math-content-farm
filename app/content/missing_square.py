@@ -51,6 +51,10 @@ def actual_holes(a: Arrangement):
 def discrepancy_region():
     return Polygon(ARRANGEMENT_B.outer_boundary).difference(Polygon(ARRANGEMENT_A.outer_boundary))
 
+def magnified_discrepancy_points(factor=5):
+    points=list(discrepancy_region().exterior.coords)[:-1]
+    return [(x, Fraction(5*x,13)+factor*(Fraction(str(y))-Fraction(5*x,13))) for x,y in points]
+
 def arrangement_payload(a: Arrangement):
     result=asdict(a); result["piece_polygons"]={k:list(map(list,p.exterior.coords[:-1])) for k,p in arrangement_polygons(a).items()}
     result["union_area"]=arrangement_union(a).area; result["computed_gap"]=actual_holes(a).wkt; return result

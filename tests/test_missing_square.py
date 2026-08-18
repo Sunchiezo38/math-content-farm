@@ -61,6 +61,12 @@ def test_computed_discrepancy_region_is_exactly_one():
     sliver=discrepancy_region(); assert sliver.area == 1
     assert not sliver.equals(box(*sliver.bounds))
 
+def test_magnified_sliver_preserves_shared_endpoints():
+    from app.content.missing_square import magnified_discrepancy_points
+    points=magnified_discrepancy_points(5)
+    assert (Fraction(points[0][0]),points[0][1]) == (5,Fraction(2))
+    assert any(Fraction(x)==13 and y==5 for x,y in points)
+
 def test_one_unit_placement_error_is_detected():
     from dataclasses import replace
     moved=replace(ARRANGEMENT_B,transforms=tuple(replace(t,translation_x=t.translation_x+1) if t.piece_id=="yellow" else t for t in ARRANGEMENT_B.transforms))
