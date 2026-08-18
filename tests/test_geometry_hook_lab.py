@@ -1,7 +1,7 @@
 from math import pi
 import pytest
 from experiments.geometry_hook_lab.circle_slices import N,sector_area
-from experiments.geometry_hook_lab.pythagorean import A,B,C,OUTER,leftover_areas,triangle_area
+from experiments.geometry_hook_lab.pythagorean import A,B,C,OUTER,ARR1,ARR2,leftover_areas,triangle_area
 from experiments.geometry_hook_lab.reuleaux import SIDE,reuleaux_points,support_width
 
 def test_circle_sector_geometry():
@@ -12,6 +12,11 @@ def test_pythagorean_exact_areas():
     assert (A,B,C,OUTER)==(3,4,5,7)
     assert triangle_area()==6 and 4*triangle_area()==24
     assert leftover_areas()==(25,25) and A*A+B*B==C*C
+    from shapely.geometry import Polygon
+    for arrangement in (ARR1,ARR2):
+        ps=[Polygon(p) for p in arrangement]
+        assert sum(p.area for p in ps)==24
+        assert sum(a.intersection(b).area for i,a in enumerate(ps) for b in ps[i+1:])==0
 
 def test_reuleaux_three_radius_arcs_and_constant_width():
     points=reuleaux_points(360)
