@@ -43,7 +43,10 @@ def create(*, job_id=None, preview=False, no_voice=True, debug=False, content="s
     style = yaml.safe_load((ROOT / "config" / "style.yaml").read_text(encoding="utf-8"))
     mode = style["preview"] if preview else style["video"]
     scale = mode["width"] / style["video"]["width"]
-    generate_ass(storyboard, paths.captions, mode["width"], mode["height"], round(style["captions"]["font_size"] * scale), round(style["captions"]["bottom_margin"] * scale), style["captions"]["max_words"])
+    if content == "missing_square":
+        paths.captions.write_text("", encoding="utf-8")
+    else:
+        generate_ass(storyboard, paths.captions, mode["width"], mode["height"], round(style["captions"]["font_size"] * scale), round(style["captions"]["bottom_margin"] * scale), style["captions"]["max_words"])
     render(scene_source, paths.raw_video, preview, debug, paths.storyboard, scene_name="MissingSquareShort" if content == "missing_square" else "MathShort")
     run(final_command(paths.raw_video, paths.captions, paths.final_video, paths.voice if voice else None, burn_captions=content != "missing_square"), paths.logs)
     extract_review_frames(paths.final_video, paths.review_frames, count=16 if content == "missing_square" else 10)
