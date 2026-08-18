@@ -65,7 +65,7 @@ def geometry_verification():
 
 def missing_square_content():
     idea=Idea(title="Куда исчез квадрат?",premise="Те же четыре точные детали меняют вогнутую псевдогипотенузу на выпуклую")
-    durations=[.55,1.5,1.0,1.2,1.85,2.15,2.85,2.05,1.6,1.75]
+    durations=[.45,1.35,.95,.95,1.75,1.9,3.9,1.4,1.1,1.65]
     ids=["assembled","rearrange","hole","same","kink","slopes","boundaries","sliver","reconstruct","final"]
     captions=["","","ОТКУДА ДЫРКА?","ТЕ ЖЕ 4 ДЕТАЛИ","ОНА НЕ ПРЯМАЯ","3/8 ≠ 2/5","","= 1","","ЭТО НЕ ТРЕУГОЛЬНИК"]
     script=Script(title=idea.title,lines=[ScriptLine(text=c or i,estimated_duration=d) for i,c,d in zip(ids,captions,durations)])

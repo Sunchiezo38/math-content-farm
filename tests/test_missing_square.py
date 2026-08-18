@@ -69,8 +69,8 @@ def test_one_unit_placement_error_is_detected():
 
 def test_storyboard_duration_in_target_and_serializes():
     *_,storyboard=missing_square_content()
-    assert 15.5 <= storyboard.duration <= 17.5
-    assert storyboard.duration == 16.5 and storyboard.model_dump_json()
+    assert 14.8 <= storyboard.duration <= 16.5
+    assert storyboard.duration == 15.4 and storyboard.model_dump_json()
 
 def test_frame_zero_source_adds_geometry_before_animation():
     source=Path("app/manim_engine/missing_square_scene.py").read_text(encoding="utf-8")
@@ -80,3 +80,10 @@ def test_frame_zero_source_adds_geometry_before_animation():
 def test_cli_exposes_missing_square_content():
     source=Path("app/main.py").read_text(encoding="utf-8")
     assert 'choices=("sample", "missing_square")' in source
+
+def test_vertical_camera_and_occupancy_scale():
+    from app.manim_engine.missing_square_scene import BASE_FRAME_WIDTH, TARGET_PUZZLE_FRACTION, screen_scale
+    assert BASE_FRAME_WIDTH == 8.0
+    assert screen_scale()*13 == BASE_FRAME_WIDTH*TARGET_PUZZLE_FRACTION
+    source=Path("app/manim_engine/missing_square_scene.py").read_text(encoding="utf-8")
+    assert "set(width=config.frame_width)" not in source
