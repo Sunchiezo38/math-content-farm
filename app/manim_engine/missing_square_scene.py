@@ -22,7 +22,7 @@ class MissingSquareShort(MovingCameraScene):
         ps=arrangement_polygons(a); return VGroup(*[self.polygon(list(ps[n].exterior.coords)[:-1],COLORS[n]) for n in PIECES])
     def grid(self): return VGroup(*[Line(self.gp(x,0),self.gp(x,5),color="#40546A",stroke_width=1.5) for x in range(14)],*[Line(self.gp(0,y),self.gp(13,y),color="#40546A",stroke_width=1.5) for y in range(6)]).set_opacity(.52)
     def portrait_full_puzzle_camera(self): return self.camera.frame.animate.set(width=self.base_frame_width).move_to(ORIGIN)
-    def hole_camera(self): return self.camera.frame.animate.set(width=7.45).move_to(self.gp(8.0,2.4))
+    def hole_camera(self): return self.camera.frame.animate.set(width=7.7).move_to(ORIGIN)
     def junction_camera(self): return self.camera.frame.animate.set(width=6.0).move_to(self.gp(5,2))
     def return_to_full_camera(self): return self.portrait_full_puzzle_camera()
     def finish(self,key,start):
@@ -57,7 +57,7 @@ class MissingSquareShort(MovingCameraScene):
     def boundaries(self):
         st=self.time; self.play(FadeOut(self.sg),self.p.animate.set_opacity(.3),run_time=.15); a=VMobject(color=COLORS["green"],stroke_width=10).set_points_as_corners([self.gp(0,0),self.gp(8,3),self.gp(13,5)]); b=VMobject(color=COLORS["blue"],stroke_width=10).set_points_as_corners([self.gp(0,0),self.gp(5,2),self.gp(13,5)]); region=self.polygon(list(discrepancy_region().exterior.coords)[:-1],"#FFD84D",.82)
         self.play(Create(a),run_time=.24); self.play(Create(b),run_time=.24); self.play(FadeIn(region),run_time=.22); self.wait(.16)
-        lens_center=LEFT*2.15+UP*4.65; lens=Circle(radius=1.45,color="#AAB7C4",stroke_width=4).move_to(lens_center); inset=self.polygon(magnified_discrepancy_points(5),"#FFD84D",.92).scale(.38).move_to(lens_center); callout=Line(self.gp(6.5,2.5),lens.get_bottom(),color="#AAB7C4",stroke_width=2); area=txt("ПЛОЩАДЬ = 1",48).move_to(LEFT*1.6+UP*6.35)
+        lens_center=LEFT*1.6+UP*4.45; lens=Circle(radius=1.4,color="#AAB7C4",stroke_width=4).move_to(lens_center); inset=self.polygon(magnified_discrepancy_points(5),"#FFD84D",.92).scale(.35).move_to(lens_center); callout=Line(self.gp(6.5,2.5),lens.get_bottom(),color="#AAB7C4",stroke_width=2); area=txt("ПЛОЩАДЬ = 1",48).move_to(LEFT*1.15+UP*6.15)
         self.play(Create(lens),Create(callout),FadeIn(inset,area),run_time=.34); self.play(inset.animate.set_fill(opacity=1),rate_func=there_and_back,run_time=.34); self.bounds=VGroup(a,b,lens,callout,inset,area); self.region=region; self.finish("boundaries",st)
     def sliver(self):
         st=self.time; x0,y0,x1,y1=ARRANGEMENT_B.expected_hole; unit=Polygon(self.gp(x0,y0),self.gp(x1,y0),self.gp(x1,y1),self.gp(x0,y1),fill_color="#FFD84D",fill_opacity=.92,color="#FFD84D")
