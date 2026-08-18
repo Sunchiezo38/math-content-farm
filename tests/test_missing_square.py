@@ -1,5 +1,6 @@
 from fractions import Fraction
 from pathlib import Path
+import pytest
 from shapely.geometry import Polygon, box
 from app.content.missing_square import (ARRANGEMENT_A, ARRANGEMENT_B, ARRANGEMENTS, PIECES,
     actual_holes, arrangement_polygons, arrangement_union, discrepancy_region,
@@ -75,8 +76,8 @@ def test_one_unit_placement_error_is_detected():
 
 def test_storyboard_duration_in_target_and_serializes():
     *_,storyboard=missing_square_content()
-    assert 14.8 <= storyboard.duration <= 16.5
-    assert storyboard.duration == 15.4 and storyboard.model_dump_json()
+    assert 12.5 <= storyboard.duration <= 14.2
+    assert storyboard.duration == 13.35 and storyboard.model_dump_json()
 
 def test_frame_zero_source_adds_geometry_before_animation():
     source=Path("app/manim_engine/missing_square_scene.py").read_text(encoding="utf-8")
@@ -88,8 +89,22 @@ def test_cli_exposes_missing_square_content():
     assert 'choices=("sample", "missing_square")' in source
 
 def test_vertical_camera_and_occupancy_scale():
-    from app.manim_engine.missing_square_scene import BASE_FRAME_WIDTH, TARGET_PUZZLE_FRACTION, screen_scale
+    from app.manim_engine.missing_square_scene import BASE_FRAME_WIDTH, PRESENTATION_SCALE
     assert BASE_FRAME_WIDTH == 8.0
-    assert screen_scale()*13 == BASE_FRAME_WIDTH*TARGET_PUZZLE_FRACTION
+    assert PRESENTATION_SCALE > 0
     source=Path("app/manim_engine/missing_square_scene.py").read_text(encoding="utf-8")
     assert "set(width=config.frame_width)" not in source
+
+def test_portrait_angle_optimizer_and_rotation_geometry():
+    from app.content.missing_square import choose_presentation_angle, rotated_footprint
+    angle,scale,width,height=choose_presentation_angle()
+    assert 68 <= angle <= 75 and angle == 72
+    assert scale > 0 and rotated_footprint(angle) == (width,height)
+
+def test_presentation_rotation_preserves_distances_and_maps_hole():
+    from math import hypot
+    from app.manim_engine.missing_square_scene import PRESENTATION_SCALE,presentation_xy
+    a=presentation_xy(10,0); b=presentation_xy(11,0)
+    assert hypot(b[0]-a[0],b[1]-a[1]) == pytest.approx(PRESENTATION_SCALE)
+    center=presentation_xy(10.5,.5)
+    assert center[0] < 3.1

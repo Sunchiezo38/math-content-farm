@@ -1,6 +1,7 @@
 from __future__ import annotations
 from dataclasses import asdict, dataclass
 from fractions import Fraction
+from math import cos, radians, sin
 from shapely.affinity import rotate, translate
 from shapely.geometry import Polygon
 from shapely.ops import unary_union
@@ -55,6 +56,18 @@ def magnified_discrepancy_points(factor=5):
     points=list(discrepancy_region().exterior.coords)[:-1]
     return [(x, 5*Fraction(str(x))/13+factor*(Fraction(str(y))-5*Fraction(str(x))/13)) for x,y in points]
 
+def rotated_footprint(angle_deg):
+    angle=radians(angle_deg)
+    return (13*abs(cos(angle))+5*abs(sin(angle)),13*abs(sin(angle))+5*abs(cos(angle)))
+
+def choose_presentation_angle(minimum=65,maximum=78,safe_width=7.04,safe_height=11.2,preferred=72):
+    candidates=[]
+    for angle in range(minimum,maximum+1):
+        width,height=rotated_footprint(angle); scale=min(safe_width/width,safe_height/height)
+        score=scale-.012*abs(angle-preferred)
+        candidates.append((score,angle,scale,width,height))
+    return max(candidates)[1:]
+
 def arrangement_payload(a: Arrangement):
     result=asdict(a); result["piece_polygons"]={k:list(map(list,p.exterior.coords[:-1])) for k,p in arrangement_polygons(a).items()}
     result["union_area"]=arrangement_union(a).area; result["computed_gap"]=actual_holes(a).wkt; return result
@@ -69,7 +82,7 @@ def geometry_verification():
 
 def missing_square_content():
     idea=Idea(title="Куда исчез квадрат?",premise="Те же четыре точные детали меняют вогнутую псевдогипотенузу на выпуклую")
-    durations=[.45,1.35,.95,.95,1.75,1.9,3.9,1.4,1.1,1.65]
+    durations=[.3,1.15,.75,.75,1.4,1.55,3.2,1.55,1.0,1.7]
     ids=["assembled","rearrange","hole","same","kink","slopes","boundaries","sliver","reconstruct","final"]
     captions=["","","ОТКУДА ДЫРКА?","ТЕ ЖЕ 4 ДЕТАЛИ","ОНА НЕ ПРЯМАЯ","3/8 ≠ 2/5","","= 1","","ЭТО НЕ ТРЕУГОЛЬНИК"]
     script=Script(title=idea.title,lines=[ScriptLine(text=c or i,estimated_duration=d) for i,c,d in zip(ids,captions,durations)])
