@@ -1,0 +1,12 @@
+﻿9b6917f (HEAD -> feat/missing-square-visual-v01, origin/feat/missing-square-visual-v01) fix: magnify exact sliver and modernize typography
+0bfd39a fix: render canonical missing square geometry
+648c906 fix: replace stylized puzzle with exact arrangements
+2d1ac11 chore: archive reportv0.1 handoff
+510b4b0 fix: enlarge comparison and hole reveal
+321aee1 fix: support captionless visual content
+5193def feat: animate missing square visual storyboard
+3ef325d feat: add verified missing square geometry
+c8b7ae7 (tag: v0.2.0, origin/main, origin/HEAD, main) fix: synchronize voiced pacing and final hold
+92dd1cd fix: remove cancellation reveal dead frame
+c7b668b docs: document voiced render workflow
+e8e5eb5 fix: redesign hook algebra and payoff pacing

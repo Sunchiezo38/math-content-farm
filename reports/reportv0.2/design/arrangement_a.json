@@ -1,0 +1,132 @@
+{
+  "id": "A",
+  "transforms": [
+    {
+      "piece_id": "red",
+      "rotation_deg": 0,
+      "translation_x": 0,
+      "translation_y": 0
+    },
+    {
+      "piece_id": "yellow",
+      "rotation_deg": 0,
+      "translation_x": 8,
+      "translation_y": 0
+    },
+    {
+      "piece_id": "green",
+      "rotation_deg": 0,
+      "translation_x": 8,
+      "translation_y": 1
+    },
+    {
+      "piece_id": "blue",
+      "rotation_deg": 0,
+      "translation_x": 8,
+      "translation_y": 3
+    }
+  ],
+  "outer_boundary": [
+    [
+      0,
+      0
+    ],
+    [
+      13,
+      0
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      8,
+      3
+    ]
+  ],
+  "expected_hole": null,
+  "piece_polygons": {
+    "red": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        8.0,
+        0.0
+      ],
+      [
+        8.0,
+        3.0
+      ]
+    ],
+    "yellow": [
+      [
+        8.0,
+        0.0
+      ],
+      [
+        13.0,
+        0.0
+      ],
+      [
+        13.0,
+        1.0
+      ],
+      [
+        11.0,
+        1.0
+      ],
+      [
+        11.0,
+        2.0
+      ],
+      [
+        8.0,
+        2.0
+      ]
+    ],
+    "green": [
+      [
+        13.0,
+        1.0
+      ],
+      [
+        11.0,
+        1.0
+      ],
+      [
+        11.0,
+        2.0
+      ],
+      [
+        8.0,
+        2.0
+      ],
+      [
+        8.0,
+        3.0
+      ],
+      [
+        13.0,
+        3.0
+      ]
+    ],
+    "blue": [
+      [
+        8.0,
+        3.0
+      ],
+      [
+        13.0,
+        3.0
+      ],
+      [
+        13.0,
+        5.0
+      ]
+    ]
+  },
+  "union_area": 32.0,
+  "computed_gap": "POLYGON EMPTY"
+}
