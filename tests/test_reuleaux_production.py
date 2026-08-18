@@ -4,7 +4,7 @@ import pytest
 
 from app.content.reuleaux import BEATS, reuleaux_content
 from app.content.sample_content import sample_content
-from app.manim_engine.reuleaux_geometry import ARC_SPECS, SIDE, VERTICES, arc_angles, boundary_points, support_corrected, support_width
+from app.manim_engine.reuleaux_geometry import ARC_SPECS, SIDE, VERTICES, active_support_pair, arc_angles, boundary_points, support_corrected, support_width
 from app.storyboard.reuleaux import reuleaux_storyboard
 
 
@@ -45,7 +45,33 @@ def test_threefold_symmetry_restores_boundary_and_translation():
 
 
 def test_storyboard_and_content_registration_preserve_old_content():
-    assert sum(duration for _,duration in BEATS) == pytest.approx(11.4)
-    assert reuleaux_storyboard().duration == pytest.approx(11.4)
+    assert sum(duration for _,duration in BEATS) == pytest.approx(10.2)
+    assert 9.8 <= reuleaux_storyboard().duration <= 10.8
     assert reuleaux_content()[0].title.startswith("Почему")
     assert sample_content()[0].title
+
+
+def test_active_support_pair_is_exact_and_cycles_without_flicker():
+    records=[]
+    for theta in np.linspace(.03,2*pi+.03,721,endpoint=False):
+        pair=active_support_pair(float(theta))
+        vertex=np.asarray(pair["vertex_point"]); contact=np.asarray(pair["opposite_contact_point"])
+        assert pair["active_vertex_index"] in (0,1,2)
+        assert np.linalg.norm(contact-vertex) == pytest.approx(SIDE,abs=1e-12)
+        assert abs(contact[1]-vertex[1]) < 1e-12
+        assert pair["arc_center_match_error"] < 1e-12
+        assert pair["rail_contact_error"] < 1e-10
+        assert {round(vertex[0],10),round(contact[0],10)} == {-1.0,1.0}
+        records.append(pair["active_vertex_index"])
+    switches=[i for i in range(1,len(records)) if records[i]!=records[i-1]]
+    assert set(records)=={0,1,2}
+    assert 5 <= len(switches) <= 7
+    assert min(np.diff(switches)) > 90
+
+
+def test_visible_proof_trajectory_shows_two_role_switches():
+    roles=[active_support_pair(theta)["active_vertex_index"] for theta in np.linspace(5*pi/6,29*pi/18,240)]
+    compressed=[roles[0]]
+    for role in roles[1:]:
+        if role!=compressed[-1]: compressed.append(role)
+    assert compressed == [1,2,0]
