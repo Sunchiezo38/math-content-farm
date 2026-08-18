@@ -46,3 +46,36 @@ def support_corrected(theta: float, scale: float = 1.0, samples_per_arc: int = 7
 def support_width(theta: float, samples_per_arc: int = 1440) -> float:
     points=rotate(boundary_points(samples_per_arc), theta)
     return float(points[:,0].max()-points[:,0].min())
+
+
+def active_support_pair(theta: float, scale: float = 1.0) -> dict:
+    """Return the vertex/center and its diametrically opposite arc support.
+
+    At switch angles more than one vertex can be valid; lowest index wins, making
+    the classification deterministic without claiming mathematical uniqueness.
+    Coordinates are support-centered presentation coordinates.
+    """
+    sampled, shift, _, _ = support_corrected(theta, scale, 1440)
+    rotated_vertices = rotate(VERTICES, theta)*scale
+    rotated_vertices[:, 0] += shift
+    lo, hi = float(sampled[:,0].min()), float(sampled[:,0].max())
+    candidates=[]
+    for index, point in enumerate(rotated_vertices):
+        candidates.append((abs(float(point[0])-lo), index, "left", lo))
+        candidates.append((abs(float(point[0])-hi), index, "right", hi))
+    error,index,side,support_x=min(candidates, key=lambda item:(round(item[0],12),item[1]))
+    vertex=rotated_vertices[index].copy()
+    direction=1.0 if side=="left" else -1.0
+    contact=vertex+np.array([direction*SIDE*scale,0.0])
+    opposite_arc=next(i for i,spec in enumerate(ARC_SPECS) if spec[0]==index)
+    return {
+        "active_vertex_index": index,
+        "vertex_point": vertex,
+        "opposite_arc_index": opposite_arc,
+        "opposite_contact_point": contact,
+        "radius_length": float(np.linalg.norm(contact-vertex)),
+        "vertex_side": side,
+        "support_span": abs(float(contact[0]-vertex[0])),
+        "rail_contact_error": max(abs(float(vertex[0])-support_x), abs(float(contact[0])-(-support_x))),
+        "arc_center_match_error": abs(float(np.linalg.norm(contact-vertex))-SIDE*scale),
+    }
