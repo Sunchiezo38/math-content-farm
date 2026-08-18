@@ -1,0 +1,5 @@
+﻿286c122 (HEAD -> feat/reuleaux-short-v01) fix: polish reuleaux loop and motion QA
+74c8938 (origin/feat/reuleaux-short-v01) test: verify reuleaux production geometry
+7f1cb2c fix: clarify constant width construction
+9025454 feat: direct silent reuleaux short
+620b2cd feat: add production reuleaux geometry

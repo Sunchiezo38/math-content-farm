@@ -1,0 +1,75 @@
+﻿Preview pass 1: python -m app.main create --content reuleaux --no-voice --preview --job-id reuleaux_preview_001b
+Preview pass 2: python -m app.main create --content reuleaux --no-voice --preview --job-id reuleaux_preview_002
+Preview pass 3: python -m app.main create --content reuleaux --no-voice --preview --job-id reuleaux_preview_003
+Final: python -m app.main create --content reuleaux --no-voice --job-id reuleaux_silent_final_002
+
+Final pipeline log:
+COMMAND
+ffmpeg -y -i "F:\codex\manim farm\jobs\reuleaux_silent_final_002\raw_manim.mp4" -c:v libx264 -pix_fmt yuv420p -an "F:\codex\manim farm\jobs\reuleaux_silent_final_002\final.mp4"
+
+STDERR
+ffmpeg version 2026-07-09-git-8de8405796-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 16.1.0 (Rev2, Built by MSYS2 project)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband
+  libavutil      61.  2.100 / 61.  2.100
+  libavcodec     63.  5.100 / 63.  5.100
+  libavformat    63.  3.100 / 63.  3.100
+  libavdevice    63.  2.100 / 63.  2.100
+  libavfilter    12.  2.100 / 12.  2.100
+  libswscale     10.  2.100 / 10.  2.100
+  libswresample   7.  2.100 /  7.  2.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'F:\codex\manim farm\jobs\reuleaux_silent_final_002\raw_manim.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+    comment         : Rendered with Manim Community v0.20.1
+  Duration: 00:00:11.40, start: 0.000000, bitrate: 1274 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 1269 kb/s, 60 fps, 60 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 0000029924e30780] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0000029924e30780] profile High, level 4.2, 4:2:0, 8-bit
+[libx264 @ 0000029924e30780] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=24 lookahead_threads=4 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'F:\codex\manim farm\jobs\reuleaux_silent_final_002\final.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    comment         : Rendered with Manim Community v0.20.1
+    encoder         : Lavf63.3.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 60 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc63.5.100 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=   49 fps=0.0 q=31.0 size=       0KiB time=00:00:00.78 bitrate=   0.5kbits/s speed= 1.5x elapsed=0:00:00.52    
+frame=  207 fps=200 q=31.0 size=     256KiB time=00:00:03.41 bitrate= 613.9kbits/s speed= 3.3x elapsed=0:00:01.03    
+frame=  376 fps=243 q=31.0 size=     512KiB time=00:00:06.23 bitrate= 672.9kbits/s speed=4.03x elapsed=0:00:01.54    
+frame=  499 fps=241 q=31.0 size=     768KiB time=00:00:08.28 bitrate= 759.6kbits/s speed=   4x elapsed=0:00:02.07    
+frame=  633 fps=245 q=29.0 size=    1024KiB time=00:00:10.51 bitrate= 797.7kbits/s speed=4.07x elapsed=0:00:02.58    
+[out#0/mp4 @ 00000299252ec400] video:1386KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.595549%
+frame=  684 fps=258 q=-1.0 Lsize=    1394KiB time=00:00:11.36 bitrate=1004.9kbits/s speed=4.29x elapsed=0:00:02.64    
+[libx264 @ 0000029924e30780] frame I:4     Avg QP:17.53  size: 15910
+[libx264 @ 0000029924e30780] frame P:315   Avg QP:24.64  size:  3208
+[libx264 @ 0000029924e30780] frame B:365   Avg QP:27.19  size:   944
+[libx264 @ 0000029924e30780] consecutive B-frames: 16.7% 32.7% 11.4% 39.2%
+[libx264 @ 0000029924e30780] mb I  I16..4: 45.3% 48.9%  5.8%
+[libx264 @ 0000029924e30780] mb P  I16..4:  0.9%  1.8%  0.2%  P16..4:  4.5%  1.7%  0.8%  0.0%  0.0%    skip:90.1%
+[libx264 @ 0000029924e30780] mb B  I16..4:  0.1%  0.1%  0.0%  B16..8:  5.1%  0.9%  0.0%  direct: 0.2%  skip:93.6%  L0:51.8% L1:43.5% BI: 4.7%
+[libx264 @ 0000029924e30780] 8x8 transform intra:56.0% inter:49.9%
+[libx264 @ 0000029924e30780] coded y,uvDC,uvAC intra: 5.8% 11.9% 7.1% inter: 0.6% 0.9% 0.2%
+[libx264 @ 0000029924e30780] i16 v,h,dc,p: 84% 14%  1%  0%
+[libx264 @ 0000029924e30780] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 12% 53%  1%  1%  1%  1%  1%  1%
+[libx264 @ 0000029924e30780] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 38% 16% 27%  3%  3%  3%  4%  2%  3%
+[libx264 @ 0000029924e30780] i8c dc,h,v,p: 75% 12% 13%  1%
+[libx264 @ 0000029924e30780] Weighted P-Frames: Y:1.6% UV:1.3%
+[libx264 @ 0000029924e30780] ref P L0: 76.5%  5.8% 12.9%  4.8%  0.1%
+[libx264 @ 0000029924e30780] ref B L0: 82.8% 15.7%  1.5%
+[libx264 @ 0000029924e30780] ref B L1: 98.1%  1.9%
+[libx264 @ 0000029924e30780] kb/s:995.56

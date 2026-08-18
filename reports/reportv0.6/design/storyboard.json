@@ -1,0 +1,141 @@
+{
+  "scenes": [
+    {
+      "id": "impossible_motion",
+      "start_time": 0.0,
+      "duration": 1.55,
+      "voice_text": "",
+      "visual_type": "support_rotation",
+      "objects": [
+        "rails",
+        "hero",
+        "contacts"
+      ],
+      "animations": [
+        {
+          "component": "support_rotation",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "constant_width",
+      "start_time": 1.55,
+      "duration": 1.2,
+      "voice_text": "",
+      "visual_type": "fixed_width",
+      "objects": [
+        "width_bracket"
+      ],
+      "animations": [
+        {
+          "component": "fixed_width",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "hidden_triangle",
+      "start_time": 2.75,
+      "duration": 1.0,
+      "voice_text": "",
+      "visual_type": "triangle_reveal",
+      "objects": [
+        "equilateral_triangle"
+      ],
+      "animations": [
+        {
+          "component": "triangle_reveal",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "three_arcs",
+      "start_time": 3.75,
+      "duration": 1.7,
+      "voice_text": "",
+      "visual_type": "arc_construction",
+      "objects": [
+        "three_exact_arcs"
+      ],
+      "animations": [
+        {
+          "component": "arc_construction",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "one_radius",
+      "start_time": 5.45,
+      "duration": 1.7,
+      "voice_text": "",
+      "visual_type": "radius_support",
+      "objects": [
+        "radius_s"
+      ],
+      "animations": [
+        {
+          "component": "radius_support",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "motion_payoff",
+      "start_time": 7.15,
+      "duration": 2.5,
+      "voice_text": "",
+      "visual_type": "payoff_rotation",
+      "objects": [
+        "hero",
+        "contacts"
+      ],
+      "animations": [
+        {
+          "component": "payoff_rotation",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    },
+    {
+      "id": "loop",
+      "start_time": 9.65,
+      "duration": 1.75,
+      "voice_text": "",
+      "visual_type": "symmetry_loop",
+      "objects": [
+        "hero",
+        "rails"
+      ],
+      "animations": [
+        {
+          "component": "symmetry_loop",
+          "params": {}
+        }
+      ],
+      "camera": "static",
+      "caption": "",
+      "importance": "high"
+    }
+  ]
+}

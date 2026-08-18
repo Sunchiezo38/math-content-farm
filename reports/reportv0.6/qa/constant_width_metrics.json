@@ -1,0 +1,9 @@
+{
+  "side": 2.0,
+  "orientation_samples": 720,
+  "max_absolute_width_error": 8.881784197001252e-16,
+  "min_width": 1.9999999999999991,
+  "max_width": 2.0000000000000004,
+  "rail_spacing_model": 6.1,
+  "presentation_scale": 3.05
+}

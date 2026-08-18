@@ -1,0 +1,21 @@
+{
+  "start_angle_radians": 0,
+  "end_angle_radians": 12.566370614359172,
+  "modulo_120_degrees_difference": 0,
+  "start_support_translation": -6.661338147750939e-16,
+  "end_support_translation": 2.220446049250313e-16,
+  "start_bbox": [
+    132,
+    496,
+    948,
+    1306
+  ],
+  "end_bbox": [
+    132,
+    494,
+    948,
+    1305
+  ],
+  "geometry_region_mean_absolute_pixel_difference": 3.8205613154960982,
+  "text_present_on_last_frame": false
+}

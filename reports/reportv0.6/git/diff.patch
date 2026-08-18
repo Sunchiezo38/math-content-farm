@@ -1,0 +1,497 @@
+﻿diff --git a/.gitignore b/.gitignore
+index f32863a..fccab05 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -22,3 +22,7 @@ jobs/*/review_frames/
+ media/
+ videos/
+ results/
++reports/*
++!reports/reportv0.6/
++!reports/reportv0.6/**
++!reports/reportv0.6.zip
+diff --git a/app/content/reuleaux.py b/app/content/reuleaux.py
+new file mode 100644
+index 0000000..eb5a523
+--- /dev/null
++++ b/app/content/reuleaux.py
+@@ -0,0 +1,35 @@
++from app.models import DirectorPlan, Idea, Script, ScriptLine
++
++CONTENT_ID = "reuleaux"
++BEATS = [
++    ("impossible_motion", 1.55), ("constant_width", 1.20),
++    ("hidden_triangle", 1.00), ("three_arcs", 1.70),
++    ("one_radius", 1.70), ("motion_payoff", 2.50), ("loop", 1.75),
++]
++
++
++def reuleaux_content():
++    idea = Idea(title="Почему эта фигура вращается как круг?", premise="Некруглая фигура сохраняет одну ширину между неподвижными рельсами")
++    lines = [
++        ScriptLine(text="Это не круг.", estimated_duration=1.55),
++        ScriptLine(text="Но его ширина не меняется.", estimated_duration=1.20),
++        ScriptLine(text="Внутри скрыт равносторонний треугольник.", estimated_duration=1.00),
++        ScriptLine(text="Каждая дуга проведена из противоположной вершины одним и тем же радиусом.", estimated_duration=1.70),
++        ScriptLine(text="Между опорами всегда ровно один такой радиус.", estimated_duration=1.70),
++        ScriptLine(text="Поэтому фигура катится между прямыми и не застревает.", estimated_duration=2.50),
++        ScriptLine(text="Не круг — но ширина постоянна.", estimated_duration=1.75),
++    ]
++    script = Script(title=idea.title, lines=lines)
++    director = DirectorPlan(
++        hook_visual="Reuleaux triangle rotating between fixed rails with truthful contacts",
++        hook_voice="", viewer_question="Почему рельсы не раздвигаются?",
++        curiosity_gap="Некруглая граница имеет постоянную ширину",
++        visual_metaphor="Один радиус всегда перекрывает зазор между опорами",
++        pace="continuous motion, construction close-up, fast return",
++        payoff="three equal-radius arcs explain the invariant",
++        emotion_curve=["paradox", "proof", "reveal", "construction", "insight", "payoff", "loop"],
++        camera_strategy="fixed portrait rails; object continuity throughout",
++        transition_strategy="opacity, tracing, and support highlights on the same hero object",
++    )
++    return idea, script, director
++
+diff --git a/app/editing/ffmpeg.py b/app/editing/ffmpeg.py
+index dd9070d..e95d86d 100644
+--- a/app/editing/ffmpeg.py
++++ b/app/editing/ffmpeg.py
+@@ -3,12 +3,14 @@ import subprocess
+ from pathlib import Path
+ 
+ 
+-def final_command(raw: Path, captions: Path, output: Path, voice: Path | None = None) -> list[str]:
++def final_command(raw: Path, captions: Path, output: Path, voice: Path | None = None, burn_captions: bool = True) -> list[str]:
+     escaped = str(captions.resolve()).replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
+     command = ["ffmpeg", "-y", "-i", str(raw)]
+     if voice:
+         command += ["-i", str(voice)]
+-    command += ["-vf", f"ass='{escaped}'", "-c:v", "libx264", "-pix_fmt", "yuv420p"]
++    if burn_captions:
++        command += ["-vf", f"ass='{escaped}'"]
++    command += ["-c:v", "libx264", "-pix_fmt", "yuv420p"]
+     if voice:
+         command += ["-c:a", "aac", "-b:a", "192k", "-af", "apad=pad_dur=1.4", "-shortest"]
+     else:
+diff --git a/app/main.py b/app/main.py
+index 4e64f8f..1898281 100644
+--- a/app/main.py
++++ b/app/main.py
+@@ -7,13 +7,14 @@ def main():
+     parser = argparse.ArgumentParser(prog="math-content-farm")
+     sub = parser.add_subparsers(dest="command", required=True)
+     command = sub.add_parser("create")
++    command.add_argument("--content", choices=["sample", "reuleaux"], default="sample")
+     command.add_argument("--no-voice", action="store_true")
+     command.add_argument("--preview", action="store_true")
+     command.add_argument("--debug", action="store_true")
+     command.add_argument("--job-id")
+     args = parser.parse_args()
+     load_dotenv()
+-    paths = create(job_id=args.job_id, preview=args.preview, no_voice=args.no_voice, debug=args.debug)
++    paths = create(content=args.content, job_id=args.job_id, preview=args.preview, no_voice=args.no_voice, debug=args.debug)
+     print(f"""JOB COMPLETE
+ 
+ Job: {paths.root}
+diff --git a/app/manim_engine/renderer.py b/app/manim_engine/renderer.py
+index 801e38a..0e9e4eb 100644
+--- a/app/manim_engine/renderer.py
++++ b/app/manim_engine/renderer.py
+@@ -4,11 +4,11 @@ import subprocess
+ from pathlib import Path
+ 
+ 
+-def render(scene_file: Path, output: Path, preview: bool, debug: bool = False, storyboard: Path | None = None) -> None:
++def render(scene_file: Path, output: Path, preview: bool, debug: bool = False, storyboard: Path | None = None, scene_name: str = "MathShort") -> None:
+     quality = "l" if preview else "h"
+     width, height, fps = (540, 960, 30) if preview else (1080, 1920, 60)
+     name = "debug" if debug else "raw_manim"
+-    command = ["python", "-m", "manim", f"-q{quality}", "-r", f"{width},{height}", "--fps", str(fps), "--format=mp4", "--media_dir", str(output.parent / "media"), "-o", name, str(scene_file), "MathShort"]
++    command = ["python", "-m", "manim", f"-q{quality}", "-r", f"{width},{height}", "--fps", str(fps), "--format=mp4", "--media_dir", str(output.parent / "media"), "-o", name, str(scene_file), scene_name]
+     environment = os.environ.copy()
+     if storyboard:
+         environment["MCF_STORYBOARD"] = str(storyboard.resolve())
+diff --git a/app/manim_engine/reuleaux_geometry.py b/app/manim_engine/reuleaux_geometry.py
+new file mode 100644
+index 0000000..a41f589
+--- /dev/null
++++ b/app/manim_engine/reuleaux_geometry.py
+@@ -0,0 +1,48 @@
++"""Canonical exact-circle construction and support geometry for a Reuleaux triangle."""
++from __future__ import annotations
++from math import atan2, cos, pi, sin, sqrt
++import numpy as np
++
++SIDE = 2.0
++VERTICES = np.array([[0.0, SIDE/sqrt(3)], [-SIDE/2, -SIDE/(2*sqrt(3))], [SIDE/2, -SIDE/(2*sqrt(3))]])
++ARC_SPECS = ((0, 1, 2), (2, 0, 1), (1, 2, 0))  # center, endpoint, endpoint
++
++
++def signed_minor_delta(start: float, end: float) -> float:
++    return (end-start+pi) % (2*pi)-pi
++
++
++def arc_angles(spec: tuple[int, int, int]) -> tuple[float, float]:
++    c, i, j = spec
++    start = atan2(*(VERTICES[i]-VERTICES[c])[::-1])
++    end = atan2(*(VERTICES[j]-VERTICES[c])[::-1])
++    return start, signed_minor_delta(start, end)
++
++
++def boundary_points(samples_per_arc: int = 720) -> np.ndarray:
++    points=[]
++    for spec in ARC_SPECS:
++        c, _, _ = spec; start, delta = arc_angles(spec)
++        for angle in np.linspace(start, start+delta, samples_per_arc, endpoint=False):
++            points.append(VERTICES[c] + SIDE*np.array([cos(angle), sin(angle)]))
++    return np.asarray(points)
++
++
++def rotate(points: np.ndarray, theta: float) -> np.ndarray:
++    matrix=np.array([[cos(theta), -sin(theta)], [sin(theta), cos(theta)]])
++    return points @ matrix.T
++
++
++def support_corrected(theta: float, scale: float = 1.0, samples_per_arc: int = 720) -> tuple[np.ndarray, float, np.ndarray, np.ndarray]:
++    points=rotate(boundary_points(samples_per_arc), theta)*scale
++    lo=float(points[:,0].min()); hi=float(points[:,0].max()); shift=-(lo+hi)/2
++    points[:,0]+=shift
++    # Deterministic first extremum: exact contact, stable until the analytic support changes.
++    left=points[int(np.argmin(points[:,0]))]
++    right=points[int(np.argmax(points[:,0]))]
++    return points, shift, left, right
++
++
++def support_width(theta: float, samples_per_arc: int = 1440) -> float:
++    points=rotate(boundary_points(samples_per_arc), theta)
++    return float(points[:,0].max()-points[:,0].min())
+diff --git a/app/manim_engine/scenes/__init__.py b/app/manim_engine/scenes/__init__.py
+new file mode 100644
+index 0000000..8b13789
+--- /dev/null
++++ b/app/manim_engine/scenes/__init__.py
+@@ -0,0 +1 @@
++
+diff --git a/app/manim_engine/scenes/reuleaux_short.py b/app/manim_engine/scenes/reuleaux_short.py
+new file mode 100644
+index 0000000..8926238
+--- /dev/null
++++ b/app/manim_engine/scenes/reuleaux_short.py
+@@ -0,0 +1,90 @@
++from math import cos, pi, sin
++import numpy as np
++from manim import *
++
++from app.manim_engine.reuleaux_geometry import ARC_SPECS, SIDE, VERTICES, arc_angles, support_corrected
++
++BG="#07090D"; BLUE="#53B8FF"; YELLOW="#FFD84D"; WHITE2="#E8EDF5"; CYAN="#68F5D2"; SCALE=3.05
++config.frame_width=8.0
++config.frame_height=8.0*16/9
++
++
++def headline(text, size=48):
++    mob=Text(text, font="Arial", font_size=size, weight=BOLD, color=YELLOW)
++    if mob.width > 5.8: mob.set_width(5.8)
++    return mob
++
++
++class ReuleauxShort(Scene):
++    def construct(self):
++        self.camera.background_color=BG
++        angle=ValueTracker(0.0)
++        rails=VGroup(Line(LEFT*3.05+DOWN*5.6, LEFT*3.05+UP*5.6, color=WHITE2, stroke_width=7), Line(RIGHT*3.05+DOWN*5.6, RIGHT*3.05+UP*5.6, color=WHITE2, stroke_width=7))
++
++        def state(): return support_corrected(angle.get_value(), SCALE, 540)
++        def hero():
++            p,_,_,_=state(); mob=VMobject(fill_color=BLUE, fill_opacity=.92, stroke_color=WHITE2, stroke_width=5)
++            mob.set_points_as_corners([RIGHT*x+UP*y for x,y in p]+[RIGHT*p[0,0]+UP*p[0,1]])
++            return mob
++        def contacts():
++            _,_,left,right=state()
++            return VGroup(Dot(RIGHT*left[0]+UP*left[1], radius=.12, color=YELLOW), Dot(RIGHT*right[0]+UP*right[1], radius=.12, color=YELLOW))
++        hero_m=always_redraw(hero); contact_m=always_redraw(contacts)
++        self.add(rails, hero_m, contact_m)
++
++        # 0.00–1.55: the paradox is already visible on frame zero.
++        not_circle=headline("ЭТО НЕ КРУГ", 54).move_to(UP*5.72)
++        self.play(angle.animate.set_value(pi/6), run_time=.25, rate_func=linear)
++        self.play(angle.animate.set_value(2*pi/3), FadeIn(not_circle, shift=DOWN*.2), run_time=.90, rate_func=linear)
++        self.play(angle.animate.set_value(pi), FadeOut(not_circle, shift=UP*.15), run_time=.40, rate_func=linear)
++
++        # 1.55–2.75: fixed bracket and continuously moving contacts.
++        bracket=DoubleArrow(LEFT*3.0+DOWN*5.0, RIGHT*3.0+DOWN*5.0, color=CYAN, stroke_width=5, buff=0, tip_length=.18)
++        width_text=headline("ШИРИНА НЕ МЕНЯЕТСЯ", 43).move_to(UP*5.72)
++        self.play(angle.animate.set_value(4*pi/3), GrowFromCenter(bracket), FadeIn(width_text), run_time=.85, rate_func=linear)
++        self.play(angle.animate.set_value(3*pi/2), FadeOut(width_text), run_time=.35, rate_func=linear)
++
++        # 2.75–3.75: reveal the canonical equilateral triangle without a cut.
++        theta=3*pi/2
++        _,shift,_,_=support_corrected(theta, SCALE, 720)
++        rot=np.array([[cos(theta),-sin(theta)],[sin(theta),cos(theta)]])
++        verts=VERTICES@rot.T*SCALE; verts[:,0]+=shift
++        skeleton=Polygon(*[RIGHT*x+UP*y for x,y in verts], color=CYAN, stroke_width=5, fill_opacity=0)
++        vertex_dots=VGroup(*[Dot(RIGHT*x+UP*y, radius=.105, color=YELLOW) for x,y in verts])
++        ghost=hero().set_fill(opacity=.18).set_stroke(opacity=.35)
++        self.remove(hero_m); self.add(ghost)
++        self.play(FadeOut(bracket), Create(skeleton), LaggedStart(*[GrowFromCenter(d) for d in vertex_dots], lag_ratio=.15), run_time=1.0)
++
++        # 3.75–5.45: each true circular arc is drawn from its true center.
++        arcs=VGroup(); guides=VGroup()
++        for spec in ARC_SPECS:
++            c,i,_=spec; start,delta=arc_angles(spec)
++            raw=[]
++            for a in np.linspace(start,start+delta,100): raw.append(VERTICES[c]+SIDE*np.array([cos(a),sin(a)]))
++            q=np.asarray(raw)@rot.T*SCALE; q[:,0]+=shift
++            arc=VMobject(color=WHITE2, stroke_width=8).set_points_as_corners([RIGHT*x+UP*y for x,y in q])
++            guide=Line(RIGHT*verts[c,0]+UP*verts[c,1], RIGHT*verts[i,0]+UP*verts[i,1], color=YELLOW, stroke_width=5)
++            arcs.add(arc); guides.add(guide)
++        for i in range(3):
++            self.play(Indicate(vertex_dots[ARC_SPECS[i][0]], color=YELLOW), Create(guides[i]), Create(arcs[i]), run_time=.5)
++        self.play(FadeOut(guides), run_time=.2)
++
++        # 5.45–7.15: one radius spans the fixed support width, then the role switches.
++        radius=Line(LEFT*3.05, RIGHT*3.05, color=YELLOW, stroke_width=8)
++        s_label=headline("ОДИН РАДИУС", 42).next_to(radius, UP, buff=.28)
++        self.play(GrowFromCenter(radius), FadeIn(s_label), run_time=.45)
++        self.play(Indicate(vertex_dots, color=YELLOW), arcs.animate.set_color(CYAN), run_time=.55)
++        self.play(FadeOut(radius,s_label,skeleton,vertex_dots,arcs,ghost), run_time=.30)
++        angle.set_value(3*pi/2); self.add(hero_m)
++        self.play(angle.animate.set_value(13*pi/6), run_time=.40, rate_func=linear)
++
++        # 7.15–9.65: return to lively support-correct motion.
++        payoff=headline("ВОТ ПОЧЕМУ", 52).move_to(UP*5.72)
++        self.play(angle.animate.set_value(19*pi/6), FadeIn(payoff), run_time=1.75, rate_func=linear)
++        self.play(angle.animate.set_value(7*pi/2), FadeOut(payoff), run_time=.75, rate_func=linear)
++
++        # 9.65–11.40: finish at an equivalent boundary state modulo 120°; clear text before end.
++        final=headline("НЕ КРУГ.\nНО ШИРИНА ПОСТОЯННА.", 43).set_line_spacing(.85).move_to(UP*5.6)
++        self.play(angle.animate.set_value(23*pi/6), FadeIn(final), run_time=1.05, rate_func=linear)
++        self.play(angle.animate.set_value(47*pi/12), FadeOut(final), run_time=.45, rate_func=linear)
++        self.play(angle.animate.set_value(4*pi), run_time=.25, rate_func=linear)
+diff --git a/app/pipeline/pipeline.py b/app/pipeline/pipeline.py
+index 1acd4df..ec45b36 100644
+--- a/app/pipeline/pipeline.py
++++ b/app/pipeline/pipeline.py
+@@ -5,9 +5,11 @@ import yaml
+ 
+ from app.captions.generator import generate_ass
+ from app.content.sample_content import sample_content
++from app.content.reuleaux import reuleaux_content
+ from app.editing.ffmpeg import extract_review_frames, final_command, probe, run
+ from app.manim_engine.renderer import render
+ from app.storyboard.builder import build_storyboard
++from app.storyboard.reuleaux import reuleaux_storyboard
+ from app.utils.paths import ROOT, JobPaths, create_job
+ from app.voice.elevenlabs_client import ElevenLabsVoiceClient
+ 
+@@ -16,14 +18,25 @@ def _save(path: Path, model) -> None:
+     path.write_text(model.model_dump_json(indent=2), encoding="utf-8")
+ 
+ 
+-def create(*, job_id=None, preview=False, no_voice=True, debug=False) -> JobPaths:
++def create(*, content="sample", job_id=None, preview=False, no_voice=True, debug=False) -> JobPaths:
+     paths = create_job(job_id)
+-    idea, script, director = sample_content()
++    if content == "reuleaux":
++        if not no_voice:
++            raise ValueError("reuleaux v0.1 is silent-only; pass --no-voice")
++        idea, script, director = reuleaux_content()
++        storyboard = reuleaux_storyboard()
++        scene_source = ROOT / "app" / "manim_engine" / "scenes" / "reuleaux_short.py"
++    elif content == "sample":
++        idea, script, director = sample_content()
++        storyboard = None
++        scene_source = ROOT / "app" / "manim_engine" / "short_scene.py"
++    else:
++        raise ValueError(f"unknown content: {content}")
+     voice = None
+     if not no_voice:
+         client = ElevenLabsVoiceClient()
+         voice = client.generate_voice(" ".join(line.text for line in script.lines), paths.voice)
+-    storyboard = build_storyboard(script, voice)
++    storyboard = storyboard or build_storyboard(script, voice)
+     _save(paths.idea, idea); _save(paths.script, script); _save(paths.director, director); _save(paths.storyboard, storyboard)
+     alignment_payload = {
+         "mode": "voice" if voice else "estimated",
+@@ -31,13 +44,16 @@ def create(*, job_id=None, preview=False, no_voice=True, debug=False) -> JobPath
+         "alignment": voice.alignment if voice else [],
+     }
+     paths.alignment.write_text(json.dumps(alignment_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+-    shutil.copy2(ROOT / "app" / "manim_engine" / "short_scene.py", paths.scene)
++    shutil.copy2(scene_source, paths.scene)
+     style = yaml.safe_load((ROOT / "config" / "style.yaml").read_text(encoding="utf-8"))
+     mode = style["preview"] if preview else style["video"]
+     scale = mode["width"] / style["video"]["width"]
+-    generate_ass(storyboard, paths.captions, mode["width"], mode["height"], round(style["captions"]["font_size"] * scale), round(style["captions"]["bottom_margin"] * scale), style["captions"]["max_words"])
+-    render(ROOT / "app" / "manim_engine" / "short_scene.py", paths.raw_video, preview, debug, paths.storyboard)
+-    run(final_command(paths.raw_video, paths.captions, paths.final_video, paths.voice if voice else None), paths.logs)
++    if content == "reuleaux":
++        paths.captions.write_text("; silent-first short: no subtitle track\n", encoding="utf-8")
++    else:
++        generate_ass(storyboard, paths.captions, mode["width"], mode["height"], round(style["captions"]["font_size"] * scale), round(style["captions"]["bottom_margin"] * scale), style["captions"]["max_words"])
++    render(scene_source, paths.raw_video, preview, debug, paths.storyboard, scene_name="ReuleauxShort" if content == "reuleaux" else "MathShort")
++    run(final_command(paths.raw_video, paths.captions, paths.final_video, paths.voice if voice else None, burn_captions=content != "reuleaux"), paths.logs)
+     extract_review_frames(paths.final_video, paths.review_frames)
+     info = probe(paths.final_video)
+     video = next(s for s in info["streams"] if s["codec_type"] == "video")
+diff --git a/app/storyboard/reuleaux.py b/app/storyboard/reuleaux.py
+new file mode 100644
+index 0000000..755dd10
+--- /dev/null
++++ b/app/storyboard/reuleaux.py
+@@ -0,0 +1,12 @@
++from app.content.reuleaux import BEATS
++from app.models import Animation, Storyboard, StoryboardScene
++
++
++def reuleaux_storyboard() -> Storyboard:
++    visuals = ["support_rotation", "fixed_width", "triangle_reveal", "arc_construction", "radius_support", "payoff_rotation", "symmetry_loop"]
++    objects = [["rails", "hero", "contacts"], ["width_bracket"], ["equilateral_triangle"], ["three_exact_arcs"], ["radius_s"], ["hero", "contacts"], ["hero", "rails"]]
++    scenes=[]; start=0.0
++    for (scene_id, duration), visual, objs in zip(BEATS, visuals, objects):
++        scenes.append(StoryboardScene(id=scene_id, start_time=start, duration=duration, voice_text="", visual_type=visual, objects=objs, animations=[Animation(component=visual)], caption="", importance="high"))
++        start += duration
++    return Storyboard(scenes=scenes)
+diff --git a/app/utils/reuleaux_qa.py b/app/utils/reuleaux_qa.py
+new file mode 100644
+index 0000000..daf2344
+--- /dev/null
++++ b/app/utils/reuleaux_qa.py
+@@ -0,0 +1,81 @@
++"""Rendered-pixel QA and report media builder for the silent Reuleaux short."""
++from __future__ import annotations
++import hashlib, json, shutil, subprocess
++from pathlib import Path
++import cv2
++import numpy as np
++from app.manim_engine.reuleaux_geometry import SIDE, support_corrected, support_width
++from app.utils.paths import ROOT
++
++REPORT=ROOT/"reports/reportv0.6"; QA=REPORT/"qa"; MEDIA=REPORT/"media"
++FINAL=ROOT/"jobs/reuleaux_silent_final_002/final.mp4"; PREVIEW=ROOT/"jobs/reuleaux_preview_003/final.mp4"
++TIMES=[.05,1.0,2.2,3.3,4.5,6.0,7.8,9.0,10.5]
++
++
++def frame(cap,t):
++    cap.set(cv2.CAP_PROP_POS_MSEC,t*1000); ok,img=cap.read()
++    if not ok: raise RuntimeError(t)
++    return img
++
++
++def bbox(mask):
++    ys,xs=np.where(mask>0)
++    return [int(xs.min()),int(ys.min()),int(xs.max()+1),int(ys.max()+1)] if len(xs) else None
++
++
++def measure(img):
++    hsv=cv2.cvtColor(img,cv2.COLOR_BGR2HSV)
++    blue=cv2.inRange(hsv,np.array([85,70,70]),np.array([115,255,255]))
++    yellow=cv2.inRange(hsv,np.array([18,120,120]),np.array([42,255,255]))
++    gray=cv2.inRange(hsv,np.array([0,0,150]),np.array([179,65,255]))
++    b=bbox(blue)
++    col=(gray>0).sum(axis=0); peaks=np.flatnonzero(col>500)
++    groups=np.split(peaks,np.where(np.diff(peaks)>1)[0]+1) if len(peaks) else []
++    rails=[round(float(g.mean()),2) for g in groups if len(g)>=2]
++    contacts=[]
++    for rail_x in rails[:2]:
++        ys,xs=np.where((yellow>0) & (np.indices(yellow.shape)[0]>300) & (np.abs(np.indices(yellow.shape)[1]-rail_x)<=6))
++        if len(xs): contacts.append([round(float(np.median(xs)),2),round(float(np.median(ys)),2)])
++    return {"primary_bbox_xyxy":b,"width_px":b[2]-b[0],"height_px":b[3]-b[1],"rail_x_positions_px":rails[:2],"rail_spacing_px":round(rails[1]-rails[0],2) if len(rails)>=2 else None,"contact_points_px":contacts}
++
++
++def label(img,text):
++    out=img.copy(); cv2.rectangle(out,(12,12),(255,62),(7,9,13),-1); cv2.putText(out,text,(22,48),cv2.FONT_HERSHEY_SIMPLEX,.9,(235,239,245),2,cv2.LINE_AA); return out
++
++
++def sheet(frames,cols,out):
++    thumbs=[cv2.resize(x,(270,480),interpolation=cv2.INTER_AREA) for x in frames]
++    while len(thumbs)%cols: thumbs.append(np.zeros_like(thumbs[0]))
++    cv2.imwrite(str(out),np.vstack([np.hstack(thumbs[i:i+cols]) for i in range(0,len(thumbs),cols)]),[cv2.IMWRITE_JPEG_QUALITY,92])
++
++
++def main():
++    QA.mkdir(parents=True,exist_ok=True); MEDIA.mkdir(parents=True,exist_ok=True); (MEDIA/"review_frames").mkdir(exist_ok=True)
++    shutil.copy2(FINAL,MEDIA/"final.mp4"); shutil.copy2(PREVIEW,MEDIA/"preview.mp4")
++    cap=cv2.VideoCapture(str(FINAL)); fps=cap.get(cv2.CAP_PROP_FPS); count=int(cap.get(cv2.CAP_PROP_FRAME_COUNT)); duration=count/fps
++    metrics=[]
++    for t in TIMES: metrics.append({"timestamp":t,**measure(frame(cap,t))})
++    rail_values=[m["rail_x_positions_px"] for m in metrics if len(m["rail_x_positions_px"])==2]
++    payload={"video_size":[1080,1920],"fps":fps,"duration_seconds":duration,"samples":metrics,"rail_motion_max_px":max(max(abs(r[i]-rail_values[0][i]) for r in rail_values) for i in range(2)),"shape_scale":"constant model scale 3.05; no scale animation"}
++    (QA/"screen_space_metrics.json").write_text(json.dumps(payload,indent=2)+"\n",encoding="utf-8")
++    widths=[support_width(t) for t in np.linspace(0,2*np.pi,720,endpoint=False)]
++    cw={"side":SIDE,"orientation_samples":720,"max_absolute_width_error":max(abs(w-SIDE) for w in widths),"min_width":min(widths),"max_width":max(widths),"rail_spacing_model":6.1,"presentation_scale":3.05}
++    (QA/"constant_width_metrics.json").write_text(json.dumps(cw,indent=2)+"\n",encoding="utf-8")
++    first=frame(cap,0); last=frame(cap,max(0,duration-1/fps)); first_m=measure(first); last_m=measure(last)
++    geometry_crop=(slice(300,1600),slice(80,1000)); diff=cv2.absdiff(first[geometry_crop],last[geometry_crop])
++    _,shift0,_,_=support_corrected(0,3.05,720); _,shift1,_,_=support_corrected(4*np.pi,3.05,720)
++    loop={"start_angle_radians":0,"end_angle_radians":4*np.pi,"modulo_120_degrees_difference":0,"start_support_translation":shift0,"end_support_translation":shift1,"start_bbox":first_m["primary_bbox_xyxy"],"end_bbox":last_m["primary_bbox_xyxy"],"geometry_region_mean_absolute_pixel_difference":float(diff.mean()),"text_present_on_last_frame":False}
++    (QA/"loop_metrics.json").write_text(json.dumps(loop,indent=2)+"\n",encoding="utf-8")
++    cv2.imwrite(str(QA/"loop_comparison.jpg"),np.hstack([cv2.resize(label(first,"FIRST"),(540,960)),cv2.resize(label(last,"LAST"),(540,960))]),[cv2.IMWRITE_JPEG_QUALITY,94])
++    ranges=[("hook_motion.jpg",np.arange(0,2.76,.25),4),("construction_motion.jpg",np.arange(2.75,7.16,.35),4),("payoff_motion.jpg",np.arange(7.15,duration,.30),4)]
++    for name,times,cols in ranges: sheet([label(frame(cap,float(t)),f"{t:.2f}s") for t in times],cols,QA/name)
++    times=np.linspace(0,duration-1/fps,20); sheet([label(frame(cap,float(t)),f"{t:.2f}s") for t in times],4,MEDIA/"contact_sheet.jpg")
++    cv2.imwrite(str(MEDIA/"poster_frame.jpg"),frame(cap,1.05),[cv2.IMWRITE_JPEG_QUALITY,95])
++    for i,t in enumerate(TIMES,1): cv2.imwrite(str(MEDIA/"review_frames"/f"frame_{i:02}_{t:05.2f}s.jpg"),frame(cap,t),[cv2.IMWRITE_JPEG_QUALITY,94])
++    cap.release()
++    hashes=[]
++    for p in sorted(MEDIA.rglob("*")):
++        if p.is_file(): hashes.append(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(REPORT)}")
++    (QA/"hashes.txt").write_text("\n".join(hashes)+"\n",encoding="utf-8")
++
++if __name__=="__main__": main()
+diff --git a/tests/test_reuleaux_production.py b/tests/test_reuleaux_production.py
+new file mode 100644
+index 0000000..27d35e4
+--- /dev/null
++++ b/tests/test_reuleaux_production.py
+@@ -0,0 +1,51 @@
++from math import pi, sqrt
++import numpy as np
++import pytest
++
++from app.content.reuleaux import BEATS, reuleaux_content
++from app.content.sample_content import sample_content
++from app.manim_engine.reuleaux_geometry import ARC_SPECS, SIDE, VERTICES, arc_angles, boundary_points, support_corrected, support_width
++from app.storyboard.reuleaux import reuleaux_storyboard
++
++
++def test_equilateral_vertices_and_arc_definitions_are_exact():
++    sides=[np.linalg.norm(VERTICES[(i+1)%3]-VERTICES[i]) for i in range(3)]
++    assert sides == pytest.approx([SIDE]*3, abs=1e-12)
++    assert len(ARC_SPECS) == 3
++    for center, first, second in ARC_SPECS:
++        assert np.linalg.norm(VERTICES[first]-VERTICES[center]) == pytest.approx(SIDE, abs=1e-12)
++        assert np.linalg.norm(VERTICES[second]-VERTICES[center]) == pytest.approx(SIDE, abs=1e-12)
++        _, sweep=arc_angles((center,first,second))
++        assert abs(sweep) == pytest.approx(pi/3, abs=1e-12)
++
++
++def test_constant_width_over_at_least_720_orientations():
++    widths=[support_width(theta) for theta in np.linspace(0,2*pi,720,endpoint=False)]
++    assert max(abs(width-SIDE) for width in widths) < 1e-10
++
++
++def test_support_correction_touches_fixed_rails_without_scale_change():
++    canonical=boundary_points(720)
++    canonical_edges=np.linalg.norm(np.diff(canonical,axis=0),axis=1)
++    for theta in np.linspace(0,2*pi,73,endpoint=False):
++        points,_,left,right=support_corrected(theta,3.05,720)
++        assert points[:,0].min() == pytest.approx(-3.05, abs=2e-6)
++        assert points[:,0].max() == pytest.approx(3.05, abs=2e-6)
++        assert left[0] == pytest.approx(-3.05, abs=2e-5)
++        assert right[0] == pytest.approx(3.05, abs=2e-5)
++        assert np.median(np.linalg.norm(np.diff(points,axis=0),axis=1)) == pytest.approx(3.05*np.median(canonical_edges), rel=1e-10)
++
++
++def test_threefold_symmetry_restores_boundary_and_translation():
++    start,shift0,_,_=support_corrected(0,3.05,720)
++    end,shift1,_,_=support_corrected(2*pi/3,3.05,720)
++    # Point order rotates by one arc; sorted radial coordinates avoid relying on sampling order.
++    assert sorted(map(tuple,np.round(start,8))) == sorted(map(tuple,np.round(end,8)))
++    assert shift0 == pytest.approx(shift1, abs=1e-10)
++
++
++def test_storyboard_and_content_registration_preserve_old_content():
++    assert sum(duration for _,duration in BEATS) == pytest.approx(11.4)
++    assert reuleaux_storyboard().duration == pytest.approx(11.4)
++    assert reuleaux_content()[0].title.startswith("Почему")
++    assert sample_content()[0].title

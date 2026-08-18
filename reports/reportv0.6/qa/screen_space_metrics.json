@@ -1,0 +1,246 @@
+{
+  "video_size": [
+    1080,
+    1920
+  ],
+  "fps": 60.0,
+  "duration_seconds": 11.4,
+  "samples": [
+    {
+      "timestamp": 0.05,
+      "primary_bbox_xyxy": [
+        132,
+        497,
+        946,
+        1308
+      ],
+      "width_px": 814,
+      "height_px": 811,
+      "rail_x_positions_px": [
+        128.0,
+        951.0
+      ],
+      "rail_spacing_px": 823.0,
+      "contact_points_px": [
+        [
+          128.0,
+          1153.0
+        ],
+        [
+          951.0,
+          1153.0
+        ]
+      ]
+    },
+    {
+      "timestamp": 1.0,
+      "primary_bbox_xyxy": [
+        136,
+        507,
+        948,
+        1322
+      ],
+      "width_px": 812,
+      "height_px": 815,
+      "rail_x_positions_px": [
+        128.0,
+        951.0
+      ],
+      "rail_spacing_px": 823.0,
+      "contact_points_px": [
+        [
+          128.0,
+          1083.0
+        ],
+        [
+          951.0,
+          1083.0
+        ]
+      ]
+    },
+    {
+      "timestamp": 2.2,
+      "primary_bbox_xyxy": [
+        136,
+        506,
+        948,
+        1647
+      ],
+      "width_px": 812,
+      "height_px": 1141,
+      "rail_x_positions_px": [
+        128.0,
+        951.0
+      ],
+      "rail_spacing_px": 823.0,
+      "contact_points_px": [
+        [
+          128.0,
+          1089.0
+        ],
+        [
+          951.0,
+          1089.0
+        ]
+      ]
+    },
+    {
+      "timestamp": 3.3,
+      "primary_bbox_xyxy": [
+        133,
+        548,
+        942,
+        1646
+      ],
+      "width_px": 809,
+      "height_px": 1098,
+      "rail_x_positions_px": [
+        128.0,
+        951.0
+      ],
+      "rail_spacing_px": 823.0,
+      "contact_points_px": [
+        [
+          125.0,
+          959.0
+        ],
+        [
+          951.0,
+          959.5
+        ]
+      ]
+    },
+    {
+      "timestamp": 4.5,
+      "primary_bbox_xyxy": [
+        134,
+        552,
+        940,
+        1368
+      ],
+      "width_px": 806,
+      "height_px": 816,
+      "rail_x_positions_px": [
+        128.0,
+        951.0
+      ],
+      "rail_spacing_px": 823.0,
+      "contact_points_px": [
+        [
+          134.0,
+          963.5
+        ],
+        [
+          953.0,
+          965.0
+        ]
+      ]
+    },
+    {
+      "timestamp": 6.0,
+      "primary_bbox_xyxy": [
+        134,
+        554,
+        940,
+        1376
+      ],
+      "width_px": 806,
+      "height_px": 822,
+      "rail_x_positions_px": [
+        128.0,
+        951.0
+      ],
+      "rail_spacing_px": 823.0,
+      "contact_points_px": [
+        [
+          134.0,
+          958.5
+        ],
+        [
+          955.0,
+          960.0
+        ]
+      ]
+    },
+    {
+      "timestamp": 7.8,
+      "primary_bbox_xyxy": [
+        138,
+        527,
+        948,
+        1344
+      ],
+      "width_px": 810,
+      "height_px": 817,
+      "rail_x_positions_px": [
+        128.0,
+        951.0
+      ],
+      "rail_spacing_px": 823.0,
+      "contact_points_px": [
+        [
+          124.5,
+          1018.0
+        ],
+        [
+          957.0,
+          1016.0
+        ]
+      ]
+    },
+    {
+      "timestamp": 9.0,
+      "primary_bbox_xyxy": [
+        138,
+        524,
+        948,
+        1340
+      ],
+      "width_px": 810,
+      "height_px": 816,
+      "rail_x_positions_px": [
+        128.0,
+        951.0
+      ],
+      "rail_spacing_px": 823.0,
+      "contact_points_px": [
+        [
+          124.0,
+          1028.0
+        ],
+        [
+          956.0,
+          1026.0
+        ]
+      ]
+    },
+    {
+      "timestamp": 10.5,
+      "primary_bbox_xyxy": [
+        136,
+        585,
+        948,
+        1404
+      ],
+      "width_px": 812,
+      "height_px": 819,
+      "rail_x_positions_px": [
+        128.0,
+        951.0
+      ],
+      "rail_spacing_px": 823.0,
+      "contact_points_px": [
+        [
+          125.0,
+          859.0
+        ],
+        [
+          956.5,
+          865.5
+        ]
+      ]
+    }
+  ],
+  "rail_motion_max_px": 0.0,
+  "shape_scale": "constant model scale 3.05; no scale animation"
+}
