@@ -4,12 +4,12 @@ import hashlib, json, shutil, subprocess
 from pathlib import Path
 import cv2
 import numpy as np
-from app.manim_engine.reuleaux_geometry import SIDE, support_corrected, support_width
+from app.manim_engine.reuleaux_geometry import SIDE, active_support_pair, support_corrected, support_width
 from app.utils.paths import ROOT
 
-REPORT=ROOT/"reports/reportv0.6"; QA=REPORT/"qa"; MEDIA=REPORT/"media"
-FINAL=ROOT/"jobs/reuleaux_silent_final_002/final.mp4"; PREVIEW=ROOT/"jobs/reuleaux_preview_003/final.mp4"
-TIMES=[.05,1.0,2.2,3.3,4.5,6.0,7.8,9.0,10.5]
+REPORT=ROOT/"reports/reportv0.7"; QA=REPORT/"qa"; MEDIA=REPORT/"media"
+FINAL=ROOT/"jobs/reuleaux_active_final_001/final.mp4"; PREVIEW=ROOT/"jobs/reuleaux_active_preview_003/final.mp4"
+TIMES=[.05,1.0,2.0,3.0,4.2,5.0,6.0,7.5,9.8]
 
 
 def frame(cap,t):
@@ -61,13 +61,19 @@ def main():
     widths=[support_width(t) for t in np.linspace(0,2*np.pi,720,endpoint=False)]
     cw={"side":SIDE,"orientation_samples":720,"max_absolute_width_error":max(abs(w-SIDE) for w in widths),"min_width":min(widths),"max_width":max(widths),"rail_spacing_model":6.1,"presentation_scale":3.05}
     (QA/"constant_width_metrics.json").write_text(json.dumps(cw,indent=2)+"\n",encoding="utf-8")
+    active=[]
+    for theta in np.linspace(5*np.pi/6,29*np.pi/18,24):
+        pair=active_support_pair(float(theta))
+        active.append({"theta":float(theta),"active_vertex":pair["active_vertex_index"],"vertex_xy":pair["vertex_point"].tolist(),"opposite_contact_xy":pair["opposite_contact_point"].tolist(),"radius_length_model":pair["radius_length"],"support_span_model":pair["support_span"],"arc_center_match_error":pair["arc_center_match_error"],"rail_contact_error":pair["rail_contact_error"]})
+    active_payload={"samples":active,"max_radius_error":max(abs(x["radius_length_model"]-SIDE) for x in active),"max_support_span_error":max(abs(x["support_span_model"]-SIDE) for x in active),"max_arc_membership_error":max(x["arc_center_match_error"] for x in active),"max_rail_contact_error":max(x["rail_contact_error"] for x in active),"active_vertex_sequence":list(dict.fromkeys(x["active_vertex"] for x in active)),"visible_switch_count":sum(a["active_vertex"]!=b["active_vertex"] for a,b in zip(active,active[1:]))}
+    (QA/"active_support_metrics.json").write_text(json.dumps(active_payload,indent=2)+"\n",encoding="utf-8")
     first=frame(cap,0); last=frame(cap,max(0,duration-1/fps)); first_m=measure(first); last_m=measure(last)
     geometry_crop=(slice(300,1600),slice(80,1000)); diff=cv2.absdiff(first[geometry_crop],last[geometry_crop])
     _,shift0,_,_=support_corrected(0,3.05,720); _,shift1,_,_=support_corrected(4*np.pi,3.05,720)
     loop={"start_angle_radians":0,"end_angle_radians":4*np.pi,"modulo_120_degrees_difference":0,"start_support_translation":shift0,"end_support_translation":shift1,"start_bbox":first_m["primary_bbox_xyxy"],"end_bbox":last_m["primary_bbox_xyxy"],"geometry_region_mean_absolute_pixel_difference":float(diff.mean()),"text_present_on_last_frame":False}
     (QA/"loop_metrics.json").write_text(json.dumps(loop,indent=2)+"\n",encoding="utf-8")
     cv2.imwrite(str(QA/"loop_comparison.jpg"),np.hstack([cv2.resize(label(first,"FIRST"),(540,960)),cv2.resize(label(last,"LAST"),(540,960))]),[cv2.IMWRITE_JPEG_QUALITY,94])
-    ranges=[("hook_motion.jpg",np.arange(0,2.76,.25),4),("construction_motion.jpg",np.arange(2.75,7.16,.35),4),("payoff_motion.jpg",np.arange(7.15,duration,.30),4)]
+    ranges=[("hook_motion.jpg",np.arange(0,2.36,.25),4),("construction_motion.jpg",np.arange(2.35,3.76,.25),4),("active_radius_motion.jpg",np.arange(3.75,6.56,.20),5),("payoff_motion.jpg",np.arange(6.55,duration,.30),4)]
     for name,times,cols in ranges: sheet([label(frame(cap,float(t)),f"{t:.2f}s") for t in times],cols,QA/name)
     times=np.linspace(0,duration-1/fps,20); sheet([label(frame(cap,float(t)),f"{t:.2f}s") for t in times],4,MEDIA/"contact_sheet.jpg")
     cv2.imwrite(str(MEDIA/"poster_frame.jpg"),frame(cap,1.05),[cv2.IMWRITE_JPEG_QUALITY,95])
