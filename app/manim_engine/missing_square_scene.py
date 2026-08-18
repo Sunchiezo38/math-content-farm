@@ -2,10 +2,10 @@ import json, os
 from pathlib import Path
 from manim import *
 from app.content.missing_square import ARRANGEMENT_A, ARRANGEMENT_B, PIECES, arrangement_polygons, discrepancy_region
-from app.manim_engine.components import big_text
 
 BG="#07090D"; COLORS={"red":"#FF5A67","blue":"#53B8FF","yellow":"#FFD84D","green":"#65F58B"}
 S=.48; OFFSET=LEFT*3.12+DOWN*1.1
+def big_text(value,size=64,color=WHITE): return Text(value,font="Arial",font_size=size,color=color,weight=BOLD)
 
 class MissingSquareShort(MovingCameraScene):
     def gp(self,x,y): return OFFSET+RIGHT*x*S+UP*y*S
@@ -67,8 +67,9 @@ class MissingSquareShort(MovingCameraScene):
         true=big_text("ИСТИННЫЙ МАСШТАБ",28,WHITE).to_edge(UP,buff=.75); self.play(FadeIn(true),run_time=.18); self.play(region.animate.set_fill(opacity=1).scale(1.06),rate_func=there_and_back,run_time=.5); self.bounds=VGroup(a,b,true); self.region=region; self.finish("boundaries",st)
     def sliver(self):
         st=self.time; x0,y0,x1,y1=ARRANGEMENT_B.expected_hole; unit=Polygon(self.gp(x0,y0),self.gp(x1,y0),self.gp(x1,y1),self.gp(x0,y1),fill_color="#FFD84D",fill_opacity=.9,color="#FFD84D")
-        self.play(FadeOut(self.bounds),Transform(self.region,unit),run_time=.62); one=big_text("= 1",52,WHITE).next_to(unit,UP,buff=.35); self.play(FadeIn(one),run_time=.22)
-        b=self.arrangement(ARRANGEMENT_B); g=self.grid(); self.play(FadeIn(b,g),self.region.animate.set_fill(opacity=.15),run_time=.35); self.play(self.region.animate.set_stroke(width=10),run_time=.2); self.p=b; self.g=g; self.one=one; self.finish("sliver",st)
+        self.play(FadeOut(self.bounds),self.camera.frame.animate.scale(.58).move_to(self.gp(6.5,2.5)),run_time=.28)
+        self.play(Transform(self.region,unit),run_time=.48); one=big_text("= 1",52,WHITE).next_to(unit,UP,buff=.35); self.play(FadeIn(one),run_time=.18)
+        b=self.arrangement(ARRANGEMENT_B); g=self.grid(); self.play(FadeIn(b,g),self.region.animate.set_fill(opacity=.15),self.camera.frame.animate.set(width=config.frame_width).move_to(ORIGIN),run_time=.35); self.play(self.region.animate.set_stroke(width=10),run_time=.2); self.p=b; self.g=g; self.one=one; self.finish("sliver",st)
     def reconstruct(self):
         st=self.time; self.play(FadeOut(self.one,self.region),run_time=.12); self.move(ARRANGEMENT_B,ARRANGEMENT_A,.55); self.move(ARRANGEMENT_A,ARRANGEMENT_B,.55); self.h=self.hole_outline(); self.add(self.h); self.finish("reconstruct",st)
     def final(self):
