@@ -1,0 +1,1 @@
+Start with media/poster_frame.jpg and media/contact_sheet.jpg. The 72-degree portrait direction passes height and UI safety, but report status is PARTIAL because actual puzzle width cannot reach 800 px without relaxing another mandated constraint. See qa/orientation_metrics.json.

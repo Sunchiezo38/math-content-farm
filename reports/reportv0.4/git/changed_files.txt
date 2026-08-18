@@ -1,0 +1,3 @@
+﻿app/content/missing_square.py
+app/manim_engine/missing_square_scene.py
+tests/test_missing_square.py

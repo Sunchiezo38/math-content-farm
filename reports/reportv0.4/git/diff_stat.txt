@@ -1,0 +1,4 @@
+﻿ app/content/missing_square.py            | 15 ++++++-
+ app/manim_engine/missing_square_scene.py | 70 +++++++++++++++++---------------
+ tests/test_missing_square.py             | 23 +++++++++--
+ 3 files changed, 71 insertions(+), 37 deletions(-)

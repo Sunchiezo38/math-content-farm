@@ -1,0 +1,147 @@
+{
+  "selected_angle": 72,
+  "selected_scale": 0.8025075160470434,
+  "status": "threshold conflict: actual polygon excludes rectangle corners",
+  "candidates": [
+    {
+      "angle": 65,
+      "rectangle_width": 10.025576337812343,
+      "rectangle_height": 13.895092540179947,
+      "actual_polygon_width": 5.4940374026290915,
+      "actual_polygon_height": 13.895092540179945,
+      "rectangle_fit_scale": 0.7022040192789736,
+      "predicted_colored_width_px": 520.8212447363467,
+      "predicted_colored_height_px": 1317.2206270456313
+    },
+    {
+      "angle": 66,
+      "rectangle_width": 9.855303648198408,
+      "rectangle_height": 13.909774164732813,
+      "actual_polygon_width": 5.287576359985403,
+      "actual_polygon_height": 13.909774164732813,
+      "rectangle_fit_scale": 0.7143361839781509,
+      "predicted_colored_width_px": 509.9094611304823,
+      "predicted_colored_height_px": 1341.3944245724697
+    },
+    {
+      "angle": 67,
+      "rectangle_width": 9.68202893762276,
+      "rectangle_height": 13.920218737328092,
+      "actual_polygon_width": 5.07950467036056,
+      "actual_polygon_height": 13.920218737328092,
+      "rectangle_fit_scale": 0.727120322130388,
+      "predicted_colored_width_px": 498.6104947436764,
+      "predicted_colored_height_px": 1366.4259808755478
+    },
+    {
+      "angle": 68,
+      "rectangle_width": 9.505804987240793,
+      "rectangle_height": 13.926423076447797,
+      "actual_polygon_width": 4.8698857144068555,
+      "actual_polygon_height": 13.926423076447797,
+      "rectangle_fit_scale": 0.7406000869415551,
+      "predicted_colored_width_px": 486.8961007704958,
+      "predicted_colored_height_px": 1392.3778690622862
+    },
+    {
+      "angle": 69,
+      "rectangle_width": 9.326685476574912,
+      "rectangle_height": 13.928385292190125,
+      "actual_polygon_width": 4.667902132486009,
+      "actual_polygon_height": 13.928385292190125,
+      "rectangle_fit_scale": 0.7548233525920653,
+      "predicted_colored_width_px": 475.66460752398996,
+      "predicted_colored_height_px": 1419.3185151300702
+    },
+    {
+      "angle": 70,
+      "rectangle_width": 9.144724967163237,
+      "rectangle_height": 13.926104786845153,
+      "actual_polygon_width": 4.698463103929541,
+      "actual_polygon_height": 13.926104786845151,
+      "rectangle_fit_scale": 0.7698427263016814,
+      "predicted_colored_width_px": 488.305482123192,
+      "predicted_colored_height_px": 1447.3229142421485
+    },
+    {
+      "angle": 71,
+      "rectangle_width": 8.959978885939622,
+      "rectangle_height": 13.9195822550769,
+      "actual_polygon_width": 4.727592877996583,
+      "actual_polygon_height": 13.9195822550769,
+      "rectangle_fit_scale": 0.7857161372386118,
+      "predicted_colored_width_px": 501.46371196239323,
+      "predicted_colored_height_px": 1476.47345419361
+    },
+    {
+      "angle": 72,
+      "rectangle_width": 8.772503508350084,
+      "rectangle_height": 13.908819683711734,
+      "actual_polygon_width": 4.755282581475766,
+      "actual_polygon_height": 13.908819683711734,
+      "rectangle_fit_scale": 0.8025075160470434,
+      "predicted_colored_width_px": 515.1802516958551,
+      "predicted_colored_height_px": 1506.8608652954335
+    },
+    {
+      "angle": 73,
+      "rectangle_width": 8.582355941210755,
+      "rectangle_height": 13.893820351133144,
+      "actual_polygon_width": 4.781523779815176,
+      "actual_polygon_height": 13.893820351133144,
+      "rectangle_fit_scale": 0.8061137769847843,
+      "predicted_colored_width_px": 520.3510461750653,
+      "predicted_colored_height_px": 1512.0
+    },
+    {
+      "angle": 74,
+      "rectangle_width": 8.389594105312584,
+      "rectangle_height": 13.87458882628314,
+      "actual_polygon_width": 4.8063084796915945,
+      "actual_polygon_height": 13.87458882628314,
+      "rectangle_fit_scale": 0.8072311288089078,
+      "predicted_colored_width_px": 523.7732456278117,
+      "predicted_colored_height_px": 1512.0
+    },
+    {
+      "angle": 75,
+      "rectangle_width": 8.194276717778111,
+      "rectangle_height": 13.851130967270493,
+      "actual_polygon_width": 4.829629131445341,
+      "actual_polygon_height": 13.851130967270493,
+      "rectangle_fit_scale": 0.8085982311816285,
+      "predicted_colored_width_px": 527.2059923482456,
+      "predicted_colored_height_px": 1512.0
+    },
+    {
+      "angle": 76,
+      "rectangle_width": 7.996463274175662,
+      "rectangle_height": 13.823453919586292,
+      "actual_polygon_width": 4.851478631379982,
+      "actual_polygon_height": 13.823453919586292,
+      "rectangle_fit_scale": 0.8102171906639664,
+      "predicted_colored_width_px": 530.6514372831988,
+      "predicted_colored_height_px": 1512.0
+    },
+    {
+      "angle": 77,
+      "rectangle_width": 7.7962140303964205,
+      "rectangle_height": 13.791566113927383,
+      "actual_polygon_width": 4.871850323926175,
+      "actual_polygon_height": 13.79156611392738,
+      "rectangle_fit_scale": 0.8120905129613746,
+      "predicted_colored_width_px": 534.1117628648133,
+      "predicted_colored_height_px": 1511.9999999999998
+    },
+    {
+      "angle": 78,
+      "rectangle_width": 7.5935899842999,
+      "rectangle_height": 13.755477263628269,
+      "actual_polygon_width": 4.8907380036690284,
+      "actual_polygon_height": 13.755477263628269,
+      "rectangle_fit_scale": 0.8142211124592987,
+      "predicted_colored_width_px": 537.5891886427395,
+      "predicted_colored_height_px": 1512.0
+    }
+  ]
+}

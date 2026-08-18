@@ -1,0 +1,15 @@
+﻿5ebc017 (HEAD -> feat/missing-square-visual-v01, origin/feat/missing-square-visual-v01) fix: integrate explanation into portrait safe frame
+5c92b0c fix: rotate puzzle into portrait composition
+3a6429b chore: archive reportv0.3 handoff
+edd9158 test: add rendered screen space qa
+b295fd5 test: verify magnified boundary endpoints
+fa89a0e fix: preserve exact rational inset coordinates
+b4a6648 fix: derive inset exaggeration from exact boundary
+c1d99cf fix: keep puzzle context through magnified explanation
+1baa75d fix: establish vertical logical camera and screen composition
+626e10a chore: archive reportv0.2 handoff
+9b6917f fix: magnify exact sliver and modernize typography
+0bfd39a fix: render canonical missing square geometry
+648c906 fix: replace stylized puzzle with exact arrangements
+2d1ac11 chore: archive reportv0.1 handoff
+510b4b0 fix: enlarge comparison and hole reveal

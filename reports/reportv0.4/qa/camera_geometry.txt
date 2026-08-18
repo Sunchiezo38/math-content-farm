@@ -1,0 +1,7 @@
+pixel_width=1080
+pixel_height=1920
+base_camera_width=8.0
+base_camera_height=14.2222222222
+presentation_angle_deg=72
+presentation_scale=0.8025
+screen_anchor=(-0.35,-0.25)

@@ -1,0 +1,18 @@
+{
+  "hook_visual": "canonical arrangement A on aligned 13x5 grid at frame zero",
+  "hook_voice": "",
+  "viewer_question": "Откуда дырка?",
+  "curiosity_gap": "same rigid pieces leave an exact unit cell",
+  "visual_metaphor": "computed one-unit boundary sliver moves into the real hole",
+  "pace": "16.5-second silent cut",
+  "payoff": "the pseudo-hypotenuse bends because 3/8 differs from 2/5",
+  "emotion_curve": [
+    "recognition",
+    "shock",
+    "proof",
+    "inspection",
+    "resolution"
+  ],
+  "camera_strategy": "full-width grid, junction macro, wide reconstruction",
+  "transition_strategy": "exact translations sourced from arrangement transforms"
+}
