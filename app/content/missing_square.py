@@ -53,7 +53,7 @@ def discrepancy_region():
 
 def magnified_discrepancy_points(factor=5):
     points=list(discrepancy_region().exterior.coords)[:-1]
-    return [(x, Fraction(5*x,13)+factor*(Fraction(str(y))-Fraction(5*x,13))) for x,y in points]
+    return [(x, 5*Fraction(str(x))/13+factor*(Fraction(str(y))-5*Fraction(str(x))/13)) for x,y in points]
 
 def arrangement_payload(a: Arrangement):
     result=asdict(a); result["piece_polygons"]={k:list(map(list,p.exterior.coords[:-1])) for k,p in arrangement_polygons(a).items()}
