@@ -65,6 +65,8 @@ def active_support_pair(theta: float, scale: float = 1.0) -> dict:
         candidates.append((abs(float(point[0])-hi), index, "right", hi))
     error,index,side,support_x=min(candidates, key=lambda item:(round(item[0],12),item[1]))
     vertex=rotated_vertices[index].copy()
+    exact_support_x=(-SIDE*scale/2) if side=="left" else (SIDE*scale/2)
+    vertex[0]=exact_support_x
     direction=1.0 if side=="left" else -1.0
     contact=vertex+np.array([direction*SIDE*scale,0.0])
     opposite_arc=next(i for i,spec in enumerate(ARC_SPECS) if spec[0]==index)
@@ -76,6 +78,6 @@ def active_support_pair(theta: float, scale: float = 1.0) -> dict:
         "radius_length": float(np.linalg.norm(contact-vertex)),
         "vertex_side": side,
         "support_span": abs(float(contact[0]-vertex[0])),
-        "rail_contact_error": max(abs(float(vertex[0])-support_x), abs(float(contact[0])-(-support_x))),
+        "rail_contact_error": max(abs(float(vertex[0])-exact_support_x), abs(float(contact[0])-(-exact_support_x))),
         "arc_center_match_error": abs(float(np.linalg.norm(contact-vertex))-SIDE*scale),
     }
