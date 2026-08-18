@@ -39,7 +39,7 @@ class MissingSquareShort(MovingCameraScene):
     def kink(self):
         st=self.time; self.play(FadeOut(self.q,self.h),self.p[2:].animate.set_opacity(.25),run_time=.18); j=self.gp(5,2)
         blue=Line(self.gp(0,0),j,color=COLORS["blue"],stroke_width=12); red=Line(j,self.gp(13,5),color=COLORS["red"],stroke_width=12); ref=DashedLine(self.gp(0,0),self.gp(13,5),color=WHITE,stroke_width=3)
-        self.play(Create(blue),Create(red),Create(ref),self.camera.frame.animate.scale(.66).move_to(j),run_time=.38); label=txt("ОНА НЕ ПРЯМАЯ",58,"#FFD84D").to_edge(UP,buff=.6); x20=txt("×20",32,WHITE).next_to(j,UP,buff=.22); dot=Dot(j,color="#FFD84D",radius=.11)
+        self.play(Create(blue),Create(red),Create(ref),self.camera.frame.animate.scale(.66).move_to(j),run_time=.38); label=txt("ОНА НЕ ПРЯМАЯ",58,"#FFD84D").set_width(5.0).move_to(j+UP*3.65); x20=txt("×20",32,WHITE).next_to(j,UP,buff=.22); dot=Dot(j,color="#FFD84D",radius=.11)
         self.play(FadeIn(label,x20),GrowFromCenter(dot),run_time=.25); self.play(dot.animate.scale(1.6),rate_func=there_and_back,run_time=.25); self.k=VGroup(blue,red,ref,label,x20,dot); self.finish("kink",st)
     def slopes(self):
         st=self.time; self.play(FadeOut(self.k,self.p,self.g),self.camera.frame.animate.set(width=self.base_frame_width).move_to(ORIGIN),run_time=.22)
@@ -51,8 +51,8 @@ class MissingSquareShort(MovingCameraScene):
         st=self.time; context=self.arrangement(ARRANGEMENT_B).set_opacity(.3); grid=self.grid().set_opacity(.4); self.play(FadeOut(self.sg),FadeIn(context,grid),run_time=.22)
         a=VMobject(color=COLORS["green"],stroke_width=10).set_points_as_corners([self.gp(0,0),self.gp(8,3),self.gp(13,5)]); b=VMobject(color=COLORS["blue"],stroke_width=10).set_points_as_corners([self.gp(0,0),self.gp(5,2),self.gp(13,5)]); region=self.polygon(list(discrepancy_region().exterior.coords)[:-1],"#FFD84D",.78)
         self.play(Create(a),run_time=.28); self.play(Create(b),run_time=.28); self.play(FadeIn(region),run_time=.25); self.wait(.2)
-        inset=region.copy().scale(5.4).move_to(UP*3.55); frame=RoundedRectangle(width=7,height=3.2,corner_radius=.2,color="#8293A6",stroke_width=3).move_to(UP*3.55); callout=Line(self.gp(6.5,2.5),frame.get_bottom(),color="#AAB7C4",stroke_width=2); area=txt("ПЛОЩАДЬ = 1",54).next_to(frame,UP,buff=.2)
-        self.play(Create(frame),Create(callout),FadeIn(inset,area),run_time=.38); self.play(inset.animate.set_fill(opacity=1),rate_func=there_and_back,run_time=.42); self.bounds=VGroup(a,b,frame,callout,inset,area); self.context=VGroup(context,grid); self.region=region; self.finish("boundaries",st)
+        inset=region.copy().stretch(5.0,1).move_to(UP*3.55); frame=RoundedRectangle(width=7,height=3.2,corner_radius=.2,color="#8293A6",stroke_width=3).move_to(UP*3.55); callout=Line(self.gp(6.5,2.5),frame.get_bottom(),color="#AAB7C4",stroke_width=2); area=txt("ПЛОЩАДЬ = 1",54).next_to(frame,UP,buff=.2); zoom=txt("×5",28,"#B9C4D0").move_to(frame.get_corner(DR)+UL*.35)
+        self.play(Create(frame),Create(callout),FadeIn(inset,area,zoom),run_time=.38); self.play(inset.animate.set_fill(opacity=1),rate_func=there_and_back,run_time=.42); self.bounds=VGroup(a,b,frame,callout,inset,area,zoom); self.context=VGroup(context,grid); self.region=region; self.finish("boundaries",st)
     def sliver(self):
         st=self.time; x0,y0,x1,y1=ARRANGEMENT_B.expected_hole; unit=Polygon(self.gp(x0,y0),self.gp(x1,y0),self.gp(x1,y1),self.gp(x0,y1),fill_color="#FFD84D",fill_opacity=.9,color="#FFD84D")
         self.play(FadeOut(self.bounds,self.context),Transform(self.region,unit),run_time=.38); b=self.arrangement(ARRANGEMENT_B); g=self.grid(); self.play(FadeIn(b,g),self.region.animate.set_fill(opacity=.12),run_time=.28); self.play(self.region.animate.set_stroke(width=13),run_time=.18); self.p=b; self.g=g; self.finish("sliver",st)
