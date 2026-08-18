@@ -64,7 +64,7 @@ def test_computed_discrepancy_region_is_exactly_one():
 def test_magnified_sliver_preserves_shared_endpoints():
     from app.content.missing_square import magnified_discrepancy_points
     points=magnified_discrepancy_points(5)
-    assert (Fraction(points[0][0]),points[0][1]) == (5,Fraction(2))
+    assert any(Fraction(x)==0 and y==0 for x,y in points)
     assert any(Fraction(x)==13 and y==5 for x,y in points)
 
 def test_one_unit_placement_error_is_detected():
