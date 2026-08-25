@@ -1,0 +1,89 @@
+{
+  "model_load_seconds": 518.2615757000167,
+  "auditions": [
+    {
+      "candidate_id": "chatterbox_v3_neutral",
+      "engine": "Chatterbox Multilingual V3",
+      "model": "ResembleAI/chatterbox; t3_model=v3",
+      "upstream_revision": "5de7a54aa4e5e2baadb0182dde554908b48b85c2",
+      "voice": "upstream built-in conditionals",
+      "settings": {
+        "language_id": "ru",
+        "exaggeration": 0.4,
+        "cfg_weight": 0.45,
+        "temperature": 0.8,
+        "repetition_penalty": 1.2,
+        "min_p": 0.05,
+        "top_p": 1.0
+      },
+      "device": "cpu",
+      "torch": "2.6.0+cpu",
+      "python": "3.13.7",
+      "generation_wall_seconds": 101.41965749999508,
+      "audio_duration_seconds": 13.52,
+      "realtime_factor": 7.501453957100228,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "peak_dbfs": -0.00026507636037961915,
+      "integrated_lufs": -16.61656057786565,
+      "sha256": "5ac63cafb8c4ae58aa66da705908754b6621dbb6ef48c09f17eba0543bf4b964",
+      "punctuation_changed": false
+    },
+    {
+      "candidate_id": "chatterbox_v3_curious",
+      "engine": "Chatterbox Multilingual V3",
+      "model": "ResembleAI/chatterbox; t3_model=v3",
+      "upstream_revision": "5de7a54aa4e5e2baadb0182dde554908b48b85c2",
+      "voice": "upstream built-in conditionals",
+      "settings": {
+        "language_id": "ru",
+        "exaggeration": 0.55,
+        "cfg_weight": 0.4,
+        "temperature": 0.8,
+        "repetition_penalty": 1.2,
+        "min_p": 0.05,
+        "top_p": 1.0
+      },
+      "device": "cpu",
+      "torch": "2.6.0+cpu",
+      "python": "3.13.7",
+      "generation_wall_seconds": 67.19552389997989,
+      "audio_duration_seconds": 11.72,
+      "realtime_factor": 5.733406476107499,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "peak_dbfs": -0.00026507636037961915,
+      "integrated_lufs": -16.81866104532719,
+      "sha256": "d76bb45f2a499e225e1768ac10b5145c76b421f1b363605fd25e17faf16ba41d",
+      "punctuation_changed": false
+    },
+    {
+      "candidate_id": "chatterbox_v3_documentary",
+      "engine": "Chatterbox Multilingual V3",
+      "model": "ResembleAI/chatterbox; t3_model=v3",
+      "upstream_revision": "5de7a54aa4e5e2baadb0182dde554908b48b85c2",
+      "voice": "upstream built-in conditionals",
+      "settings": {
+        "language_id": "ru",
+        "exaggeration": 0.3,
+        "cfg_weight": 0.5,
+        "temperature": 0.8,
+        "repetition_penalty": 1.2,
+        "min_p": 0.05,
+        "top_p": 1.0
+      },
+      "device": "cpu",
+      "torch": "2.6.0+cpu",
+      "python": "3.13.7",
+      "generation_wall_seconds": 66.34440679999534,
+      "audio_duration_seconds": 11.44,
+      "realtime_factor": 5.799336258740852,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "peak_dbfs": 0.0,
+      "integrated_lufs": -15.58755032367902,
+      "sha256": "14d863894158cadba04cda40c2986454380ee13bf86c65e8ab3a0fead5ee74b9",
+      "punctuation_changed": false
+    }
+  ]
+}

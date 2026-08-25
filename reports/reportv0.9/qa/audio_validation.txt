@@ -1,0 +1,20 @@
+STATUS: PASS
+
+All five auditions:
+- codec: PCM signed 16-bit little-endian WAV
+- sample rate: 24000 Hz
+- channels: 1 (mono)
+- nonzero duration: PASS
+
+Durations:
+- chatterbox_v3_neutral.wav: 13.52 s
+- chatterbox_v3_curious.wav: 11.72 s
+- chatterbox_v3_documentary.wav: 11.44 s
+- qwen3_06b_ryan.wav: 16.16 s
+- qwen3_06b_aiden.wav: 15.28 s
+
+Preview:
+- MP3, 24000 Hz, mono, 71.72 s
+- fixed documented order with four 0.9 s silent separators
+
+All output files decode with ffprobe. Native loudness and peak values are preserved in tts_bakeoff_metrics.json; no audition was independently normalized.

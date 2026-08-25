@@ -1,0 +1,10 @@
+﻿16d550a docs: finalize reportv0.8 blocked handoff
+316ce95 docs: add blocked reportv0.8 voice review
+2fafd02 chore: archive reportv0.7 handoff
+4029623 fix: tighten reuleaux silent pacing QA
+30c483d test: verify active support transitions
+f445853 fix: animate dynamic constant width proof
+6607a40 feat: model active reuleaux support pair
+a5276a5 chore: archive reportv0.6 handoff
+286c122 fix: polish reuleaux loop and motion QA
+74c8938 test: verify reuleaux production geometry

@@ -1,0 +1,71 @@
+{
+  "model_load_seconds": 385.0418263000902,
+  "auditions": [
+    {
+      "candidate_id": "qwen3_06b_ryan",
+      "engine": "Qwen3-TTS",
+      "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+      "upstream_revision": "022e286b98fbec7e1e916cb940cdf532cd9f488e",
+      "voice": "Ryan",
+      "settings": {
+        "language": "Russian",
+        "instruct": null
+      },
+      "supported_speakers_discovered": [
+        "aiden",
+        "dylan",
+        "eric",
+        "ono_anna",
+        "ryan",
+        "serena",
+        "sohee",
+        "uncle_fu",
+        "vivian"
+      ],
+      "device": "cpu",
+      "torch": "2.13.0+cpu",
+      "generation_wall_seconds": 79.17992040002719,
+      "audio_duration_seconds": 16.16,
+      "realtime_factor": 4.899747549506633,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "peak_dbfs": -3.3164556178826112,
+      "integrated_lufs": -21.554389093238502,
+      "sha256": "83ee1cda3d3690262199ce1f7f799c0c6140423134ddec213da4c035ad9113dd",
+      "punctuation_changed": false
+    },
+    {
+      "candidate_id": "qwen3_06b_aiden",
+      "engine": "Qwen3-TTS",
+      "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+      "upstream_revision": "022e286b98fbec7e1e916cb940cdf532cd9f488e",
+      "voice": "Aiden",
+      "settings": {
+        "language": "Russian",
+        "instruct": null
+      },
+      "supported_speakers_discovered": [
+        "aiden",
+        "dylan",
+        "eric",
+        "ono_anna",
+        "ryan",
+        "serena",
+        "sohee",
+        "uncle_fu",
+        "vivian"
+      ],
+      "device": "cpu",
+      "torch": "2.13.0+cpu",
+      "generation_wall_seconds": 75.40552509995177,
+      "audio_duration_seconds": 15.28,
+      "realtime_factor": 4.93491656413297,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "peak_dbfs": -0.7261337396220985,
+      "integrated_lufs": -15.242532345533236,
+      "sha256": "cb9407ba2a040500c915f1b50ace5d85d1416663f2e51e400806836ecdfa0c87",
+      "punctuation_changed": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "narration_words_changed": false,
+  "punctuation_changed": false,
+  "asr": {
+    "status": "SKIPPED",
+    "reason": "No local ASR stack was installed before Task009; a large ASR dependency was not added."
+  },
+  "auditions": [
+    {
+      "candidate_id": "chatterbox_v3_neutral",
+      "engine": "Chatterbox Multilingual V3",
+      "checkpoint": "ResembleAI/chatterbox t3_model=v3",
+      "model_revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+      "code_revision": "5de7a54aa4e5e2baadb0182dde554908b48b85c2",
+      "voice": "built-in conditionals",
+      "settings": {"language_id": "ru", "exaggeration": 0.4, "cfg_weight": 0.45, "temperature": 0.8, "repetition_penalty": 1.2, "min_p": 0.05, "top_p": 1.0},
+      "device": "cpu", "generation_wall_seconds": 101.4197, "audio_duration_seconds": 13.52, "realtime_factor": 7.5015,
+      "sample_rate_hz": 24000, "channels": 1, "peak_dbfs": -0.0003, "integrated_lufs": -16.6166,
+      "sha256": "5ac63cafb8c4ae58aa66da705908754b6621dbb6ef48c09f17eba0543bf4b964"
+    },
+    {
+      "candidate_id": "chatterbox_v3_curious", "engine": "Chatterbox Multilingual V3", "checkpoint": "ResembleAI/chatterbox t3_model=v3",
+      "model_revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18", "code_revision": "5de7a54aa4e5e2baadb0182dde554908b48b85c2", "voice": "built-in conditionals",
+      "settings": {"language_id": "ru", "exaggeration": 0.55, "cfg_weight": 0.4, "temperature": 0.8, "repetition_penalty": 1.2, "min_p": 0.05, "top_p": 1.0},
+      "device": "cpu", "generation_wall_seconds": 67.1955, "audio_duration_seconds": 11.72, "realtime_factor": 5.7334,
+      "sample_rate_hz": 24000, "channels": 1, "peak_dbfs": -0.0003, "integrated_lufs": -16.8187,
+      "sha256": "d76bb45f2a499e225e1768ac10b5145c76b421f1b363605fd25e17faf16ba41d"
+    },
+    {
+      "candidate_id": "chatterbox_v3_documentary", "engine": "Chatterbox Multilingual V3", "checkpoint": "ResembleAI/chatterbox t3_model=v3",
+      "model_revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18", "code_revision": "5de7a54aa4e5e2baadb0182dde554908b48b85c2", "voice": "built-in conditionals",
+      "settings": {"language_id": "ru", "exaggeration": 0.3, "cfg_weight": 0.5, "temperature": 0.8, "repetition_penalty": 1.2, "min_p": 0.05, "top_p": 1.0},
+      "device": "cpu", "generation_wall_seconds": 66.3444, "audio_duration_seconds": 11.44, "realtime_factor": 5.7993,
+      "sample_rate_hz": 24000, "channels": 1, "peak_dbfs": 0.0, "integrated_lufs": -15.5876,
+      "sha256": "14d863894158cadba04cda40c2986454380ee13bf86c65e8ab3a0fead5ee74b9"
+    },
+    {
+      "candidate_id": "qwen3_06b_ryan", "engine": "Qwen3-TTS", "checkpoint": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+      "model_revision": "85e237c12c027371202489a0ec509ded67b5e4b5", "code_revision": "022e286b98fbec7e1e916cb940cdf532cd9f488e", "voice": "Ryan",
+      "settings": {"language": "Russian", "instruct": null}, "device": "cpu", "generation_wall_seconds": 79.1799,
+      "audio_duration_seconds": 16.16, "realtime_factor": 4.8997, "sample_rate_hz": 24000, "channels": 1,
+      "peak_dbfs": -3.3165, "integrated_lufs": -21.5544, "sha256": "83ee1cda3d3690262199ce1f7f799c0c6140423134ddec213da4c035ad9113dd"
+    },
+    {
+      "candidate_id": "qwen3_06b_aiden", "engine": "Qwen3-TTS", "checkpoint": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+      "model_revision": "85e237c12c027371202489a0ec509ded67b5e4b5", "code_revision": "022e286b98fbec7e1e916cb940cdf532cd9f488e", "voice": "Aiden",
+      "settings": {"language": "Russian", "instruct": null}, "device": "cpu", "generation_wall_seconds": 75.4055,
+      "audio_duration_seconds": 15.28, "realtime_factor": 4.9349, "sample_rate_hz": 24000, "channels": 1,
+      "peak_dbfs": -0.7261, "integrated_lufs": -15.2425, "sha256": "cb9407ba2a040500c915f1b50ace5d85d1416663f2e51e400806836ecdfa0c87"
+    }
+  ],
+  "failed_candidates": [
+    {"engine": "kokoro-ru", "stage": "RuG2P initialization", "reason": "Native eSpeak NG shared library unavailable after bounded Python 3.13 compatibility attempt."}
+  ]
+}

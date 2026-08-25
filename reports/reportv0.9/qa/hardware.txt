@@ -1,0 +1,21 @@
+Captured: 2026-08-25 (Asia/Irkutsk)
+
+OS: Microsoft Windows 10 Home, 10.0.19045, 64-bit
+Python (production): 3.13.7
+CPU: AMD Ryzen 7 5700X 8-Core Processor
+CPU topology: 8 cores / 16 logical processors
+System RAM: 32.0 GiB (Win32 TotalVisibleMemorySize 33,475,488 KiB)
+Free RAM at discovery: 21.1 GiB (22,111,060 KiB)
+GPU: NVIDIA GeForce RTX 2070 SUPER
+GPU VRAM: 8192 MiB total; 6846 MiB free at discovery (nvidia-smi)
+NVIDIA driver: 610.74
+CUDA hardware/driver visibility: nvidia-smi PASS
+Production PyTorch: not installed
+Chatterbox PyTorch: 2.6.0+cpu; CUDA available false; CUDA version none
+Qwen/Kokoro lab PyTorch: 2.13.0+cpu; CUDA available false; CUDA version none
+Workspace drive F free space at discovery: 83,700,137,984 bytes (~77.95 GiB)
+System drive C free space at discovery: 50,377,117,696 bytes (~46.92 GiB)
+ffmpeg/ffprobe: 2026-07-09 git build
+
+Model environments: isolated under F:/tts-envs (outside repository)
+Model cache: F:/tts-model-cache (outside repository)
