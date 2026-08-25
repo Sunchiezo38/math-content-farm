@@ -1,0 +1,15 @@
+PASS — all three immutable Task009 sources exist and match their expected SHA256 values.
+
+A — NEUTRAL
+SHA256: 5ac63cafb8c4ae58aa66da705908754b6621dbb6ef48c09f17eba0543bf4b964
+Format: pcm_s16le, 24000 Hz, mono, 13.520 s
+
+B — CURIOUS
+SHA256: d76bb45f2a499e225e1768ac10b5145c76b421f1b363605fd25e17faf16ba41d
+Format: pcm_s16le, 24000 Hz, mono, 11.720 s
+
+C — DOCUMENTARY
+SHA256: 14d863894158cadba04cda40c2986454380ee13bf86c65e8ab3a0fead5ee74b9
+Format: pcm_s16le, 24000 Hz, mono, 11.440 s
+
+No source was modified or regenerated.

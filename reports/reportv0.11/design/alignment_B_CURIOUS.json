@@ -1,0 +1,26 @@
+{
+  "candidate": "B — CURIOUS",
+  "source": "reports/reportv0.9/media/tts_auditions/chatterbox_v3_curious.wav",
+  "audio_duration_seconds": 11.72,
+  "mux_offset_seconds": 0.20,
+  "detected_speech_start_seconds": 0.00,
+  "detected_speech_end_seconds": 11.34,
+  "method": "faster-whisper small CPU int8, Russian VAD/word timestamps, fixed-text and pause validation",
+  "sentences": [
+    {"index": 1, "source_start": 0.00, "source_end": 2.88, "video_start": 0.20, "video_end": 3.08},
+    {"index": 2, "source_start": 3.04, "source_end": 6.32, "video_start": 3.24, "video_end": 6.52},
+    {"index": 3, "source_start": 6.52, "source_end": 11.34, "video_start": 6.72, "video_end": 11.54}
+  ],
+  "phrases": [
+    {"text": "Это не круг", "source_start": 0.00, "source_end": 0.58},
+    {"text": "между неподвижными прямыми", "source_start": 1.54, "source_end": 2.88},
+    {"text": "Каждая дуга", "source_start": 3.04, "source_end": 3.64},
+    {"text": "из противоположной вершины", "source_start": 4.14, "source_end": 5.40},
+    {"text": "одним радиусом", "source_start": 5.40, "source_end": 6.32},
+    {"text": "активная вершина меняется", "source_start": 7.12, "source_end": 8.42},
+    {"text": "расстояние между опорами", "source_start": 8.62, "source_end": 9.72},
+    {"text": "тем же радиусом", "source_start": 10.46, "source_end": 11.34}
+  ],
+  "visual_beats_seconds": [1.55, 1.49, 3.48, 4.84, 0.56],
+  "limitations": "Word boundaries are ASR estimates; one low-confidence ASR word was corrected against the immutable fixed text. Full raw output is qa/alignment_B_raw.json."
+}

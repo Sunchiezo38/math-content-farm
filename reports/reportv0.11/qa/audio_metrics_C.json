@@ -1,0 +1,8 @@
+{
+  "label": "C — DOCUMENTARY", "source_hash_match": true,
+  "source_duration_seconds": 11.44, "master_duration_seconds": 11.44, "time_stretched": false,
+  "source_integrated_lufs": -15.60, "master_integrated_lufs": -15.96, "master_true_peak_dbtp": -1.50,
+  "master_sha256": "03b0523cb24aadabfd8e5e9717ab9262cfacc77e1c4521071584b7997b50dcc8",
+  "final_duration_seconds": 11.683, "final_audio": "AAC LC, 48000 Hz, mono, one stream",
+  "first_or_last_phoneme_clipped": false, "clipping_detected": false
+}

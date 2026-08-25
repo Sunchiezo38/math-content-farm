@@ -1,0 +1,3 @@
+A — NEUTRAL — chatterbox_v3_neutral.wav
+B — CURIOUS — chatterbox_v3_curious.wav
+C — DOCUMENTARY — chatterbox_v3_documentary.wav

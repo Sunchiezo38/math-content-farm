@@ -1,0 +1,8 @@
+file '../media/title_A.mp4'
+file '../media/final_A_NEUTRAL.mp4'
+file '../media/separator.mp4'
+file '../media/title_B.mp4'
+file '../media/final_B_CURIOUS.mp4'
+file '../media/separator.mp4'
+file '../media/title_C.mp4'
+file '../media/final_C_DOCUMENTARY.mp4'

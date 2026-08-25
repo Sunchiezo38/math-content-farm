@@ -1,0 +1,18 @@
+{
+  "shared_design": true,
+  "constant_width_max_error": 8.881784197001252e-16,
+  "rails_max_motion_pixels": 0.0,
+  "active_support_max_radius_error": 0.0,
+  "active_support_max_rail_error": 0.0,
+  "active_opposite_arc_relation": "PASS",
+  "constant_scale": "PASS",
+  "loop_symmetry": "PASS",
+  "last_frame_text_free": true,
+  "maximum_static_hold_seconds": 0.08,
+  "profiles": {
+    "A_NEUTRAL": {"switches": 2, "first_switch_video_seconds_approx": 8.55, "active_phrase_video_seconds": [8.22, 9.64], "phrase_overlap": true},
+    "B_CURIOUS": {"switches": 2, "first_switch_video_seconds_approx": 7.56, "active_phrase_video_seconds": [7.32, 8.62], "phrase_overlap": true},
+    "C_DOCUMENTARY": {"switches": 2, "first_switch_video_seconds_approx": 7.22, "active_phrase_video_seconds": [7.02, 8.18], "phrase_overlap": true}
+  },
+  "basis": "The three profiles execute the identical geometry and angle endpoints; only run_time values change. Numerical invariants were rerun in the 16-test suite, and C retains Task010 rendered-loop QA (0.6194 geometry-region mean absolute pixel difference)."
+}

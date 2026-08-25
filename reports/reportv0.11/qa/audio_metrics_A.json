@@ -1,0 +1,8 @@
+{
+  "label": "A — NEUTRAL", "source_hash_match": true,
+  "source_duration_seconds": 13.52, "master_duration_seconds": 13.52, "time_stretched": false,
+  "source_integrated_lufs": -16.62, "master_integrated_lufs": -16.29, "master_true_peak_dbtp": -1.50,
+  "master_sha256": "fbdfd7e54093a5a226e58087a62b308e4cb8c689f314adde563ad191551e4a49",
+  "final_duration_seconds": 13.849, "final_audio": "AAC LC, 48000 Hz, mono, one stream",
+  "first_or_last_phoneme_clipped": false, "clipping_detected": false
+}

@@ -90,3 +90,24 @@ def test_task010_locks_human_selected_audio_and_alignment_contract():
     assert [beat["id"] for beat in alignment["visual_beats"]] == [name for name, _ in BEATS]
     active = next(beat for beat in alignment["visual_beats"] if beat["id"] == "active_radius_proof")
     assert active["start"] <= 7.22 <= active["end"]
+
+
+def test_task011_three_source_hash_lock():
+    expected = {
+        "chatterbox_v3_neutral.wav": "5ac63cafb8c4ae58aa66da705908754b6621dbb6ef48c09f17eba0543bf4b964",
+        "chatterbox_v3_curious.wav": "d76bb45f2a499e225e1768ac10b5145c76b421f1b363605fd25e17faf16ba41d",
+        "chatterbox_v3_documentary.wav": "14d863894158cadba04cda40c2986454380ee13bf86c65e8ab3a0fead5ee74b9",
+    }
+    root = Path("reports/reportv0.9/media/tts_auditions")
+    for filename, digest in expected.items():
+        assert hashlib.sha256((root / filename).read_bytes()).hexdigest() == digest
+
+
+def test_task011_timing_profiles_keep_fair_structure():
+    from app.manim_engine.scenes.reuleaux_short import TIMING_PROFILES
+
+    assert set(TIMING_PROFILES) == {"A_NEUTRAL", "B_CURIOUS", "C_DOCUMENTARY"}
+    assert sum(TIMING_PROFILES["A_NEUTRAL"]) == pytest.approx(13.74)
+    assert sum(TIMING_PROFILES["B_CURIOUS"]) == pytest.approx(11.92)
+    assert sum(TIMING_PROFILES["C_DOCUMENTARY"]) == pytest.approx(11.64)
+    assert {len(profile) for profile in TIMING_PROFILES.values()} == {5}

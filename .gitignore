@@ -38,3 +38,6 @@ reports/*
 !reports/reportv0.10/
 !reports/reportv0.10/**
 !reports/reportv0.10.zip
+!reports/reportv0.11/
+!reports/reportv0.11/**
+!reports/reportv0.11.zip

@@ -1,0 +1,8 @@
+{
+  "label": "B — CURIOUS", "source_hash_match": true,
+  "source_duration_seconds": 11.72, "master_duration_seconds": 11.72, "time_stretched": false,
+  "source_integrated_lufs": -16.82, "master_integrated_lufs": -16.39, "master_true_peak_dbtp": -1.46,
+  "master_sha256": "2853dd1796cbbfce19625f7d0832f7ecece66590b9274fe00984d3a99ab80345",
+  "final_duration_seconds": 11.967, "final_audio": "AAC LC, 48000 Hz, mono, one stream",
+  "first_or_last_phoneme_clipped": false, "clipping_detected": false
+}
