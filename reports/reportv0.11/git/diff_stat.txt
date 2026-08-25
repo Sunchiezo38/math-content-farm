@@ -1,4 +1,59 @@
-﻿ .gitignore                                |  3 +++
- app/manim_engine/scenes/reuleaux_short.py | 35 +++++++++++++++++++------------
- tests/test_reuleaux_production.py         | 21 +++++++++++++++++++
- 3 files changed, 46 insertions(+), 13 deletions(-)
+﻿ .gitignore                                         |   3 +
+ app/manim_engine/scenes/reuleaux_short.py          |  35 ++--
+ reports/reportv0.11/BASELINE_SHA.txt               |   1 +
+ reports/reportv0.11/BRANCH_HEAD_SHA.txt            |   1 +
+ reports/reportv0.11/README_FOR_REVIEW.txt          |  21 ++
+ reports/reportv0.11/REPORT.md                      |  46 +++++
+ .../reportv0.11/design/alignment_A_NEUTRAL.json    |  26 +++
+ .../reportv0.11/design/alignment_B_CURIOUS.json    |  26 +++
+ .../design/alignment_C_DOCUMENTARY.json            |  38 ++++
+ reports/reportv0.11/design/narration_draft_ru.txt  |   1 +
+ .../design/voice_comparison_manifest.md            |  29 +++
+ reports/reportv0.11/git/branch.txt                 |   1 +
+ reports/reportv0.11/git/changed_files.txt          |   4 +
+ reports/reportv0.11/git/diff.patch                 | 126 ++++++++++++
+ reports/reportv0.11/git/diff_stat.txt              |   4 +
+ reports/reportv0.11/git/log.txt                    |  20 ++
+ reports/reportv0.11/git/remote.txt                 |   2 +
+ reports/reportv0.11/git/status.txt                 |   4 +
+ .../media/VOICE_COMPARISON_AUDIO_ONLY.mp3          | Bin 0 -> 925100 bytes
+ .../media/VOICE_COMPARISON_AUDIO_ONLY_ORDER.txt    |   3 +
+ .../reportv0.11/media/VOICE_COMPARISON_A_B_C.mp4   | Bin 0 -> 5696004 bytes
+ reports/reportv0.11/media/contact_sheet_A.jpg      | Bin 0 -> 45715 bytes
+ reports/reportv0.11/media/contact_sheet_B.jpg      | Bin 0 -> 39990 bytes
+ reports/reportv0.11/media/contact_sheet_C.jpg      | Bin 0 -> 39014 bytes
+ reports/reportv0.11/media/final_A_NEUTRAL.mp4      | Bin 0 -> 2024285 bytes
+ reports/reportv0.11/media/final_B_CURIOUS.mp4      | Bin 0 -> 1815287 bytes
+ reports/reportv0.11/media/final_C_DOCUMENTARY.mp4  | Bin 0 -> 1816577 bytes
+ .../media/narration_A_NEUTRAL_master.wav           | Bin 0 -> 1946982 bytes
+ .../media/narration_B_CURIOUS_master.wav           | Bin 0 -> 1687782 bytes
+ .../media/narration_C_DOCUMENTARY_master.wav       | Bin 0 -> 1647462 bytes
+ reports/reportv0.11/media/separator.mp4            | Bin 0 -> 7931 bytes
+ reports/reportv0.11/media/title_A.mp4              | Bin 0 -> 10117 bytes
+ reports/reportv0.11/media/title_B.mp4              | Bin 0 -> 11012 bytes
+ reports/reportv0.11/media/title_C.mp4              | Bin 0 -> 12470 bytes
+ reports/reportv0.11/qa/alignment_A_raw.json        | 222 +++++++++++++++++++++
+ reports/reportv0.11/qa/alignment_B_raw.json        | 204 +++++++++++++++++++
+ reports/reportv0.11/qa/artifact_manifest.txt       |  53 +++++
+ reports/reportv0.11/qa/audio_metrics_A.json        |   8 +
+ reports/reportv0.11/qa/audio_metrics_B.json        |   8 +
+ reports/reportv0.11/qa/audio_metrics_C.json        |   8 +
+ reports/reportv0.11/qa/comparison_concat.txt       |   8 +
+ reports/reportv0.11/qa/comparison_title_A.jpg      | Bin 0 -> 18080 bytes
+ reports/reportv0.11/qa/comparison_title_B.jpg      | Bin 0 -> 18604 bytes
+ reports/reportv0.11/qa/comparison_title_C.jpg      | Bin 0 -> 21011 bytes
+ reports/reportv0.11/qa/ffprobe_A.txt               | 133 ++++++++++++
+ reports/reportv0.11/qa/ffprobe_B.txt               | 133 ++++++++++++
+ reports/reportv0.11/qa/ffprobe_C.txt               | 133 ++++++++++++
+ reports/reportv0.11/qa/hashes.txt                  |  54 +++++
+ reports/reportv0.11/qa/render_A.log                | Bin 0 -> 89128 bytes
+ reports/reportv0.11/qa/render_B.log                | Bin 0 -> 79706 bytes
+ reports/reportv0.11/qa/secret_scan.txt             |   5 +
+ reports/reportv0.11/qa/source_hash_validation.txt  |  15 ++
+ reports/reportv0.11/qa/tests.txt                   | Bin 0 -> 1180 bytes
+ reports/reportv0.11/qa/visual_math_qa.json         |  18 ++
+ reports/reportv0.11/source_snapshot/.gitignore     |  43 ++++
+ .../app/manim_engine/scenes/reuleaux_short.py      | 103 ++++++++++
+ .../tests/test_reuleaux_production.py              | 113 +++++++++++
+ tests/test_reuleaux_production.py                  |  21 ++
+ 58 files changed, 1660 insertions(+), 13 deletions(-)

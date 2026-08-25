@@ -1,1 +1,3 @@
-updated after Task011 content commit
+31cd1a5b16ea308bd1eb2bb62e473aca1056c9eb
+
+Task011 content head. A subsequent commit contains only finalized report metadata and reportv0.11.zip.
