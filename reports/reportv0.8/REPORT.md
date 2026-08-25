@@ -3,8 +3,8 @@
 STATUS: BLOCKED — ElevenLabs authentication failed with HTTP 401 during the required voice/model discovery step.
 BASELINE_SHA: 2fafd020bc0536c2d901e5111918277018c62df1
 BRANCH: feat/reuleaux-short-v01
-HEAD_SHA: 2fafd020bc0536c2d901e5111918277018c62df1 (diagnostic report prepared before its archive commit)
-COMMITS_ADDED: One documentation/archive commit is expected for this blocked handoff.
+HEAD_SHA: 316ce9560b4c72a0ef400710b1fa1df1ac4a3783 (blocked-report content commit; followed by metadata-only archive handoff)
+COMMITS_ADDED: 2 documentation/archive commits
 TESTS: PASS — 15 passed in 17.10 s
 FINAL_VIDEO: NOT PRODUCED — blocked before TTS and muxing
 FINAL_DURATION: N/A
@@ -25,9 +25,9 @@ RAILS_FIXED_QA: Not rerun; visual source and rendered artifact were not changed
 LOOP_QA: Not rerun; visual source and rendered artifact were not changed
 LAST_FRAME_TEXT_FREE: YES in unchanged approved Task007 baseline
 SECRET_SCAN: PASS — `.env` is ignored/untracked; no API key or authorization header is present in this report
-REPORT_V08_ON_GITHUB: Expected after the blocked-report commit is pushed
+REPORT_V08_ON_GITHUB: YES
 REPORT_V08_ZIP: reports/reportv0.8.zip
-GIT_PUSH: Pending at report preparation time
+GIT_PUSH: PASS — blocked-report content commit pushed; metadata-only handoff commit follows
 MAIN_MERGED: NO
 
 ## Blocker

@@ -1,2 +1,2 @@
-Report-preparation snapshot: clean at baseline before Task008 report files were added.
-Expected staged scope: .gitignore, reports/reportv0.8/, reports/reportv0.8.zip only.
+Blocked-report content commit 316ce9560b4c72a0ef400710b1fa1df1ac4a3783 was pushed successfully.
+Final metadata-only archive update is limited to reports/reportv0.8 and reports/reportv0.8.zip.
