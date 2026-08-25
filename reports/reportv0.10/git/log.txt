@@ -1,4 +1,5 @@
-﻿f87dbc7 (HEAD -> feat/reuleaux-short-v01, origin/feat/reuleaux-short-v01) docs: finalize reportv0.9 TTS review
+﻿bf7583c (HEAD -> feat/reuleaux-short-v01, origin/feat/reuleaux-short-v01) feat: integrate selected Reuleaux narration
+f87dbc7 docs: finalize reportv0.9 TTS review
 a84f7ac feat: add local Russian TTS bakeoff
 16d550a docs: finalize reportv0.8 blocked handoff
 316ce95 docs: add blocked reportv0.8 voice review
@@ -17,4 +18,3 @@ c8b7ae7 (tag: v0.2.0, origin/main, origin/HEAD, main) fix: synchronize voiced pa
 92dd1cd fix: remove cancellation reveal dead frame
 c7b668b docs: document voiced render workflow
 e8e5eb5 fix: redesign hook algebra and payoff pacing
-fd9e095 feat: add production elevenlabs narration timing

@@ -1,6 +1,63 @@
-﻿ .gitignore                                |  3 +++
- app/content/reuleaux.py                   | 16 +++++++-------
- app/manim_engine/scenes/reuleaux_short.py | 36 +++++++++++++++----------------
- app/utils/reuleaux_qa.py                  | 14 ++++++------
- tests/test_reuleaux_production.py         | 19 ++++++++++++++--
- 5 files changed, 53 insertions(+), 35 deletions(-)
+﻿ .gitignore                                         |   3 +
+ app/content/reuleaux.py                            |  16 +-
+ app/manim_engine/scenes/reuleaux_short.py          |  36 +-
+ app/utils/reuleaux_qa.py                           |  14 +-
+ reports/reportv0.10/BASELINE_SHA.txt               |   1 +
+ reports/reportv0.10/BRANCH_HEAD_SHA.txt            |   1 +
+ reports/reportv0.10/README_FOR_REVIEW.txt          |   9 +
+ reports/reportv0.10/REPORT.md                      |  49 +++
+ reports/reportv0.10/design/math_verification.md    |   7 +
+ .../reportv0.10/design/narration_alignment.json    |  38 ++
+ reports/reportv0.10/design/narration_draft_ru.txt  |   1 +
+ reports/reportv0.10/design/realized_timeline.md    |  15 +
+ reports/reportv0.10/design/voice_lock.md           |  28 ++
+ reports/reportv0.10/git/branch.txt                 |   1 +
+ reports/reportv0.10/git/changed_files.txt          |   7 +
+ reports/reportv0.10/git/diff.patch                 | 196 ++++++++++
+ reports/reportv0.10/git/diff_stat.txt              |   6 +
+ reports/reportv0.10/git/log.txt                    |  20 ++
+ reports/reportv0.10/git/remote.txt                 |   2 +
+ reports/reportv0.10/git/status.txt                 |   7 +
+ reports/reportv0.10/media/contact_sheet.jpg        | Bin 0 -> 257450 bytes
+ reports/reportv0.10/media/final.mp4                | Bin 0 -> 1816577 bytes
+ reports/reportv0.10/media/narration_master.wav     | Bin 0 -> 1647462 bytes
+ reports/reportv0.10/media/poster_frame.jpg         | Bin 0 -> 125806 bytes
+ .../media/review_frames/frame_01_00.05s.jpg        | Bin 0 -> 99806 bytes
+ .../media/review_frames/frame_02_00.80s.jpg        | Bin 0 -> 115062 bytes
+ .../media/review_frames/frame_03_01.80s.jpg        | Bin 0 -> 114554 bytes
+ .../media/review_frames/frame_04_03.20s.jpg        | Bin 0 -> 82984 bytes
+ .../media/review_frames/frame_05_04.50s.jpg        | Bin 0 -> 97156 bytes
+ .../media/review_frames/frame_06_05.80s.jpg        | Bin 0 -> 104523 bytes
+ .../media/review_frames/frame_07_06.60s.jpg        | Bin 0 -> 92861 bytes
+ .../media/review_frames/frame_08_07.60s.jpg        | Bin 0 -> 93167 bytes
+ .../media/review_frames/frame_09_09.30s.jpg        | Bin 0 -> 91142 bytes
+ .../media/review_frames/frame_10_10.50s.jpg        | Bin 0 -> 115871 bytes
+ .../media/review_frames/frame_11_11.60s.jpg        | Bin 0 -> 100672 bytes
+ reports/reportv0.10/qa/active_radius_motion.jpg    | Bin 0 -> 216513 bytes
+ reports/reportv0.10/qa/active_support_metrics.json | 398 +++++++++++++++++++++
+ reports/reportv0.10/qa/alignment_log.txt           | Bin 0 -> 2772 bytes
+ reports/reportv0.10/qa/alignment_raw.json          | 231 ++++++++++++
+ reports/reportv0.10/qa/alignment_validation.txt    |  16 +
+ reports/reportv0.10/qa/artifact_manifest.txt       |  54 +++
+ reports/reportv0.10/qa/audio_metrics.json          |  46 +++
+ reports/reportv0.10/qa/constant_width_metrics.json |   9 +
+ reports/reportv0.10/qa/construction_motion.jpg     | Bin 0 -> 136482 bytes
+ reports/reportv0.10/qa/ffprobe_final.txt           | 133 +++++++
+ reports/reportv0.10/qa/hashes.txt                  |  55 +++
+ reports/reportv0.10/qa/hook_motion.jpg             | Bin 0 -> 168627 bytes
+ reports/reportv0.10/qa/loop_comparison.jpg         | Bin 0 -> 74629 bytes
+ reports/reportv0.10/qa/loop_metrics.json           |  21 ++
+ reports/reportv0.10/qa/payoff_motion.jpg           | Bin 0 -> 72926 bytes
+ reports/reportv0.10/qa/render_log.txt              | Bin 0 -> 62154 bytes
+ reports/reportv0.10/qa/screen_space_metrics.json   | 298 +++++++++++++++
+ reports/reportv0.10/qa/secret_scan.txt             |   5 +
+ reports/reportv0.10/qa/tests.txt                   | Bin 0 -> 1180 bytes
+ reports/reportv0.10/source_snapshot/.gitignore     |  40 +++
+ .../source_snapshot/app/content/reuleaux.py        |  32 ++
+ .../app/manim_engine/scenes/reuleaux_short.py      |  94 +++++
+ .../source_snapshot/app/utils/reuleaux_qa.py       |  87 +++++
+ .../tests/test_reuleaux_production.py              |  92 +++++
+ .../tools/align_reuleaux_narration.py              |  70 ++++
+ tests/test_reuleaux_production.py                  |  19 +-
+ tools/align_reuleaux_narration.py                  |  70 ++++
+ 62 files changed, 2192 insertions(+), 35 deletions(-)

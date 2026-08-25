@@ -1,8 +1,8 @@
 STATUS: PASS — ready for human review
 BASELINE_SHA: f87dbc77c955c6ae071c1e621949924ef47de86b
 BRANCH: feat/reuleaux-short-v01
-HEAD_SHA: updated in final packaging commit
-COMMITS_ADDED: updated in final packaging commit
+HEAD_SHA: bf7583c95ef17ddfaa3f3a2c64a12db8e822a8fc (Task010 content commit; followed only by report packaging metadata)
+COMMITS_ADDED: 2 (content integration + report ZIP/metadata)
 TESTS: 16 passed
 
 HUMAN_SELECTED_VOICE: chatterbox_v3_documentary
@@ -34,9 +34,9 @@ LAST_FRAME_TEXT_FREE: YES
 MAX_STATIC_HOLD: 0.08 s intentional moving-tail endpoint hold; no explanatory hold >0.6 s
 
 SECRET_SCAN: PASS — no tracked/unignored credentials; local .env remains ignored and excluded
-REPORT_V010_ON_GITHUB: updated after push
+REPORT_V010_ON_GITHUB: https://github.com/Sunchiezo38/math-content-farm/tree/feat/reuleaux-short-v01/reports/reportv0.10
 REPORT_V010_ZIP: reports/reportv0.10.zip
-GIT_PUSH: updated after push
+GIT_PUSH: PASS — origin/feat/reuleaux-short-v01
 MAIN_MERGED: NO
 
 HUMAN REVIEW REQUIRED:

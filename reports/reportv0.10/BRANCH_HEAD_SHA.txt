@@ -1,1 +1,3 @@
-updated in final packaging commit
+bf7583c95ef17ddfaa3f3a2c64a12db8e822a8fc
+
+Task010 content head. A subsequent commit contains only finalized report metadata and reportv0.10.zip.
