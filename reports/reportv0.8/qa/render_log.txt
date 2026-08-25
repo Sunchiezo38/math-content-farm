@@ -1,0 +1,2 @@
+STATUS: NOT RUN
+Reason: ElevenLabs authentication returned HTTP 401 during required discovery. Task008 directs a sanitized BLOCKED report and STOP before TTS, retiming, or final render.

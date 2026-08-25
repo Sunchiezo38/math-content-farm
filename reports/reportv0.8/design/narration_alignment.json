@@ -1,0 +1,8 @@
+{
+  "status": "blocked",
+  "alignment_method": null,
+  "audio_duration_seconds": null,
+  "sentences": [],
+  "visual_beats": [],
+  "reason": "No audio was generated after ElevenLabs authentication failed during discovery."
+}

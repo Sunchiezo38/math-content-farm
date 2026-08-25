@@ -1,0 +1,8 @@
+{
+  "status": "blocked",
+  "selected_voice_id": null,
+  "selected_voice_name": null,
+  "selected_model_id": null,
+  "voice_settings": null,
+  "selection_rationale": "Selection was not possible because authenticated discovery returned HTTP 401."
+}

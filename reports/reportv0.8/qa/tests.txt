@@ -1,0 +1,5 @@
+Command: python -m pytest -q
+Result: PASS
+
+...............                                                          [100%]
+15 passed in 17.10s

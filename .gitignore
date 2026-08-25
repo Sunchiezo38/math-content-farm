@@ -29,3 +29,6 @@ reports/*
 !reports/reportv0.7/
 !reports/reportv0.7/**
 !reports/reportv0.7.zip
+!reports/reportv0.8/
+!reports/reportv0.8/**
+!reports/reportv0.8.zip

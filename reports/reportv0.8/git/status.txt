@@ -1,0 +1,2 @@
+Report-preparation snapshot: clean at baseline before Task008 report files were added.
+Expected staged scope: .gitignore, reports/reportv0.8/, reports/reportv0.8.zip only.

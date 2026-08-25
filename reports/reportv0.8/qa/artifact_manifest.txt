@@ -1,0 +1,27 @@
+REPORT.md
+README_FOR_REVIEW.txt
+BASELINE_SHA.txt
+BRANCH_HEAD_SHA.txt
+git/branch.txt
+git/remote.txt
+git/log.txt
+git/status.txt
+git/diff.patch
+git/diff_stat.txt
+git/changed_files.txt
+qa/tests.txt
+qa/secret_scan.txt
+qa/render_log.txt
+qa/ffprobe_final.txt
+qa/audio_metrics.json
+qa/artifact_manifest.txt
+qa/hashes.txt
+design/voice_selection.md
+design/voice_settings.json
+design/narration_alignment.json
+design/realized_timeline.md
+design/narration_draft_ru.txt
+design/math_verification.md
+source_snapshot/.gitignore
+
+Intentionally absent due to authentication blocker: Task008 media, audio, retimed visual QA, and rendered-video metrics.

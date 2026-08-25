@@ -1,0 +1,8 @@
+{
+  "status": "blocked",
+  "reason": "ElevenLabs authentication failed with HTTP 401 during voice/model discovery",
+  "narration_generated": false,
+  "audio_duration_seconds": null,
+  "integrated_lufs": null,
+  "true_peak_dbtp": null
+}
