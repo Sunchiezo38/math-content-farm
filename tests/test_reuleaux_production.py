@@ -1,4 +1,7 @@
+import hashlib
+import json
 from math import pi, sqrt
+from pathlib import Path
 import numpy as np
 import pytest
 
@@ -45,8 +48,8 @@ def test_threefold_symmetry_restores_boundary_and_translation():
 
 
 def test_storyboard_and_content_registration_preserve_old_content():
-    assert sum(duration for _,duration in BEATS) == pytest.approx(10.2)
-    assert 9.8 <= reuleaux_storyboard().duration <= 10.8
+    assert sum(duration for _,duration in BEATS) == pytest.approx(11.64)
+    assert 11.5 <= reuleaux_storyboard().duration <= 11.8
     assert reuleaux_content()[0].title.startswith("Почему")
     assert sample_content()[0].title
 
@@ -75,3 +78,15 @@ def test_visible_proof_trajectory_shows_two_role_switches():
     for role in roles[1:]:
         if role!=compressed[-1]: compressed.append(role)
     assert compressed == [1,2,0]
+
+
+def test_task010_locks_human_selected_audio_and_alignment_contract():
+    root = Path(__file__).resolve().parents[1]
+    approved = root / "reports/reportv0.9/media/tts_auditions/chatterbox_v3_documentary.wav"
+    assert hashlib.sha256(approved.read_bytes()).hexdigest() == "14d863894158cadba04cda40c2986454380ee13bf86c65e8ab3a0fead5ee74b9"
+    alignment = json.loads((root / "reports/reportv0.10/design/narration_alignment.json").read_text(encoding="utf-8"))
+    assert alignment["original_audio_duration_seconds"] == pytest.approx(11.44)
+    assert len(alignment["sentences"]) == 3
+    assert [beat["id"] for beat in alignment["visual_beats"]] == [name for name, _ in BEATS]
+    active = next(beat for beat in alignment["visual_beats"] if beat["id"] == "active_radius_proof")
+    assert active["start"] <= 7.22 <= active["end"]

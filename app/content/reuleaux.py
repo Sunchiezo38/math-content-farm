@@ -2,20 +2,20 @@ from app.models import DirectorPlan, Idea, Script, ScriptLine
 
 CONTENT_ID = "reuleaux"
 BEATS = [
-    ("impossible_motion", 1.35), ("constant_width", 1.00),
-    ("hidden_construction", 1.40), ("active_radius_proof", 2.80),
-    ("payoff_loop", 3.65),
+    ("impossible_motion", 1.55), ("constant_width", 1.47),
+    ("hidden_construction", 3.14), ("active_radius_proof", 4.92),
+    ("payoff_loop", 0.56),
 ]
 
 
 def reuleaux_content():
     idea = Idea(title="Почему эта фигура вращается как круг?", premise="Некруглая фигура сохраняет одну ширину между неподвижными рельсами")
     lines = [
-        ScriptLine(text="Это не круг.", estimated_duration=1.35),
-        ScriptLine(text="Но ширина не меняется.", estimated_duration=1.00),
-        ScriptLine(text="Три дуги построены из трёх вершин.", estimated_duration=1.40),
-        ScriptLine(text="Активная вершина меняется, но между опорами всегда один радиус.", estimated_duration=2.80),
-        ScriptLine(text="Не круг, но ширина постоянна.", estimated_duration=3.65),
+        ScriptLine(text="Это не круг.", estimated_duration=1.55),
+        ScriptLine(text="Но ширина не меняется.", estimated_duration=1.47),
+        ScriptLine(text="Три дуги построены из трёх вершин.", estimated_duration=3.14),
+        ScriptLine(text="Активная вершина меняется, но между опорами всегда один радиус.", estimated_duration=4.92),
+        ScriptLine(text="Не круг, но ширина постоянна.", estimated_duration=0.56),
     ]
     script = Script(title=idea.title, lines=lines)
     director = DirectorPlan(

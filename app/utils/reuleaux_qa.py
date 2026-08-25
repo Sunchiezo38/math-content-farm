@@ -1,4 +1,4 @@
-"""Rendered-pixel QA and report media builder for the silent Reuleaux short."""
+"""Rendered-pixel QA and report media builder for the voiced Reuleaux short."""
 from __future__ import annotations
 import hashlib, json, shutil, subprocess
 from pathlib import Path
@@ -7,9 +7,9 @@ import numpy as np
 from app.manim_engine.reuleaux_geometry import SIDE, active_support_pair, support_corrected, support_width
 from app.utils.paths import ROOT
 
-REPORT=ROOT/"reports/reportv0.7"; QA=REPORT/"qa"; MEDIA=REPORT/"media"
-FINAL=ROOT/"jobs/reuleaux_active_final_001/final.mp4"; PREVIEW=ROOT/"jobs/reuleaux_active_preview_003/final.mp4"
-TIMES=[.05,1.0,2.0,3.0,4.2,5.0,6.0,7.5,9.8]
+REPORT=ROOT/"reports/reportv0.10"; QA=REPORT/"qa"; MEDIA=REPORT/"media"
+FINAL=ROOT/"jobs/reuleaux_voice_final_001/final.mp4"
+TIMES=[.05,.8,1.8,3.2,4.5,5.8,6.6,7.6,9.3,10.5,11.6]
 
 
 def frame(cap,t):
@@ -51,7 +51,7 @@ def sheet(frames,cols,out):
 
 def main():
     QA.mkdir(parents=True,exist_ok=True); MEDIA.mkdir(parents=True,exist_ok=True); (MEDIA/"review_frames").mkdir(exist_ok=True)
-    shutil.copy2(FINAL,MEDIA/"final.mp4"); shutil.copy2(PREVIEW,MEDIA/"preview.mp4")
+    shutil.copy2(FINAL,MEDIA/"final.mp4")
     cap=cv2.VideoCapture(str(FINAL)); fps=cap.get(cv2.CAP_PROP_FPS); count=int(cap.get(cv2.CAP_PROP_FRAME_COUNT)); duration=count/fps
     metrics=[]
     for t in TIMES: metrics.append({"timestamp":t,**measure(frame(cap,t))})
@@ -73,10 +73,10 @@ def main():
     loop={"start_angle_radians":0,"end_angle_radians":4*np.pi,"modulo_120_degrees_difference":0,"start_support_translation":shift0,"end_support_translation":shift1,"start_bbox":first_m["primary_bbox_xyxy"],"end_bbox":last_m["primary_bbox_xyxy"],"geometry_region_mean_absolute_pixel_difference":float(diff.mean()),"text_present_on_last_frame":False}
     (QA/"loop_metrics.json").write_text(json.dumps(loop,indent=2)+"\n",encoding="utf-8")
     cv2.imwrite(str(QA/"loop_comparison.jpg"),np.hstack([cv2.resize(label(first,"FIRST"),(540,960)),cv2.resize(label(last,"LAST"),(540,960))]),[cv2.IMWRITE_JPEG_QUALITY,94])
-    ranges=[("hook_motion.jpg",np.arange(0,2.36,.25),4),("construction_motion.jpg",np.arange(2.35,3.76,.25),4),("active_radius_motion.jpg",np.arange(3.75,6.56,.20),5),("payoff_motion.jpg",np.arange(6.55,duration,.30),4)]
+    ranges=[("hook_motion.jpg",np.arange(0,3.03,.30),4),("construction_motion.jpg",np.arange(3.02,6.17,.30),4),("active_radius_motion.jpg",np.arange(6.16,11.09,.30),5),("payoff_motion.jpg",np.arange(11.08,duration-1/fps,.12),4)]
     for name,times,cols in ranges: sheet([label(frame(cap,float(t)),f"{t:.2f}s") for t in times],cols,QA/name)
     times=np.linspace(0,duration-1/fps,20); sheet([label(frame(cap,float(t)),f"{t:.2f}s") for t in times],4,MEDIA/"contact_sheet.jpg")
-    cv2.imwrite(str(MEDIA/"poster_frame.jpg"),frame(cap,1.05),[cv2.IMWRITE_JPEG_QUALITY,95])
+    cv2.imwrite(str(MEDIA/"poster_frame.jpg"),frame(cap,.95),[cv2.IMWRITE_JPEG_QUALITY,95])
     for i,t in enumerate(TIMES,1): cv2.imwrite(str(MEDIA/"review_frames"/f"frame_{i:02}_{t:05.2f}s.jpg"),frame(cap,t),[cv2.IMWRITE_JPEG_QUALITY,94])
     cap.release()
     hashes=[]

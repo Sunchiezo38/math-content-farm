@@ -43,32 +43,32 @@ class ReuleauxShort(Scene):
         hero_m=always_redraw(hero); contact_m=always_redraw(contacts)
         self.add(rails,hero_m,contact_m)
 
-        # Beat 1, 0.00–1.35: immediate paradox motion; first 0.20 s is text-free.
+        # Beat 1, 0.00–1.55: immediate paradox motion; first 0.20 s is text-free.
         not_circle=headline("ЭТО НЕ КРУГ",54).move_to(UP*5.72)
         self.play(angle.animate.set_value(pi/12),run_time=.20,rate_func=linear)
-        self.play(angle.animate.set_value(4*pi/9),FadeIn(not_circle,shift=DOWN*.15),run_time=.75,rate_func=linear)
-        self.play(angle.animate.set_value(5*pi/9),FadeOut(not_circle),run_time=.40,rate_func=linear)
+        self.play(angle.animate.set_value(4*pi/9),FadeIn(not_circle,shift=DOWN*.15),run_time=.85,rate_func=linear)
+        self.play(angle.animate.set_value(5*pi/9),FadeOut(not_circle),run_time=.50,rate_func=linear)
 
-        # Beat 2, 1.35–2.35: fixed rail span is explicit while the object continues.
+        # Beat 2, 1.55–3.02: fixed rail span is explicit while the object continues.
         bracket=DoubleArrow(LEFT*3.0+DOWN*5.0,RIGHT*3.0+DOWN*5.0,color=CYAN,stroke_width=5,buff=0,tip_length=.18)
         width_text=headline("ШИРИНА НЕ МЕНЯЕТСЯ",43).move_to(UP*5.72)
-        self.play(angle.animate.set_value(3*pi/4),GrowFromCenter(bracket),FadeIn(width_text),run_time=.70,rate_func=linear)
-        self.play(angle.animate.set_value(5*pi/6),FadeOut(width_text,bracket),run_time=.30,rate_func=linear)
+        self.play(angle.animate.set_value(3*pi/4),GrowFromCenter(bracket),FadeIn(width_text),run_time=.97,rate_func=linear)
+        self.play(angle.animate.set_value(5*pi/6),FadeOut(width_text,bracket),run_time=.50,rate_func=linear)
 
-        # Beat 3, 2.35–3.75: fast rhythmic reveal of the true equal-radius construction.
+        # Beat 3, 3.02–6.16: reveal follows the measured second sentence.
         theta=5*pi/6; _,shift,_,_=support_corrected(theta,SCALE,720); verts=transformed_vertices(theta,shift)
         ghost=hero(.17).set_stroke(opacity=.30); skeleton=Polygon(*[RIGHT*x+UP*y for x,y in verts],color=CYAN,stroke_width=4,fill_opacity=0)
         vertices=VGroup(*[Dot(RIGHT*x+UP*y,radius=.075,color=WHITE2) for x,y in verts]); arcs=VGroup(*[transformed_arc(i,theta,shift) for i in range(3)])
         self.remove(hero_m); self.add(ghost)
-        self.play(Create(skeleton),LaggedStart(*[GrowFromCenter(d) for d in vertices],lag_ratio=.12),run_time=.50)
+        self.play(Create(skeleton),LaggedStart(*[GrowFromCenter(d) for d in vertices],lag_ratio=.12),run_time=.70)
         for i in range(3):
-            self.play(vertices[ARC_SPECS[i][0]].animate.set_color(YELLOW).scale(1.35),Create(arcs[i]),run_time=.25)
+            self.play(vertices[ARC_SPECS[i][0]].animate.set_color(YELLOW).scale(1.35),Create(arcs[i]),run_time=.55)
             vertices[ARC_SPECS[i][0]].set_color(WHITE2).scale(1/1.35)
         guide=Line(RIGHT*verts[0,0]+UP*verts[0,1],RIGHT*verts[1,0]+UP*verts[1,1],color=YELLOW,stroke_width=4)
         s0=Text("s",font="Arial",font_size=34,color=YELLOW).next_to(guide,UP,buff=.08)
-        self.play(Create(guide),FadeIn(s0),run_time=.15)
+        self.play(Create(guide),FadeIn(s0),run_time=.79)
 
-        # Beat 4, 3.75–6.55: the causal support pair rotates and switches center twice.
+        # Beat 4, 6.16–11.08: the causal support pair follows sentence three.
         self.remove(ghost,skeleton,guide,s0,*vertices,*arcs); angle.set_value(5*pi/6); contact_m.set_opacity(.65)
         def proof():
             theta=angle.get_value(); _,shift,_,_=support_corrected(theta,SCALE,720); verts=transformed_vertices(theta,shift); pair=active_support_pair(theta,SCALE)
@@ -83,12 +83,12 @@ class ReuleauxShort(Scene):
             label=Text("s",font="Arial",font_size=38,color=YELLOW).next_to(radius,UP,buff=.10)
             return VGroup(base,tri,dim_arcs,dots,active_arc,radius,center,endpoint,label)
         proof_m=always_redraw(proof); self.add(proof_m)
-        self.play(angle.animate.set_value(29*pi/18),run_time=2.80,rate_func=linear)
-
-        # Beat 5, 6.55–10.20: remove scaffolding, accelerate, and restore loop state.
-        self.remove(proof_m); contact_m.set_opacity(1); self.add(hero_m)
-        self.play(angle.animate.set_value(5*pi/2),run_time=1.20,rate_func=linear)
         final=headline("НЕ КРУГ.\nНО ШИРИНА ПОСТОЯННА.",43).set_line_spacing(.85).move_to(UP*5.6)
-        self.play(angle.animate.set_value(65*pi/18),FadeIn(final),run_time=1.50,rate_func=linear)
-        self.play(angle.animate.set_value(23*pi/6),FadeOut(final),run_time=.60,rate_func=linear)
-        self.play(angle.animate.set_value(4*pi),run_time=.35,rate_func=linear)
+        self.play(angle.animate.set_value(4.365),run_time=3.52,rate_func=linear)
+        self.play(angle.animate.set_value(4.914),FadeIn(final),run_time=1.10,rate_func=linear)
+        self.play(angle.animate.set_value(29*pi/18),FadeOut(final),run_time=.30,rate_func=linear)
+
+        # Beat 5, 11.08–11.64: text-free moving return to the loop state.
+        self.remove(proof_m); contact_m.set_opacity(1); self.add(hero_m)
+        self.play(angle.animate.set_value(4*pi),run_time=.48,rate_func=linear)
+        self.wait(.08)

@@ -1,0 +1,398 @@
+{
+  "samples": [
+    {
+      "theta": 2.6179938779914944,
+      "active_vertex": 1,
+      "vertex_xy": [
+        1.0,
+        1.578204559952137e-16
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        1.578204559952137e-16
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 2.724231310721584,
+      "active_vertex": 1,
+      "vertex_xy": [
+        1.0,
+        0.12244179611357967
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        0.12244179611357967
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 2.8304687434516738,
+      "active_vertex": 1,
+      "vertex_xy": [
+        1.0,
+        0.24350296536298205
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        0.24350296536298205
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 2.9367061761817634,
+      "active_vertex": 1,
+      "vertex_xy": [
+        1.0,
+        0.36181844853003475
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        0.36181844853003475
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 3.042943608911853,
+      "active_vertex": 1,
+      "vertex_xy": [
+        1.0,
+        0.4760541461512099
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        0.4760541461512099
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 3.149181041641943,
+      "active_vertex": 2,
+      "vertex_xy": [
+        -1.0,
+        0.5697453310817866
+      ],
+      "opposite_contact_xy": [
+        1.0,
+        0.5697453310817866
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 3.255418474372032,
+      "active_vertex": 2,
+      "vertex_xy": [
+        -1.0,
+        0.46003395293633575
+      ],
+      "opposite_contact_xy": [
+        1.0,
+        0.46003395293633575
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 3.3616559071021217,
+      "active_vertex": 2,
+      "vertex_xy": [
+        -1.0,
+        0.3451353327377839
+      ],
+      "opposite_contact_xy": [
+        1.0,
+        0.3451353327377839
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 3.4678933398322114,
+      "active_vertex": 2,
+      "vertex_xy": [
+        -1.0,
+        0.22634504215151155
+      ],
+      "opposite_contact_xy": [
+        1.0,
+        0.22634504215151155
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 3.574130772562301,
+      "active_vertex": 2,
+      "vertex_xy": [
+        -1.0,
+        0.10500253446546871
+      ],
+      "opposite_contact_xy": [
+        1.0,
+        0.10500253446546871
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 3.6803682052923907,
+      "active_vertex": 2,
+      "vertex_xy": [
+        -1.0,
+        -0.01752395879160609
+      ],
+      "opposite_contact_xy": [
+        1.0,
+        -0.01752395879160609
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 3.7866056380224804,
+      "active_vertex": 2,
+      "vertex_xy": [
+        -1.0,
+        -0.13985285572910405
+      ],
+      "opposite_contact_xy": [
+        1.0,
+        -0.13985285572910405
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 3.89284307075257,
+      "active_vertex": 2,
+      "vertex_xy": [
+        -1.0,
+        -0.2606048025092195
+      ],
+      "opposite_contact_xy": [
+        1.0,
+        -0.2606048025092195
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 3.9990805034826598,
+      "active_vertex": 2,
+      "vertex_xy": [
+        -1.0,
+        -0.3784182266385887
+      ],
+      "opposite_contact_xy": [
+        1.0,
+        -0.3784182266385887
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 4.105317936212749,
+      "active_vertex": 2,
+      "vertex_xy": [
+        -1.0,
+        -0.49196468976138386
+      ],
+      "opposite_contact_xy": [
+        1.0,
+        -0.49196468976138386
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 4.211555368942839,
+      "active_vertex": 0,
+      "vertex_xy": [
+        1.0,
+        -0.5544374711269221
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        -0.5544374711269221
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 4.317792801672929,
+      "active_vertex": 0,
+      "vertex_xy": [
+        1.0,
+        -0.4439078000496553
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        -0.4439078000496553
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 4.424030234403018,
+      "active_vertex": 0,
+      "vertex_xy": [
+        1.0,
+        -0.3283727218857617
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        -0.3283727218857617
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 4.530267667133108,
+      "active_vertex": 0,
+      "vertex_xy": [
+        1.0,
+        -0.20913498486117932
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        -0.20913498486117932
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 4.636505099863197,
+      "active_vertex": 0,
+      "vertex_xy": [
+        1.0,
+        -0.08753908757185637
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        -0.08753908757185637
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 4.742742532593287,
+      "active_vertex": 0,
+      "vertex_xy": [
+        1.0,
+        0.03504388128782439
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        0.03504388128782439
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 4.848979965323377,
+      "active_vertex": 0,
+      "vertex_xy": [
+        1.0,
+        0.1572317030207348
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        0.1572317030207348
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 4.955217398053467,
+      "active_vertex": 0,
+      "vertex_xy": [
+        1.0,
+        0.27764661452216355
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        0.27764661452216355
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    },
+    {
+      "theta": 5.061454830783556,
+      "active_vertex": 0,
+      "vertex_xy": [
+        1.0,
+        0.3949308436346988
+      ],
+      "opposite_contact_xy": [
+        -1.0,
+        0.3949308436346988
+      ],
+      "radius_length_model": 2.0,
+      "support_span_model": 2.0,
+      "arc_center_match_error": 0.0,
+      "rail_contact_error": 0.0
+    }
+  ],
+  "max_radius_error": 0.0,
+  "max_support_span_error": 0.0,
+  "max_arc_membership_error": 0.0,
+  "max_rail_contact_error": 0.0,
+  "active_vertex_sequence": [
+    1,
+    2,
+    0
+  ],
+  "visible_switch_count": 2
+}

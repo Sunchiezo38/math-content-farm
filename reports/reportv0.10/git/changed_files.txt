@@ -1,0 +1,7 @@
+﻿.gitignore
+app/content/reuleaux.py
+app/manim_engine/scenes/reuleaux_short.py
+app/utils/reuleaux_qa.py
+reports/reportv0.10/
+tests/test_reuleaux_production.py
+tools/align_reuleaux_narration.py

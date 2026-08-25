@@ -1,0 +1,46 @@
+{
+  "human_selected_voice": "chatterbox_v3_documentary",
+  "source": {
+    "path": "reports/reportv0.9/media/tts_auditions/chatterbox_v3_documentary.wav",
+    "sha256": "14d863894158cadba04cda40c2986454380ee13bf86c65e8ab3a0fead5ee74b9",
+    "expected_sha256_match": true,
+    "duration_seconds": 11.44,
+    "codec": "pcm_s16le",
+    "sample_rate_hz": 24000,
+    "channels": 1,
+    "integrated_lufs": -15.60,
+    "true_peak_dbtp": 0.09
+  },
+  "master": {
+    "path": "reports/reportv0.10/media/narration_master.wav",
+    "sha256": "03b0523cb24aadabfd8e5e9717ab9262cfacc77e1c4521071584b7997b50dcc8",
+    "duration_seconds": 11.44,
+    "codec": "pcm_s24le",
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "integrated_lufs": -15.96,
+    "true_peak_dbtp": -1.50,
+    "duration_difference_from_source_seconds": 0.0,
+    "time_stretched": false
+  },
+  "final": {
+    "path": "reports/reportv0.10/media/final.mp4",
+    "duration_seconds": 11.683,
+    "audio_duration_seconds": 11.683,
+    "audio_codec": "aac_lc",
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "audio_streams": 1,
+    "integrated_lufs": -16.02,
+    "true_peak_dbtp": -1.45,
+    "mux_offset_seconds": 0.20,
+    "detected_first_audio_seconds": 0.288,
+    "detected_last_audio_seconds": 11.114,
+    "truncated_first_phoneme": false,
+    "truncated_last_phoneme": false,
+    "clipping_detected": false,
+    "music_or_sfx": false
+  },
+  "method": "FFmpeg ffprobe, EBU R128 loudnorm analysis, and silencedetect at -45 dB",
+  "notes": "The source remained byte-identical. Mastering changed level/sample format only; it did not change duration, speed, pitch, or wording. Short internal pauses correspond to speech phrasing; the final trailing silence is 0.552 s at the -45 dB threshold while the visual continues moving."
+}

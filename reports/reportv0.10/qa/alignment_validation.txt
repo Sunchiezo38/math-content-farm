@@ -1,0 +1,16 @@
+HUMAN_SELECTED_VOICE = chatterbox_v3_documentary
+
+Method: faster-whisper small, CPU int8, Russian, VAD and word timestamps, followed by fixed-text/manual pause validation. Raw machine output is retained in alignment_raw.json and alignment_log.txt.
+
+Recovered narration matches the fixed approved Russian text without a rewrite. Source-time sentence spans are 0.00-2.62, 2.88-5.96, and 6.28-10.86 seconds. Final-video presentation adds the documented 0.20-second mux offset.
+
+Semantic checks:
+- The non-circular figure is visible and moving when "Это не круг" begins.
+- Fixed rails are visible during "между неподвижными прямыми".
+- Construction arcs and the s relation accompany sentence 2.
+- A clear active-vertex switch occurs around video time 7.22 s, inside the aligned "активная вершина меняется" interval (7.02-8.18 s).
+- The proof shows two switches overall (V1 -> V2 -> V0), with the rail-to-rail radius relation visible through the closing phrases.
+
+Boundary checks: source speech starts at approximately 0.00 s and ends at 10.86 s according to ASR. The final mux begins with 0.20 s intentional delay plus source leading room/silence and preserves more than 0.55 s after detected audio at the -45 dB threshold. No first or last phoneme is cut.
+
+Limit: ASR word timestamps are model estimates and are suitable for beat-level semantic synchronization, not a claim of phoneme- or frame-perfect linguistic alignment.

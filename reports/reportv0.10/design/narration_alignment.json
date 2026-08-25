@@ -1,0 +1,38 @@
+{
+  "source_audio": "reports/reportv0.9/media/tts_auditions/chatterbox_v3_documentary.wav",
+  "source_sha256": "14d863894158cadba04cda40c2986454380ee13bf86c65e8ab3a0fead5ee74b9",
+  "original_audio_duration_seconds": 11.44,
+  "detected_speech_start_seconds": 0.0,
+  "detected_speech_end_seconds": 10.86,
+  "final_mux_audio_offset_seconds": 0.2,
+  "alignment_method": "faster-whisper small, CPU int8, Russian, VAD, word timestamps; fixed-text checked against approved narration",
+  "language_probability": 1.0,
+  "limitations": "Word boundaries are ASR estimates, not phoneme- or frame-perfect forced alignment. Final-video times add the documented 0.20 s mux offset.",
+  "sentences": [
+    {"id": 1, "text": "Это не круг, но он вращается между неподвижными прямыми.", "audio_start": 0.0, "audio_end": 2.62, "final_start": 0.2, "final_end": 2.82},
+    {"id": 2, "text": "Каждая дуга построена из противоположной вершины одним радиусом.", "audio_start": 2.88, "audio_end": 5.96, "final_start": 3.08, "final_end": 6.16},
+    {"id": 3, "text": "При повороте активная вершина меняется, а расстояние между опорами всегда остаётся тем же радиусом.", "audio_start": 6.28, "audio_end": 10.86, "final_start": 6.48, "final_end": 11.06}
+  ],
+  "phrases": [
+    {"text": "Это не круг", "audio_start": 0.0, "audio_end": 0.52, "final_start": 0.2, "final_end": 0.72},
+    {"text": "между неподвижными прямыми", "audio_start": 1.3, "audio_end": 2.62, "final_start": 1.5, "final_end": 2.82},
+    {"text": "Каждая дуга", "audio_start": 2.88, "audio_end": 3.54, "final_start": 3.08, "final_end": 3.74},
+    {"text": "из противоположной вершины", "audio_start": 3.94, "audio_end": 5.08, "final_start": 4.14, "final_end": 5.28},
+    {"text": "одним радиусом", "audio_start": 5.08, "audio_end": 5.96, "final_start": 5.28, "final_end": 6.16},
+    {"text": "активная вершина меняется", "audio_start": 6.82, "audio_end": 7.98, "final_start": 7.02, "final_end": 8.18},
+    {"text": "расстояние между опорами", "audio_start": 8.22, "audio_end": 9.26, "final_start": 8.42, "final_end": 9.46},
+    {"text": "тем же радиусом", "audio_start": 9.96, "audio_end": 10.86, "final_start": 10.16, "final_end": 11.06}
+  ],
+  "word_timestamps_source_audio": [
+    ["Это",0.0,0.24],["не",0.24,0.36],["круг",0.36,0.52],["но",0.74,0.84],["он",0.84,0.92],["вращается",0.92,1.3],["между",1.3,1.48],["неподвижными",1.48,2.14],["прямыми",2.14,2.62],
+    ["Каждая",2.88,3.28],["дуга",3.28,3.54],["построена",3.54,3.94],["из",3.94,4.06],["противоположной",4.06,4.7],["вершины",4.7,5.08],["одним",5.08,5.32],["радиусом",5.32,5.96],
+    ["При",6.28,6.38],["повороте",6.38,6.82],["активная",6.82,7.2],["вершина",7.2,7.54],["меняется",7.54,7.98],["а",8.18,8.22],["расстояние",8.22,8.74],["между",8.74,8.88],["опорами",8.88,9.26],["всегда",9.26,9.54],["остаётся",9.54,9.96],["тем",9.96,10.16],["же",10.16,10.28],["радиусом",10.28,10.86]
+  ],
+  "visual_beats": [
+    {"id":"impossible_motion","start":0.0,"end":1.55,"semantic_target":"hook and Это не круг"},
+    {"id":"constant_width","start":1.55,"end":3.02,"semantic_target":"fixed rails during между неподвижными прямыми"},
+    {"id":"hidden_construction","start":3.02,"end":6.16,"semantic_target":"sentence 2 and s relation"},
+    {"id":"active_radius_proof","start":6.16,"end":11.08,"semantic_target":"sentence 3; switches at approximately 7.22 and 9.32 s"},
+    {"id":"payoff_loop","start":11.08,"end":11.64,"semantic_target":"moving text-free loop return"}
+  ]
+}
