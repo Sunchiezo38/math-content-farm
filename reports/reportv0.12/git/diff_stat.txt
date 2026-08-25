@@ -1,3 +1,44 @@
-﻿ .gitignore                        |  3 +++
- tests/test_reuleaux_production.py | 10 ++++++++++
- 2 files changed, 13 insertions(+)
+﻿ .gitignore                                         |   3 +
+ reports/reportv0.12/BASELINE_SHA.txt               |   1 +
+ reports/reportv0.12/BRANCH_HEAD_SHA.txt            |   1 +
+ reports/reportv0.12/README_FOR_REVIEW.txt          |  16 ++
+ reports/reportv0.12/REPORT.md                      |  76 ++++++++
+ .../reportv0.12/design/kokoro_environment_fix.md   |  17 ++
+ reports/reportv0.12/design/narration_draft_ru.txt  |   1 +
+ .../reportv0.12/design/tts_licensing_snapshot.md   |  13 ++
+ .../reportv0.12/design/voice_selection_manifest.md |  33 ++++
+ reports/reportv0.12/git/branch.txt                 |   1 +
+ reports/reportv0.12/git/changed_files.txt          |   4 +
+ reports/reportv0.12/git/diff.patch                 |  29 +++
+ reports/reportv0.12/git/diff_stat.txt              |   3 +
+ reports/reportv0.12/git/log.txt                    |  20 ++
+ reports/reportv0.12/git/remote.txt                 |   2 +
+ reports/reportv0.12/git/status.txt                 |   4 +
+ .../reportv0.12/media/VOICE_SELECTION_A_B_C.mp3    | Bin 0 -> 1128428 bytes
+ .../reportv0.12/media/VOICE_SELECTION_A_B_C.mp4    | Bin 0 -> 1428508 bytes
+ reports/reportv0.12/media/voice_A_QWEN_RYAN.wav    | Bin 0 -> 775724 bytes
+ reports/reportv0.12/media/voice_B_QWEN_AIDEN.wav   | Bin 0 -> 733484 bytes
+ reports/reportv0.12/media/voice_C_KOKORO_DIMA.wav  | Bin 0 -> 649244 bytes
+ .../reportv0.12/media/voice_C_KOKORO_DIMA_RAW.wav  | Bin 0 -> 649244 bytes
+ reports/reportv0.12/qa/artifact_manifest.txt       |  38 ++++
+ reports/reportv0.12/qa/audio_metrics_A.json        |   1 +
+ reports/reportv0.12/qa/audio_metrics_B.json        |   1 +
+ reports/reportv0.12/qa/audio_metrics_C.json        |   1 +
+ reports/reportv0.12/qa/comparison_concat.txt       |   5 +
+ reports/reportv0.12/qa/comparison_validation.txt   |  17 ++
+ reports/reportv0.12/qa/ffprobe_comparison.txt      | 133 ++++++++++++++
+ reports/reportv0.12/qa/hashes.txt                  |  39 ++++
+ reports/reportv0.12/qa/kokoro_asr_validation.json  | 204 +++++++++++++++++++++
+ reports/reportv0.12/qa/kokoro_generation_log.txt   | Bin 0 -> 2376 bytes
+ reports/reportv0.12/qa/label_A.jpg                 | Bin 0 -> 19465 bytes
+ reports/reportv0.12/qa/label_B.jpg                 | Bin 0 -> 18953 bytes
+ reports/reportv0.12/qa/label_C.jpg                 | Bin 0 -> 22236 bytes
+ reports/reportv0.12/qa/secret_scan.txt             |   7 +
+ reports/reportv0.12/qa/source_hash_validation.txt  |  17 ++
+ reports/reportv0.12/qa/tests.txt                   | Bin 0 -> 1180 bytes
+ reports/reportv0.12/source_snapshot/.gitignore     |  46 +++++
+ .../tests/test_reuleaux_production.py              | 123 +++++++++++++
+ .../source_snapshot/tools/synthesize_kokoro_ru.py  |  63 +++++++
+ tests/test_reuleaux_production.py                  |  10 +
+ tools/synthesize_kokoro_ru.py                      |  63 +++++++
+ 43 files changed, 992 insertions(+)

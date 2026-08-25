@@ -1,4 +1,5 @@
-﻿229e8b7 (HEAD -> feat/reuleaux-short-v01, origin/feat/reuleaux-short-v01) docs: add reportv0.11 human voice review
+﻿a5603b4 (HEAD -> feat/reuleaux-short-v01, origin/feat/reuleaux-short-v01) fix: correct distinct voice selection workflow
+229e8b7 docs: add reportv0.11 human voice review
 31cd1a5 feat: render three Reuleaux voice variants
 f7d1565 docs: finalize reportv0.10 review package
 bf7583c feat: integrate selected Reuleaux narration
@@ -17,4 +18,3 @@ a5276a5 chore: archive reportv0.6 handoff
 7f1cb2c fix: clarify constant width construction
 9025454 feat: direct silent reuleaux short
 620b2cd feat: add production reuleaux geometry
-c8b7ae7 (tag: v0.2.0, origin/main, origin/HEAD, main) fix: synchronize voiced pacing and final hold

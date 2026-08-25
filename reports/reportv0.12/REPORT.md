@@ -1,8 +1,8 @@
 STATUS: PASS — ready for human speaker selection
 BASELINE_SHA: 229e8b799859fa052c7c9dc4d19826401db0cd8c
 BRANCH: feat/reuleaux-short-v01
-HEAD_SHA: updated after Task012 content commit
-COMMITS_ADDED: updated after final packaging
+HEAD_SHA: a5603b43c32668b2f03ab8a2923f7469c7bfaea2 (Task012 content commit; followed only by report ZIP/metadata)
+COMMITS_ADDED: 2 (distinct-speaker workflow + report ZIP/metadata)
 TESTS: 19 passed
 
 ROOT_CAUSE:
@@ -60,13 +60,13 @@ media/VOICE_SELECTION_A_B_C.mp4 — 47.005 s, persistent exact labels
 COMPARISON_MP3:
 media/VOICE_SELECTION_A_B_C.mp3 — A then 1.0 s silence, B then 1.0 s silence, C
 SECRET_SCAN:
-pending final packaging
+PASS — no secrets, model weights, caches, environment, or eSpeak binaries packaged
 REPORT_V012_ON_GITHUB:
-updated after push
+https://github.com/Sunchiezo38/math-content-farm/tree/feat/reuleaux-short-v01/reports/reportv0.12
 REPORT_V012_ZIP:
 reports/reportv0.12.zip
 GIT_PUSH:
-pending
+PASS — origin/feat/reuleaux-short-v01
 MAIN_MERGED:
 NO
 
