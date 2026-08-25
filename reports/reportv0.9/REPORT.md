@@ -3,8 +3,8 @@
 STATUS: SUCCESS — two meaningfully different local engines produced five valid Russian full-narration auditions.
 BASELINE_SHA: 16d550ae6424a9b82ea41dadc4f829e88aeb1f58
 BRANCH: feat/reuleaux-short-v01
-HEAD_SHA: 16d550ae6424a9b82ea41dadc4f829e88aeb1f58 (report prepared before Task009 commits)
-COMMITS_ADDED: Pending at report preparation time
+HEAD_SHA: a84f7ac0ab76a92515e9e3050695760604ef2b46 (bakeoff content commit; followed by metadata-only handoff)
+COMMITS_ADDED: 2
 TESTS: PASS — 15 passed in 17.45 s
 HARDWARE: Windows 10 Home 64-bit; AMD Ryzen 7 5700X (8C/16T); 32 GB RAM; NVIDIA RTX 2070 SUPER 8 GB
 CUDA: Hardware/driver present (NVIDIA driver 610.74), but isolated PyTorch wheels were CPU-only; torch.cuda.is_available() = false
@@ -23,9 +23,9 @@ FASTEST_ENGINE: Qwen3-TTS by measured RTF (best 4.90 vs Chatterbox best 5.73); s
 SHORTEST_NATURAL_DURATION: Subjective naturalness pending; shortest technical output is Chatterbox documentary at 11.44 s
 LICENSE_SNAPSHOT: design/tts_licensing_snapshot.md
 SECRET_SCAN: PASS — exact-value and sensitive-pattern scans passed; no weights/caches staged
-REPORT_V09_ON_GITHUB: Pending
+REPORT_V09_ON_GITHUB: YES
 REPORT_V09_ZIP: reports/reportv0.9.zip
-GIT_PUSH: Pending
+GIT_PUSH: PASS — bakeoff content commit pushed; metadata-only handoff follows
 MAIN_MERGED: NO
 
 WINNER: PENDING HUMAN/CHATGPT REVIEW
