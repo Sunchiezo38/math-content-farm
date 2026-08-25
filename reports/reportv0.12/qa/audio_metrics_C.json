@@ -1,0 +1,1 @@
+{"label":"C — KOKORO-RU / DIMA","sha256":"e0b346d8fea0ed8fff243914d9ccb7f788f373356e0ae4915980e7a0efbce583","duration_seconds":13.525,"sample_rate_hz":24000,"channels":1,"codec":"pcm_s16le","raw_integrated_lufs":-24.39,"raw_true_peak_dbtp":-5.05,"time_stretched":false,"rug2p_oov":[],"asr_validation":"fixed narration recovered; see kokoro_asr_validation.json"}

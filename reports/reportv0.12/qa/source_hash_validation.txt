@@ -1,0 +1,17 @@
+PASS
+
+A — QWEN / RYAN
+Expected/actual SHA256: 83ee1cda3d3690262199ce1f7f799c0c6140423134ddec213da4c035ad9113dd
+Byte-for-byte Task009 copy: YES
+Format: pcm_s16le, 24000 Hz, mono, 16.160 s
+
+B — QWEN / AIDEN
+Expected/actual SHA256: cb9407ba2a040500c915f1b50ace5d85d1416663f2e51e400806836ecdfa0c87
+Byte-for-byte Task009 copy: YES
+Format: pcm_s16le, 24000 Hz, mono, 15.280 s
+
+C — KOKORO-RU / DIMA
+Generated SHA256: e0b346d8fea0ed8fff243914d9ccb7f788f373356e0ae4915980e7a0efbce583
+Format: pcm_s16le, 24000 Hz, mono, 13.525 s
+Checkpoint/voicepack: kokoro-ru-v2-dima.pth / voices/dima.pt
+RuG2P OOV: none

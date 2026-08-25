@@ -1,0 +1,5 @@
+file '../../../jobs/task012_voice_preview/A.mp4'
+file '../../../jobs/task012_voice_preview/separator.mp4'
+file '../../../jobs/task012_voice_preview/B.mp4'
+file '../../../jobs/task012_voice_preview/separator.mp4'
+file '../../../jobs/task012_voice_preview/C.mp4'

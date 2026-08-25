@@ -1,0 +1,29 @@
+﻿diff --git a/.gitignore b/.gitignore
+index 398c7bd..47dcb5f 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -41,3 +41,6 @@ reports/*
+ !reports/reportv0.11/
+ !reports/reportv0.11/**
+ !reports/reportv0.11.zip
++!reports/reportv0.12/
++!reports/reportv0.12/**
++!reports/reportv0.12.zip
+diff --git a/tests/test_reuleaux_production.py b/tests/test_reuleaux_production.py
+index 82db6c0..7002f6c 100644
+--- a/tests/test_reuleaux_production.py
++++ b/tests/test_reuleaux_production.py
+@@ -111,3 +111,13 @@ def test_task011_timing_profiles_keep_fair_structure():
+     assert sum(TIMING_PROFILES["B_CURIOUS"]) == pytest.approx(11.92)
+     assert sum(TIMING_PROFILES["C_DOCUMENTARY"]) == pytest.approx(11.64)
+     assert {len(profile) for profile in TIMING_PROFILES.values()} == {5}
++
++
++def test_task012_qwen_speaker_sources_remain_byte_locked():
++    root = Path("reports/reportv0.9/media/tts_auditions")
++    expected = {
++        "qwen3_06b_ryan.wav": "83ee1cda3d3690262199ce1f7f799c0c6140423134ddec213da4c035ad9113dd",
++        "qwen3_06b_aiden.wav": "cb9407ba2a040500c915f1b50ace5d85d1416663f2e51e400806836ecdfa0c87",
++    }
++    for filename, digest in expected.items():
++        assert hashlib.sha256((root / filename).read_bytes()).hexdigest() == digest

@@ -1,0 +1,17 @@
+PASS
+
+Order: A — QWEN / RYAN -> 1.0 s silence -> B — QWEN / AIDEN -> 1.0 s silence -> C — KOKORO-RU / DIMA
+
+MP4 duration: 47.005 s
+MP3 duration: 46.965 s (encoder/container rounding)
+Video: 1080x1920, 60 fps, H.264
+Audio: one AAC LC stream, 48000 Hz, mono
+
+Persistent labels were visually sampled and retained in label_A.jpg, label_B.jpg, and label_C.jpg. Candidate clips use static black backgrounds with the exact required centered label for their entire audio duration. Separators are black and silent. Candidates do not overlap.
+
+Preview WAV measurements:
+A: -17.27 LUFS, -1.50 dBTP
+B: -16.95 LUFS, -2.46 dBTP
+C: -16.97 LUFS, -1.50 dBTP
+
+The maximum integrated-loudness difference is 0.32 LU. Loudness processing applies only to ignored preview intermediates and comparison artifacts. Candidate WAVs remain raw/native-duration files. No time stretch, pitch/formant shift, music, SFX, denoise, or narration rewrite was applied.
