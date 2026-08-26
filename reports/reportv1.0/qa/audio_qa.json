@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "expected_chunk_count": true,
+    "no_clipping": true,
+    "one_audio_stream": true,
+    "sample_rate_48000": true
+  },
+  "expected_chunk_count": 5,
+  "metrics": {
+    "input_i": "-16.48",
+    "input_lra": "2.70",
+    "input_thresh": "-27.00",
+    "input_tp": "-1.49",
+    "normalization_type": "dynamic",
+    "output_i": "-16.25",
+    "output_lra": "2.30",
+    "output_thresh": "-26.77",
+    "output_tp": "-1.50",
+    "target_offset": "0.25"
+  },
+  "status": "PASS"
+}

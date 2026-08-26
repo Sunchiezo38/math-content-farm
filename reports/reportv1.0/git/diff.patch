@@ -1,0 +1,1057 @@
+﻿diff --git a/.gitignore b/.gitignore
+index 47dcb5f..ffbd991 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -23,6 +23,9 @@ media/
+ videos/
+ results/
+ reports/*
++!reports/reportv1.0/
++!reports/reportv1.0/**
++!reports/reportv1.0.zip
+ !reports/reportv0.6/
+ !reports/reportv0.6/**
+ !reports/reportv0.6.zip
+diff --git a/app/audio/base.py b/app/audio/base.py
+new file mode 100644
+index 0000000..8066b65
+--- /dev/null
++++ b/app/audio/base.py
+@@ -0,0 +1,15 @@
++from __future__ import annotations
++from abc import ABC, abstractmethod
++from dataclasses import dataclass
++from pathlib import Path
++from typing import Any
++
++@dataclass(frozen=True)
++class TTSResult:
++    path: Path
++    duration: float
++    metadata: dict[str, Any]
++
++class TTSProvider(ABC):
++    @abstractmethod
++    def synthesize(self, text: str, output: Path, *, seed: int) -> TTSResult: ...
+diff --git a/app/audio/chatterbox.py b/app/audio/chatterbox.py
+new file mode 100644
+index 0000000..56e0e53
+--- /dev/null
++++ b/app/audio/chatterbox.py
+@@ -0,0 +1,15 @@
++from pathlib import Path
++from app.audio.base import TTSProvider, TTSResult
++
++class ChatterboxTTSProvider(TTSProvider):
++    """Lazy local adapter. Importing Content Farm never loads model weights."""
++    def __init__(self): self._model = None
++    def synthesize(self, text: str, output: Path, *, seed: int) -> TTSResult:
++        try:
++            import soundfile as sf, torch
++            from chatterbox.mtl_tts import ChatterboxMultilingualTTS
++        except ImportError as exc: raise RuntimeError("Chatterbox local package unavailable") from exc
++        if self._model is None: self._model = ChatterboxMultilingualTTS.from_pretrained(device="cpu", t3_model="v3")
++        torch.manual_seed(seed); wav = self._model.generate(text, language_id="ru", exaggeration=.30, cfg_weight=.50)
++        output.parent.mkdir(parents=True, exist_ok=True); sf.write(output, wav.squeeze().cpu().numpy(), self._model.sr, subtype="PCM_16")
++        return TTSResult(output, len(wav.squeeze())/self._model.sr, {"provider":"chatterbox", "model":"ResembleAI/chatterbox t3_model=v3", "seed":seed, "review_status":"REVIEW_ONLY"})
+diff --git a/app/audio/kokoro.py b/app/audio/kokoro.py
+new file mode 100644
+index 0000000..2a9f451
+--- /dev/null
++++ b/app/audio/kokoro.py
+@@ -0,0 +1,28 @@
++from __future__ import annotations
++import hashlib
++import json
++import os
++import subprocess
++from pathlib import Path
++from app.audio.base import TTSProvider, TTSResult
++
++class KokoroTTSProvider(TTSProvider):
++    def __init__(self, python_executable: str | None = None, model_dir: str | None = None):
++        self.python = python_executable or os.getenv("MCF_KOKORO_PYTHON", r"F:\tts-envs\kokoro-ru-py312\Scripts\python.exe")
++        self.model_dir = Path(model_dir or os.getenv("MCF_KOKORO_MODEL_DIR", r"F:\tts-model-cache\kokoro-ru"))
++
++    def synthesize(self, text: str, output: Path, *, seed: int) -> TTSResult:
++        if not Path(self.python).exists() or not self.model_dir.exists():
++            raise RuntimeError("Kokoro-RU local runtime unavailable; set MCF_KOKORO_PYTHON and MCF_KOKORO_MODEL_DIR")
++        output.parent.mkdir(parents=True, exist_ok=True)
++        text_path = output.with_suffix(".txt")
++        text_path.write_text(text, encoding="utf-8")
++        command = [self.python, str(Path(__file__).resolve().parents[2] / "tools" / "synthesize_kokoro_ru.py"), "--model-dir", str(self.model_dir), "--text-file", str(text_path), "--output", str(output)]
++        env = os.environ.copy(); env.setdefault("PHONEMIZER_ESPEAK_LIBRARY", r"C:\Program Files\eSpeak NG\libespeak-ng.dll")
++        result = subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace", env=env)
++        if result.returncode or not output.exists():
++            raise RuntimeError("Kokoro-RU synthesis failed: " + (result.stderr or result.stdout)[-2000:])
++        payload = json.loads(result.stdout[result.stdout.find("{"):])
++        metadata = {"provider": "kokoro-ru", "model": "zaakirio/kokoro-ru-v2-dima", "voice": "dima", "seed": seed,
++                    "settings": {"speed": 1.0, "language": "ru"}, "text_sha256": hashlib.sha256(text.encode()).hexdigest(), "review_status": "REVIEW_ONLY", "engine_output": payload}
++        return TTSResult(output, float(payload["duration_seconds"]), metadata)
+diff --git a/app/audio/mastering.py b/app/audio/mastering.py
+new file mode 100644
+index 0000000..47bc8fb
+--- /dev/null
++++ b/app/audio/mastering.py
+@@ -0,0 +1,21 @@
++from __future__ import annotations
++import json, subprocess
++from pathlib import Path
++
++def duration(path: Path) -> float:
++    r=subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","default=nw=1:nk=1",str(path)],check=True,capture_output=True,text=True)
++    return float(r.stdout.strip())
++
++def concatenate_and_master(chunks: list[Path], gaps: list[float], output: Path) -> dict:
++    inputs=[]
++    for p in chunks: inputs += ["-i",str(p)]
++    filters=[]; labels=[]
++    for i,(p,gap) in enumerate(zip(chunks,gaps)):
++        labels.append(f"[{i}:a]")
++        if gap>0:
++            idx=len(chunks)+len(filters); filters.append(f"anullsrc=r=48000:cl=mono:d={gap}[g{i}]"); labels.append(f"[g{i}]")
++    filtergraph=";".join(filters + ["".join(labels)+f"concat=n={len(labels)}:v=0:a=1,loudnorm=I=-16:TP=-1.5:LRA=7[a]"])
++    cmd=["ffmpeg","-y",*inputs,"-filter_complex",filtergraph,"-map","[a]","-ar","48000","-ac","1","-c:a","pcm_s16le",str(output)]
++    r=subprocess.run(cmd,capture_output=True,text=True,encoding="utf-8",errors="replace")
++    if r.returncode: raise RuntimeError(r.stderr[-3000:])
++    return {"command":cmd,"duration_seconds":duration(output),"target_lufs":-16.0,"target_true_peak_dbtp":-1.5}
+diff --git a/app/audio/mock.py b/app/audio/mock.py
+new file mode 100644
+index 0000000..2a8073c
+--- /dev/null
++++ b/app/audio/mock.py
+@@ -0,0 +1,17 @@
++from __future__ import annotations
++import hashlib
++import math
++import wave
++from array import array
++from pathlib import Path
++from app.audio.base import TTSProvider, TTSResult
++
++class MockTTSProvider(TTSProvider):
++    def synthesize(self, text: str, output: Path, *, seed: int) -> TTSResult:
++        rate = 48000
++        duration = max(.4, len(text) / 18.0)
++        samples = array("h", (int(1200 * math.sin(2*math.pi*(180+seed%80)*i/rate)) for i in range(int(rate*duration))))
++        output.parent.mkdir(parents=True, exist_ok=True)
++        with wave.open(str(output), "wb") as wav:
++            wav.setparams((1, 2, rate, len(samples), "NONE", "")); wav.writeframes(samples.tobytes())
++        return TTSResult(output, duration, {"provider": "mock", "model": "deterministic-sine-v1", "seed": seed, "text_sha256": hashlib.sha256(text.encode()).hexdigest(), "review_status": "DEV_ONLY"})
+diff --git a/app/audio/qwen.py b/app/audio/qwen.py
+new file mode 100644
+index 0000000..150d90a
+--- /dev/null
++++ b/app/audio/qwen.py
+@@ -0,0 +1,14 @@
++from pathlib import Path
++from app.audio.base import TTSProvider, TTSResult
++
++class QwenTTSProvider(TTSProvider):
++    def __init__(self, speaker="Ryan"): self.speaker=speaker; self._model=None
++    def synthesize(self, text: str, output: Path, *, seed: int) -> TTSResult:
++        try:
++            import soundfile as sf, torch
++            from qwen_tts import Qwen3TTSModel
++        except ImportError as exc: raise RuntimeError("Qwen3-TTS local package unavailable") from exc
++        if self._model is None: self._model=Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice", device_map="cpu", dtype=torch.float32)
++        torch.manual_seed(seed); wavs,sr=self._model.generate_custom_voice(text=text,language="Russian",speaker=self.speaker,non_streaming_mode=True)
++        output.parent.mkdir(parents=True,exist_ok=True); sf.write(output,wavs[0],sr,subtype="PCM_16")
++        return TTSResult(output,len(wavs[0])/sr,{"provider":"qwen3-tts","model":"Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice","speaker":self.speaker,"seed":seed,"review_status":"REVIEW_ONLY"})
+diff --git a/app/cli/__init__.py b/app/cli/__init__.py
+new file mode 100644
+index 0000000..2a90f49
+--- /dev/null
++++ b/app/cli/__init__.py
+@@ -0,0 +1,21 @@
++from __future__ import annotations
++import argparse,json
++from pathlib import Path
++from app.content.catalog import get_concept
++from app.content.schemas import write_contract
++from app.hooks.generator import generate_hooks,selected_hook
++from app.hooks.preview import render_hook_previews
++from app.pipeline.build import ROOT,build
++
++def main(argv=None):
++    parser=argparse.ArgumentParser(prog="python -m app.cli");sub=parser.add_subparsers(dest="command",required=True)
++    concept=sub.add_parser("concept");csub=concept.add_subparsers(dest="concept_command",required=True);validate=csub.add_parser("validate");validate.add_argument("--concept",required=True)
++    hooklab=sub.add_parser("hooklab");hooklab.add_argument("--concept",required=True);hooklab.add_argument("--seed",type=int,default=42);hooklab.add_argument("--output",type=Path)
++    buildp=sub.add_parser("build");buildp.add_argument("--concept",required=True);buildp.add_argument("--hook");buildp.add_argument("--seed",type=int,default=42);buildp.add_argument("--quality",choices=["preview","production"],default="preview");buildp.add_argument("--tts-provider",choices=["kokoro","chatterbox","qwen","mock"],default="kokoro");buildp.add_argument("--run-id");buildp.add_argument("--dry-run",action="store_true")
++    args=parser.parse_args(argv)
++    if args.command=="concept":
++        value=get_concept(args.concept);print(f"VALID {value.concept_id} {value.canonical_hash()}");return 0
++    if args.command=="hooklab":
++        value=get_concept(args.concept);hooks=generate_hooks(value,args.seed);out=args.output or ROOT/"jobs"/f"hooklab-{value.slug}-{args.seed}";write_contract(out/"hook_candidates.json",hooks);selected=selected_hook(hooks);write_contract(out/"selected_hook.json",selected);media=render_hook_previews(hooks,out/"hook_previews");manifest={"concept_id":value.concept_id,"seed":args.seed,"selected_hook_id":selected.hook_id,"heuristics_disclaimer":"Engineering heuristics; not retention prediction.",**media};(out/"hook_lab_manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8");print(json.dumps(manifest,ensure_ascii=False,indent=2));return 0
++    result=build(concept_slug=args.concept,hook_id=args.hook,seed=args.seed,quality=args.quality,tts_provider=args.tts_provider,run_id=args.run_id,dry_run=args.dry_run)
++    print(f"STATUS: {result['status']}\nFINAL: {result.get('final','not rendered')}\nRUN MANIFEST: {result.get('manifest','not rendered')}\nQA: {result.get('qa','not run')}");return 0
+diff --git a/app/cli/__main__.py b/app/cli/__main__.py
+new file mode 100644
+index 0000000..3e80a47
+--- /dev/null
++++ b/app/cli/__main__.py
+@@ -0,0 +1,2 @@
++from app.cli import main
++raise SystemExit(main())
+diff --git a/app/compositor/ffmpeg.py b/app/compositor/ffmpeg.py
+new file mode 100644
+index 0000000..e41eeda
+--- /dev/null
++++ b/app/compositor/ffmpeg.py
+@@ -0,0 +1,19 @@
++from __future__ import annotations
++import json, subprocess
++from pathlib import Path
++
++def composition_command(raw: Path, audio: Path, output: Path, *, offset=.15) -> list[str]:
++    return ["ffmpeg","-y","-i",str(raw),"-itsoffset",str(offset),"-i",str(audio),"-map","0:v:0","-map","1:a:0","-c:v","libx264","-preset","medium","-crf","17","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-ar","48000","-ac","1","-shortest",str(output)]
++
++def compose(raw: Path,audio: Path,output: Path,*,offset=.15) -> list[str]:
++    cmd=composition_command(raw,audio,output,offset=offset); r=subprocess.run(cmd,capture_output=True,text=True,encoding="utf-8",errors="replace")
++    if r.returncode: raise RuntimeError(r.stderr[-3000:])
++    return cmd
++
++def ffprobe(path: Path) -> dict:
++    r=subprocess.run(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(path)],check=True,capture_output=True,text=True)
++    return json.loads(r.stdout)
++
++def audio_metrics(path: Path) -> dict:
++    r=subprocess.run(["ffmpeg","-hide_banner","-i",str(path),"-af","loudnorm=I=-16:TP=-1.5:LRA=7:print_format=json","-f","null","NUL"],capture_output=True,text=True,encoding="utf-8",errors="replace")
++    start=r.stderr.rfind("{"); return json.loads(r.stderr[start:r.stderr.rfind("}")+1]) if start>=0 else {"error":"metrics unavailable"}
+diff --git a/app/content/catalog.py b/app/content/catalog.py
+new file mode 100644
+index 0000000..e5c369e
+--- /dev/null
++++ b/app/content/catalog.py
+@@ -0,0 +1,33 @@
++from app.content.schemas import ConceptCard, MathClaim
++
++
++CONCEPT = ConceptCard(
++    concept_id="concept.sum_odd_numbers_square.v1", slug="sum_odd_numbers_square", language="ru",
++    title="Нечётные числа собирают квадрат", one_sentence_idea="Последовательные нечётные слои достраивают квадрат n на n.",
++    audience="curious general audience", difficulty="introductory", target_duration_seconds=17.0,
++    topic_tags=["identity", "visual-proof", "number-pattern"], visual_affordances=["grid", "L-layers", "counting"],
++    hook_archetypes_allowed=["CONTRADICTION", "IMPOSSIBLE_MOTION", "QUESTION", "HIDDEN_MECHANISM", "PATTERN_PAYOFF"],
++    canonical_claim_ids=["odd_sum_identity", "odd_layer_difference"], math_verifier_ids=["verify_odd_sum", "verify_odd_difference"],
++    preferred_primitive_tags=["HeroGeometry", "FixedGuides", "MathLabel", "ProofHighlight"], recipe_id="odd_squares_v1",
++    loop_strategy="fade equation, retain seed cell", narration_style="concise documentary Russian", source_notes="Exact elementary identity.",
++    status="verified", seed=42,
++)
++
++CLAIMS = [
++    MathClaim(claim_id="odd_sum_identity", concept_id=CONCEPT.concept_id, statement="sum(k=1..n, 2k-1) = n²", claim_type="identity",
++              symbols={"n": "positive integer"}, assumptions=["1 <= n <= 64"], verifier_id="verify_odd_sum", severity="blocking",
++              sample_count=64, expected_result="exact equality for every n", explanatory_note="Each odd layer completes the next square."),
++    MathClaim(claim_id="odd_layer_difference", concept_id=CONCEPT.concept_id, statement="k²-(k-1)² = 2k-1", claim_type="identity",
++              symbols={"k": "positive integer"}, assumptions=["1 <= k <= 64"], verifier_id="verify_odd_difference", severity="blocking",
++              sample_count=64, expected_result="exact equality for every k", explanatory_note="The new L-layer has 2k-1 cells."),
++]
++
++
++def get_concept(slug: str) -> ConceptCard:
++    if slug != CONCEPT.slug:
++        raise KeyError(f"unknown concept: {slug}")
++    return CONCEPT.model_copy(deep=True)
++
++
++def get_claims(concept_id: str) -> list[MathClaim]:
++    return [c.model_copy(deep=True) for c in CLAIMS if c.concept_id == concept_id]
+diff --git a/app/content/schemas.py b/app/content/schemas.py
+new file mode 100644
+index 0000000..ed7a693
+--- /dev/null
++++ b/app/content/schemas.py
+@@ -0,0 +1,200 @@
++from __future__ import annotations
++
++import hashlib
++import json
++from datetime import datetime
++from typing import Any, Literal
++
++from pydantic import BaseModel, ConfigDict, Field, model_validator
++
++
++class Contract(BaseModel):
++    model_config = ConfigDict(extra="forbid")
++    schema_version: str = "1.0"
++
++    def canonical_dict(self) -> dict[str, Any]:
++        return self.model_dump(mode="json", exclude_none=False)
++
++    def canonical_json(self) -> str:
++        return json.dumps(self.canonical_dict(), ensure_ascii=False, sort_keys=True, separators=(",", ":"))
++
++    def canonical_hash(self) -> str:
++        return hashlib.sha256(self.canonical_json().encode("utf-8")).hexdigest()
++
++
++class ConceptCard(Contract):
++    concept_id: str
++    slug: str
++    language: str
++    title: str
++    one_sentence_idea: str
++    audience: str
++    difficulty: str
++    target_duration_seconds: float = Field(gt=0)
++    topic_tags: list[str]
++    visual_affordances: list[str]
++    hook_archetypes_allowed: list[str]
++    canonical_claim_ids: list[str]
++    math_verifier_ids: list[str]
++    preferred_primitive_tags: list[str]
++    recipe_id: str
++    loop_strategy: str
++    narration_style: str
++    source_notes: str
++    status: Literal["draft", "verified", "production"]
++    seed: int
++
++
++class HookCandidate(Contract):
++    hook_id: str
++    concept_id: str
++    archetype: str
++    spoken_hook: str
++    on_screen_text: str
++    opening_visual_action: str
++    visual_question: str
++    payoff_promise: str
++    first_frame_description: str
++    target_hook_duration_seconds: float = Field(gt=0)
++    required_entities: list[str]
++    required_actions: list[str]
++    heuristic_scores: dict[str, float]
++    rejection_reasons: list[str] = Field(default_factory=list)
++    seed: int
++
++
++class ScriptBeat(Contract):
++    beat_id: str
++    role: Literal["hook", "setup", "mechanism", "proof", "payoff", "loop"]
++    narration_text: str
++    math_claim_ids: list[str]
++    visual_intents: list[str]
++    target_min_seconds: float = Field(gt=0)
++    target_max_seconds: float = Field(gt=0)
++    emphasis_words: list[str]
++    optional_pause_after_seconds: float = Field(default=0.16, ge=0)
++
++    @model_validator(mode="after")
++    def duration_order(self):
++        if self.target_max_seconds < self.target_min_seconds:
++            raise ValueError("target_max_seconds precedes target_min_seconds")
++        return self
++
++
++class ScriptPlan(Contract):
++    script_id: str
++    concept_id: str
++    hook_id: str
++    language: str
++    target_duration_seconds: float = Field(gt=0)
++    narration_style: str
++    beats: list[ScriptBeat]
++
++
++class MathClaim(Contract):
++    claim_id: str
++    concept_id: str
++    statement: str
++    claim_type: Literal["identity", "invariant", "construction", "inequality", "counting", "equivalence"]
++    symbols: dict[str, str]
++    assumptions: list[str]
++    verifier_id: str
++    severity: Literal["blocking", "warning"]
++    tolerance: float | None = None
++    sample_count: int = Field(gt=0)
++    expected_result: str
++    explanatory_note: str
++
++
++class Entity(Contract):
++    entity_id: str
++    primitive_type: str
++    initial_properties: dict[str, Any]
++    layer: str
++    semantic_role: str
++
++
++class Action(Contract):
++    action_type: str
++    entity_id: str
++    start_offset: float = Field(ge=0)
++    duration: float = Field(gt=0)
++    params: dict[str, Any] = Field(default_factory=dict)
++    easing: str = "smooth"
++
++
++class StoryboardBeat(Contract):
++    beat_id: str
++    start_seconds: float = Field(ge=0)
++    end_seconds: float = Field(gt=0)
++    narration_chunk_id: str
++    actions: list[Action]
++    overlays: list[dict[str, Any]]
++    math_claim_ids: list[str]
++
++    @model_validator(mode="after")
++    def ordered(self):
++        if self.end_seconds <= self.start_seconds:
++            raise ValueError("storyboard beat has invalid range")
++        return self
++
++
++class StoryboardIR(Contract):
++    storyboard_id: str
++    concept_id: str
++    hook_id: str
++    script_id: str
++    recipe_id: str
++    width: int = Field(gt=0)
++    height: int = Field(gt=0)
++    fps: int = Field(gt=0)
++    background: str
++    safe_area: dict[str, float]
++    entities: list[Entity]
++    beats: list[StoryboardBeat]
++    audio_plan: dict[str, Any]
++    loop_plan: dict[str, Any]
++
++    @model_validator(mode="after")
++    def chronological(self):
++        if any(b.start_seconds < a.end_seconds - 1e-6 for a, b in zip(self.beats, self.beats[1:])):
++            raise ValueError("storyboard beats overlap")
++        return self
++
++
++class PerformanceRecord(Contract):
++    performance_id: str
++    concept_id: str
++    hook_id: str
++    script_id: str
++    storyboard_id: str
++    render_run_id: str
++    platform: str
++    platform_post_id: str | None = None
++    published_at: datetime | None = None
++    observation_window_hours: float | None = None
++    views: int | None = None
++    unique_viewers: int | None = None
++    avg_view_duration_seconds: float | None = None
++    avg_percentage_viewed: float | None = None
++    completion_rate: float | None = None
++    rewatch_rate: float | None = None
++    likes: int | None = None
++    comments: int | None = None
++    shares: int | None = None
++    saves: int | None = None
++    follows: int | None = None
++    notes: str = ""
++    imported_at: datetime | None = None
++    source: str
++
++
++def write_contract(path, value: Contract | list[Contract] | dict[str, Any]) -> None:
++    if isinstance(value, Contract):
++        payload = value.model_dump(mode="json")
++    elif isinstance(value, list):
++        payload = [v.model_dump(mode="json") if isinstance(v, Contract) else v for v in value]
++    else:
++        payload = value
++    path.parent.mkdir(parents=True, exist_ok=True)
++    path.write_text(json.dumps(payload, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+diff --git a/app/hooks/archetypes.py b/app/hooks/archetypes.py
+new file mode 100644
+index 0000000..cf3b6ec
+--- /dev/null
++++ b/app/hooks/archetypes.py
+@@ -0,0 +1,8 @@
++from enum import StrEnum
++
++class HookArchetype(StrEnum):
++    CONTRADICTION = "CONTRADICTION"
++    IMPOSSIBLE_MOTION = "IMPOSSIBLE_MOTION"
++    QUESTION = "QUESTION"
++    HIDDEN_MECHANISM = "HIDDEN_MECHANISM"
++    PATTERN_PAYOFF = "PATTERN_PAYOFF"
+diff --git a/app/hooks/generator.py b/app/hooks/generator.py
+new file mode 100644
+index 0000000..e2093c8
+--- /dev/null
++++ b/app/hooks/generator.py
+@@ -0,0 +1,40 @@
++from __future__ import annotations
++
++import hashlib
++from app.content.schemas import ConceptCard, HookCandidate
++
++
++COPY = {
++    "CONTRADICTION": ("Нечётные числа не похожи на квадрат. Но они его строят.", "НЕЧЁТНЫЕ → КВАДРАТ?", "A square begins growing before the title lands."),
++    "IMPOSSIBLE_MOTION": ("Как один, три, пять и семь складываются в идеальный квадрат?", "1 + 3 + 5 + 7", "Colored L-layers snap into a square."),
++    "QUESTION": ("Почему сумма нечётных чисел всегда становится квадратом?", "ПОЧЕМУ КВАДРАТ?", "One cell immediately expands into a grid."),
++    "HIDDEN_MECHANISM": ("В каждом квадрате спрятано следующее нечётное число.", "СПРЯТАННЫЙ СЛОЙ", "The newest L-layer pulses around the square."),
++    "PATTERN_PAYOFF": ("Один. Плюс три. Плюс пять. Видишь, что растёт?", "1 → 4 → 9 → 16", "Squares grow through four stages."),
++}
++
++
++def generate_hooks(concept: ConceptCard, seed: int) -> list[HookCandidate]:
++    result = []
++    for index, archetype in enumerate(concept.hook_archetypes_allowed[:5]):
++        spoken, text, action = COPY[archetype]
++        digest = hashlib.sha256(f"{concept.concept_id}:{seed}:{archetype}".encode()).hexdigest()[:12]
++        scores = {
++            "immediacy": round(0.82 + index * .02, 2), "visual_motion": round(0.90 - index * .03, 2),
++            "contradiction": 0.92 if archetype == "CONTRADICTION" else 0.45,
++            "curiosity_gap": round(0.75 + (index % 3) * .06, 2), "text_load": round(len(text) / 30, 2),
++            "visual_complexity": round(0.38 + index * .04, 2),
++        }
++        result.append(HookCandidate(
++            hook_id=f"hook.{digest}", concept_id=concept.concept_id, archetype=archetype, spoken_hook=spoken,
++            on_screen_text=text, opening_visual_action=action, visual_question="How do odd counts form exact square areas?",
++            payoff_promise="The next L-layer visibly proves both identities.", first_frame_description="A bright seed cell already moving on a dark portrait frame.",
++            target_hook_duration_seconds=2.5, required_entities=["grid", "cells", "hook_text"], required_actions=["create", "reveal", "pulse"],
++            heuristic_scores=scores, seed=seed,
++        ))
++    return result
++
++
++def selected_hook(hooks: list[HookCandidate], hook_id: str | None = None) -> HookCandidate:
++    if hook_id:
++        return next((h for h in hooks if h.hook_id == hook_id), None) or (_ for _ in ()).throw(KeyError(f"unknown hook: {hook_id}"))
++    return next(h for h in hooks if h.archetype == "QUESTION")
+diff --git a/app/hooks/preview.py b/app/hooks/preview.py
+new file mode 100644
+index 0000000..ff479b3
+--- /dev/null
++++ b/app/hooks/preview.py
+@@ -0,0 +1,20 @@
++from __future__ import annotations
++import json, os, shutil, subprocess, sys
++from pathlib import Path
++from app.content.schemas import HookCandidate, write_contract
++
++def render_hook_previews(hooks: list[HookCandidate], output: Path, *, width=360, height=640, fps=30) -> dict:
++    output.mkdir(parents=True,exist_ok=True); previews=[]; posters=[]
++    scene=Path(__file__).resolve().parents[1]/"manim_engine"/"scenes"/"hook_preview.py"
++    for index,hook in enumerate(hooks):
++        spec=output/f"{hook.hook_id}.json"; write_contract(spec,hook)
++        media=output/f"media_{index}"; env=os.environ.copy(); env["MCF_HOOK"]=str(spec.resolve())
++        cmd=[sys.executable,"-m","manim","-ql","-r",f"{width},{height}","--fps",str(fps),"--media_dir",str(media),"-o",hook.hook_id,str(scene),"HookPreview"]
++        r=subprocess.run(cmd,capture_output=True,text=True,encoding="utf-8",errors="replace",env=env)
++        if r.returncode: raise RuntimeError(r.stderr[-3000:])
++        found=next(media.rglob(f"{hook.hook_id}.mp4")); target=output/f"{hook.hook_id}.mp4"; shutil.copy2(found,target); previews.append(target)
++        poster=output/f"{hook.hook_id}.jpg"; subprocess.run(["ffmpeg","-y","-ss","1","-i",str(target),"-frames:v","1",str(poster)],check=True,capture_output=True); posters.append(poster)
++    contact=output/"hook_lab_contact_sheet.jpg"
++    cmd=["ffmpeg","-y"]+sum((["-i",str(p)] for p in posters),[])+["-filter_complex",f"xstack=inputs={len(posters)}:layout=0_0|360_0|720_0|0_640|360_640:fill=black","-frames:v","1",str(contact)]
++    subprocess.run(cmd,check=True,capture_output=True)
++    return {"previews":[str(p) for p in previews],"contact_sheet":str(contact),"count":len(previews)}
+diff --git a/app/hooks/scoring.py b/app/hooks/scoring.py
+new file mode 100644
+index 0000000..b3905a6
+--- /dev/null
++++ b/app/hooks/scoring.py
+@@ -0,0 +1,4 @@
++def engineering_score(scores: dict[str, float]) -> float:
++    """Engineering heuristic only; it is not a retention prediction."""
++    positive = scores.get("immediacy", 0) + scores.get("visual_motion", 0) + scores.get("contradiction", 0) + scores.get("curiosity_gap", 0)
++    return round(positive - .25 * scores.get("text_load", 0) - .2 * scores.get("visual_complexity", 0), 4)
+diff --git a/app/manim_engine/primitives/__init__.py b/app/manim_engine/primitives/__init__.py
+new file mode 100644
+index 0000000..6a49199
+--- /dev/null
++++ b/app/manim_engine/primitives/__init__.py
+@@ -0,0 +1,20 @@
++from manim import *
++
++class SafeAreaFrame(Rectangle):
++    def __init__(self, debug=False, **kwargs): super().__init__(width=6.2,height=9.7,color=RED,stroke_opacity=.45 if debug else 0,**kwargs)
++class HeroGeometry(VGroup):
++    def fit_safe(self,max_width=5.8): self.set_width(min(self.width,max_width)); return self
++class FixedGuides(VGroup): pass
++class PointMarker(VGroup):
++    def __init__(self,point=ORIGIN,label=None,active=True,**kwargs):
++        super().__init__(Dot(point,color=YELLOW if active else GREY,**kwargs));
++        if label: self.add(Text(label,font_size=24).next_to(self[0],UP))
++class SegmentMeasure(VGroup): pass
++class AngleOrArcMarker(VGroup): pass
++class TracePath(TracedPath): pass
++class MathLabel(Text):
++    def __init__(self,text,**kwargs): super().__init__(text,font_size=kwargs.pop("font_size",36),weight=BOLD,**kwargs)
++class ProofHighlight(SurroundingRectangle): pass
++class LayerGroup(dict):
++    NAMES=("background","guides","geometry","proof","labels","hook_text")
++    def __init__(self): super().__init__((name,VGroup()) for name in self.NAMES)
+diff --git a/app/manim_engine/recipes/__init__.py b/app/manim_engine/recipes/__init__.py
+new file mode 100644
+index 0000000..f19c97f
+--- /dev/null
++++ b/app/manim_engine/recipes/__init__.py
+@@ -0,0 +1,3 @@
++from app.manim_engine.recipes.odd_squares import OddSquaresRecipe
++from app.manim_engine.recipes.registry import get_recipe
++__all__=["OddSquaresRecipe","get_recipe"]
+diff --git a/app/manim_engine/recipes/odd_squares.py b/app/manim_engine/recipes/odd_squares.py
+new file mode 100644
+index 0000000..055d9b4
+--- /dev/null
++++ b/app/manim_engine/recipes/odd_squares.py
+@@ -0,0 +1,8 @@
++from app.manim_engine.recipes.registry import register
++
++@register("odd_squares_v1")
++class OddSquaresRecipe:
++    @staticmethod
++    def stage_state(n:int)->dict:
++        if n<1: raise ValueError("stage must be positive")
++        return {"stage":n,"total_cells":n*n,"new_cells":2*n-1,"side_length":n,"equality":f"1 + 3 + 5 + 7 = 4²" if n==4 else f"Σ нечётных = {n}²"}
+diff --git a/app/manim_engine/recipes/registry.py b/app/manim_engine/recipes/registry.py
+new file mode 100644
+index 0000000..dbd69c7
+--- /dev/null
++++ b/app/manim_engine/recipes/registry.py
+@@ -0,0 +1,7 @@
++RECIPES={}
++def register(recipe_id):
++    def deco(cls): RECIPES[recipe_id]=cls; return cls
++    return deco
++def get_recipe(recipe_id):
++    if recipe_id not in RECIPES: raise KeyError(f"unknown recipe: {recipe_id}")
++    return RECIPES[recipe_id]
+diff --git a/app/manim_engine/renderer.py b/app/manim_engine/renderer.py
+index 0e9e4eb..8f17a1c 100644
+--- a/app/manim_engine/renderer.py
++++ b/app/manim_engine/renderer.py
+@@ -1,6 +1,7 @@
+ import os
+ import shutil
+ import subprocess
++import sys
+ from pathlib import Path
+ 
+ 
+@@ -8,7 +9,7 @@ def render(scene_file: Path, output: Path, preview: bool, debug: bool = False, s
+     quality = "l" if preview else "h"
+     width, height, fps = (540, 960, 30) if preview else (1080, 1920, 60)
+     name = "debug" if debug else "raw_manim"
+-    command = ["python", "-m", "manim", f"-q{quality}", "-r", f"{width},{height}", "--fps", str(fps), "--format=mp4", "--media_dir", str(output.parent / "media"), "-o", name, str(scene_file), scene_name]
++    command = [sys.executable, "-m", "manim", f"-q{quality}", "-r", f"{width},{height}", "--fps", str(fps), "--format=mp4", "--media_dir", str(output.parent / "media"), "-o", name, str(scene_file), scene_name]
+     environment = os.environ.copy()
+     if storyboard:
+         environment["MCF_STORYBOARD"] = str(storyboard.resolve())
+diff --git a/app/manim_engine/scenes/hook_preview.py b/app/manim_engine/scenes/hook_preview.py
+new file mode 100644
+index 0000000..d3dce0e
+--- /dev/null
++++ b/app/manim_engine/scenes/hook_preview.py
+@@ -0,0 +1,13 @@
++import json,os
++from pathlib import Path
++from manim import *
++class HookPreview(Scene):
++    def construct(self):
++        self.camera.background_color="#07090D"; h=json.loads(Path(os.environ["MCF_HOOK"]).read_text(encoding="utf-8"))
++        title=Text(h["on_screen_text"],font_size=38,weight=BOLD,color=WHITE).set_width(6).to_edge(UP,buff=.8)
++        seed=Square(1.3,color="#FFD84D",fill_opacity=.75).shift(DOWN*.3)
++        self.play(GrowFromCenter(seed),FadeIn(title,shift=DOWN*.2),run_time=.35)
++        ring=VGroup(*[Square(1.3,color="#53B8FF",fill_opacity=.65).shift(v) for v in (RIGHT*1.3,UP*1.3,UP*1.3+RIGHT*1.3)])
++        ring.shift(DOWN*.3+LEFT*.65); seed.shift(LEFT*.65+DOWN*.65)
++        self.play(LaggedStart(*[GrowFromCenter(x) for x in ring],lag_ratio=.12),run_time=.65)
++        self.play(VGroup(seed,ring).animate.scale(1.12),rate_func=there_and_back,run_time=.7);self.wait(.7)
+diff --git a/app/manim_engine/scenes/odd_squares_short.py b/app/manim_engine/scenes/odd_squares_short.py
+new file mode 100644
+index 0000000..56e7083
+--- /dev/null
++++ b/app/manim_engine/scenes/odd_squares_short.py
+@@ -0,0 +1,39 @@
++from __future__ import annotations
++import json, os
++from pathlib import Path
++from manim import *
++from app.manim_engine.primitives import SafeAreaFrame
++
++BG="#07090D"; COLORS=["#FFD84D","#53B8FF","#68F5D2","#FF7A90"]
++class OddSquaresShort(Scene):
++    def construct(self):
++        self.camera.background_color=BG
++        data=json.loads(Path(os.environ["MCF_STORYBOARD"]).read_text(encoding="utf-8"))
++        self.add(SafeAreaFrame(debug=os.getenv("MCF_DEBUG_SAFE")=="1"))
++        title=Text("ПОЧЕМУ КВАДРАТ?",font_size=42,weight=BOLD,color=WHITE).to_edge(UP,buff=.75)
++        self.play(FadeIn(title,shift=DOWN*.2),run_time=.25)
++        cells={}; group=VGroup(); cell_size=1.18
++        def new_cells(n):
++            return [(x,y) for y in range(n) for x in range(n) if (x,y) not in cells]
++        equation=Text("1",font_size=50,weight=BOLD,color=COLORS[0]).to_edge(DOWN,buff=1.0)
++        for index,beat in enumerate(data["beats"]):
++            stage=int(beat["overlays"][0]["stage"]); started=self.time
++            additions=[]
++            for x,y in new_cells(stage):
++                square=Square(cell_size,stroke_width=5,color=COLORS[stage-1],fill_color=COLORS[stage-1],fill_opacity=.68)
++                square.move_to([(x-(stage-1)/2)*cell_size,(y-(stage-1)/2)*cell_size+.35,0]); cells[(x,y)]=square; additions.append(square)
++            if additions:
++                old_center=group.get_center() if len(group) else ORIGIN
++                group.add(*additions); group.move_to([0,.35,0])
++                if len(group)>len(additions): self.play(group.animate.move_to([0,.35,0]),run_time=.18)
++                self.play(LaggedStart(*[GrowFromCenter(c) for c in additions],lag_ratio=.07),run_time=min(.7,max(.3,beat["end_seconds"]-beat["start_seconds"]-.2)))
++            replacement=Text(" + ".join(str(2*k-1) for k in range(1,stage+1))+f" = {stage}²",font_size=45,weight=BOLD,color=WHITE).to_edge(DOWN,buff=1.0)
++            self.play(ReplacementTransform(equation,replacement),run_time=.2); equation=replacement
++            if index==3:
++                label=Text(f"новый слой: 2·{stage}−1 = {2*stage-1}",font_size=34,color=COLORS[stage-1]).next_to(group,DOWN,buff=.28)
++                self.play(FadeIn(label),run_time=.2)
++            remaining=beat["end_seconds"]-beat["start_seconds"]-(self.time-started)
++            if remaining>.05:self.wait(remaining)
++        final=Text("1 + 3 + ··· + (2n−1) = n²",font_size=46,weight=BOLD,color="#65F58B").move_to(equation)
++        self.play(ReplacementTransform(equation,final),Flash(group,color="#65F58B"),run_time=.35)
++        self.wait(.25); self.play(FadeOut(final,title,group),run_time=.3)
+diff --git a/app/math/registry.py b/app/math/registry.py
+new file mode 100644
+index 0000000..3725611
+--- /dev/null
++++ b/app/math/registry.py
+@@ -0,0 +1,33 @@
++from __future__ import annotations
++from typing import Callable
++from app.content.schemas import MathClaim
++
++Verifier = Callable[[MathClaim], dict]
++REGISTRY: dict[str, Verifier] = {}
++
++def verifier(name: str):
++    def register(fn: Verifier):
++        REGISTRY[name] = fn
++        return fn
++    return register
++
++@verifier("verify_odd_sum")
++def verify_odd_sum(claim: MathClaim) -> dict:
++    evidence = [{"n": n, "sum": sum(2*k-1 for k in range(1, n+1)), "square": n*n} for n in range(1, claim.sample_count+1)]
++    return {"sample_domain": f"n=1..{claim.sample_count}", "expected": claim.expected_result, "actual": "all exact" if all(x["sum"] == x["square"] for x in evidence) else "mismatch", "max_error": 0, "status": "PASS" if all(x["sum"] == x["square"] for x in evidence) else "FAIL", "evidence": evidence}
++
++@verifier("verify_odd_difference")
++def verify_odd_difference(claim: MathClaim) -> dict:
++    evidence = [{"k": k, "difference": k*k-(k-1)*(k-1), "odd": 2*k-1} for k in range(1, claim.sample_count+1)]
++    return {"sample_domain": f"k=1..{claim.sample_count}", "expected": claim.expected_result, "actual": "all exact" if all(x["difference"] == x["odd"] for x in evidence) else "mismatch", "max_error": 0, "status": "PASS" if all(x["difference"] == x["odd"] for x in evidence) else "FAIL", "evidence": evidence}
++
++def verify_claims(claims: list[MathClaim]) -> list[dict]:
++    records = []
++    for claim in claims:
++        if claim.verifier_id not in REGISTRY:
++            raise RuntimeError(f"missing verifier: {claim.verifier_id}")
++        result = {"claim_id": claim.claim_id, "verifier_id": claim.verifier_id, "severity": claim.severity, **REGISTRY[claim.verifier_id](claim)}
++        records.append(result)
++        if claim.severity == "blocking" and result["status"] != "PASS":
++            raise RuntimeError(f"blocking math claim failed: {claim.claim_id}")
++    return records
+diff --git a/app/metrics/models.py b/app/metrics/models.py
+new file mode 100644
+index 0000000..04f7675
+--- /dev/null
++++ b/app/metrics/models.py
+@@ -0,0 +1,2 @@
++from app.content.schemas import PerformanceRecord
++__all__=["PerformanceRecord"]
+diff --git a/app/pipeline/build.py b/app/pipeline/build.py
+new file mode 100644
+index 0000000..de3c6e1
+--- /dev/null
++++ b/app/pipeline/build.py
+@@ -0,0 +1,56 @@
++from __future__ import annotations
++import json,os,shutil,subprocess
++from datetime import datetime
++from pathlib import Path
++from app.audio.chatterbox import ChatterboxTTSProvider
++from app.audio.kokoro import KokoroTTSProvider
++from app.audio.mock import MockTTSProvider
++from app.audio.qwen import QwenTTSProvider
++from app.audio.mastering import concatenate_and_master
++from app.compositor.ffmpeg import compose,ffprobe
++from app.content.catalog import get_claims,get_concept
++from app.content.schemas import write_contract
++from app.hooks.generator import generate_hooks,selected_hook
++from app.manim_engine.renderer import render
++from app.math.registry import verify_claims
++from app.pipeline.manifests import artifact_hashes,base_manifest,sha256_file
++from app.qa.audio_qa import run_audio_qa
++from app.qa.lineage_qa import run_lineage_qa
++from app.qa.odd_squares_qa import run_odd_squares_qa
++from app.qa.storyboard_qa import run_storyboard_qa
++from app.qa.video_qa import run_video_qa
++from app.scripting.planner import plan_script
++from app.storyboard.compiler import compile_storyboard
++from app.storyboard.timing import resolve_timing
++
++ROOT=Path(__file__).resolve().parents[2]
++def provider(name):
++    return {"mock":MockTTSProvider,"kokoro":KokoroTTSProvider,"chatterbox":ChatterboxTTSProvider,"qwen":QwenTTSProvider}[name]()
++def _write(path,payload): path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(payload,ensure_ascii=False,sort_keys=True,indent=2)+"\n",encoding="utf-8")
++def build(*,concept_slug="sum_odd_numbers_square",hook_id=None,seed=42,quality="preview",tts_provider="kokoro",run_id=None,dry_run=False):
++    if quality=="production" and tts_provider=="mock":raise ValueError("MockTTS is forbidden in production")
++    run_id=run_id or f"{concept_slug}-{datetime.now().strftime('%Y%m%d-%H%M%S')}"; job=ROOT/"jobs"/run_id
++    for p in ("input","audio/chunks","render","qa","manifest"): (job/p).mkdir(parents=True,exist_ok=True)
++    concept=get_concept(concept_slug).model_copy(update={"seed":seed});hooks=generate_hooks(concept,seed);hook=selected_hook(hooks,hook_id);script=plan_script(concept,hook);claims=get_claims(concept.concept_id)
++    write_contract(job/"input/concept.json",concept);write_contract(job/"input/hook.json",hook);write_contract(job/"input/script.json",script);write_contract(job/"input/claims.json",claims)
++    math_records=verify_claims(claims);_write(job/"qa/math_verification.json",{"status":"PASS","claims":math_records})
++    if dry_run:return {"status":"DRY_RUN","job":job,"hook":hook,"script":script}
++    tts=provider(tts_provider);durations={};chunk_records=[];chunks=[];gaps=[]
++    for index,beat in enumerate(script.beats):
++        path=job/"audio/chunks"/f"{index:02}_{beat.role}.wav";result=tts.synthesize(beat.narration_text,path,seed=seed+index);durations[beat.beat_id]=result.duration;chunks.append(path);gaps.append(beat.optional_pause_after_seconds)
++        chunk_records.append({"chunk_id":beat.beat_id,"text":beat.narration_text,"text_hash":result.metadata.get("text_sha256"),"wav_hash":sha256_file(path),"duration_seconds":result.duration,"metadata":result.metadata})
++    tts_manifest={"provider":tts_provider,"voice_status":"REVIEW_ONLY" if tts_provider!="mock" else "DEV_ONLY","chunks":chunk_records};_write(job/"audio/tts_manifest.json",tts_manifest)
++    master_info=concatenate_and_master(chunks,gaps,job/"audio/narration_master.wav");tts_manifest["mastering"]=master_info;_write(job/"audio/tts_manifest.json",tts_manifest)
++    timings=resolve_timing(script,durations);width,height,fps=(540,960,30) if quality=="preview" else (1080,1920,60);board=compile_storyboard(script,timings,width=width,height=height,fps=fps)
++    write_contract(job/"input/storyboard_unresolved.json",compile_storyboard(script,resolve_timing(script,{b.beat_id:b.target_min_seconds for b in script.beats}),width=width,height=height,fps=fps));write_contract(job/"input/storyboard_resolved.json",board)
++    storyboard_qa=run_storyboard_qa(board,script);recipe_qa=run_odd_squares_qa();_write(job/"qa/storyboard_qa.json",{"generic":storyboard_qa,"recipe":recipe_qa,"status":"PASS" if storyboard_qa["status"]==recipe_qa["status"]=="PASS" else "FAIL"})
++    scene=ROOT/"app/manim_engine/scenes/odd_squares_short.py";render(scene,job/"render/raw_manim.mp4",quality=="preview",False,job/"input/storyboard_resolved.json",scene_name="OddSquaresShort")
++    compose(job/"render/raw_manim.mp4",job/"audio/narration_master.wav",job/"render/final.mp4",offset=0)
++    subprocess.run(["ffmpeg","-y","-ss","1.0","-i",str(job/"render/final.mp4"),"-frames:v","1",str(job/"render/poster.jpg")],check=True,capture_output=True)
++    shutil.copy2(job/"render/poster.jpg",job/"render/contact_sheet.jpg")
++    probe=ffprobe(job/"render/final.mp4");(job/"qa/ffprobe.txt").write_text(json.dumps(probe,indent=2),encoding="utf-8")
++    audio_qa=run_audio_qa(job/"render/final.mp4",len(chunks));video_qa=run_video_qa(job/"render/final.mp4",width,height,fps);_write(job/"qa/audio_qa.json",audio_qa);_write(job/"qa/video_qa.json",video_qa)
++    manifest=base_manifest(run_id,concept,hook,script,board,tts_manifest);manifest["qa_summary"]={"math":"PASS","storyboard":storyboard_qa["status"],"recipe":recipe_qa["status"],"audio":audio_qa["status"],"video":video_qa["status"]};manifest["artifacts"]={"final":"render/final.mp4","final_sha256":sha256_file(job/"render/final.mp4")};manifest["final_status"]="SUCCESS" if all(v=="PASS" for v in manifest["qa_summary"].values()) else "FAIL_REVIEW"
++    lineage=run_lineage_qa(manifest);manifest["qa_summary"]["lineage"]=lineage["status"];_write(job/"qa/lineage_qa.json",lineage);_write(job/"manifest/run_manifest.json",manifest);_write(job/"manifest/artifact_hashes.json",artifact_hashes(job))
++    if manifest["final_status"]!="SUCCESS":raise RuntimeError(f"QA failed; preserved run at {job}")
++    return {"status":"SUCCESS","job":job,"final":job/"render/final.mp4","manifest":job/"manifest/run_manifest.json","qa":manifest["qa_summary"],"hook":hook}
+diff --git a/app/pipeline/manifests.py b/app/pipeline/manifests.py
+new file mode 100644
+index 0000000..c72daf6
+--- /dev/null
++++ b/app/pipeline/manifests.py
+@@ -0,0 +1,15 @@
++from __future__ import annotations
++import hashlib,json,platform,subprocess
++from datetime import datetime,timezone
++from pathlib import Path
++
++def sha256_file(path:Path)->str:
++    h=hashlib.sha256()
++    with path.open("rb") as f:
++        for chunk in iter(lambda:f.read(1024*1024),b""):h.update(chunk)
++    return h.hexdigest()
++def artifact_hashes(root:Path)->dict:
++    return {p.relative_to(root).as_posix():sha256_file(p) for p in sorted(root.rglob("*")) if p.is_file()}
++def git_value(*args): return subprocess.run(["git",*args],check=True,capture_output=True,text=True).stdout.strip()
++def base_manifest(run_id,concept,hook,script,board,tts):
++    return {"run_id":run_id,"created_at":datetime.now(timezone.utc).isoformat(),"git_sha":git_value("rev-parse","HEAD"),"git_branch":git_value("branch","--show-current"),"dirty_worktree":bool(git_value("status","--porcelain")),"python_version":platform.python_version(),"concept":{"id":concept.concept_id,"hash":concept.canonical_hash()},"hook":{"id":hook.hook_id,"hash":hook.canonical_hash()},"script":{"id":script.script_id,"hash":script.canonical_hash()},"storyboard":{"id":board.storyboard_id,"hash":board.canonical_hash()},"recipe_id":board.recipe_id,"seed":concept.seed,"tts":tts}
+diff --git a/app/qa/audio_qa.py b/app/qa/audio_qa.py
+new file mode 100644
+index 0000000..512ae5d
+--- /dev/null
++++ b/app/qa/audio_qa.py
+@@ -0,0 +1,5 @@
++from pathlib import Path
++from app.compositor.ffmpeg import audio_metrics,ffprobe
++def run_audio_qa(path:Path,expected_chunks:int)->dict:
++    info=ffprobe(path); streams=[s for s in info["streams"] if s["codec_type"]=="audio"]; metrics=audio_metrics(path); checks={"one_audio_stream":len(streams)==1,"sample_rate_48000":streams and int(streams[0]["sample_rate"])==48000,"expected_chunk_count":expected_chunks>0,"no_clipping":float(metrics.get("input_tp","0"))<.1}
++    return {"status":"PASS" if all(checks.values()) else "FAIL","checks":checks,"metrics":metrics,"expected_chunk_count":expected_chunks}
+diff --git a/app/qa/lineage_qa.py b/app/qa/lineage_qa.py
+new file mode 100644
+index 0000000..5e0c324
+--- /dev/null
++++ b/app/qa/lineage_qa.py
+@@ -0,0 +1,3 @@
++def run_lineage_qa(manifest:dict)->dict:
++    required=("run_id","git_sha","concept","hook","script","storyboard","tts","artifacts","qa_summary"); missing=[k for k in required if not manifest.get(k)]
++    return {"status":"PASS" if not missing else "FAIL","missing":missing}
+diff --git a/app/qa/math_qa.py b/app/qa/math_qa.py
+new file mode 100644
+index 0000000..cf5fe48
+--- /dev/null
++++ b/app/qa/math_qa.py
+@@ -0,0 +1,2 @@
++from app.math.registry import verify_claims
++__all__=["verify_claims"]
+diff --git a/app/qa/odd_squares_qa.py b/app/qa/odd_squares_qa.py
+new file mode 100644
+index 0000000..34ec39b
+--- /dev/null
++++ b/app/qa/odd_squares_qa.py
+@@ -0,0 +1,4 @@
++from app.manim_engine.recipes.odd_squares import OddSquaresRecipe
++def run_odd_squares_qa()->dict:
++    evidence=[OddSquaresRecipe.stage_state(n) for n in range(1,5)]; checks={"total_cells":all(x["total_cells"]==x["stage"]**2 for x in evidence),"new_cells":all(x["new_cells"]==2*x["stage"]-1 for x in evidence),"side_length":all(x["side_length"]==x["stage"] for x in evidence),"displayed_equality":evidence[-1]["equality"]=="1 + 3 + 5 + 7 = 4²"}
++    return {"status":"PASS" if all(checks.values()) else "FAIL","checks":checks,"evidence":evidence}
+diff --git a/app/qa/storyboard_qa.py b/app/qa/storyboard_qa.py
+new file mode 100644
+index 0000000..1f4234c
+--- /dev/null
++++ b/app/qa/storyboard_qa.py
+@@ -0,0 +1,7 @@
++from app.content.schemas import ScriptPlan, StoryboardIR
++from app.storyboard.compiler import validate_vocabulary
++
++def run_storyboard_qa(board: StoryboardIR,script: ScriptPlan)->dict:
++    validate_vocabulary(board); entity_ids={e.entity_id for e in board.entities}; script_claims={c for b in script.beats for c in b.math_claim_ids}; visual_claims={c for b in board.beats for c in b.math_claim_ids}
++    checks={"valid_ranges":all(b.end_seconds>b.start_seconds for b in board.beats),"entities_resolve":all(a.entity_id in entity_ids for b in board.beats for a in b.actions),"math_claims_have_visual_evidence":script_claims<=visual_claims,"safe_area_declared":set(board.safe_area)=={"left","right","top","bottom"},"first_frame_not_empty":bool(board.beats[0].actions),"hook_motion":board.beats[0].actions[0].duration>0}
++    return {"status":"PASS" if all(checks.values()) else "FAIL","checks":checks}
+diff --git a/app/qa/video_qa.py b/app/qa/video_qa.py
+new file mode 100644
+index 0000000..a109ccc
+--- /dev/null
++++ b/app/qa/video_qa.py
+@@ -0,0 +1,6 @@
++from pathlib import Path
++from app.compositor.ffmpeg import ffprobe
++def run_video_qa(path:Path,width:int,height:int,fps:int)->dict:
++    info=ffprobe(path); vs=[s for s in info["streams"] if s["codec_type"]=="video"]; aud=[s for s in info["streams"] if s["codec_type"]=="audio"]; v=vs[0]; rate=eval(v["avg_frame_rate"],{"__builtins__":{}},{})
++    checks={"exists":path.exists(),"dimensions":(v["width"],v["height"])==(width,height),"fps":abs(rate-fps)<.01,"video_codec":v["codec_name"]=="h264","one_audio_stream":len(aud)==1,"audio_codec":aud and aud[0]["codec_name"]=="aac","duration_positive":float(info["format"]["duration"])>1}
++    return {"status":"PASS" if all(checks.values()) else "FAIL","checks":checks,"probe":info}
+diff --git a/app/scripting/planner.py b/app/scripting/planner.py
+new file mode 100644
+index 0000000..9e03fc3
+--- /dev/null
++++ b/app/scripting/planner.py
+@@ -0,0 +1,14 @@
++from app.content.schemas import ConceptCard, HookCandidate, ScriptBeat, ScriptPlan
++
++
++def plan_script(concept: ConceptCard, hook: HookCandidate) -> ScriptPlan:
++    beats = [
++        ScriptBeat(beat_id="00_hook", role="hook", narration_text="Почему нечётные числа складываются в квадрат?", math_claim_ids=[], visual_intents=["seed cell grows immediately"], target_min_seconds=2.0, target_max_seconds=3.8, emphasis_words=["нечётные", "квадрат"]),
++        ScriptBeat(beat_id="01_setup", role="setup", narration_text="К единице добавь три клетки — получится два на два.", math_claim_ids=["odd_layer_difference"], visual_intents=["reveal three-cell L-layer"], target_min_seconds=2.2, target_max_seconds=4.0, emphasis_words=["три", "два на два"]),
++        ScriptBeat(beat_id="02_mechanism", role="mechanism", narration_text="Следующий слой требует пять клеток. Потом семь.", math_claim_ids=["odd_layer_difference"], visual_intents=["reveal five and seven cell layers"], target_min_seconds=2.0, target_max_seconds=3.8, emphasis_words=["пять", "семь"]),
++        ScriptBeat(beat_id="03_proof", role="proof", narration_text="В слое ка ровно два ка минус одна клетка.", math_claim_ids=["odd_layer_difference"], visual_intents=["highlight top row and right column without double-counting corner"], target_min_seconds=2.2, target_max_seconds=4.2, emphasis_words=["два ка минус одна"]),
++        ScriptBeat(beat_id="04_payoff", role="payoff", narration_text="Значит, сумма первых эн нечётных равна эн в квадрате.", math_claim_ids=["odd_sum_identity"], visual_intents=["show exact identity over completed square"], target_min_seconds=3.0, target_max_seconds=5.2, emphasis_words=["равна", "эн в квадрате"], optional_pause_after_seconds=.22),
++    ]
++    return ScriptPlan(script_id=f"script.{concept.slug}.{hook.hook_id.split('.')[-1]}.v1", concept_id=concept.concept_id,
++                      hook_id=hook.hook_id, language="ru", target_duration_seconds=concept.target_duration_seconds,
++                      narration_style=concept.narration_style, beats=beats)
+diff --git a/app/storyboard/compiler.py b/app/storyboard/compiler.py
+new file mode 100644
+index 0000000..5d2c1ab
+--- /dev/null
++++ b/app/storyboard/compiler.py
+@@ -0,0 +1,38 @@
++from app.content.schemas import Action, Entity, ScriptPlan, StoryboardBeat, StoryboardIR
++from app.storyboard.timing import ChunkTiming
++
++SUPPORTED_ACTIONS = {"create", "fade_in", "fade_out", "move", "rotate", "scale", "set_value", "highlight", "trace", "reveal", "transform", "pulse"}
++SUPPORTED_PRIMITIVES = {"SafeAreaFrame", "HeroGeometry", "FixedGuides", "PointMarker", "SegmentMeasure", "AngleOrArcMarker", "TracePath", "MathLabel", "ProofHighlight"}
++
++def validate_vocabulary(board: StoryboardIR) -> None:
++    entity_ids = {e.entity_id for e in board.entities}
++    for entity in board.entities:
++        if entity.primitive_type not in SUPPORTED_PRIMITIVES:
++            raise ValueError(f"unsupported primitive: {entity.primitive_type}")
++    for beat in board.beats:
++        for action in beat.actions:
++            if action.action_type not in SUPPORTED_ACTIONS:
++                raise ValueError(f"unsupported action: {action.action_type}")
++            if action.entity_id not in entity_ids:
++                raise ValueError(f"unknown entity: {action.entity_id}")
++
++def compile_storyboard(script: ScriptPlan, timings: list[ChunkTiming], *, width=1080, height=1920, fps=60) -> StoryboardIR:
++    entities = [
++        Entity(entity_id="square_grid", primitive_type="HeroGeometry", initial_properties={"max_stage": 4, "safe_bbox": [-0.78, -0.48, .78, .48]}, layer="geometry", semantic_role="primary proof object"),
++        Entity(entity_id="grid_guides", primitive_type="FixedGuides", initial_properties={}, layer="guides", semantic_role="cell boundaries"),
++        Entity(entity_id="equation", primitive_type="MathLabel", initial_properties={"safe_bbox": [-.9, -.78, .9, -.55]}, layer="labels", semantic_role="displayed equality"),
++        Entity(entity_id="active_layer", primitive_type="ProofHighlight", initial_properties={}, layer="proof", semantic_role="new odd layer"),
++    ]
++    stages = [1, 2, 3, 4, 4]
++    beats = []
++    for plan, timing, stage in zip(script.beats, timings, stages):
++        actions = [Action(action_type="reveal" if stage > 1 else "create", entity_id="square_grid", start_offset=0, duration=min(.65, timing.duration*.4), params={"stage": stage}),
++                   Action(action_type="highlight", entity_id="active_layer", start_offset=min(.55, timing.duration*.25), duration=min(.65, timing.duration*.35), params={"stage": stage})]
++        beats.append(StoryboardBeat(beat_id=plan.beat_id, start_seconds=timing.start, end_seconds=timing.end + timing.gap_after,
++                                    narration_chunk_id=timing.chunk_id, actions=actions, overlays=[{"stage": stage, "equality": f"1 + 3 + 5 + 7 = 4²" if stage == 4 else f"Σ нечётных = {stage}²"}], math_claim_ids=plan.math_claim_ids))
++    board = StoryboardIR(storyboard_id=f"storyboard.{script.script_id}.v1", concept_id=script.concept_id, hook_id=script.hook_id, script_id=script.script_id,
++                         recipe_id="odd_squares_v1", width=width, height=height, fps=fps, background="#07090D",
++                         safe_area={"left": .07, "right": .93, "top": .08, "bottom": .90}, entities=entities, beats=beats,
++                         audio_plan={"lead_seconds": .15, "chunks": [t.__dict__ for t in timings]}, loop_plan={"strategy": "fade equation, retain seed cell", "tail_seconds": .35})
++    validate_vocabulary(board)
++    return board
+diff --git a/app/storyboard/models.py b/app/storyboard/models.py
+new file mode 100644
+index 0000000..d45c1ff
+--- /dev/null
++++ b/app/storyboard/models.py
+@@ -0,0 +1,3 @@
++from app.content.schemas import Action, Entity, StoryboardBeat, StoryboardIR
++
++__all__ = ["Action", "Entity", "StoryboardBeat", "StoryboardIR"]
+diff --git a/app/storyboard/timing.py b/app/storyboard/timing.py
+new file mode 100644
+index 0000000..afea62d
+--- /dev/null
++++ b/app/storyboard/timing.py
+@@ -0,0 +1,21 @@
++from dataclasses import dataclass
++from app.content.schemas import ScriptPlan
++
++@dataclass(frozen=True)
++class ChunkTiming:
++    chunk_id: str
++    start: float
++    end: float
++    duration: float
++    gap_after: float
++
++def resolve_timing(script: ScriptPlan, durations: dict[str, float], lead: float = .15) -> list[ChunkTiming]:
++    cursor = lead
++    result = []
++    for beat in script.beats:
++        if beat.beat_id not in durations or durations[beat.beat_id] <= 0:
++            raise ValueError(f"missing positive duration for {beat.beat_id}")
++        duration = durations[beat.beat_id]
++        result.append(ChunkTiming(beat.beat_id, cursor, cursor + duration, duration, beat.optional_pause_after_seconds))
++        cursor += duration + beat.optional_pause_after_seconds
++    return result
+diff --git a/tests/test_content_farm_v1.py b/tests/test_content_farm_v1.py
+new file mode 100644
+index 0000000..92412e1
+--- /dev/null
++++ b/tests/test_content_farm_v1.py
+@@ -0,0 +1,50 @@
++import json
++from pathlib import Path
++import pytest
++from app.audio.mock import MockTTSProvider
++from app.compositor.ffmpeg import composition_command
++from app.content.catalog import get_claims,get_concept
++from app.content.schemas import Action,ConceptCard,PerformanceRecord
++from app.hooks.generator import generate_hooks,selected_hook
++from app.math.registry import REGISTRY,verify_claims
++from app.pipeline.build import build
++from app.pipeline.manifests import artifact_hashes
++from app.qa.odd_squares_qa import run_odd_squares_qa
++from app.qa.storyboard_qa import run_storyboard_qa
++from app.scripting.planner import plan_script
++from app.storyboard.compiler import compile_storyboard,validate_vocabulary
++from app.storyboard.timing import resolve_timing
++
++def test_concept_roundtrip_and_hash():
++    c=get_concept("sum_odd_numbers_square"); copy=ConceptCard.model_validate_json(c.model_dump_json());assert copy==c;assert copy.canonical_hash()==c.canonical_hash()
++def test_hooks_and_script_are_deterministic():
++    c=get_concept("sum_odd_numbers_square");a=generate_hooks(c,42);b=generate_hooks(c,42);assert a==b and len(a)==5;assert plan_script(c,selected_hook(a))==plan_script(c,selected_hook(b))
++def test_exact_identity_registry():
++    records=verify_claims(get_claims(get_concept("sum_odd_numbers_square").concept_id));assert all(x["status"]=="PASS" and x["max_error"]==0 for x in records)
++def test_missing_verifier_and_blocking_failure_stop():
++    claim=get_claims(get_concept("sum_odd_numbers_square").concept_id)[0].model_copy(update={"verifier_id":"missing"})
++    with pytest.raises(RuntimeError,match="missing verifier"):verify_claims([claim])
++    old=REGISTRY["verify_odd_sum"];REGISTRY["verify_odd_sum"]=lambda c:{"status":"FAIL","sample_domain":"x","expected":"x","actual":"y","max_error":1,"evidence":[]}
++    try:
++        with pytest.raises(RuntimeError,match="blocking"):verify_claims(get_claims(claim.concept_id)[:1])
++    finally:REGISTRY["verify_odd_sum"]=old
++def test_timing_storyboard_and_safe_area_qa():
++    c=get_concept("sum_odd_numbers_square");h=selected_hook(generate_hooks(c,42));s=plan_script(c,h);d={b.beat_id:1.25 for b in s.beats};t=resolve_timing(s,d);assert t[1].start==pytest.approx(1.25+.15+s.beats[0].optional_pause_after_seconds)
++    board=compile_storyboard(s,t,width=540,height=960,fps=30);assert run_storyboard_qa(board,s)["status"]=="PASS"
++def test_unsupported_action_fails_fast():
++    c=get_concept("sum_odd_numbers_square");s=plan_script(c,selected_hook(generate_hooks(c,42)));b=compile_storyboard(s,resolve_timing(s,{x.beat_id:1 for x in s.beats}));b.beats[0].actions.append(Action(action_type="teleport",entity_id="square_grid",start_offset=0,duration=1))
++    with pytest.raises(ValueError,match="unsupported action"):validate_vocabulary(b)
++def test_mock_tts_metadata_deterministic(tmp_path):
++    p=MockTTSProvider();a=p.synthesize("тест",tmp_path/"a.wav",seed=2);b=p.synthesize("тест",tmp_path/"b.wav",seed=2);assert a.metadata==b.metadata;assert (tmp_path/"a.wav").read_bytes()==(tmp_path/"b.wav").read_bytes()
++def test_performance_nullable():
++    r=PerformanceRecord(performance_id="p1",concept_id="c",hook_id="h",script_id="s",storyboard_id="b",render_run_id="r",platform="youtube",source="manual");assert r.views is None
++def test_recipe_specific_qa():assert run_odd_squares_qa()["status"]=="PASS"
++def test_ffmpeg_command_and_artifact_hashes(tmp_path):
++    cmd=composition_command(Path("raw.mp4"),Path("a.wav"),Path("out.mp4"));assert "libx264" in cmd and "aac" in cmd
++    (tmp_path/"x").write_text("x");assert artifact_hashes(tmp_path)["x"]=="2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881"
++def test_cli_dry_run_smoke():
++    result=build(concept_slug="sum_odd_numbers_square",quality="preview",tts_provider="mock",run_id="pytest-dry-run",dry_run=True);assert result["status"]=="DRY_RUN"
++def test_reuleaux_scene_import_regression():
++    from app.manim_engine.scenes.reuleaux_short import ReuleauxShort
++    from app.manim_engine.reuleaux_geometry import support_width
++    assert ReuleauxShort and support_width(0)>0

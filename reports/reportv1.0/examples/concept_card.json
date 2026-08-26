@@ -1,0 +1,48 @@
+{
+  "audience": "curious general audience",
+  "canonical_claim_ids": [
+    "odd_sum_identity",
+    "odd_layer_difference"
+  ],
+  "concept_id": "concept.sum_odd_numbers_square.v1",
+  "difficulty": "introductory",
+  "hook_archetypes_allowed": [
+    "CONTRADICTION",
+    "IMPOSSIBLE_MOTION",
+    "QUESTION",
+    "HIDDEN_MECHANISM",
+    "PATTERN_PAYOFF"
+  ],
+  "language": "ru",
+  "loop_strategy": "fade equation, retain seed cell",
+  "math_verifier_ids": [
+    "verify_odd_sum",
+    "verify_odd_difference"
+  ],
+  "narration_style": "concise documentary Russian",
+  "one_sentence_idea": "Последовательные нечётные слои достраивают квадрат n на n.",
+  "preferred_primitive_tags": [
+    "HeroGeometry",
+    "FixedGuides",
+    "MathLabel",
+    "ProofHighlight"
+  ],
+  "recipe_id": "odd_squares_v1",
+  "schema_version": "1.0",
+  "seed": 42,
+  "slug": "sum_odd_numbers_square",
+  "source_notes": "Exact elementary identity.",
+  "status": "verified",
+  "target_duration_seconds": 17.0,
+  "title": "Нечётные числа собирают квадрат",
+  "topic_tags": [
+    "identity",
+    "visual-proof",
+    "number-pattern"
+  ],
+  "visual_affordances": [
+    "grid",
+    "L-layers",
+    "counting"
+  ]
+}

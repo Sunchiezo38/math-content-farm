@@ -1,0 +1,311 @@
+{
+  "audio_plan": {
+    "chunks": [
+      {
+        "chunk_id": "00_hook",
+        "duration": 3.725,
+        "end": 3.875,
+        "gap_after": 0.16,
+        "start": 0.15
+      },
+      {
+        "chunk_id": "01_setup",
+        "duration": 4.125,
+        "end": 8.16,
+        "gap_after": 0.16,
+        "start": 4.035
+      },
+      {
+        "chunk_id": "02_mechanism",
+        "duration": 3.8,
+        "end": 12.120000000000001,
+        "gap_after": 0.16,
+        "start": 8.32
+      },
+      {
+        "chunk_id": "03_proof",
+        "duration": 3.525,
+        "end": 15.805000000000001,
+        "gap_after": 0.16,
+        "start": 12.280000000000001
+      },
+      {
+        "chunk_id": "04_payoff",
+        "duration": 4.425,
+        "end": 20.39,
+        "gap_after": 0.22,
+        "start": 15.965000000000002
+      }
+    ],
+    "lead_seconds": 0.15
+  },
+  "background": "#07090D",
+  "beats": [
+    {
+      "actions": [
+        {
+          "action_type": "create",
+          "duration": 0.65,
+          "easing": "smooth",
+          "entity_id": "square_grid",
+          "params": {
+            "stage": 1
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.0
+        },
+        {
+          "action_type": "highlight",
+          "duration": 0.65,
+          "easing": "smooth",
+          "entity_id": "active_layer",
+          "params": {
+            "stage": 1
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.55
+        }
+      ],
+      "beat_id": "00_hook",
+      "end_seconds": 4.035,
+      "math_claim_ids": [],
+      "narration_chunk_id": "00_hook",
+      "overlays": [
+        {
+          "equality": "Σ нечётных = 1²",
+          "stage": 1
+        }
+      ],
+      "schema_version": "1.0",
+      "start_seconds": 0.15
+    },
+    {
+      "actions": [
+        {
+          "action_type": "reveal",
+          "duration": 0.65,
+          "easing": "smooth",
+          "entity_id": "square_grid",
+          "params": {
+            "stage": 2
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.0
+        },
+        {
+          "action_type": "highlight",
+          "duration": 0.65,
+          "easing": "smooth",
+          "entity_id": "active_layer",
+          "params": {
+            "stage": 2
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.55
+        }
+      ],
+      "beat_id": "01_setup",
+      "end_seconds": 8.32,
+      "math_claim_ids": [
+        "odd_layer_difference"
+      ],
+      "narration_chunk_id": "01_setup",
+      "overlays": [
+        {
+          "equality": "Σ нечётных = 2²",
+          "stage": 2
+        }
+      ],
+      "schema_version": "1.0",
+      "start_seconds": 4.035
+    },
+    {
+      "actions": [
+        {
+          "action_type": "reveal",
+          "duration": 0.65,
+          "easing": "smooth",
+          "entity_id": "square_grid",
+          "params": {
+            "stage": 3
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.0
+        },
+        {
+          "action_type": "highlight",
+          "duration": 0.65,
+          "easing": "smooth",
+          "entity_id": "active_layer",
+          "params": {
+            "stage": 3
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.55
+        }
+      ],
+      "beat_id": "02_mechanism",
+      "end_seconds": 12.280000000000001,
+      "math_claim_ids": [
+        "odd_layer_difference"
+      ],
+      "narration_chunk_id": "02_mechanism",
+      "overlays": [
+        {
+          "equality": "Σ нечётных = 3²",
+          "stage": 3
+        }
+      ],
+      "schema_version": "1.0",
+      "start_seconds": 8.32
+    },
+    {
+      "actions": [
+        {
+          "action_type": "reveal",
+          "duration": 0.65,
+          "easing": "smooth",
+          "entity_id": "square_grid",
+          "params": {
+            "stage": 4
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.0
+        },
+        {
+          "action_type": "highlight",
+          "duration": 0.65,
+          "easing": "smooth",
+          "entity_id": "active_layer",
+          "params": {
+            "stage": 4
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.55
+        }
+      ],
+      "beat_id": "03_proof",
+      "end_seconds": 15.965000000000002,
+      "math_claim_ids": [
+        "odd_layer_difference"
+      ],
+      "narration_chunk_id": "03_proof",
+      "overlays": [
+        {
+          "equality": "1 + 3 + 5 + 7 = 4²",
+          "stage": 4
+        }
+      ],
+      "schema_version": "1.0",
+      "start_seconds": 12.280000000000001
+    },
+    {
+      "actions": [
+        {
+          "action_type": "reveal",
+          "duration": 0.65,
+          "easing": "smooth",
+          "entity_id": "square_grid",
+          "params": {
+            "stage": 4
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.0
+        },
+        {
+          "action_type": "highlight",
+          "duration": 0.65,
+          "easing": "smooth",
+          "entity_id": "active_layer",
+          "params": {
+            "stage": 4
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.55
+        }
+      ],
+      "beat_id": "04_payoff",
+      "end_seconds": 20.61,
+      "math_claim_ids": [
+        "odd_sum_identity"
+      ],
+      "narration_chunk_id": "04_payoff",
+      "overlays": [
+        {
+          "equality": "1 + 3 + 5 + 7 = 4²",
+          "stage": 4
+        }
+      ],
+      "schema_version": "1.0",
+      "start_seconds": 15.965000000000002
+    }
+  ],
+  "concept_id": "concept.sum_odd_numbers_square.v1",
+  "entities": [
+    {
+      "entity_id": "square_grid",
+      "initial_properties": {
+        "max_stage": 4,
+        "safe_bbox": [
+          -0.78,
+          -0.48,
+          0.78,
+          0.48
+        ]
+      },
+      "layer": "geometry",
+      "primitive_type": "HeroGeometry",
+      "schema_version": "1.0",
+      "semantic_role": "primary proof object"
+    },
+    {
+      "entity_id": "grid_guides",
+      "initial_properties": {},
+      "layer": "guides",
+      "primitive_type": "FixedGuides",
+      "schema_version": "1.0",
+      "semantic_role": "cell boundaries"
+    },
+    {
+      "entity_id": "equation",
+      "initial_properties": {
+        "safe_bbox": [
+          -0.9,
+          -0.78,
+          0.9,
+          -0.55
+        ]
+      },
+      "layer": "labels",
+      "primitive_type": "MathLabel",
+      "schema_version": "1.0",
+      "semantic_role": "displayed equality"
+    },
+    {
+      "entity_id": "active_layer",
+      "initial_properties": {},
+      "layer": "proof",
+      "primitive_type": "ProofHighlight",
+      "schema_version": "1.0",
+      "semantic_role": "new odd layer"
+    }
+  ],
+  "fps": 60,
+  "height": 1920,
+  "hook_id": "hook.0eff8f5d0c5e",
+  "loop_plan": {
+    "strategy": "fade equation, retain seed cell",
+    "tail_seconds": 0.35
+  },
+  "recipe_id": "odd_squares_v1",
+  "safe_area": {
+    "bottom": 0.9,
+    "left": 0.07,
+    "right": 0.93,
+    "top": 0.08
+  },
+  "schema_version": "1.0",
+  "script_id": "script.sum_odd_numbers_square.0eff8f5d0c5e.v1",
+  "storyboard_id": "storyboard.script.sum_odd_numbers_square.0eff8f5d0c5e.v1.v1",
+  "width": 1080
+}

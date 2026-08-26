@@ -1,0 +1,33 @@
+{
+  "archetype": "QUESTION",
+  "concept_id": "concept.sum_odd_numbers_square.v1",
+  "first_frame_description": "A bright seed cell already moving on a dark portrait frame.",
+  "heuristic_scores": {
+    "contradiction": 0.45,
+    "curiosity_gap": 0.87,
+    "immediacy": 0.86,
+    "text_load": 0.5,
+    "visual_complexity": 0.46,
+    "visual_motion": 0.84
+  },
+  "hook_id": "hook.0eff8f5d0c5e",
+  "on_screen_text": "ПОЧЕМУ КВАДРАТ?",
+  "opening_visual_action": "One cell immediately expands into a grid.",
+  "payoff_promise": "The next L-layer visibly proves both identities.",
+  "rejection_reasons": [],
+  "required_actions": [
+    "create",
+    "reveal",
+    "pulse"
+  ],
+  "required_entities": [
+    "grid",
+    "cells",
+    "hook_text"
+  ],
+  "schema_version": "1.0",
+  "seed": 42,
+  "spoken_hook": "Почему сумма нечётных чисел всегда становится квадратом?",
+  "target_hook_duration_seconds": 2.5,
+  "visual_question": "How do odd counts form exact square areas?"
+}

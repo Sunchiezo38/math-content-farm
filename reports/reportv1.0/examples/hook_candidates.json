@@ -1,0 +1,167 @@
+[
+  {
+    "archetype": "CONTRADICTION",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "first_frame_description": "A bright seed cell already moving on a dark portrait frame.",
+    "heuristic_scores": {
+      "contradiction": 0.92,
+      "curiosity_gap": 0.75,
+      "immediacy": 0.82,
+      "text_load": 0.63,
+      "visual_complexity": 0.38,
+      "visual_motion": 0.9
+    },
+    "hook_id": "hook.19bc547b86e4",
+    "on_screen_text": "НЕЧЁТНЫЕ → КВАДРАТ?",
+    "opening_visual_action": "A square begins growing before the title lands.",
+    "payoff_promise": "The next L-layer visibly proves both identities.",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal",
+      "pulse"
+    ],
+    "required_entities": [
+      "grid",
+      "cells",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "Нечётные числа не похожи на квадрат. Но они его строят.",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "How do odd counts form exact square areas?"
+  },
+  {
+    "archetype": "IMPOSSIBLE_MOTION",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "first_frame_description": "A bright seed cell already moving on a dark portrait frame.",
+    "heuristic_scores": {
+      "contradiction": 0.45,
+      "curiosity_gap": 0.81,
+      "immediacy": 0.84,
+      "text_load": 0.43,
+      "visual_complexity": 0.42,
+      "visual_motion": 0.87
+    },
+    "hook_id": "hook.91aefa4262ef",
+    "on_screen_text": "1 + 3 + 5 + 7",
+    "opening_visual_action": "Colored L-layers snap into a square.",
+    "payoff_promise": "The next L-layer visibly proves both identities.",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal",
+      "pulse"
+    ],
+    "required_entities": [
+      "grid",
+      "cells",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "Как один, три, пять и семь складываются в идеальный квадрат?",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "How do odd counts form exact square areas?"
+  },
+  {
+    "archetype": "QUESTION",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "first_frame_description": "A bright seed cell already moving on a dark portrait frame.",
+    "heuristic_scores": {
+      "contradiction": 0.45,
+      "curiosity_gap": 0.87,
+      "immediacy": 0.86,
+      "text_load": 0.5,
+      "visual_complexity": 0.46,
+      "visual_motion": 0.84
+    },
+    "hook_id": "hook.0eff8f5d0c5e",
+    "on_screen_text": "ПОЧЕМУ КВАДРАТ?",
+    "opening_visual_action": "One cell immediately expands into a grid.",
+    "payoff_promise": "The next L-layer visibly proves both identities.",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal",
+      "pulse"
+    ],
+    "required_entities": [
+      "grid",
+      "cells",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "Почему сумма нечётных чисел всегда становится квадратом?",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "How do odd counts form exact square areas?"
+  },
+  {
+    "archetype": "HIDDEN_MECHANISM",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "first_frame_description": "A bright seed cell already moving on a dark portrait frame.",
+    "heuristic_scores": {
+      "contradiction": 0.45,
+      "curiosity_gap": 0.75,
+      "immediacy": 0.88,
+      "text_load": 0.5,
+      "visual_complexity": 0.5,
+      "visual_motion": 0.81
+    },
+    "hook_id": "hook.a5ce478842db",
+    "on_screen_text": "СПРЯТАННЫЙ СЛОЙ",
+    "opening_visual_action": "The newest L-layer pulses around the square.",
+    "payoff_promise": "The next L-layer visibly proves both identities.",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal",
+      "pulse"
+    ],
+    "required_entities": [
+      "grid",
+      "cells",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "В каждом квадрате спрятано следующее нечётное число.",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "How do odd counts form exact square areas?"
+  },
+  {
+    "archetype": "PATTERN_PAYOFF",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "first_frame_description": "A bright seed cell already moving on a dark portrait frame.",
+    "heuristic_scores": {
+      "contradiction": 0.45,
+      "curiosity_gap": 0.81,
+      "immediacy": 0.9,
+      "text_load": 0.47,
+      "visual_complexity": 0.54,
+      "visual_motion": 0.78
+    },
+    "hook_id": "hook.9552e9af82f2",
+    "on_screen_text": "1 → 4 → 9 → 16",
+    "opening_visual_action": "Squares grow through four stages.",
+    "payoff_promise": "The next L-layer visibly proves both identities.",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal",
+      "pulse"
+    ],
+    "required_entities": [
+      "grid",
+      "cells",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "Один. Плюс три. Плюс пять. Видишь, что растёт?",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "How do odd counts form exact square areas?"
+  }
+]
