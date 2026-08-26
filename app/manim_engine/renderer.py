@@ -1,6 +1,7 @@
 import os
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 
@@ -8,7 +9,7 @@ def render(scene_file: Path, output: Path, preview: bool, debug: bool = False, s
     quality = "l" if preview else "h"
     width, height, fps = (540, 960, 30) if preview else (1080, 1920, 60)
     name = "debug" if debug else "raw_manim"
-    command = ["python", "-m", "manim", f"-q{quality}", "-r", f"{width},{height}", "--fps", str(fps), "--format=mp4", "--media_dir", str(output.parent / "media"), "-o", name, str(scene_file), scene_name]
+    command = [sys.executable, "-m", "manim", f"-q{quality}", "-r", f"{width},{height}", "--fps", str(fps), "--format=mp4", "--media_dir", str(output.parent / "media"), "-o", name, str(scene_file), scene_name]
     environment = os.environ.copy()
     if storyboard:
         environment["MCF_STORYBOARD"] = str(storyboard.resolve())

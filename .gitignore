@@ -23,6 +23,9 @@ media/
 videos/
 results/
 reports/*
+!reports/reportv1.0/
+!reports/reportv1.0/**
+!reports/reportv1.0.zip
 !reports/reportv0.6/
 !reports/reportv0.6/**
 !reports/reportv0.6.zip

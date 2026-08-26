@@ -1,0 +1,56 @@
+from __future__ import annotations
+import json,os,shutil,subprocess
+from datetime import datetime
+from pathlib import Path
+from app.audio.chatterbox import ChatterboxTTSProvider
+from app.audio.kokoro import KokoroTTSProvider
+from app.audio.mock import MockTTSProvider
+from app.audio.qwen import QwenTTSProvider
+from app.audio.mastering import concatenate_and_master
+from app.compositor.ffmpeg import compose,ffprobe
+from app.content.catalog import get_claims,get_concept
+from app.content.schemas import write_contract
+from app.hooks.generator import generate_hooks,selected_hook
+from app.manim_engine.renderer import render
+from app.math.registry import verify_claims
+from app.pipeline.manifests import artifact_hashes,base_manifest,sha256_file
+from app.qa.audio_qa import run_audio_qa
+from app.qa.lineage_qa import run_lineage_qa
+from app.qa.odd_squares_qa import run_odd_squares_qa
+from app.qa.storyboard_qa import run_storyboard_qa
+from app.qa.video_qa import run_video_qa
+from app.scripting.planner import plan_script
+from app.storyboard.compiler import compile_storyboard
+from app.storyboard.timing import resolve_timing
+
+ROOT=Path(__file__).resolve().parents[2]
+def provider(name):
+    return {"mock":MockTTSProvider,"kokoro":KokoroTTSProvider,"chatterbox":ChatterboxTTSProvider,"qwen":QwenTTSProvider}[name]()
+def _write(path,payload): path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(payload,ensure_ascii=False,sort_keys=True,indent=2)+"\n",encoding="utf-8")
+def build(*,concept_slug="sum_odd_numbers_square",hook_id=None,seed=42,quality="preview",tts_provider="kokoro",run_id=None,dry_run=False):
+    if quality=="production" and tts_provider=="mock":raise ValueError("MockTTS is forbidden in production")
+    run_id=run_id or f"{concept_slug}-{datetime.now().strftime('%Y%m%d-%H%M%S')}"; job=ROOT/"jobs"/run_id
+    for p in ("input","audio/chunks","render","qa","manifest"): (job/p).mkdir(parents=True,exist_ok=True)
+    concept=get_concept(concept_slug).model_copy(update={"seed":seed});hooks=generate_hooks(concept,seed);hook=selected_hook(hooks,hook_id);script=plan_script(concept,hook);claims=get_claims(concept.concept_id)
+    write_contract(job/"input/concept.json",concept);write_contract(job/"input/hook.json",hook);write_contract(job/"input/script.json",script);write_contract(job/"input/claims.json",claims)
+    math_records=verify_claims(claims);_write(job/"qa/math_verification.json",{"status":"PASS","claims":math_records})
+    if dry_run:return {"status":"DRY_RUN","job":job,"hook":hook,"script":script}
+    tts=provider(tts_provider);durations={};chunk_records=[];chunks=[];gaps=[]
+    for index,beat in enumerate(script.beats):
+        path=job/"audio/chunks"/f"{index:02}_{beat.role}.wav";result=tts.synthesize(beat.narration_text,path,seed=seed+index);durations[beat.beat_id]=result.duration;chunks.append(path);gaps.append(beat.optional_pause_after_seconds)
+        chunk_records.append({"chunk_id":beat.beat_id,"text":beat.narration_text,"text_hash":result.metadata.get("text_sha256"),"wav_hash":sha256_file(path),"duration_seconds":result.duration,"metadata":result.metadata})
+    tts_manifest={"provider":tts_provider,"voice_status":"REVIEW_ONLY" if tts_provider!="mock" else "DEV_ONLY","chunks":chunk_records};_write(job/"audio/tts_manifest.json",tts_manifest)
+    master_info=concatenate_and_master(chunks,gaps,job/"audio/narration_master.wav");tts_manifest["mastering"]=master_info;_write(job/"audio/tts_manifest.json",tts_manifest)
+    timings=resolve_timing(script,durations);width,height,fps=(540,960,30) if quality=="preview" else (1080,1920,60);board=compile_storyboard(script,timings,width=width,height=height,fps=fps)
+    write_contract(job/"input/storyboard_unresolved.json",compile_storyboard(script,resolve_timing(script,{b.beat_id:b.target_min_seconds for b in script.beats}),width=width,height=height,fps=fps));write_contract(job/"input/storyboard_resolved.json",board)
+    storyboard_qa=run_storyboard_qa(board,script);recipe_qa=run_odd_squares_qa();_write(job/"qa/storyboard_qa.json",{"generic":storyboard_qa,"recipe":recipe_qa,"status":"PASS" if storyboard_qa["status"]==recipe_qa["status"]=="PASS" else "FAIL"})
+    scene=ROOT/"app/manim_engine/scenes/odd_squares_short.py";render(scene,job/"render/raw_manim.mp4",quality=="preview",False,job/"input/storyboard_resolved.json",scene_name="OddSquaresShort")
+    compose(job/"render/raw_manim.mp4",job/"audio/narration_master.wav",job/"render/final.mp4",offset=0)
+    subprocess.run(["ffmpeg","-y","-ss","1.0","-i",str(job/"render/final.mp4"),"-frames:v","1",str(job/"render/poster.jpg")],check=True,capture_output=True)
+    shutil.copy2(job/"render/poster.jpg",job/"render/contact_sheet.jpg")
+    probe=ffprobe(job/"render/final.mp4");(job/"qa/ffprobe.txt").write_text(json.dumps(probe,indent=2),encoding="utf-8")
+    audio_qa=run_audio_qa(job/"render/final.mp4",len(chunks));video_qa=run_video_qa(job/"render/final.mp4",width,height,fps);_write(job/"qa/audio_qa.json",audio_qa);_write(job/"qa/video_qa.json",video_qa)
+    manifest=base_manifest(run_id,concept,hook,script,board,tts_manifest);manifest["qa_summary"]={"math":"PASS","storyboard":storyboard_qa["status"],"recipe":recipe_qa["status"],"audio":audio_qa["status"],"video":video_qa["status"]};manifest["artifacts"]={"final":"render/final.mp4","final_sha256":sha256_file(job/"render/final.mp4")};manifest["final_status"]="SUCCESS" if all(v=="PASS" for v in manifest["qa_summary"].values()) else "FAIL_REVIEW"
+    lineage=run_lineage_qa(manifest);manifest["qa_summary"]["lineage"]=lineage["status"];_write(job/"qa/lineage_qa.json",lineage);_write(job/"manifest/run_manifest.json",manifest);_write(job/"manifest/artifact_hashes.json",artifact_hashes(job))
+    if manifest["final_status"]!="SUCCESS":raise RuntimeError(f"QA failed; preserved run at {job}")
+    return {"status":"SUCCESS","job":job,"final":job/"render/final.mp4","manifest":job/"manifest/run_manifest.json","qa":manifest["qa_summary"],"hook":hook}
