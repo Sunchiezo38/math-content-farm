@@ -1,4 +1,4 @@
-from app.content.schemas import ConceptCard, MathClaim
+from app.content.schemas import ConceptCard, HookMaterial, MathClaim
 
 
 CONCEPT = ConceptCard(
@@ -11,6 +11,15 @@ CONCEPT = ConceptCard(
     preferred_primitive_tags=["HeroGeometry", "FixedGuides", "MathLabel", "ProofHighlight"], recipe_id="odd_squares_v1",
     loop_strategy="fade equation, retain seed cell", narration_style="concise documentary Russian", source_notes="Exact elementary identity.",
     status="verified", seed=42,
+    hook_material=HookMaterial(
+        familiar_object="квадрат из клеток",
+        surprising_claim="нечётные числа собираются в идеальный квадрат",
+        central_question="Почему здесь один, три, пять и семь?",
+        mechanism_hint="каждый новый слой содержит следующее нечётное число",
+        visual_payoff="1 → 4 → 9 → 16",
+        pattern_sequence="1, 3, 5, 7",
+        forbidden_phrases=["Сегодня мы рассмотрим", "подпишись"],
+    ),
 )
 
 CLAIMS = [

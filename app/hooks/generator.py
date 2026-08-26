@@ -1,40 +1,40 @@
 from __future__ import annotations
 
 import hashlib
+
 from app.content.schemas import ConceptCard, HookCandidate
+from app.hooks.scoring import engineering_score
 
 
-COPY = {
-    "CONTRADICTION": ("Нечётные числа не похожи на квадрат. Но они его строят.", "НЕЧЁТНЫЕ → КВАДРАТ?", "A square begins growing before the title lands."),
-    "IMPOSSIBLE_MOTION": ("Как один, три, пять и семь складываются в идеальный квадрат?", "1 + 3 + 5 + 7", "Colored L-layers snap into a square."),
-    "QUESTION": ("Почему сумма нечётных чисел всегда становится квадратом?", "ПОЧЕМУ КВАДРАТ?", "One cell immediately expands into a grid."),
-    "HIDDEN_MECHANISM": ("В каждом квадрате спрятано следующее нечётное число.", "СПРЯТАННЫЙ СЛОЙ", "The newest L-layer pulses around the square."),
-    "PATTERN_PAYOFF": ("Один. Плюс три. Плюс пять. Видишь, что растёт?", "1 → 4 → 9 → 16", "Squares grow through four stages."),
+ARCHETYPE_FIELDS = {
+    "CONTRADICTION": ("surprising_claim", "surprising_claim", "scatter_then_resolve"),
+    "IMPOSSIBLE_MOTION": ("central_question", "pattern_sequence", "assemble"),
+    "QUESTION": ("central_question", "central_question", "deconstruct"),
+    "HIDDEN_MECHANISM": ("mechanism_hint", "mechanism_hint", "isolate"),
+    "PATTERN_PAYOFF": ("visual_payoff", "visual_payoff", "sequence"),
 }
 
 
 def generate_hooks(concept: ConceptCard, seed: int) -> list[HookCandidate]:
-    result = []
-    for index, archetype in enumerate(concept.hook_archetypes_allowed[:5]):
-        spoken, text, action = COPY[archetype]
-        digest = hashlib.sha256(f"{concept.concept_id}:{seed}:{archetype}".encode()).hexdigest()[:12]
-        scores = {
-            "immediacy": round(0.82 + index * .02, 2), "visual_motion": round(0.90 - index * .03, 2),
-            "contradiction": 0.92 if archetype == "CONTRADICTION" else 0.45,
-            "curiosity_gap": round(0.75 + (index % 3) * .06, 2), "text_load": round(len(text) / 30, 2),
-            "visual_complexity": round(0.38 + index * .04, 2),
-        }
-        result.append(HookCandidate(
-            hook_id=f"hook.{digest}", concept_id=concept.concept_id, archetype=archetype, spoken_hook=spoken,
-            on_screen_text=text, opening_visual_action=action, visual_question="How do odd counts form exact square areas?",
-            payoff_promise="The next L-layer visibly proves both identities.", first_frame_description="A bright seed cell already moving on a dark portrait frame.",
-            target_hook_duration_seconds=2.5, required_entities=["grid", "cells", "hook_text"], required_actions=["create", "reveal", "pulse"],
-            heuristic_scores=scores, seed=seed,
-        ))
+    material=concept.hook_material.model_dump()
+    result=[]
+    for index,archetype in enumerate(concept.hook_archetypes_allowed[:5]):
+        spoken_field,text_field,mode=ARCHETYPE_FIELDS[archetype]
+        spoken=str(material[spoken_field]).rstrip(".?!") + ("?" if archetype in {"QUESTION","IMPOSSIBLE_MOTION"} else ".")
+        text=str(material[text_field])
+        hook_id="hook."+hashlib.sha256(f"{concept.concept_id}:{seed}:{archetype}".encode()).hexdigest()[:12]
+        scores={"immediacy":round(.90-index*.02,2),"visual_motion":round(.76+index*.035,2),"curiosity_or_contradiction":.92 if archetype in {"QUESTION","CONTRADICTION"} else .72,"silent_comprehensibility":.84,"payoff_clarity":.88 if archetype=="PATTERN_PAYOFF" else .78,"text_load":round(min(1,len(text)/70),3),"visual_complexity":round(.32+index*.055,3)}
+        scores["engineering_score"]=engineering_score(scores)
+        rejection=["forbidden_phrase"] if any(p.casefold() in spoken.casefold() for p in material["forbidden_phrases"]) else []
+        result.append(HookCandidate(hook_id=hook_id,concept_id=concept.concept_id,archetype=archetype,spoken_hook=spoken,on_screen_text=text,opening_visual_action=mode,visual_question=material["central_question"],payoff_promise=material["visual_payoff"],first_frame_description=material["familiar_object"],target_hook_duration_seconds=2.5,required_entities=["hero","hook_text"],required_actions=["create","reveal"],heuristic_scores=scores,rejection_reasons=rejection,seed=seed))
     return result
 
 
 def selected_hook(hooks: list[HookCandidate], hook_id: str | None = None) -> HookCandidate:
     if hook_id:
-        return next((h for h in hooks if h.hook_id == hook_id), None) or (_ for _ in ()).throw(KeyError(f"unknown hook: {hook_id}"))
-    return next(h for h in hooks if h.archetype == "QUESTION")
+        found=next((h for h in hooks if h.hook_id==hook_id),None)
+        if found is None: raise KeyError(f"unknown hook: {hook_id}")
+        return found
+    accepted=[h for h in hooks if not h.rejection_reasons]
+    if not accepted: raise ValueError("all hook candidates were rejected")
+    return sorted(accepted,key=lambda h:(-h.heuristic_scores["engineering_score"],h.hook_id))[0]

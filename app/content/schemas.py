@@ -22,6 +22,16 @@ class Contract(BaseModel):
         return hashlib.sha256(self.canonical_json().encode("utf-8")).hexdigest()
 
 
+class HookMaterial(Contract):
+    familiar_object: str
+    surprising_claim: str
+    central_question: str
+    mechanism_hint: str
+    visual_payoff: str
+    pattern_sequence: str
+    forbidden_phrases: list[str] = Field(default_factory=list)
+
+
 class ConceptCard(Contract):
     concept_id: str
     slug: str
@@ -43,6 +53,7 @@ class ConceptCard(Contract):
     source_notes: str
     status: Literal["draft", "verified", "production"]
     seed: int
+    hook_material: HookMaterial
 
 
 class HookCandidate(Contract):
