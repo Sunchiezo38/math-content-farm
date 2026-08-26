@@ -16,11 +16,10 @@ from app.math.registry import verify_claims
 from app.pipeline.manifests import artifact_hashes,base_manifest,sha256_file
 from app.qa.audio_qa import run_audio_qa
 from app.qa.lineage_qa import run_lineage_qa
-from app.qa.odd_squares_qa import run_odd_squares_qa
 from app.qa.storyboard_qa import run_storyboard_qa
 from app.qa.video_qa import run_video_qa
 from app.scripting.planner import plan_script
-from app.storyboard.compiler import compile_storyboard
+from app.manim_engine.recipes import get_recipe
 from app.storyboard.timing import resolve_timing
 
 ROOT=Path(__file__).resolve().parents[2]
@@ -31,7 +30,7 @@ def build(*,concept_slug="sum_odd_numbers_square",hook_id=None,seed=42,quality="
     if quality=="production" and tts_provider=="mock":raise ValueError("MockTTS is forbidden in production")
     run_id=run_id or f"{concept_slug}-{datetime.now().strftime('%Y%m%d-%H%M%S')}"; job=ROOT/"jobs"/run_id
     for p in ("input","audio/chunks","render","qa","manifest"): (job/p).mkdir(parents=True,exist_ok=True)
-    concept=get_concept(concept_slug).model_copy(update={"seed":seed});hooks=generate_hooks(concept,seed);hook=selected_hook(hooks,hook_id);script=plan_script(concept,hook);claims=get_claims(concept.concept_id)
+    concept=get_concept(concept_slug).model_copy(update={"seed":seed});recipe=get_recipe(concept.recipe_id);hooks=generate_hooks(concept,seed);hook=selected_hook(hooks,hook_id);script=plan_script(concept,hook);claims=get_claims(concept.concept_id)
     write_contract(job/"input/concept.json",concept);write_contract(job/"input/hook.json",hook);write_contract(job/"input/script.json",script);write_contract(job/"input/claims.json",claims)
     math_records=verify_claims(claims);_write(job/"qa/math_verification.json",{"status":"PASS","claims":math_records})
     if dry_run:return {"status":"DRY_RUN","job":job,"hook":hook,"script":script}
@@ -41,10 +40,10 @@ def build(*,concept_slug="sum_odd_numbers_square",hook_id=None,seed=42,quality="
         chunk_records.append({"chunk_id":beat.beat_id,"text":beat.narration_text,"text_hash":result.metadata.get("text_sha256"),"wav_hash":sha256_file(path),"duration_seconds":result.duration,"metadata":result.metadata})
     tts_manifest={"provider":tts_provider,"voice_status":"REVIEW_ONLY" if tts_provider!="mock" else "DEV_ONLY","chunks":chunk_records};_write(job/"audio/tts_manifest.json",tts_manifest)
     master_info=concatenate_and_master(chunks,gaps,job/"audio/narration_master.wav");tts_manifest["mastering"]=master_info;_write(job/"audio/tts_manifest.json",tts_manifest)
-    timings=resolve_timing(script,durations);width,height,fps=(540,960,30) if quality=="preview" else (1080,1920,60);board=compile_storyboard(script,timings,width=width,height=height,fps=fps)
-    write_contract(job/"input/storyboard_unresolved.json",compile_storyboard(script,resolve_timing(script,{b.beat_id:b.target_min_seconds for b in script.beats}),width=width,height=height,fps=fps));write_contract(job/"input/storyboard_resolved.json",board)
-    storyboard_qa=run_storyboard_qa(board,script);recipe_qa=run_odd_squares_qa();_write(job/"qa/storyboard_qa.json",{"generic":storyboard_qa,"recipe":recipe_qa,"status":"PASS" if storyboard_qa["status"]==recipe_qa["status"]=="PASS" else "FAIL"})
-    scene=ROOT/"app/manim_engine/scenes/odd_squares_short.py";render(scene,job/"render/raw_manim.mp4",quality=="preview",False,job/"input/storyboard_resolved.json",scene_name="OddSquaresShort")
+    timings=resolve_timing(script,durations);width,height,fps=(540,960,30) if quality=="preview" else (1080,1920,60);profile={"width":width,"height":height,"fps":fps};board=recipe.build_storyboard(concept,hook,script,timings,profile)
+    write_contract(job/"input/storyboard_unresolved.json",recipe.build_storyboard(concept,hook,script,resolve_timing(script,{b.beat_id:b.target_min_seconds for b in script.beats}),profile));write_contract(job/"input/storyboard_resolved.json",board)
+    storyboard_qa=run_storyboard_qa(board,script);recipe_qa=recipe.run_math_visual_qa(board,{"job":job});_write(job/"qa/storyboard_qa.json",{"generic":storyboard_qa,"recipe":recipe_qa,"status":"PASS" if storyboard_qa["status"]==recipe_qa["status"]=="PASS" else "FAIL"})
+    render(recipe.scene_file(),job/"render/raw_manim.mp4",quality=="preview",False,job/"input/storyboard_resolved.json",scene_name=recipe.scene_name())
     compose(job/"render/raw_manim.mp4",job/"audio/narration_master.wav",job/"render/final.mp4",offset=0)
     subprocess.run(["ffmpeg","-y","-ss","1.0","-i",str(job/"render/final.mp4"),"-frames:v","1",str(job/"render/poster.jpg")],check=True,capture_output=True)
     shutil.copy2(job/"render/poster.jpg",job/"render/contact_sheet.jpg")

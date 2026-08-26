@@ -12,7 +12,7 @@ from app.pipeline.manifests import artifact_hashes
 from app.qa.odd_squares_qa import run_odd_squares_qa
 from app.qa.storyboard_qa import run_storyboard_qa
 from app.scripting.planner import plan_script
-from app.storyboard.compiler import compile_storyboard,validate_vocabulary
+from app.storyboard.compiler import validate_vocabulary
 from app.storyboard.timing import resolve_timing
 
 def test_concept_roundtrip_and_hash():
@@ -30,9 +30,11 @@ def test_missing_verifier_and_blocking_failure_stop():
     finally:REGISTRY["verify_odd_sum"]=old
 def test_timing_storyboard_and_safe_area_qa():
     c=get_concept("sum_odd_numbers_square");h=selected_hook(generate_hooks(c,42));s=plan_script(c,h);d={b.beat_id:1.25 for b in s.beats};t=resolve_timing(s,d);assert t[1].start==pytest.approx(1.25+.15+s.beats[0].optional_pause_after_seconds)
-    board=compile_storyboard(s,t,width=540,height=960,fps=30);assert run_storyboard_qa(board,s)["status"]=="PASS"
+    from app.manim_engine.recipes import get_recipe
+    board=get_recipe(c.recipe_id).build_storyboard(c,h,s,t,{"width":540,"height":960,"fps":30});assert run_storyboard_qa(board,s)["status"]=="PASS"
 def test_unsupported_action_fails_fast():
-    c=get_concept("sum_odd_numbers_square");s=plan_script(c,selected_hook(generate_hooks(c,42)));b=compile_storyboard(s,resolve_timing(s,{x.beat_id:1 for x in s.beats}));b.beats[0].actions.append(Action(action_type="teleport",entity_id="square_grid",start_offset=0,duration=1))
+    from app.manim_engine.recipes import get_recipe
+    c=get_concept("sum_odd_numbers_square");h=selected_hook(generate_hooks(c,42));s=plan_script(c,h);b=get_recipe(c.recipe_id).build_storyboard(c,h,s,resolve_timing(s,{x.beat_id:1 for x in s.beats}),{"width":540,"height":960,"fps":30});b.beats[0].actions.append(Action(action_type="teleport",entity_id="square_grid",start_offset=0,duration=1))
     with pytest.raises(ValueError,match="unsupported action"):validate_vocabulary(b)
 def test_mock_tts_metadata_deterministic(tmp_path):
     p=MockTTSProvider();a=p.synthesize("тест",tmp_path/"a.wav",seed=2);b=p.synthesize("тест",tmp_path/"b.wav",seed=2);assert a.metadata==b.metadata;assert (tmp_path/"a.wav").read_bytes()==(tmp_path/"b.wav").read_bytes()
