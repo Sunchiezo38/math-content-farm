@@ -1,8 +1,8 @@
 STATUS: PASS — production review render complete
 BASELINE_SHA: ccb411f7c358cd562f45e330058b249c8cb07963
 BRANCH: feat/content-farm-v1
-HEAD_SHA: c5d7d9d (content/test head before report commit)
-COMMITS_ADDED: 3 content/test commits plus this report commit
+HEAD_SHA: c29f56d (initial report-package head; followed only by push-status metadata)
+COMMITS_ADDED: 3 content/test commits plus report/push metadata
 TESTS: 31 passed
 EXISTING_TESTS_PRESERVED: YES
 NEW_CONCEPT: sum_odd_numbers_square
@@ -30,7 +30,7 @@ HOOK_LAB_VARIANTS: 5 real Manim previews
 FINAL_VIDEO: media/final.mp4
 RUN_MANIFEST: ../../jobs/content-farm-v1-production/manifest/run_manifest.json
 REPORT_V10_ZIP: reports/reportv1.0.zip
-GIT_PUSH: pending at report creation
+GIT_PUSH: PASS — origin/feat/content-farm-v1
 MAIN_MERGED: NO
 
 ## 1. What changed
