@@ -11,7 +11,7 @@ class GeometricSeriesHalfShort(MovingCameraScene):
         for i,w in enumerate(widths):
             rect=Rectangle(width=w,height=4.65,stroke_color="#07090D",stroke_width=3,fill_color=COLORS[i],fill_opacity=.88).move_to([left+w/2,.20,0]);left+=w
             label=Text(("1/2","1/4","1/8","1/16","1/32","1/64")[i],font_size=max(16,34-i*3),weight=BOLD).move_to(rect) if i<4 else VGroup();pieces.append(VGroup(rect,label))
-        question=Text("ОСТАНЕТСЯ ЛИ ПУСТОЕ МЕСТО?",font_size=34,weight=BOLD).to_edge(UP,buff=.62);proof=None
+        question=Text("ОСТАНЕТСЯ ЛИ ПУСТОЕ МЕСТО?",font_size=34,weight=BOLD).to_edge(UP,buff=.62);gap=Rectangle(width=2.325,height=4.65,color=WHITE,stroke_width=5).move_to([1.1625,.2,0]);gap_label=Text("осталось 1/2",font_size=30,color=WHITE).move_to(gap);proof=None
         def wait_to(start,duration,relative):
             target=start+duration*relative
             if target-self.time>.02:self.wait(target-self.time)
@@ -20,7 +20,8 @@ class GeometricSeriesHalfShort(MovingCameraScene):
             if index==0:
                 self.play(Create(outline),run_time=.18);self.play(GrowFromEdge(pieces[0],LEFT),run_time=.55)
                 wait_to(start,duration,.32);self.play(FadeIn(question,shift=DOWN*.15),run_time=.4)
-                wait_to(start,duration,.65);gap=Rectangle(width=2.325,height=4.65,color=WHITE,stroke_width=5).move_to([1.1625,.2,0]);self.play(ShowPassingFlash(gap.copy().set_color("#FF5C7A")),run_time=.6)
+                wait_to(start,duration,.42);gap.shift(RIGHT*.16);self.play(pieces[0].animate.shift(LEFT*.16),FadeIn(gap,gap_label),run_time=.55)
+                wait_to(start,duration,.68);self.play(pieces[0].animate.shift(RIGHT*.16),gap.animate.shift(LEFT*.16),FadeOut(gap_label),Indicate(gap,color="#FF5C7A"),run_time=.6)
             elif index==1:
                 self.play(FadeOut(question),self.camera.frame.animate.scale(.9).move_to([.75,.2,0]),run_time=.55)
                 wait_to(start,duration,.38);self.play(GrowFromEdge(pieces[1],LEFT),run_time=.55)
