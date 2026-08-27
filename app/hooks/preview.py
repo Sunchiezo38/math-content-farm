@@ -4,13 +4,13 @@ from PIL import Image, ImageChops, ImageStat
 from pathlib import Path
 from app.content.schemas import HookCandidate, write_contract
 
-def render_hook_previews(hooks: list[HookCandidate], output: Path, *, width=360, height=640, fps=30) -> dict:
+def render_hook_previews(hooks: list[HookCandidate], output: Path, *, width=360, height=640, fps=30, scene=None, scene_name="HookPreview") -> dict:
     output.mkdir(parents=True,exist_ok=True); previews=[]; posters=[]
-    scene=Path(__file__).resolve().parents[1]/"manim_engine"/"scenes"/"hook_preview.py"
+    scene=scene or Path(__file__).resolve().parents[1]/"manim_engine"/"scenes"/"hook_preview.py"
     for index,hook in enumerate(hooks):
         spec=output/f"{hook.hook_id}.json"; write_contract(spec,hook)
         media=output/f"media_{index}"; env=os.environ.copy(); env["MCF_HOOK"]=str(spec.resolve())
-        cmd=[sys.executable,"-m","manim","-ql","-r",f"{width},{height}","--fps",str(fps),"--media_dir",str(media),"-o",hook.hook_id,str(scene),"HookPreview"]
+        cmd=[sys.executable,"-m","manim","-ql","-r",f"{width},{height}","--fps",str(fps),"--media_dir",str(media),"-o",hook.hook_id,str(scene),scene_name]
         r=subprocess.run(cmd,capture_output=True,text=True,encoding="utf-8",errors="replace",env=env)
         if r.returncode: raise RuntimeError(r.stderr[-3000:])
         found=next(media.rglob(f"{hook.hook_id}.mp4")); target=output/f"{hook.hook_id}.mp4"; shutil.copy2(found,target); previews.append(target)

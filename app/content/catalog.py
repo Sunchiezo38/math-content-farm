@@ -31,12 +31,55 @@ CLAIMS = [
               sample_count=64, expected_result="exact equality for every k", explanatory_note="The new L-layer has 2k-1 cells."),
 ]
 
+GEOMETRIC_SERIES_HALF = ConceptCard(
+    concept_id="concept.geometric_series_half.v1", slug="geometric_series_half", language="ru",
+    title="Бесконечная сумма заполняет квадрат",
+    one_sentence_idea="Каждый новый фрагмент заполняет половину остатка, поэтому зазор стремится к нулю.",
+    audience="curious general audience", difficulty="introductory", target_duration_seconds=22.0,
+    topic_tags=["geometric-series", "limit", "visual-proof"],
+    visual_affordances=["partitioned square", "shrinking remainder", "term labels"],
+    hook_archetypes_allowed=["CONTRADICTION", "IMPOSSIBLE_MOTION", "QUESTION", "HIDDEN_MECHANISM", "PATTERN_PAYOFF"],
+    canonical_claim_ids=["geometric_half_partial_sum", "geometric_half_remainder", "geometric_half_limit"],
+    math_verifier_ids=["verify_geometric_half_sum", "verify_geometric_half_remainder", "verify_geometric_half_limit"],
+    preferred_primitive_tags=["HeroGeometry", "FixedGuides", "MathLabel", "ProofHighlight"],
+    recipe_id="geometric_series_half_v1", loop_strategy="retain whole outline and reset fill",
+    narration_style="concise documentary Russian", source_notes="Exact rational identities; standard limit of a geometric sequence.",
+    status="verified", seed=42,
+    hook_material=HookMaterial(
+        familiar_object="целый квадрат",
+        surprising_claim="бесконечно много частей могут заполнить ровно один квадрат",
+        central_question="Как бесконечная сумма может закончиться ровно на единице?",
+        mechanism_hint="каждый раз заполняется половина того, что осталось",
+        visual_payoff="зазор уменьшается к нулю",
+        pattern_sequence="1/2, 1/4, 1/8, 1/16",
+        forbidden_phrases=["Сегодня мы рассмотрим", "подпишись"],
+    ),
+)
+
+GEOMETRIC_CLAIMS = [
+    MathClaim(claim_id="geometric_half_partial_sum", concept_id=GEOMETRIC_SERIES_HALF.concept_id,
+              statement="sum(k=1..n, 1/2^k) = 1 - 1/2^n", claim_type="identity",
+              symbols={"n":"positive integer"}, assumptions=["1 <= n <= 64"], verifier_id="verify_geometric_half_sum",
+              severity="blocking", sample_count=64, expected_result="exact rational equality for every n",
+              explanatory_note="The finite partial sum has exact remainder 2^-n."),
+    MathClaim(claim_id="geometric_half_remainder", concept_id=GEOMETRIC_SERIES_HALF.concept_id,
+              statement="remaining_area(n) = 1/2^n", claim_type="identity",
+              symbols={"n":"positive integer"}, assumptions=["1 <= n <= 64"], verifier_id="verify_geometric_half_remainder",
+              severity="blocking", sample_count=64, expected_result="exact rational equality for every n",
+              explanatory_note="Every step halves the preceding unfilled region."),
+    MathClaim(claim_id="geometric_half_limit", concept_id=GEOMETRIC_SERIES_HALF.concept_id,
+              statement="lim(n->infinity, 1/2^n) = 0", claim_type="limit",
+              symbols={"n":"positive integer"}, assumptions=["n tends to infinity"], verifier_id="verify_geometric_half_limit",
+              severity="warning", sample_count=16, expected_result="positive monotone sequence with standard geometric limit zero",
+              explanatory_note="Finite samples are sanity evidence only; the conclusion uses the standard theorem that q^n tends to zero for |q|<1."),
+]
+
 
 def get_concept(slug: str) -> ConceptCard:
-    if slug != CONCEPT.slug:
-        raise KeyError(f"unknown concept: {slug}")
-    return CONCEPT.model_copy(deep=True)
+    concepts={CONCEPT.slug:CONCEPT, GEOMETRIC_SERIES_HALF.slug:GEOMETRIC_SERIES_HALF}
+    if slug not in concepts: raise KeyError(f"unknown concept: {slug}")
+    return concepts[slug].model_copy(deep=True)
 
 
 def get_claims(concept_id: str) -> list[MathClaim]:
-    return [c.model_copy(deep=True) for c in CLAIMS if c.concept_id == concept_id]
+    return [c.model_copy(deep=True) for c in CLAIMS + GEOMETRIC_CLAIMS if c.concept_id == concept_id]

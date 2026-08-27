@@ -106,7 +106,7 @@ class MathClaim(Contract):
     claim_id: str
     concept_id: str
     statement: str
-    claim_type: Literal["identity", "invariant", "construction", "inequality", "counting", "equivalence"]
+    claim_type: Literal["identity", "invariant", "construction", "inequality", "counting", "equivalence", "limit"]
     symbols: dict[str, str]
     assumptions: list[str]
     verifier_id: str

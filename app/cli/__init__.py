@@ -6,6 +6,7 @@ from app.content.schemas import write_contract
 from app.hooks.generator import generate_hooks,selected_hook
 from app.hooks.preview import render_hook_previews
 from app.pipeline.build import ROOT,build
+from app.manim_engine.recipes import get_recipe
 
 def main(argv=None):
     parser=argparse.ArgumentParser(prog="python -m app.cli");sub=parser.add_subparsers(dest="command",required=True)
@@ -16,6 +17,6 @@ def main(argv=None):
     if args.command=="concept":
         value=get_concept(args.concept);print(f"VALID {value.concept_id} {value.canonical_hash()}");return 0
     if args.command=="hooklab":
-        value=get_concept(args.concept);hooks=generate_hooks(value,args.seed);out=args.output or ROOT/"jobs"/f"hooklab-{value.slug}-{args.seed}";write_contract(out/"hook_candidates.json",hooks);selected=selected_hook(hooks);write_contract(out/"selected_hook.json",selected);media=render_hook_previews(hooks,out/"hook_previews");manifest={"concept_id":value.concept_id,"seed":args.seed,"selected_hook_id":selected.hook_id,"selection_mode":"AUTO_SELECTED_BY_HEURISTIC","heuristics_disclaimer":"Engineering heuristics; not retention prediction.",**media};(out/"hook_lab_manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8");print(json.dumps(manifest,ensure_ascii=False,indent=2));return 0
+        value=get_concept(args.concept);recipe=get_recipe(value.recipe_id);hooks=generate_hooks(value,args.seed);out=args.output or ROOT/"jobs"/f"hooklab-{value.slug}-{args.seed}";write_contract(out/"hook_candidates.json",hooks);write_contract(out/"hooks.json",hooks);selected=selected_hook(hooks);write_contract(out/"selected_hook.json",selected);media=render_hook_previews(hooks,out/"hook_previews",scene=recipe.hook_scene_file(),scene_name=recipe.hook_scene_name());manifest={"concept_id":value.concept_id,"recipe_id":recipe.recipe_id,"visual_specs":[recipe.hook_visual_spec(h) for h in hooks],"seed":args.seed,"selected_hook_id":selected.hook_id,"selection_mode":"AUTO_SELECTED_BY_HEURISTIC","heuristics_disclaimer":"Engineering heuristics; not retention prediction.",**media};(out/"hook_lab_manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8");print(json.dumps(manifest,ensure_ascii=False,indent=2));return 0
     result=build(concept_slug=args.concept,hook_id=args.hook,seed=args.seed,quality=args.quality,tts_provider=args.tts_provider,run_id=args.run_id,dry_run=args.dry_run)
     print(f"STATUS: {result['status']}\nFINAL: {result.get('final','not rendered')}\nRUN MANIFEST: {result.get('manifest','not rendered')}\nQA: {result.get('qa','not run')}");return 0

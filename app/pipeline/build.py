@@ -30,8 +30,8 @@ def build(*,concept_slug="sum_odd_numbers_square",hook_id=None,seed=42,quality="
     if quality=="production" and tts_provider=="mock":raise ValueError("MockTTS is forbidden in production")
     run_id=run_id or f"{concept_slug}-{datetime.now().strftime('%Y%m%d-%H%M%S')}"; job=ROOT/"jobs"/run_id
     for p in ("input","audio/chunks","render","qa","manifest"): (job/p).mkdir(parents=True,exist_ok=True)
-    concept=get_concept(concept_slug).model_copy(update={"seed":seed});recipe=get_recipe(concept.recipe_id);hooks=generate_hooks(concept,seed);hook=selected_hook(hooks,hook_id);script=plan_script(concept,hook);claims=get_claims(concept.concept_id)
-    write_contract(job/"input/concept.json",concept);write_contract(job/"input/hook.json",hook);write_contract(job/"input/script.json",script);write_contract(job/"input/claims.json",claims)
+    concept=get_concept(concept_slug).model_copy(update={"seed":seed});recipe=get_recipe(concept.recipe_id);hooks=generate_hooks(concept,seed);hook=selected_hook(hooks,hook_id);script=recipe.plan_script(concept,hook);claims=get_claims(concept.concept_id)
+    write_contract(job/"input/concept.json",concept);write_contract(job/"input/hooks.json",hooks);write_contract(job/"input/hook.json",hook);write_contract(job/"input/selected_hook.json",hook);write_contract(job/"input/script.json",script);write_contract(job/"input/claims.json",claims)
     math_records=verify_claims(claims);_write(job/"qa/math_verification.json",{"status":"PASS","claims":math_records})
     if dry_run:return {"status":"DRY_RUN","job":job,"hook":hook,"script":script}
     tts=provider(tts_provider);durations={};chunk_records=[];chunks=[];gaps=[]
@@ -43,7 +43,7 @@ def build(*,concept_slug="sum_odd_numbers_square",hook_id=None,seed=42,quality="
     timings=resolve_timing(script,durations);width,height,fps=(540,960,30) if quality=="preview" else (1080,1920,60);profile={"width":width,"height":height,"fps":fps};board=recipe.build_storyboard(concept,hook,script,timings,profile)
     write_contract(job/"input/storyboard_unresolved.json",recipe.build_storyboard(concept,hook,script,resolve_timing(script,{b.beat_id:b.target_min_seconds for b in script.beats}),profile));write_contract(job/"input/storyboard_resolved.json",board)
     storyboard_qa=run_storyboard_qa(board,script);recipe_qa=recipe.run_math_visual_qa(board,{"job":job});_write(job/"qa/storyboard_qa.json",{"generic":storyboard_qa,"recipe":recipe_qa,"status":"PASS" if storyboard_qa["status"]==recipe_qa["status"]=="PASS" else "FAIL"})
-    render(recipe.scene_file(),job/"render/raw_manim.mp4",quality=="preview",False,job/"input/storyboard_resolved.json",scene_name=recipe.scene_name())
+    render(recipe.scene_file(),job/"render/raw_manim.mp4",quality=="preview",False,job/"input/storyboard_resolved.json",scene_name=recipe.scene_name(),trace_path=job/"qa/storyboard_render_trace.json")
     compose(job/"render/raw_manim.mp4",job/"audio/narration_master.wav",job/"render/final.mp4",offset=0)
     subprocess.run(["ffmpeg","-y","-ss","1.0","-i",str(job/"render/final.mp4"),"-frames:v","1",str(job/"render/poster.jpg")],check=True,capture_output=True)
     shutil.copy2(job/"render/poster.jpg",job/"render/contact_sheet.jpg")

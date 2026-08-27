@@ -14,6 +14,16 @@ class OddSquaresRecipe:
     def scene_name(self) -> str:
         return "OddSquaresShort"
 
+    def hook_scene_file(self) -> Path:
+        return Path(__file__).resolve().parents[1] / "scenes" / "hook_preview.py"
+
+    def hook_scene_name(self) -> str:
+        return "HookPreview"
+
+    def plan_script(self, concept, hook):
+        from app.scripting.planner import plan_script
+        return plan_script(concept, hook)
+
     def hook_visual_spec(self, hook):
         return {"archetype": hook.archetype, "mode": hook.opening_visual_action}
 
