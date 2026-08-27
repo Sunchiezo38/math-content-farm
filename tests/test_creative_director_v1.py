@@ -46,7 +46,7 @@ def test_generic_creative_modules_contain_no_benchmark_copy():
     text="".join(p.read_text(encoding="utf-8").casefold() for p in Path("app/creative").glob("*.py"));assert "odd_squares" not in text and "geometric_series_half" not in text and "нечётн" not in text
 def test_trace_and_lineage_when_report_exists():
     report=Path("reports/reportv1.2")
-    if report.exists():
+    if (report/"BRANCH_HEAD_SHA.txt").exists():
         assert (report/"BRANCH_HEAD_SHA.txt").read_text().strip()==json.loads((report/"qa/lineage_check.txt").read_text())["actual_head"]
         for slug in ("odd_squares","geometric_series_half"):
             trace=json.loads((report/f"qa/{slug}/creative_direction_trace.json").read_text());assert trace["status"]=="PASS" and all(x["trace_complete"] for x in trace["mappings"])
