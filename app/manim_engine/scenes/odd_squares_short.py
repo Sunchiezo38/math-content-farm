@@ -24,13 +24,14 @@ class OddSquaresShort(Scene):
                     brace=Brace(VGroup(*new),RIGHT,color=COLORS[stage-1]);self.play(GrowFromCenter(brace),FadeIn(count,shift=LEFT*.15),run_time=.28);self.play(Indicate(VGroup(*new),color=WHITE,scale_factor=1.025),run_time=.28);self.play(FadeOut(brace,count),run_time=.18)
             if index==1:self.play(FadeOut(title,shift=UP*.15),run_time=.22)
             replacement=Text(" + ".join(str(2*k-1) for k in range(1,stage+1))+f" = {stage}²",font_size=42,weight=BOLD,color=WHITE).to_edge(DOWN,buff=.72)
-            self.play(ReplacementTransform(equation,replacement),run_time=.20);equation=replacement
+            if index==4: replacement=Text("1 + 3 + 5 + ... + (2n − 1) = n²",font_size=40,weight=BOLD,color="#65F58B").to_edge(DOWN,buff=.72)
+            self.play(ReplacementTransform(equation,replacement),run_time=.30 if index==4 else .20);equation=replacement
+            if index==4:self.play(Flash(group,color="#65F58B",line_length=.3),Indicate(group,color="#65F58B",scale_factor=1.025),run_time=.65)
             if index==3:
                 top=VGroup(*[cells[(x,stage-1)] for x in range(stage)]);right=VGroup(*[cells[(stage-1,y)] for y in range(stage-1)])
                 proof=Text("k  +  k − 1  =  2k − 1",font_size=40,weight=BOLD,color="#FFD84D").to_edge(UP,buff=.78)
-                self.play(top.animate.set_fill("#FFD84D",opacity=.95),right.animate.set_fill("#53B8FF",opacity=.95),FadeIn(proof),run_time=.48)
-                corner=SurroundingRectangle(cells[(stage-1,stage-1)],color="#FF5C7A",buff=.05);self.play(Create(corner),Indicate(cells[(stage-1,stage-1)],color="#FF5C7A"),run_time=.35);self.play(FadeOut(corner),run_time=.15)
+                self.play(top.animate.set_fill("#FFD84D",opacity=.95),run_time=.75);self.play(right.animate.set_fill("#53B8FF",opacity=.95),run_time=.75);self.play(FadeIn(proof),run_time=.45)
+                corner=SurroundingRectangle(cells[(stage-1,stage-1)],color="#FF5C7A",buff=.05);self.play(Create(corner),Indicate(cells[(stage-1,stage-1)],color="#FF5C7A"),run_time=.55);self.play(FadeOut(corner),run_time=.20)
             remaining=beat["end_seconds"]-beat["start_seconds"]-(self.time-started)
             if remaining>.05:self.wait(remaining)
-        final=Text("1 + 3 + 5 + ... + (2n − 1) = n²",font_size=40,weight=BOLD,color="#65F58B").move_to(equation)
-        self.play(ReplacementTransform(equation,final),Flash(group,color="#65F58B",line_length=.3),run_time=.42);self.wait(.35)
+        self.wait(.25)
