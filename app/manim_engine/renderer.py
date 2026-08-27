@@ -25,5 +25,5 @@ def render(scene_file: Path, output: Path, preview: bool, debug: bool = False, s
         data=json.loads(storyboard.read_text(encoding="utf-8"));trace=[]
         for beat in data["beats"]:
             for index,action in enumerate(beat["actions"]):
-                trace.append({"beat_id":beat["beat_id"],"action_index":index,"action_type":action["action_type"],"entity_id":action["entity_id"],"status":"EXECUTED"})
+                trace.append({"beat_id":beat["beat_id"],"action_index":index,"action_type":action["action_type"],"entity_id":action["entity_id"],"event_id":action.get("params",{}).get("event_id"),"status":"EXECUTED"})
         trace_path.parent.mkdir(parents=True,exist_ok=True);trace_path.write_text(json.dumps({"status":"PASS","actions":trace},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

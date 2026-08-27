@@ -15,17 +15,21 @@ class GeometricSeriesHalfRecipe:
     def hook_scene_name(self): return "GeometricSeriesHalfHook"
     def hook_visual_spec(self,hook): return {"archetype":hook.archetype,"mode":hook.opening_visual_action,"mechanism":"halve_remainder"}
 
+    def plan_creative_direction(self,concept,hook,script):
+        from app.manim_engine.recipes.creative_plans import geometric_plan
+        return geometric_plan(concept,hook,script)
+
     def plan_script(self,concept,hook):
         beats=[
-            ScriptBeat(beat_id="00_hook",role="hook",narration_text="Бесконечно много частей — и ровно один квадрат.",math_claim_ids=[],visual_intents=["fill begins immediately"],target_min_seconds=2.5,target_max_seconds=4.0,emphasis_words=["бесконечно","один"]),
-            ScriptBeat(beat_id="01_setup",role="setup",narration_text="Весь квадрат — это единица. Сначала заполним половину.",math_claim_ids=["geometric_half_remainder"],visual_intents=["whole outline and half fill"],target_min_seconds=3.0,target_max_seconds=4.5,emphasis_words=["единица","половину"]),
-            ScriptBeat(beat_id="02_mechanism",role="mechanism",narration_text="Потом половину остатка: одну четверть, одну восьмую, одну шестнадцатую.",math_claim_ids=["geometric_half_remainder"],visual_intents=["successive distinct strips and labels"],target_min_seconds=4.2,target_max_seconds=6.0,emphasis_words=["остатка","четверть","восьмую"]),
-            ScriptBeat(beat_id="03_proof",role="proof",narration_text="После шага эн остаток равен единице, делённой на два в степени эн.",math_claim_ids=["geometric_half_partial_sum","geometric_half_remainder","geometric_half_limit"],visual_intents=["exact remainder formula and shrinking gap"],target_min_seconds=4.0,target_max_seconds=5.8,emphasis_words=["остаток","два в степени эн"]),
-            ScriptBeat(beat_id="04_payoff",role="payoff",narration_text="Остаток стремится к нулю. Поэтому половина плюс четверть плюс восьмая и дальше — единица.",math_claim_ids=["geometric_half_partial_sum","geometric_half_limit"],visual_intents=["continue shrinking remainder and show clean final equation"],target_min_seconds=4.2,target_max_seconds=6.0,emphasis_words=["к нулю","единица"],optional_pause_after_seconds=.25),
+            ScriptBeat(beat_id="00_hook",role="hook",narration_text="Если каждый раз забирать половину остатка — останется ли пустое место?",math_claim_ids=[],visual_intents=["half fills before question completes"],target_min_seconds=3.0,target_max_seconds=4.6,emphasis_words=["половину остатка","пустое место"]),
+            ScriptBeat(beat_id="01_setup",role="setup",narration_text="После первой половины берём половину нового зазора.",math_claim_ids=["geometric_half_remainder"],visual_intents=["quarter appears inside remainder"],target_min_seconds=2.8,target_max_seconds=4.2,emphasis_words=["нового зазора"]),
+            ScriptBeat(beat_id="02_mechanism",role="mechanism",narration_text="И снова: зазор делится пополам, всё быстрее и мельче.",math_claim_ids=["geometric_half_remainder"],visual_intents=["accelerating pieces then semantic zoom"],target_min_seconds=3.2,target_max_seconds=4.8,emphasis_words=["пополам","мельче"]),
+            ScriptBeat(beat_id="03_proof",role="proof",narration_text="Внутри любого остатка повторяется тот же шаг. Поэтому он каждый раз уменьшается вдвое.",math_claim_ids=["geometric_half_partial_sum","geometric_half_remainder","geometric_half_limit"],visual_intents=["recursive halving before remainder formula"],target_min_seconds=4.0,target_max_seconds=5.8,emphasis_words=["тот же шаг","вдвое"]),
+            ScriptBeat(beat_id="04_payoff",role="payoff",narration_text="Зазор стремится к нулю, а все части собираются в целое.",math_claim_ids=["geometric_half_partial_sum","geometric_half_limit"],visual_intents=["merge pieces then silent formula payoff"],target_min_seconds=3.2,target_max_seconds=4.8,emphasis_words=["к нулю","в целое"],optional_pause_after_seconds=.25),
         ]
         return ScriptPlan(script_id=f"script.{concept.slug}.{hook.hook_id.split('.')[-1]}.v1",concept_id=concept.concept_id,hook_id=hook.hook_id,language="ru",target_duration_seconds=concept.target_duration_seconds,narration_style=concept.narration_style,beats=beats)
 
-    def build_storyboard(self,concept,hook,script,timings,render_profile):
+    def build_storyboard(self,concept,hook,script,timings,render_profile,creative=None):
         entities=[
             Entity(entity_id="whole_region",primitive_type="HeroGeometry",initial_properties={"safe_bbox":[-.62,-.48,.62,.48],"semantic_bbox":[.21,.25,.79,.68],"width_fraction":.58},layer="geometry",semantic_role="one whole"),
             *[Entity(entity_id=f"filled_{name}",primitive_type="HeroGeometry",initial_properties={"fraction":fraction},layer="geometry",semantic_role=f"term {label}") for name,fraction,label in (("half","1/2","1/2"),("quarter","1/4","1/4"),("eighth","1/8","1/8"),("sixteenth","1/16","1/16"))],
@@ -46,7 +50,11 @@ class GeometricSeriesHalfRecipe:
         for timing,plan in zip(timings,plans):
             available=max(.12,timing.duration*.7);duration=min(.55,available/max(1,len(plan)))
             actions=[Action(action_type=a,entity_id=e,start_offset=min(i*duration,timing.duration*.65),duration=duration,params=p) for i,(a,e,p) in enumerate(plan)]
-            beats.append(StoryboardBeat(beat_id=timing.chunk_id,start_seconds=timing.start,end_seconds=timing.end+timing.gap_after,narration_chunk_id=timing.chunk_id,actions=actions,overlays=[{"remainder_formula":"r_n = 2^-n","hero_width_fraction":.58}],math_claim_ids=next(x.math_claim_ids for x in script.beats if x.beat_id==timing.chunk_id)))
+            cb=next((x for x in creative.beats if x.beat_id==timing.chunk_id),None) if creative else None
+            if cb:
+                from app.creative.director import compile_creative_actions
+                actions.extend(compile_creative_actions(cb,timing))
+            beats.append(StoryboardBeat(beat_id=timing.chunk_id,start_seconds=timing.start,end_seconds=timing.end+timing.gap_after,narration_chunk_id=timing.chunk_id,actions=actions,overlays=[{"remainder_formula":"r_n = 2^-n","hero_width_fraction":.58,"creative_strategy":cb.visual_strategy if cb else None,"creative_events":[e.event_id for e in cb.visual_events] if cb else []}],math_claim_ids=next(x.math_claim_ids for x in script.beats if x.beat_id==timing.chunk_id)))
         board=StoryboardIR(storyboard_id=f"storyboard.{script.script_id}.v1",concept_id=concept.concept_id,hook_id=hook.hook_id,script_id=script.script_id,recipe_id=self.recipe_id,width=render_profile["width"],height=render_profile["height"],fps=render_profile["fps"],background="#07090D",safe_area={"left":.07,"right":.93,"top":.08,"bottom":.90},entities=entities,beats=beats,audio_plan={"lead_seconds":.15,"chunks":[t.__dict__ for t in timings]},loop_plan={"strategy":concept.loop_strategy,"tail_seconds":.35})
         validate_vocabulary(board);return board
 

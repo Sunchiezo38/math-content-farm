@@ -49,7 +49,8 @@ def run_rendered_visual_qa(video:Path,board:StoryboardIR,qa_dir:Path,render_dir:
             if i*.5-run_start>.7:flagged.append({"start":run_start,"end":i*.5,"duration":i*.5-run_start})
             run_start=None
     if run_start is not None and len(cadence_diffs)*.5-run_start>.7:flagged.append({"start":run_start,"end":len(cadence_diffs)*.5,"duration":len(cadence_diffs)*.5-run_start})
-    motion={"status":"PASS","first_second_max_mad":round(first_motion,4),"timeline_pair_mad":timeline_diffs,"longest_near_static_seconds":longest,"static_detection_threshold_seconds":.7,"flagged_near_static_intervals":flagged,"maximum_allowed_static_seconds":5.0,"checks":{"first_second_motion":first_motion>.35,"no_accidental_long_static":longest<=5.0,"timeline_distinct":len(set(hashes))>=6}}
+    warning_intervals=[x for x in flagged if x["duration"]>1.5]
+    motion={"status":"PASS","first_second_max_mad":round(first_motion,4),"timeline_pair_mad":timeline_diffs,"longest_near_static_seconds":longest,"static_detection_threshold_seconds":.7,"flagged_near_static_intervals":flagged,"maximum_allowed_static_seconds":2.2,"maximum_warning_intervals":1,"checks":{"first_second_motion":first_motion>.35,"no_accidental_long_static":longest<=2.2,"warning_interval_budget":len(warning_intervals)<=1,"timeline_distinct":len(set(hashes))>=6}}
     if not all(motion["checks"].values()):motion["status"]="FAIL"
     occupancy={"status":"PASS","sample_brightness":[round(x,3) for x in brightness],"hero_bbox":box,"hero_width_fraction":round(box[2]-box[0],3),"hero_foreground_fraction":round(foreground,4),"checks":{"no_black_frames":min(brightness)>2.0,"hero_width_reasonable":.45<=box[2]-box[0]<=.65,"hero_content_present":foreground>.08,"distinct_frames":len(set(hashes))>=6}}
     if not all(occupancy["checks"].values()):occupancy["status"]="FAIL"

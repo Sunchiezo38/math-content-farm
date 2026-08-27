@@ -1,6 +1,6 @@
 from app.content.schemas import StoryboardIR
 
-SUPPORTED_ACTIONS = {"create", "fade_in", "fade_out", "move", "rotate", "scale", "set_value", "highlight", "trace", "reveal", "transform", "pulse"}
+SUPPORTED_ACTIONS = {"create", "fade_in", "fade_out", "move", "rotate", "scale", "set_value", "highlight", "trace", "reveal", "transform", "pulse", "CAMERA_FOCUS", "CAMERA_ZOOM_IN", "CAMERA_ZOOM_OUT", "CAMERA_PAN", "CAMERA_RESET"}
 SUPPORTED_PRIMITIVES = {"SafeAreaFrame", "HeroGeometry", "FixedGuides", "PointMarker", "SegmentMeasure", "MathLabel", "ProofHighlight"}
 
 def validate_vocabulary(board: StoryboardIR) -> None:

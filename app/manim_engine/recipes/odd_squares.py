@@ -24,10 +24,14 @@ class OddSquaresRecipe:
         from app.scripting.planner import plan_script
         return plan_script(concept, hook)
 
+    def plan_creative_direction(self,concept,hook,script):
+        from app.manim_engine.recipes.creative_plans import odd_squares_plan
+        return odd_squares_plan(concept,hook,script)
+
     def hook_visual_spec(self, hook):
         return {"archetype": hook.archetype, "mode": hook.opening_visual_action}
 
-    def build_storyboard(self, concept, hook, script, timings, render_profile):
+    def build_storyboard(self, concept, hook, script, timings, render_profile, creative=None):
         entities = [
             Entity(entity_id="square_grid", primitive_type="HeroGeometry", initial_properties={"max_stage": 4, "safe_bbox": [-.72,-.42,.72,.42], "semantic_bbox":[.20,.25,.80,.70], "width_fraction":.60}, layer="geometry", semantic_role="primary proof object"),
             Entity(entity_id="grid_guides", primitive_type="FixedGuides", initial_properties={}, layer="guides", semantic_role="cell boundaries"),
@@ -40,7 +44,11 @@ class OddSquaresRecipe:
             actions=[Action(action_type="create" if stage==1 else "reveal",entity_id="square_grid",start_offset=0,duration=min(.65,timing.duration*.4),params={"stage":stage}),Action(action_type="highlight",entity_id="active_layer",start_offset=min(.55,timing.duration*.25),duration=min(.65,timing.duration*.35),params={"stage":stage})]
             if stage>1: actions.append(Action(action_type="set_value",entity_id="layer_count",start_offset=min(.75,timing.duration*.35),duration=min(.35,timing.duration*.2),params={"value":2*stage-1}))
             if plan.role=="setup": actions.append(Action(action_type="fade_out",entity_id="hook_title",start_offset=0,duration=min(.3,timing.duration*.2)))
-            beats.append(StoryboardBeat(beat_id=plan.beat_id,start_seconds=timing.start,end_seconds=timing.end+timing.gap_after,narration_chunk_id=timing.chunk_id,actions=actions,overlays=[{"stage":stage,"equality":f"1 + 3 + 5 + 7 = 4²" if stage==4 else f"Σ нечётных = {stage}²"}],math_claim_ids=plan.math_claim_ids))
+            cb=next((x for x in creative.beats if x.beat_id==plan.beat_id),None) if creative else None
+            if cb:
+                from app.creative.director import compile_creative_actions
+                actions.extend(compile_creative_actions(cb,timing))
+            beats.append(StoryboardBeat(beat_id=plan.beat_id,start_seconds=timing.start,end_seconds=timing.end+timing.gap_after,narration_chunk_id=timing.chunk_id,actions=actions,overlays=[{"stage":stage,"equality":f"1 + 3 + 5 + 7 = 4²" if stage==4 else f"Σ нечётных = {stage}²","creative_strategy":cb.visual_strategy if cb else None,"creative_events":[e.event_id for e in cb.visual_events] if cb else []}],math_claim_ids=plan.math_claim_ids))
         board=StoryboardIR(storyboard_id=f"storyboard.{script.script_id}.v1",concept_id=concept.concept_id,hook_id=hook.hook_id,script_id=script.script_id,recipe_id=self.recipe_id,width=render_profile["width"],height=render_profile["height"],fps=render_profile["fps"],background="#07090D",safe_area={"left":.07,"right":.93,"top":.08,"bottom":.90},entities=entities,beats=beats,audio_plan={"lead_seconds":.15,"chunks":[t.__dict__ for t in timings]},loop_plan={"strategy":concept.loop_strategy,"tail_seconds":.35})
         validate_vocabulary(board); return board
 
