@@ -61,5 +61,5 @@ def run_rendered_visual_qa(video:Path,board:StoryboardIR,qa_dir:Path,render_dir:
     for name,payload in (("visual_motion_metrics.json",motion),("frame_occupancy_metrics.json",occupancy),("layout_metrics.json",layout)):(qa_dir/name).write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     _sheet(samples,render_dir/"contact_sheet.jpg")
     motion_samples=cadence[::max(1,len(cadence)//12)][:12];_sheet(motion_samples,render_dir/"motion_strip.jpg",columns=6)
-    samples[0][1].replace(render_dir/"poster.jpg") if False else Image.open(samples[0][1]).save(render_dir/"poster.jpg",quality=94)
+    Image.open(samples[2][1]).save(render_dir/"poster.jpg",quality=94)
     return {"status":"PASS" if motion["status"]==occupancy["status"]==layout["status"]=="PASS" else "FAIL","motion":motion["status"],"occupancy":occupancy["status"],"layout":layout["status"]}
