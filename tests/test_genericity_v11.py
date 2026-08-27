@@ -21,4 +21,4 @@ def test_recipe_builds_its_entity_graph():
     concept=get_concept("sum_odd_numbers_square");hook=selected_hook(generate_hooks(concept,42));script=plan_script(concept,hook)
     timings=resolve_timing(script,{b.beat_id:1 for b in script.beats})
     board=get_recipe(concept.recipe_id).build_storyboard(concept,hook,script,timings,{"width":540,"height":960,"fps":30})
-    assert board.recipe_id==concept.recipe_id and {e.entity_id for e in board.entities}=={"square_grid","grid_guides","equation","active_layer"}
+    assert board.recipe_id==concept.recipe_id and {e.entity_id for e in board.entities}=={"square_grid","grid_guides","equation","active_layer","hook_title","layer_count"}

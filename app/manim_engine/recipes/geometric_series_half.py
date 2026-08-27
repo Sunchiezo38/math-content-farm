@@ -27,13 +27,13 @@ class GeometricSeriesHalfRecipe:
 
     def build_storyboard(self,concept,hook,script,timings,render_profile):
         entities=[
-            Entity(entity_id="whole_region",primitive_type="HeroGeometry",initial_properties={"safe_bbox":[-.62,-.48,.62,.48],"width_fraction":.58},layer="geometry",semantic_role="one whole"),
+            Entity(entity_id="whole_region",primitive_type="HeroGeometry",initial_properties={"safe_bbox":[-.62,-.48,.62,.48],"semantic_bbox":[.21,.25,.79,.68],"width_fraction":.58},layer="geometry",semantic_role="one whole"),
             *[Entity(entity_id=f"filled_{name}",primitive_type="HeroGeometry",initial_properties={"fraction":fraction},layer="geometry",semantic_role=f"term {label}") for name,fraction,label in (("half","1/2","1/2"),("quarter","1/4","1/4"),("eighth","1/8","1/8"),("sixteenth","1/16","1/16"))],
             Entity(entity_id="remaining_region",primitive_type="ProofHighlight",initial_properties={"fraction":"1/16"},layer="proof",semantic_role="shrinking unfilled remainder"),
-            Entity(entity_id="term_label",primitive_type="MathLabel",initial_properties={},layer="labels",semantic_role="labels adjacent to terms"),
-            Entity(entity_id="partial_sum_label",primitive_type="MathLabel",initial_properties={},layer="labels",semantic_role="exact partial sum and remainder"),
-            Entity(entity_id="final_equation",primitive_type="MathLabel",initial_properties={"safe_bbox":[-.9,-.82,.9,-.62]},layer="labels",semantic_role="payoff identity"),
-            Entity(entity_id="hook_title",primitive_type="MathLabel",initial_properties={},layer="labels",semantic_role="temporary hook text"),
+            Entity(entity_id="term_label",primitive_type="MathLabel",initial_properties={"semantic_bbox":[.23,.35,.77,.60]},layer="labels",semantic_role="labels adjacent to terms"),
+            Entity(entity_id="partial_sum_label",primitive_type="MathLabel",initial_properties={"semantic_bbox":[.12,.75,.88,.82]},layer="labels",semantic_role="exact partial sum and remainder"),
+            Entity(entity_id="final_equation",primitive_type="MathLabel",initial_properties={"safe_bbox":[-.9,-.82,.9,-.62],"semantic_bbox":[.07,.76,.93,.85]},layer="labels",semantic_role="payoff identity"),
+            Entity(entity_id="hook_title",primitive_type="MathLabel",initial_properties={"semantic_bbox":[.08,.08,.92,.14]},layer="labels",semantic_role="temporary hook text"),
         ]
         plans=[
             [("create","whole_region",{}),("reveal","filled_half",{"fraction":"1/2"}),("fade_in","hook_title",{})],

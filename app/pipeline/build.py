@@ -18,11 +18,13 @@ from app.qa.audio_qa import run_audio_qa
 from app.qa.lineage_qa import run_lineage_qa
 from app.qa.storyboard_qa import run_storyboard_qa
 from app.qa.video_qa import run_video_qa
+from app.qa.rendered_visual_qa import run_rendered_visual_qa
 from app.scripting.planner import plan_script
 from app.manim_engine.recipes import get_recipe
 from app.storyboard.timing import resolve_timing
 
 ROOT=Path(__file__).resolve().parents[2]
+FINAL_STATUSES={"SUCCESS_REVIEW","FAIL_MATH","FAIL_RENDER","FAIL_AUDIO","FAIL_VISUAL_QA","FAIL_LINEAGE"}
 def provider(name):
     return {"mock":MockTTSProvider,"kokoro":KokoroTTSProvider,"chatterbox":ChatterboxTTSProvider,"qwen":QwenTTSProvider}[name]()
 def _write(path,payload): path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(payload,ensure_ascii=False,sort_keys=True,indent=2)+"\n",encoding="utf-8")
@@ -45,11 +47,10 @@ def build(*,concept_slug="sum_odd_numbers_square",hook_id=None,seed=42,quality="
     storyboard_qa=run_storyboard_qa(board,script);recipe_qa=recipe.run_math_visual_qa(board,{"job":job});_write(job/"qa/storyboard_qa.json",{"generic":storyboard_qa,"recipe":recipe_qa,"status":"PASS" if storyboard_qa["status"]==recipe_qa["status"]=="PASS" else "FAIL"})
     render(recipe.scene_file(),job/"render/raw_manim.mp4",quality=="preview",False,job/"input/storyboard_resolved.json",scene_name=recipe.scene_name(),trace_path=job/"qa/storyboard_render_trace.json")
     compose(job/"render/raw_manim.mp4",job/"audio/narration_master.wav",job/"render/final.mp4",offset=0)
-    subprocess.run(["ffmpeg","-y","-ss","1.0","-i",str(job/"render/final.mp4"),"-frames:v","1",str(job/"render/poster.jpg")],check=True,capture_output=True)
-    shutil.copy2(job/"render/poster.jpg",job/"render/contact_sheet.jpg")
+    visual_qa=run_rendered_visual_qa(job/"render/final.mp4",board,job/"qa",job/"render")
     probe=ffprobe(job/"render/final.mp4");(job/"qa/ffprobe.txt").write_text(json.dumps(probe,indent=2),encoding="utf-8")
     audio_qa=run_audio_qa(job/"render/final.mp4",len(chunks));video_qa=run_video_qa(job/"render/final.mp4",width,height,fps);_write(job/"qa/audio_qa.json",audio_qa);_write(job/"qa/video_qa.json",video_qa)
-    manifest=base_manifest(run_id,concept,hook,script,board,tts_manifest);manifest["qa_summary"]={"math":"PASS","storyboard":storyboard_qa["status"],"recipe":recipe_qa["status"],"audio":audio_qa["status"],"video":video_qa["status"]};manifest["artifacts"]={"final":"render/final.mp4","final_sha256":sha256_file(job/"render/final.mp4")};manifest["final_status"]="SUCCESS" if all(v=="PASS" for v in manifest["qa_summary"].values()) else "FAIL_REVIEW"
+    manifest=base_manifest(run_id,concept,hook,script,board,tts_manifest);manifest["qa_summary"]={"math":"PASS","storyboard":storyboard_qa["status"],"recipe":recipe_qa["status"],"audio":audio_qa["status"],"video":video_qa["status"],"visual":visual_qa["status"]};manifest["artifacts"]={"final":"render/final.mp4","final_sha256":sha256_file(job/"render/final.mp4"),"poster":"render/poster.jpg","contact_sheet":"render/contact_sheet.jpg","motion_strip":"render/motion_strip.jpg"};manifest["final_status"]=("SUCCESS_REVIEW" if quality=="production" else "SUCCESS") if all(v=="PASS" for v in manifest["qa_summary"].values()) else "FAIL_VISUAL_QA"
     lineage=run_lineage_qa(manifest);manifest["qa_summary"]["lineage"]=lineage["status"];_write(job/"qa/lineage_qa.json",lineage);_write(job/"manifest/run_manifest.json",manifest);_write(job/"manifest/artifact_hashes.json",artifact_hashes(job))
-    if manifest["final_status"]!="SUCCESS":raise RuntimeError(f"QA failed; preserved run at {job}")
-    return {"status":"SUCCESS","job":job,"final":job/"render/final.mp4","manifest":job/"manifest/run_manifest.json","qa":manifest["qa_summary"],"hook":hook}
+    if manifest["final_status"] not in {"SUCCESS","SUCCESS_REVIEW"}:raise RuntimeError(f"QA failed; preserved run at {job}")
+    return {"status":manifest["final_status"],"job":job,"final":job/"render/final.mp4","manifest":job/"manifest/run_manifest.json","qa":manifest["qa_summary"],"hook":hook}
