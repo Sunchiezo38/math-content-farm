@@ -16,6 +16,9 @@ class GeometricSeriesHalfShort(Scene):
             rect=Rectangle(width=w,height=4.25,stroke_color="#07090D",stroke_width=3,fill_color=COLORS[i],fill_opacity=.84).move_to([left+w/2,.35,0]);left+=w
             label=Text(("1/2","1/4","1/8","1/16")[i],font_size=max(18,30-i*3),weight=BOLD,color=WHITE).move_to(rect)
             pieces.append(VGroup(rect,label))
+        tail=[]
+        for color,w in zip(("#B47CFF","#FF9F43"),(.1328125,.06640625)):
+            rect=Rectangle(width=w,height=4.25,stroke_color="#07090D",stroke_width=2,fill_color=color,fill_opacity=.88).move_to([left+w/2,.35,0]);left+=w;tail.append(rect)
         for index,beat in enumerate(data["beats"]):
             started=self.time
             if index==0:self.play(GrowFromEdge(pieces[0],LEFT),run_time=.55)
@@ -24,7 +27,9 @@ class GeometricSeriesHalfShort(Scene):
             elif index==3:
                 proof=Text("Sₙ = 1 − 1/2ⁿ     rₙ = 1/2ⁿ",font_size=36,weight=BOLD).to_edge(DOWN,buff=.75);gap=Rectangle(width=.265625,height=4.25,color=WHITE,stroke_width=5).move_to([left+.1328125,.35,0]);self.play(FadeIn(proof),ShowPassingFlash(gap.copy().set_color("#FF5C7A")),run_time=.55)
             else:
-                final=Text("1/2 + 1/4 + 1/8 + ... = 1",font_size=38,weight=BOLD,color="#65F58B").to_edge(DOWN,buff=.72);self.play(FadeOut(*[m for m in self.mobjects if m is not outline and m not in pieces]),FadeIn(final),Flash(outline,color="#65F58B"),run_time=.45)
+                final=Text("1/2 + 1/4 + 1/8 + ... = 1",font_size=38,weight=BOLD,color="#65F58B").to_edge(DOWN,buff=.72)
+                self.play(LaggedStart(*[GrowFromEdge(x,LEFT) for x in tail],lag_ratio=.35),run_time=1.25)
+                self.play(FadeOut(*[m for m in self.mobjects if m is not outline and m not in pieces and m not in tail]),FadeIn(final),Flash(outline,color="#65F58B"),run_time=.55)
             remaining=beat["end_seconds"]-beat["start_seconds"]-(self.time-started)
             if remaining>.05:self.wait(remaining)
         self.wait(.2)
