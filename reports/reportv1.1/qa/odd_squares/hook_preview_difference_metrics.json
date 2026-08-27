@@ -1,0 +1,87 @@
+{
+  "frames": [
+    {
+      "hook_id": "hook.19bc547b86e4",
+      "archetype": "CONTRADICTION",
+      "timestamp": 1.0,
+      "sha256": "1688bdbcc76bc45310d301ed77483f13171945aa4b506008d9838cb69e720000"
+    },
+    {
+      "hook_id": "hook.91aefa4262ef",
+      "archetype": "IMPOSSIBLE_MOTION",
+      "timestamp": 1.0,
+      "sha256": "596eab5b8ded50636ee97669bd0fa60dd0b782c498b28fd302f5d20990a3edb2"
+    },
+    {
+      "hook_id": "hook.0eff8f5d0c5e",
+      "archetype": "QUESTION",
+      "timestamp": 1.0,
+      "sha256": "1ad33040fb27fdd47ff48694126befc64c00fc171ef2f01ae4f457c5035a2f70"
+    },
+    {
+      "hook_id": "hook.a5ce478842db",
+      "archetype": "HIDDEN_MECHANISM",
+      "timestamp": 1.0,
+      "sha256": "d933a26d73d7e546429955083c4a76a2f31b78d6fc7fb47de70b2285c1898642"
+    },
+    {
+      "hook_id": "hook.9552e9af82f2",
+      "archetype": "PATTERN_PAYOFF",
+      "timestamp": 1.0,
+      "sha256": "8f8923ee0c4cec21ca85aabb4d024100aa56dbeffddeee1f97639aa75a67dc6b"
+    }
+  ],
+  "pairs": [
+    {
+      "a": "hook.19bc547b86e4",
+      "b": "hook.91aefa4262ef",
+      "mean_absolute_difference": 2.6726
+    },
+    {
+      "a": "hook.19bc547b86e4",
+      "b": "hook.0eff8f5d0c5e",
+      "mean_absolute_difference": 3.121
+    },
+    {
+      "a": "hook.19bc547b86e4",
+      "b": "hook.a5ce478842db",
+      "mean_absolute_difference": 2.8649
+    },
+    {
+      "a": "hook.19bc547b86e4",
+      "b": "hook.9552e9af82f2",
+      "mean_absolute_difference": 1.8209
+    },
+    {
+      "a": "hook.91aefa4262ef",
+      "b": "hook.0eff8f5d0c5e",
+      "mean_absolute_difference": 1.8725
+    },
+    {
+      "a": "hook.91aefa4262ef",
+      "b": "hook.a5ce478842db",
+      "mean_absolute_difference": 0.3071
+    },
+    {
+      "a": "hook.91aefa4262ef",
+      "b": "hook.9552e9af82f2",
+      "mean_absolute_difference": 1.4154
+    },
+    {
+      "a": "hook.0eff8f5d0c5e",
+      "b": "hook.a5ce478842db",
+      "mean_absolute_difference": 1.8241
+    },
+    {
+      "a": "hook.0eff8f5d0c5e",
+      "b": "hook.9552e9af82f2",
+      "mean_absolute_difference": 2.5407
+    },
+    {
+      "a": "hook.a5ce478842db",
+      "b": "hook.9552e9af82f2",
+      "mean_absolute_difference": 1.5461
+    }
+  ],
+  "all_distinct": true
+}

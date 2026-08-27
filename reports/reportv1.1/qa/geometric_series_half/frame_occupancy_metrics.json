@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "sample_brightness": [
+    9.0,
+    14.56,
+    13.681,
+    13.675,
+    16.457,
+    16.817,
+    17.038,
+    17.004
+  ],
+  "hero_bbox": [
+    0.21,
+    0.25,
+    0.79,
+    0.68
+  ],
+  "hero_width_fraction": 0.58,
+  "hero_foreground_fraction": 0.206,
+  "checks": {
+    "no_black_frames": true,
+    "hero_width_reasonable": true,
+    "hero_content_present": true,
+    "distinct_frames": true
+  }
+}

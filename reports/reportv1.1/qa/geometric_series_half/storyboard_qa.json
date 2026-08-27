@@ -1,0 +1,25 @@
+{
+  "generic": {
+    "checks": {
+      "entities_resolve": true,
+      "first_frame_not_empty": true,
+      "hook_motion": true,
+      "math_claims_have_visual_evidence": true,
+      "safe_area_declared": true,
+      "valid_ranges": true
+    },
+    "status": "PASS"
+  },
+  "recipe": {
+    "checks": {
+      "clean_payoff": true,
+      "four_distinct_pieces": true,
+      "hero_region_large": true,
+      "hook_title_removed": true,
+      "remainder_visible": true
+    },
+    "recipe_id": "geometric_series_half_v1",
+    "status": "PASS"
+  },
+  "status": "PASS"
+}

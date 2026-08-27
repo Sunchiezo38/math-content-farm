@@ -1,0 +1,33 @@
+{
+  "archetype": "PATTERN_PAYOFF",
+  "concept_id": "concept.geometric_series_half.v1",
+  "first_frame_description": "целый квадрат",
+  "heuristic_scores": {
+    "curiosity_or_contradiction": 0.72,
+    "engineering_score": 3.8663,
+    "immediacy": 0.82,
+    "payoff_clarity": 0.88,
+    "silent_comprehensibility": 0.84,
+    "text_load": 0.343,
+    "visual_complexity": 0.54,
+    "visual_motion": 0.9
+  },
+  "hook_id": "hook.86bf07c090b6",
+  "on_screen_text": "зазор уменьшается к нулю",
+  "opening_visual_action": "sequence",
+  "payoff_promise": "зазор уменьшается к нулю",
+  "rejection_reasons": [],
+  "required_actions": [
+    "create",
+    "reveal"
+  ],
+  "required_entities": [
+    "hero",
+    "hook_text"
+  ],
+  "schema_version": "1.0",
+  "seed": 42,
+  "spoken_hook": "зазор уменьшается к нулю.",
+  "target_hook_duration_seconds": 2.5,
+  "visual_question": "Как бесконечная сумма может закончиться ровно на единице?"
+}

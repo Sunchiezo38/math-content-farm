@@ -1,0 +1,4 @@
+57 passed, 1 warning in 25.80s
+
+Command: python -m pytest -q
+Warning: pydub imports deprecated audioop on Python 3.12.

@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "actions": [
+    {
+      "beat_id": "00_hook",
+      "action_index": 0,
+      "action_type": "create",
+      "entity_id": "square_grid",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "00_hook",
+      "action_index": 1,
+      "action_type": "highlight",
+      "entity_id": "active_layer",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "01_setup",
+      "action_index": 0,
+      "action_type": "reveal",
+      "entity_id": "square_grid",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "01_setup",
+      "action_index": 1,
+      "action_type": "highlight",
+      "entity_id": "active_layer",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "01_setup",
+      "action_index": 2,
+      "action_type": "set_value",
+      "entity_id": "layer_count",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "01_setup",
+      "action_index": 3,
+      "action_type": "fade_out",
+      "entity_id": "hook_title",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "02_mechanism",
+      "action_index": 0,
+      "action_type": "reveal",
+      "entity_id": "square_grid",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "02_mechanism",
+      "action_index": 1,
+      "action_type": "highlight",
+      "entity_id": "active_layer",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "02_mechanism",
+      "action_index": 2,
+      "action_type": "set_value",
+      "entity_id": "layer_count",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "03_proof",
+      "action_index": 0,
+      "action_type": "reveal",
+      "entity_id": "square_grid",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "03_proof",
+      "action_index": 1,
+      "action_type": "highlight",
+      "entity_id": "active_layer",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "03_proof",
+      "action_index": 2,
+      "action_type": "set_value",
+      "entity_id": "layer_count",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "04_payoff",
+      "action_index": 0,
+      "action_type": "reveal",
+      "entity_id": "square_grid",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "04_payoff",
+      "action_index": 1,
+      "action_type": "highlight",
+      "entity_id": "active_layer",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "04_payoff",
+      "action_index": 2,
+      "action_type": "set_value",
+      "entity_id": "layer_count",
+      "status": "EXECUTED"
+    }
+  ]
+}

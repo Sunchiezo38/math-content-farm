@@ -1,0 +1,61 @@
+{
+  "audience": "curious general audience",
+  "canonical_claim_ids": [
+    "odd_sum_identity",
+    "odd_layer_difference"
+  ],
+  "concept_id": "concept.sum_odd_numbers_square.v1",
+  "difficulty": "introductory",
+  "hook_archetypes_allowed": [
+    "CONTRADICTION",
+    "IMPOSSIBLE_MOTION",
+    "QUESTION",
+    "HIDDEN_MECHANISM",
+    "PATTERN_PAYOFF"
+  ],
+  "hook_material": {
+    "central_question": "Почему здесь один, три, пять и семь?",
+    "familiar_object": "квадрат из клеток",
+    "forbidden_phrases": [
+      "Сегодня мы рассмотрим",
+      "подпишись"
+    ],
+    "mechanism_hint": "каждый новый слой содержит следующее нечётное число",
+    "pattern_sequence": "1, 3, 5, 7",
+    "schema_version": "1.0",
+    "surprising_claim": "нечётные числа собираются в идеальный квадрат",
+    "visual_payoff": "1 → 4 → 9 → 16"
+  },
+  "language": "ru",
+  "loop_strategy": "fade equation, retain seed cell",
+  "math_verifier_ids": [
+    "verify_odd_sum",
+    "verify_odd_difference"
+  ],
+  "narration_style": "concise documentary Russian",
+  "one_sentence_idea": "Последовательные нечётные слои достраивают квадрат n на n.",
+  "preferred_primitive_tags": [
+    "HeroGeometry",
+    "FixedGuides",
+    "MathLabel",
+    "ProofHighlight"
+  ],
+  "recipe_id": "odd_squares_v1",
+  "schema_version": "1.0",
+  "seed": 42,
+  "slug": "sum_odd_numbers_square",
+  "source_notes": "Exact elementary identity.",
+  "status": "verified",
+  "target_duration_seconds": 17.0,
+  "title": "Нечётные числа собирают квадрат",
+  "topic_tags": [
+    "identity",
+    "visual-proof",
+    "number-pattern"
+  ],
+  "visual_affordances": [
+    "grid",
+    "L-layers",
+    "counting"
+  ]
+}

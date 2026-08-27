@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "integrated_lufs": -16.70,
+  "true_peak_dbtp": -1.49,
+  "loudness_range_lu": 2.90,
+  "sample_rate_hz": 48000,
+  "channels": 1,
+  "measurement": "ffmpeg loudnorm analysis on final.mp4"
+}

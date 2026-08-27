@@ -1,0 +1,167 @@
+[
+  {
+    "archetype": "CONTRADICTION",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "first_frame_description": "квадрат из клеток",
+    "heuristic_scores": {
+      "curiosity_or_contradiction": 0.92,
+      "engineering_score": 3.8254,
+      "immediacy": 0.9,
+      "payoff_clarity": 0.78,
+      "silent_comprehensibility": 0.84,
+      "text_load": 0.643,
+      "visual_complexity": 0.32,
+      "visual_motion": 0.76
+    },
+    "hook_id": "hook.19bc547b86e4",
+    "on_screen_text": "нечётные числа собираются в идеальный квадрат",
+    "opening_visual_action": "scatter_then_resolve",
+    "payoff_promise": "1 → 4 → 9 → 16",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal"
+    ],
+    "required_entities": [
+      "hero",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "нечётные числа собираются в идеальный квадрат.",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "Почему здесь один, три, пять и семь?"
+  },
+  {
+    "archetype": "IMPOSSIBLE_MOTION",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "first_frame_description": "квадрат из клеток",
+    "heuristic_scores": {
+      "curiosity_or_contradiction": 0.72,
+      "engineering_score": 3.9011,
+      "immediacy": 0.88,
+      "payoff_clarity": 0.78,
+      "silent_comprehensibility": 0.84,
+      "text_load": 0.143,
+      "visual_complexity": 0.375,
+      "visual_motion": 0.8
+    },
+    "hook_id": "hook.91aefa4262ef",
+    "on_screen_text": "1, 3, 5, 7",
+    "opening_visual_action": "assemble",
+    "payoff_promise": "1 → 4 → 9 → 16",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal"
+    ],
+    "required_entities": [
+      "hero",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "Почему здесь один, три, пять и семь?",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "Почему здесь один, три, пять и семь?"
+  },
+  {
+    "archetype": "QUESTION",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "first_frame_description": "квадрат из клеток",
+    "heuristic_scores": {
+      "curiosity_or_contradiction": 0.92,
+      "engineering_score": 3.8868,
+      "immediacy": 0.86,
+      "payoff_clarity": 0.78,
+      "silent_comprehensibility": 0.84,
+      "text_load": 0.514,
+      "visual_complexity": 0.43,
+      "visual_motion": 0.83
+    },
+    "hook_id": "hook.0eff8f5d0c5e",
+    "on_screen_text": "Почему здесь один, три, пять и семь?",
+    "opening_visual_action": "deconstruct",
+    "payoff_promise": "1 → 4 → 9 → 16",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal"
+    ],
+    "required_entities": [
+      "hero",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "Почему здесь один, три, пять и семь?",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "Почему здесь один, три, пять и семь?"
+  },
+  {
+    "archetype": "HIDDEN_MECHANISM",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "first_frame_description": "квадрат из клеток",
+    "heuristic_scores": {
+      "curiosity_or_contradiction": 0.72,
+      "engineering_score": 3.5583,
+      "immediacy": 0.84,
+      "payoff_clarity": 0.78,
+      "silent_comprehensibility": 0.84,
+      "text_load": 0.729,
+      "visual_complexity": 0.485,
+      "visual_motion": 0.86
+    },
+    "hook_id": "hook.a5ce478842db",
+    "on_screen_text": "каждый новый слой содержит следующее нечётное число",
+    "opening_visual_action": "isolate",
+    "payoff_promise": "1 → 4 → 9 → 16",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal"
+    ],
+    "required_entities": [
+      "hero",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "каждый новый слой содержит следующее нечётное число.",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "Почему здесь один, три, пять и семь?"
+  },
+  {
+    "archetype": "PATTERN_PAYOFF",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "first_frame_description": "квадрат из клеток",
+    "heuristic_scores": {
+      "curiosity_or_contradiction": 0.72,
+      "engineering_score": 3.945,
+      "immediacy": 0.82,
+      "payoff_clarity": 0.88,
+      "silent_comprehensibility": 0.84,
+      "text_load": 0.2,
+      "visual_complexity": 0.54,
+      "visual_motion": 0.9
+    },
+    "hook_id": "hook.9552e9af82f2",
+    "on_screen_text": "1 → 4 → 9 → 16",
+    "opening_visual_action": "sequence",
+    "payoff_promise": "1 → 4 → 9 → 16",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal"
+    ],
+    "required_entities": [
+      "hero",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "1 → 4 → 9 → 16.",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "Почему здесь один, три, пять и семь?"
+  }
+]

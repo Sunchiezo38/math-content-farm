@@ -1,0 +1,59 @@
+[
+  {
+    "assumptions": [
+      "1 <= n <= 64"
+    ],
+    "claim_id": "geometric_half_partial_sum",
+    "claim_type": "identity",
+    "concept_id": "concept.geometric_series_half.v1",
+    "expected_result": "exact rational equality for every n",
+    "explanatory_note": "The finite partial sum has exact remainder 2^-n.",
+    "sample_count": 64,
+    "schema_version": "1.0",
+    "severity": "blocking",
+    "statement": "sum(k=1..n, 1/2^k) = 1 - 1/2^n",
+    "symbols": {
+      "n": "positive integer"
+    },
+    "tolerance": null,
+    "verifier_id": "verify_geometric_half_sum"
+  },
+  {
+    "assumptions": [
+      "1 <= n <= 64"
+    ],
+    "claim_id": "geometric_half_remainder",
+    "claim_type": "identity",
+    "concept_id": "concept.geometric_series_half.v1",
+    "expected_result": "exact rational equality for every n",
+    "explanatory_note": "Every step halves the preceding unfilled region.",
+    "sample_count": 64,
+    "schema_version": "1.0",
+    "severity": "blocking",
+    "statement": "remaining_area(n) = 1/2^n",
+    "symbols": {
+      "n": "positive integer"
+    },
+    "tolerance": null,
+    "verifier_id": "verify_geometric_half_remainder"
+  },
+  {
+    "assumptions": [
+      "n tends to infinity"
+    ],
+    "claim_id": "geometric_half_limit",
+    "claim_type": "limit",
+    "concept_id": "concept.geometric_series_half.v1",
+    "expected_result": "positive monotone sequence with standard geometric limit zero",
+    "explanatory_note": "Finite samples are sanity evidence only; the conclusion uses the standard theorem that q^n tends to zero for |q|<1.",
+    "sample_count": 16,
+    "schema_version": "1.0",
+    "severity": "warning",
+    "statement": "lim(n->infinity, 1/2^n) = 0",
+    "symbols": {
+      "n": "positive integer"
+    },
+    "tolerance": null,
+    "verifier_id": "verify_geometric_half_limit"
+  }
+]

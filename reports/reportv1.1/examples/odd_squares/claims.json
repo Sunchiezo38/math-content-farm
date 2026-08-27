@@ -1,0 +1,40 @@
+[
+  {
+    "assumptions": [
+      "1 <= n <= 64"
+    ],
+    "claim_id": "odd_sum_identity",
+    "claim_type": "identity",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "expected_result": "exact equality for every n",
+    "explanatory_note": "Each odd layer completes the next square.",
+    "sample_count": 64,
+    "schema_version": "1.0",
+    "severity": "blocking",
+    "statement": "sum(k=1..n, 2k-1) = n²",
+    "symbols": {
+      "n": "positive integer"
+    },
+    "tolerance": null,
+    "verifier_id": "verify_odd_sum"
+  },
+  {
+    "assumptions": [
+      "1 <= k <= 64"
+    ],
+    "claim_id": "odd_layer_difference",
+    "claim_type": "identity",
+    "concept_id": "concept.sum_odd_numbers_square.v1",
+    "expected_result": "exact equality for every k",
+    "explanatory_note": "The new L-layer has 2k-1 cells.",
+    "sample_count": 64,
+    "schema_version": "1.0",
+    "severity": "blocking",
+    "statement": "k²-(k-1)² = 2k-1",
+    "symbols": {
+      "k": "positive integer"
+    },
+    "tolerance": null,
+    "verifier_id": "verify_odd_difference"
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "audience": "curious general audience",
+  "canonical_claim_ids": [
+    "geometric_half_partial_sum",
+    "geometric_half_remainder",
+    "geometric_half_limit"
+  ],
+  "concept_id": "concept.geometric_series_half.v1",
+  "difficulty": "introductory",
+  "hook_archetypes_allowed": [
+    "CONTRADICTION",
+    "IMPOSSIBLE_MOTION",
+    "QUESTION",
+    "HIDDEN_MECHANISM",
+    "PATTERN_PAYOFF"
+  ],
+  "hook_material": {
+    "central_question": "Как бесконечная сумма может закончиться ровно на единице?",
+    "familiar_object": "целый квадрат",
+    "forbidden_phrases": [
+      "Сегодня мы рассмотрим",
+      "подпишись"
+    ],
+    "mechanism_hint": "каждый раз заполняется половина того, что осталось",
+    "pattern_sequence": "1/2, 1/4, 1/8, 1/16",
+    "schema_version": "1.0",
+    "surprising_claim": "бесконечно много частей могут заполнить ровно один квадрат",
+    "visual_payoff": "зазор уменьшается к нулю"
+  },
+  "language": "ru",
+  "loop_strategy": "retain whole outline and reset fill",
+  "math_verifier_ids": [
+    "verify_geometric_half_sum",
+    "verify_geometric_half_remainder",
+    "verify_geometric_half_limit"
+  ],
+  "narration_style": "concise documentary Russian",
+  "one_sentence_idea": "Каждый новый фрагмент заполняет половину остатка, поэтому зазор стремится к нулю.",
+  "preferred_primitive_tags": [
+    "HeroGeometry",
+    "FixedGuides",
+    "MathLabel",
+    "ProofHighlight"
+  ],
+  "recipe_id": "geometric_series_half_v1",
+  "schema_version": "1.0",
+  "seed": 42,
+  "slug": "geometric_series_half",
+  "source_notes": "Exact rational identities; standard limit of a geometric sequence.",
+  "status": "verified",
+  "target_duration_seconds": 22.0,
+  "title": "Бесконечная сумма заполняет квадрат",
+  "topic_tags": [
+    "geometric-series",
+    "limit",
+    "visual-proof"
+  ],
+  "visual_affordances": [
+    "partitioned square",
+    "shrinking remainder",
+    "term labels"
+  ]
+}

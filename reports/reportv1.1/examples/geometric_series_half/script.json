@@ -1,0 +1,108 @@
+{
+  "beats": [
+    {
+      "beat_id": "00_hook",
+      "emphasis_words": [
+        "бесконечно",
+        "один"
+      ],
+      "math_claim_ids": [],
+      "narration_text": "Бесконечно много частей — и ровно один квадрат.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "hook",
+      "schema_version": "1.0",
+      "target_max_seconds": 4.0,
+      "target_min_seconds": 2.5,
+      "visual_intents": [
+        "fill begins immediately"
+      ]
+    },
+    {
+      "beat_id": "01_setup",
+      "emphasis_words": [
+        "единица",
+        "половину"
+      ],
+      "math_claim_ids": [
+        "geometric_half_remainder"
+      ],
+      "narration_text": "Весь квадрат — это единица. Сначала заполним половину.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "setup",
+      "schema_version": "1.0",
+      "target_max_seconds": 4.5,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "whole outline and half fill"
+      ]
+    },
+    {
+      "beat_id": "02_mechanism",
+      "emphasis_words": [
+        "остатка",
+        "четверть",
+        "восьмую"
+      ],
+      "math_claim_ids": [
+        "geometric_half_remainder"
+      ],
+      "narration_text": "Потом половину остатка: одну четверть, одну восьмую, одну шестнадцатую.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "mechanism",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 4.2,
+      "visual_intents": [
+        "successive distinct strips and labels"
+      ]
+    },
+    {
+      "beat_id": "03_proof",
+      "emphasis_words": [
+        "остаток",
+        "два в степени эн"
+      ],
+      "math_claim_ids": [
+        "geometric_half_partial_sum",
+        "geometric_half_remainder",
+        "geometric_half_limit"
+      ],
+      "narration_text": "После шага эн остаток равен единице, делённой на два в степени эн.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "proof",
+      "schema_version": "1.0",
+      "target_max_seconds": 5.8,
+      "target_min_seconds": 4.0,
+      "visual_intents": [
+        "exact remainder formula and shrinking gap"
+      ]
+    },
+    {
+      "beat_id": "04_payoff",
+      "emphasis_words": [
+        "к нулю",
+        "единица"
+      ],
+      "math_claim_ids": [
+        "geometric_half_partial_sum",
+        "geometric_half_limit"
+      ],
+      "narration_text": "Остаток стремится к нулю. Поэтому половина плюс четверть плюс восьмая и дальше — единица.",
+      "optional_pause_after_seconds": 0.25,
+      "role": "payoff",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 4.2,
+      "visual_intents": [
+        "continue shrinking remainder and show clean final equation"
+      ]
+    }
+  ],
+  "concept_id": "concept.geometric_series_half.v1",
+  "hook_id": "hook.86bf07c090b6",
+  "language": "ru",
+  "narration_style": "concise documentary Russian",
+  "schema_version": "1.0",
+  "script_id": "script.geometric_series_half.86bf07c090b6.v1",
+  "target_duration_seconds": 22.0
+}

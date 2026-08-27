@@ -1,0 +1,6 @@
+613a381 fix: select meaningful production posters
+b30e62b fix: keep geometric series payoff in motion
+66e7071 fix: keep odd squares production motion active
+5221224 feat: add rendered visual qa and strengthen odd squares proof
+8e7de10 feat: add geometric series content recipe
+efc8079 feat: make hook lab concept driven

@@ -1,0 +1,45 @@
+{
+  "concept_id": "concept.geometric_series_half.v1",
+  "recipe_id": "geometric_series_half_v1",
+  "visual_specs": [
+    {
+      "archetype": "CONTRADICTION",
+      "mode": "scatter_then_resolve",
+      "mechanism": "halve_remainder"
+    },
+    {
+      "archetype": "IMPOSSIBLE_MOTION",
+      "mode": "assemble",
+      "mechanism": "halve_remainder"
+    },
+    {
+      "archetype": "QUESTION",
+      "mode": "deconstruct",
+      "mechanism": "halve_remainder"
+    },
+    {
+      "archetype": "HIDDEN_MECHANISM",
+      "mode": "isolate",
+      "mechanism": "halve_remainder"
+    },
+    {
+      "archetype": "PATTERN_PAYOFF",
+      "mode": "sequence",
+      "mechanism": "halve_remainder"
+    }
+  ],
+  "seed": 42,
+  "selected_hook_id": "hook.86bf07c090b6",
+  "selection_mode": "AUTO_SELECTED_BY_HEURISTIC",
+  "heuristics_disclaimer": "Engineering heuristics; not retention prediction.",
+  "previews": [
+    "jobs\\hooklab-geometric-series-half-checkpoint\\hook_previews\\hook.c1cf574d5b8b.mp4",
+    "jobs\\hooklab-geometric-series-half-checkpoint\\hook_previews\\hook.63efa012786a.mp4",
+    "jobs\\hooklab-geometric-series-half-checkpoint\\hook_previews\\hook.1b940bfeb7e0.mp4",
+    "jobs\\hooklab-geometric-series-half-checkpoint\\hook_previews\\hook.fd65f5a4201f.mp4",
+    "jobs\\hooklab-geometric-series-half-checkpoint\\hook_previews\\hook.86bf07c090b6.mp4"
+  ],
+  "contact_sheet": "jobs\\hooklab-geometric-series-half-checkpoint\\hook_previews\\hook_lab_contact_sheet.jpg",
+  "difference_metrics": "jobs\\hooklab-geometric-series-half-checkpoint\\hook_previews\\hook_preview_difference_metrics.json",
+  "count": 5
+}

@@ -1,0 +1,6 @@
+PASS generic build imports no OddSquaresRecipe or GeometricSeriesHalfRecipe.
+PASS generic compiler contains no concept entity graph or stage logic.
+PASS hook generator contains no topic-specific copy.
+PASS recipe registry resolves both recipe IDs.
+PASS same CLI builds both concepts without source edits between commands.
+PASS Reuleaux regression remains green.

@@ -1,0 +1,21 @@
+﻿ .gitignore                                         |  3 +
+ app/cli/__init__.py                                |  3 +-
+ app/content/catalog.py                             | 51 +++++++++++++++--
+ app/content/schemas.py                             |  2 +-
+ app/hooks/preview.py                               |  6 +-
+ app/manim_engine/recipes/__init__.py               |  3 +-
+ app/manim_engine/recipes/base.py                   |  6 ++
+ app/manim_engine/recipes/geometric_series_half.py  | 66 ++++++++++++++++++++++
+ app/manim_engine/recipes/odd_squares.py            | 26 +++++++--
+ app/manim_engine/renderer.py                       |  9 ++-
+ app/manim_engine/scenes/geometric_series_half.py   | 35 ++++++++++++
+ .../scenes/geometric_series_half_hook.py           | 22 ++++++++
+ app/manim_engine/scenes/odd_squares_short.py       | 54 +++++++++---------
+ app/math/registry.py                               | 33 +++++++++++
+ app/pipeline/build.py                              | 17 +++---
+ app/qa/rendered_visual_qa.py                       | 65 +++++++++++++++++++++
+ app/scripting/planner.py                           |  4 +-
+ tests/test_genericity_v11.py                       |  2 +-
+ tests/test_geometric_series_half_v11.py            | 64 +++++++++++++++++++++
+ tests/test_rendered_visual_qa_v11.py               | 21 +++++++
+ 20 files changed, 438 insertions(+), 54 deletions(-)

@@ -1,0 +1,40 @@
+{
+  "concept_id": "concept.sum_odd_numbers_square.v1",
+  "recipe_id": "odd_squares_v1",
+  "visual_specs": [
+    {
+      "archetype": "CONTRADICTION",
+      "mode": "scatter_then_resolve"
+    },
+    {
+      "archetype": "IMPOSSIBLE_MOTION",
+      "mode": "assemble"
+    },
+    {
+      "archetype": "QUESTION",
+      "mode": "deconstruct"
+    },
+    {
+      "archetype": "HIDDEN_MECHANISM",
+      "mode": "isolate"
+    },
+    {
+      "archetype": "PATTERN_PAYOFF",
+      "mode": "sequence"
+    }
+  ],
+  "seed": 42,
+  "selected_hook_id": "hook.9552e9af82f2",
+  "selection_mode": "AUTO_SELECTED_BY_HEURISTIC",
+  "heuristics_disclaimer": "Engineering heuristics; not retention prediction.",
+  "previews": [
+    "jobs\\hooklab-odd-squares-genericity-checkpoint\\hook_previews\\hook.19bc547b86e4.mp4",
+    "jobs\\hooklab-odd-squares-genericity-checkpoint\\hook_previews\\hook.91aefa4262ef.mp4",
+    "jobs\\hooklab-odd-squares-genericity-checkpoint\\hook_previews\\hook.0eff8f5d0c5e.mp4",
+    "jobs\\hooklab-odd-squares-genericity-checkpoint\\hook_previews\\hook.a5ce478842db.mp4",
+    "jobs\\hooklab-odd-squares-genericity-checkpoint\\hook_previews\\hook.9552e9af82f2.mp4"
+  ],
+  "contact_sheet": "jobs\\hooklab-odd-squares-genericity-checkpoint\\hook_previews\\hook_lab_contact_sheet.jpg",
+  "difference_metrics": "jobs\\hooklab-odd-squares-genericity-checkpoint\\hook_previews\\hook_preview_difference_metrics.json",
+  "count": 5
+}

@@ -1,0 +1,103 @@
+{
+  "beats": [
+    {
+      "beat_id": "00_hook",
+      "emphasis_words": [
+        "нечётные",
+        "квадрат"
+      ],
+      "math_claim_ids": [],
+      "narration_text": "Почему нечётные числа складываются в квадрат?",
+      "optional_pause_after_seconds": 0.16,
+      "role": "hook",
+      "schema_version": "1.0",
+      "target_max_seconds": 3.8,
+      "target_min_seconds": 2.0,
+      "visual_intents": [
+        "seed cell grows immediately"
+      ]
+    },
+    {
+      "beat_id": "01_setup",
+      "emphasis_words": [
+        "три",
+        "два на два"
+      ],
+      "math_claim_ids": [
+        "odd_layer_difference"
+      ],
+      "narration_text": "Добавим к единице три клетки: два на два.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "setup",
+      "schema_version": "1.0",
+      "target_max_seconds": 4.0,
+      "target_min_seconds": 2.2,
+      "visual_intents": [
+        "reveal three-cell L-layer"
+      ]
+    },
+    {
+      "beat_id": "02_mechanism",
+      "emphasis_words": [
+        "пять",
+        "семь"
+      ],
+      "math_claim_ids": [
+        "odd_layer_difference"
+      ],
+      "narration_text": "Следующий слой требует пять клеток. Потом семь.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "mechanism",
+      "schema_version": "1.0",
+      "target_max_seconds": 3.8,
+      "target_min_seconds": 2.0,
+      "visual_intents": [
+        "reveal five and seven cell layers"
+      ]
+    },
+    {
+      "beat_id": "03_proof",
+      "emphasis_words": [
+        "ка плюс ка минус один"
+      ],
+      "math_claim_ids": [
+        "odd_layer_difference"
+      ],
+      "narration_text": "В слое два плеча по ка клеток. Общий угол считаем раз: ка плюс ка минус один.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "proof",
+      "schema_version": "1.0",
+      "target_max_seconds": 5.0,
+      "target_min_seconds": 3.2,
+      "visual_intents": [
+        "highlight top row and right column without double-counting corner"
+      ]
+    },
+    {
+      "beat_id": "04_payoff",
+      "emphasis_words": [
+        "равна",
+        "эн в квадрате"
+      ],
+      "math_claim_ids": [
+        "odd_sum_identity"
+      ],
+      "narration_text": "Значит, сумма первых эн нечётных равна эн в квадрате.",
+      "optional_pause_after_seconds": 0.22,
+      "role": "payoff",
+      "schema_version": "1.0",
+      "target_max_seconds": 5.2,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "show exact identity over completed square"
+      ]
+    }
+  ],
+  "concept_id": "concept.sum_odd_numbers_square.v1",
+  "hook_id": "hook.9552e9af82f2",
+  "language": "ru",
+  "narration_style": "concise documentary Russian",
+  "schema_version": "1.0",
+  "script_id": "script.sum_odd_numbers_square.9552e9af82f2.v1",
+  "target_duration_seconds": 17.0
+}

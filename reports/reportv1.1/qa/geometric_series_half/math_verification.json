@@ -1,0 +1,832 @@
+{
+  "claims": [
+    {
+      "actual": "all exact rational equalities",
+      "claim_id": "geometric_half_partial_sum",
+      "evidence": [
+        {
+          "exact": true,
+          "n": 1,
+          "one_minus_remainder": "1/2",
+          "partial_sum": "1/2"
+        },
+        {
+          "exact": true,
+          "n": 2,
+          "one_minus_remainder": "3/4",
+          "partial_sum": "3/4"
+        },
+        {
+          "exact": true,
+          "n": 3,
+          "one_minus_remainder": "7/8",
+          "partial_sum": "7/8"
+        },
+        {
+          "exact": true,
+          "n": 4,
+          "one_minus_remainder": "15/16",
+          "partial_sum": "15/16"
+        },
+        {
+          "exact": true,
+          "n": 5,
+          "one_minus_remainder": "31/32",
+          "partial_sum": "31/32"
+        },
+        {
+          "exact": true,
+          "n": 6,
+          "one_minus_remainder": "63/64",
+          "partial_sum": "63/64"
+        },
+        {
+          "exact": true,
+          "n": 7,
+          "one_minus_remainder": "127/128",
+          "partial_sum": "127/128"
+        },
+        {
+          "exact": true,
+          "n": 8,
+          "one_minus_remainder": "255/256",
+          "partial_sum": "255/256"
+        },
+        {
+          "exact": true,
+          "n": 9,
+          "one_minus_remainder": "511/512",
+          "partial_sum": "511/512"
+        },
+        {
+          "exact": true,
+          "n": 10,
+          "one_minus_remainder": "1023/1024",
+          "partial_sum": "1023/1024"
+        },
+        {
+          "exact": true,
+          "n": 11,
+          "one_minus_remainder": "2047/2048",
+          "partial_sum": "2047/2048"
+        },
+        {
+          "exact": true,
+          "n": 12,
+          "one_minus_remainder": "4095/4096",
+          "partial_sum": "4095/4096"
+        },
+        {
+          "exact": true,
+          "n": 13,
+          "one_minus_remainder": "8191/8192",
+          "partial_sum": "8191/8192"
+        },
+        {
+          "exact": true,
+          "n": 14,
+          "one_minus_remainder": "16383/16384",
+          "partial_sum": "16383/16384"
+        },
+        {
+          "exact": true,
+          "n": 15,
+          "one_minus_remainder": "32767/32768",
+          "partial_sum": "32767/32768"
+        },
+        {
+          "exact": true,
+          "n": 16,
+          "one_minus_remainder": "65535/65536",
+          "partial_sum": "65535/65536"
+        },
+        {
+          "exact": true,
+          "n": 17,
+          "one_minus_remainder": "131071/131072",
+          "partial_sum": "131071/131072"
+        },
+        {
+          "exact": true,
+          "n": 18,
+          "one_minus_remainder": "262143/262144",
+          "partial_sum": "262143/262144"
+        },
+        {
+          "exact": true,
+          "n": 19,
+          "one_minus_remainder": "524287/524288",
+          "partial_sum": "524287/524288"
+        },
+        {
+          "exact": true,
+          "n": 20,
+          "one_minus_remainder": "1048575/1048576",
+          "partial_sum": "1048575/1048576"
+        },
+        {
+          "exact": true,
+          "n": 21,
+          "one_minus_remainder": "2097151/2097152",
+          "partial_sum": "2097151/2097152"
+        },
+        {
+          "exact": true,
+          "n": 22,
+          "one_minus_remainder": "4194303/4194304",
+          "partial_sum": "4194303/4194304"
+        },
+        {
+          "exact": true,
+          "n": 23,
+          "one_minus_remainder": "8388607/8388608",
+          "partial_sum": "8388607/8388608"
+        },
+        {
+          "exact": true,
+          "n": 24,
+          "one_minus_remainder": "16777215/16777216",
+          "partial_sum": "16777215/16777216"
+        },
+        {
+          "exact": true,
+          "n": 25,
+          "one_minus_remainder": "33554431/33554432",
+          "partial_sum": "33554431/33554432"
+        },
+        {
+          "exact": true,
+          "n": 26,
+          "one_minus_remainder": "67108863/67108864",
+          "partial_sum": "67108863/67108864"
+        },
+        {
+          "exact": true,
+          "n": 27,
+          "one_minus_remainder": "134217727/134217728",
+          "partial_sum": "134217727/134217728"
+        },
+        {
+          "exact": true,
+          "n": 28,
+          "one_minus_remainder": "268435455/268435456",
+          "partial_sum": "268435455/268435456"
+        },
+        {
+          "exact": true,
+          "n": 29,
+          "one_minus_remainder": "536870911/536870912",
+          "partial_sum": "536870911/536870912"
+        },
+        {
+          "exact": true,
+          "n": 30,
+          "one_minus_remainder": "1073741823/1073741824",
+          "partial_sum": "1073741823/1073741824"
+        },
+        {
+          "exact": true,
+          "n": 31,
+          "one_minus_remainder": "2147483647/2147483648",
+          "partial_sum": "2147483647/2147483648"
+        },
+        {
+          "exact": true,
+          "n": 32,
+          "one_minus_remainder": "4294967295/4294967296",
+          "partial_sum": "4294967295/4294967296"
+        },
+        {
+          "exact": true,
+          "n": 33,
+          "one_minus_remainder": "8589934591/8589934592",
+          "partial_sum": "8589934591/8589934592"
+        },
+        {
+          "exact": true,
+          "n": 34,
+          "one_minus_remainder": "17179869183/17179869184",
+          "partial_sum": "17179869183/17179869184"
+        },
+        {
+          "exact": true,
+          "n": 35,
+          "one_minus_remainder": "34359738367/34359738368",
+          "partial_sum": "34359738367/34359738368"
+        },
+        {
+          "exact": true,
+          "n": 36,
+          "one_minus_remainder": "68719476735/68719476736",
+          "partial_sum": "68719476735/68719476736"
+        },
+        {
+          "exact": true,
+          "n": 37,
+          "one_minus_remainder": "137438953471/137438953472",
+          "partial_sum": "137438953471/137438953472"
+        },
+        {
+          "exact": true,
+          "n": 38,
+          "one_minus_remainder": "274877906943/274877906944",
+          "partial_sum": "274877906943/274877906944"
+        },
+        {
+          "exact": true,
+          "n": 39,
+          "one_minus_remainder": "549755813887/549755813888",
+          "partial_sum": "549755813887/549755813888"
+        },
+        {
+          "exact": true,
+          "n": 40,
+          "one_minus_remainder": "1099511627775/1099511627776",
+          "partial_sum": "1099511627775/1099511627776"
+        },
+        {
+          "exact": true,
+          "n": 41,
+          "one_minus_remainder": "2199023255551/2199023255552",
+          "partial_sum": "2199023255551/2199023255552"
+        },
+        {
+          "exact": true,
+          "n": 42,
+          "one_minus_remainder": "4398046511103/4398046511104",
+          "partial_sum": "4398046511103/4398046511104"
+        },
+        {
+          "exact": true,
+          "n": 43,
+          "one_minus_remainder": "8796093022207/8796093022208",
+          "partial_sum": "8796093022207/8796093022208"
+        },
+        {
+          "exact": true,
+          "n": 44,
+          "one_minus_remainder": "17592186044415/17592186044416",
+          "partial_sum": "17592186044415/17592186044416"
+        },
+        {
+          "exact": true,
+          "n": 45,
+          "one_minus_remainder": "35184372088831/35184372088832",
+          "partial_sum": "35184372088831/35184372088832"
+        },
+        {
+          "exact": true,
+          "n": 46,
+          "one_minus_remainder": "70368744177663/70368744177664",
+          "partial_sum": "70368744177663/70368744177664"
+        },
+        {
+          "exact": true,
+          "n": 47,
+          "one_minus_remainder": "140737488355327/140737488355328",
+          "partial_sum": "140737488355327/140737488355328"
+        },
+        {
+          "exact": true,
+          "n": 48,
+          "one_minus_remainder": "281474976710655/281474976710656",
+          "partial_sum": "281474976710655/281474976710656"
+        },
+        {
+          "exact": true,
+          "n": 49,
+          "one_minus_remainder": "562949953421311/562949953421312",
+          "partial_sum": "562949953421311/562949953421312"
+        },
+        {
+          "exact": true,
+          "n": 50,
+          "one_minus_remainder": "1125899906842623/1125899906842624",
+          "partial_sum": "1125899906842623/1125899906842624"
+        },
+        {
+          "exact": true,
+          "n": 51,
+          "one_minus_remainder": "2251799813685247/2251799813685248",
+          "partial_sum": "2251799813685247/2251799813685248"
+        },
+        {
+          "exact": true,
+          "n": 52,
+          "one_minus_remainder": "4503599627370495/4503599627370496",
+          "partial_sum": "4503599627370495/4503599627370496"
+        },
+        {
+          "exact": true,
+          "n": 53,
+          "one_minus_remainder": "9007199254740991/9007199254740992",
+          "partial_sum": "9007199254740991/9007199254740992"
+        },
+        {
+          "exact": true,
+          "n": 54,
+          "one_minus_remainder": "18014398509481983/18014398509481984",
+          "partial_sum": "18014398509481983/18014398509481984"
+        },
+        {
+          "exact": true,
+          "n": 55,
+          "one_minus_remainder": "36028797018963967/36028797018963968",
+          "partial_sum": "36028797018963967/36028797018963968"
+        },
+        {
+          "exact": true,
+          "n": 56,
+          "one_minus_remainder": "72057594037927935/72057594037927936",
+          "partial_sum": "72057594037927935/72057594037927936"
+        },
+        {
+          "exact": true,
+          "n": 57,
+          "one_minus_remainder": "144115188075855871/144115188075855872",
+          "partial_sum": "144115188075855871/144115188075855872"
+        },
+        {
+          "exact": true,
+          "n": 58,
+          "one_minus_remainder": "288230376151711743/288230376151711744",
+          "partial_sum": "288230376151711743/288230376151711744"
+        },
+        {
+          "exact": true,
+          "n": 59,
+          "one_minus_remainder": "576460752303423487/576460752303423488",
+          "partial_sum": "576460752303423487/576460752303423488"
+        },
+        {
+          "exact": true,
+          "n": 60,
+          "one_minus_remainder": "1152921504606846975/1152921504606846976",
+          "partial_sum": "1152921504606846975/1152921504606846976"
+        },
+        {
+          "exact": true,
+          "n": 61,
+          "one_minus_remainder": "2305843009213693951/2305843009213693952",
+          "partial_sum": "2305843009213693951/2305843009213693952"
+        },
+        {
+          "exact": true,
+          "n": 62,
+          "one_minus_remainder": "4611686018427387903/4611686018427387904",
+          "partial_sum": "4611686018427387903/4611686018427387904"
+        },
+        {
+          "exact": true,
+          "n": 63,
+          "one_minus_remainder": "9223372036854775807/9223372036854775808",
+          "partial_sum": "9223372036854775807/9223372036854775808"
+        },
+        {
+          "exact": true,
+          "n": 64,
+          "one_minus_remainder": "18446744073709551615/18446744073709551616",
+          "partial_sum": "18446744073709551615/18446744073709551616"
+        }
+      ],
+      "expected": "exact rational equality for every n",
+      "max_error": 0,
+      "sample_domain": "n=1..64",
+      "severity": "blocking",
+      "status": "PASS",
+      "verifier_id": "verify_geometric_half_sum"
+    },
+    {
+      "actual": "all exact rational equalities",
+      "claim_id": "geometric_half_remainder",
+      "evidence": [
+        {
+          "exact": true,
+          "formula": "1/2",
+          "n": 1,
+          "remaining_area": "1/2"
+        },
+        {
+          "exact": true,
+          "formula": "1/4",
+          "n": 2,
+          "remaining_area": "1/4"
+        },
+        {
+          "exact": true,
+          "formula": "1/8",
+          "n": 3,
+          "remaining_area": "1/8"
+        },
+        {
+          "exact": true,
+          "formula": "1/16",
+          "n": 4,
+          "remaining_area": "1/16"
+        },
+        {
+          "exact": true,
+          "formula": "1/32",
+          "n": 5,
+          "remaining_area": "1/32"
+        },
+        {
+          "exact": true,
+          "formula": "1/64",
+          "n": 6,
+          "remaining_area": "1/64"
+        },
+        {
+          "exact": true,
+          "formula": "1/128",
+          "n": 7,
+          "remaining_area": "1/128"
+        },
+        {
+          "exact": true,
+          "formula": "1/256",
+          "n": 8,
+          "remaining_area": "1/256"
+        },
+        {
+          "exact": true,
+          "formula": "1/512",
+          "n": 9,
+          "remaining_area": "1/512"
+        },
+        {
+          "exact": true,
+          "formula": "1/1024",
+          "n": 10,
+          "remaining_area": "1/1024"
+        },
+        {
+          "exact": true,
+          "formula": "1/2048",
+          "n": 11,
+          "remaining_area": "1/2048"
+        },
+        {
+          "exact": true,
+          "formula": "1/4096",
+          "n": 12,
+          "remaining_area": "1/4096"
+        },
+        {
+          "exact": true,
+          "formula": "1/8192",
+          "n": 13,
+          "remaining_area": "1/8192"
+        },
+        {
+          "exact": true,
+          "formula": "1/16384",
+          "n": 14,
+          "remaining_area": "1/16384"
+        },
+        {
+          "exact": true,
+          "formula": "1/32768",
+          "n": 15,
+          "remaining_area": "1/32768"
+        },
+        {
+          "exact": true,
+          "formula": "1/65536",
+          "n": 16,
+          "remaining_area": "1/65536"
+        },
+        {
+          "exact": true,
+          "formula": "1/131072",
+          "n": 17,
+          "remaining_area": "1/131072"
+        },
+        {
+          "exact": true,
+          "formula": "1/262144",
+          "n": 18,
+          "remaining_area": "1/262144"
+        },
+        {
+          "exact": true,
+          "formula": "1/524288",
+          "n": 19,
+          "remaining_area": "1/524288"
+        },
+        {
+          "exact": true,
+          "formula": "1/1048576",
+          "n": 20,
+          "remaining_area": "1/1048576"
+        },
+        {
+          "exact": true,
+          "formula": "1/2097152",
+          "n": 21,
+          "remaining_area": "1/2097152"
+        },
+        {
+          "exact": true,
+          "formula": "1/4194304",
+          "n": 22,
+          "remaining_area": "1/4194304"
+        },
+        {
+          "exact": true,
+          "formula": "1/8388608",
+          "n": 23,
+          "remaining_area": "1/8388608"
+        },
+        {
+          "exact": true,
+          "formula": "1/16777216",
+          "n": 24,
+          "remaining_area": "1/16777216"
+        },
+        {
+          "exact": true,
+          "formula": "1/33554432",
+          "n": 25,
+          "remaining_area": "1/33554432"
+        },
+        {
+          "exact": true,
+          "formula": "1/67108864",
+          "n": 26,
+          "remaining_area": "1/67108864"
+        },
+        {
+          "exact": true,
+          "formula": "1/134217728",
+          "n": 27,
+          "remaining_area": "1/134217728"
+        },
+        {
+          "exact": true,
+          "formula": "1/268435456",
+          "n": 28,
+          "remaining_area": "1/268435456"
+        },
+        {
+          "exact": true,
+          "formula": "1/536870912",
+          "n": 29,
+          "remaining_area": "1/536870912"
+        },
+        {
+          "exact": true,
+          "formula": "1/1073741824",
+          "n": 30,
+          "remaining_area": "1/1073741824"
+        },
+        {
+          "exact": true,
+          "formula": "1/2147483648",
+          "n": 31,
+          "remaining_area": "1/2147483648"
+        },
+        {
+          "exact": true,
+          "formula": "1/4294967296",
+          "n": 32,
+          "remaining_area": "1/4294967296"
+        },
+        {
+          "exact": true,
+          "formula": "1/8589934592",
+          "n": 33,
+          "remaining_area": "1/8589934592"
+        },
+        {
+          "exact": true,
+          "formula": "1/17179869184",
+          "n": 34,
+          "remaining_area": "1/17179869184"
+        },
+        {
+          "exact": true,
+          "formula": "1/34359738368",
+          "n": 35,
+          "remaining_area": "1/34359738368"
+        },
+        {
+          "exact": true,
+          "formula": "1/68719476736",
+          "n": 36,
+          "remaining_area": "1/68719476736"
+        },
+        {
+          "exact": true,
+          "formula": "1/137438953472",
+          "n": 37,
+          "remaining_area": "1/137438953472"
+        },
+        {
+          "exact": true,
+          "formula": "1/274877906944",
+          "n": 38,
+          "remaining_area": "1/274877906944"
+        },
+        {
+          "exact": true,
+          "formula": "1/549755813888",
+          "n": 39,
+          "remaining_area": "1/549755813888"
+        },
+        {
+          "exact": true,
+          "formula": "1/1099511627776",
+          "n": 40,
+          "remaining_area": "1/1099511627776"
+        },
+        {
+          "exact": true,
+          "formula": "1/2199023255552",
+          "n": 41,
+          "remaining_area": "1/2199023255552"
+        },
+        {
+          "exact": true,
+          "formula": "1/4398046511104",
+          "n": 42,
+          "remaining_area": "1/4398046511104"
+        },
+        {
+          "exact": true,
+          "formula": "1/8796093022208",
+          "n": 43,
+          "remaining_area": "1/8796093022208"
+        },
+        {
+          "exact": true,
+          "formula": "1/17592186044416",
+          "n": 44,
+          "remaining_area": "1/17592186044416"
+        },
+        {
+          "exact": true,
+          "formula": "1/35184372088832",
+          "n": 45,
+          "remaining_area": "1/35184372088832"
+        },
+        {
+          "exact": true,
+          "formula": "1/70368744177664",
+          "n": 46,
+          "remaining_area": "1/70368744177664"
+        },
+        {
+          "exact": true,
+          "formula": "1/140737488355328",
+          "n": 47,
+          "remaining_area": "1/140737488355328"
+        },
+        {
+          "exact": true,
+          "formula": "1/281474976710656",
+          "n": 48,
+          "remaining_area": "1/281474976710656"
+        },
+        {
+          "exact": true,
+          "formula": "1/562949953421312",
+          "n": 49,
+          "remaining_area": "1/562949953421312"
+        },
+        {
+          "exact": true,
+          "formula": "1/1125899906842624",
+          "n": 50,
+          "remaining_area": "1/1125899906842624"
+        },
+        {
+          "exact": true,
+          "formula": "1/2251799813685248",
+          "n": 51,
+          "remaining_area": "1/2251799813685248"
+        },
+        {
+          "exact": true,
+          "formula": "1/4503599627370496",
+          "n": 52,
+          "remaining_area": "1/4503599627370496"
+        },
+        {
+          "exact": true,
+          "formula": "1/9007199254740992",
+          "n": 53,
+          "remaining_area": "1/9007199254740992"
+        },
+        {
+          "exact": true,
+          "formula": "1/18014398509481984",
+          "n": 54,
+          "remaining_area": "1/18014398509481984"
+        },
+        {
+          "exact": true,
+          "formula": "1/36028797018963968",
+          "n": 55,
+          "remaining_area": "1/36028797018963968"
+        },
+        {
+          "exact": true,
+          "formula": "1/72057594037927936",
+          "n": 56,
+          "remaining_area": "1/72057594037927936"
+        },
+        {
+          "exact": true,
+          "formula": "1/144115188075855872",
+          "n": 57,
+          "remaining_area": "1/144115188075855872"
+        },
+        {
+          "exact": true,
+          "formula": "1/288230376151711744",
+          "n": 58,
+          "remaining_area": "1/288230376151711744"
+        },
+        {
+          "exact": true,
+          "formula": "1/576460752303423488",
+          "n": 59,
+          "remaining_area": "1/576460752303423488"
+        },
+        {
+          "exact": true,
+          "formula": "1/1152921504606846976",
+          "n": 60,
+          "remaining_area": "1/1152921504606846976"
+        },
+        {
+          "exact": true,
+          "formula": "1/2305843009213693952",
+          "n": 61,
+          "remaining_area": "1/2305843009213693952"
+        },
+        {
+          "exact": true,
+          "formula": "1/4611686018427387904",
+          "n": 62,
+          "remaining_area": "1/4611686018427387904"
+        },
+        {
+          "exact": true,
+          "formula": "1/9223372036854775808",
+          "n": 63,
+          "remaining_area": "1/9223372036854775808"
+        },
+        {
+          "exact": true,
+          "formula": "1/18446744073709551616",
+          "n": 64,
+          "remaining_area": "1/18446744073709551616"
+        }
+      ],
+      "expected": "exact rational equality for every n",
+      "max_error": 0,
+      "sample_domain": "n=1..64",
+      "severity": "blocking",
+      "status": "PASS",
+      "verifier_id": "verify_geometric_half_remainder"
+    },
+    {
+      "actual": "positive and strictly decreasing; limit follows from the standard |q|<1 geometric-sequence theorem",
+      "claim_id": "geometric_half_limit",
+      "evidence": {
+        "exact_formula": "r_n = 2^-n",
+        "positive": true,
+        "q": "1/2",
+        "samples": [
+          "1/2",
+          "1/4",
+          "1/8",
+          "1/16",
+          "1/32",
+          "1/64",
+          "1/128",
+          "1/256",
+          "1/512",
+          "1/1024",
+          "1/2048",
+          "1/4096",
+          "1/8192",
+          "1/16384",
+          "1/32768",
+          "1/65536"
+        ],
+        "strictly_decreasing": true,
+        "theorem": "q^n -> 0 for |q| < 1"
+      },
+      "expected": "positive monotone sequence with standard geometric limit zero",
+      "max_error": null,
+      "sample_domain": "n=1..16 (sanity only)",
+      "severity": "warning",
+      "status": "PASS",
+      "verifier_id": "verify_geometric_half_limit"
+    }
+  ],
+  "status": "PASS"
+}

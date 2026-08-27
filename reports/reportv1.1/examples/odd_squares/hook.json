@@ -1,0 +1,33 @@
+{
+  "archetype": "PATTERN_PAYOFF",
+  "concept_id": "concept.sum_odd_numbers_square.v1",
+  "first_frame_description": "квадрат из клеток",
+  "heuristic_scores": {
+    "curiosity_or_contradiction": 0.72,
+    "engineering_score": 3.945,
+    "immediacy": 0.82,
+    "payoff_clarity": 0.88,
+    "silent_comprehensibility": 0.84,
+    "text_load": 0.2,
+    "visual_complexity": 0.54,
+    "visual_motion": 0.9
+  },
+  "hook_id": "hook.9552e9af82f2",
+  "on_screen_text": "1 → 4 → 9 → 16",
+  "opening_visual_action": "sequence",
+  "payoff_promise": "1 → 4 → 9 → 16",
+  "rejection_reasons": [],
+  "required_actions": [
+    "create",
+    "reveal"
+  ],
+  "required_entities": [
+    "hero",
+    "hook_text"
+  ],
+  "schema_version": "1.0",
+  "seed": 42,
+  "spoken_hook": "1 → 4 → 9 → 16.",
+  "target_hook_duration_seconds": 2.5,
+  "visual_question": "Почему здесь один, три, пять и семь?"
+}

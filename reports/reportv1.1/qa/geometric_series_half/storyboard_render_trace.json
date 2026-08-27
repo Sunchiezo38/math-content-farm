@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "actions": [
+    {
+      "beat_id": "00_hook",
+      "action_index": 0,
+      "action_type": "create",
+      "entity_id": "whole_region",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "00_hook",
+      "action_index": 1,
+      "action_type": "reveal",
+      "entity_id": "filled_half",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "00_hook",
+      "action_index": 2,
+      "action_type": "fade_in",
+      "entity_id": "hook_title",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "01_setup",
+      "action_index": 0,
+      "action_type": "fade_out",
+      "entity_id": "hook_title",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "01_setup",
+      "action_index": 1,
+      "action_type": "highlight",
+      "entity_id": "whole_region",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "01_setup",
+      "action_index": 2,
+      "action_type": "set_value",
+      "entity_id": "term_label",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "02_mechanism",
+      "action_index": 0,
+      "action_type": "reveal",
+      "entity_id": "filled_quarter",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "02_mechanism",
+      "action_index": 1,
+      "action_type": "reveal",
+      "entity_id": "filled_eighth",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "02_mechanism",
+      "action_index": 2,
+      "action_type": "reveal",
+      "entity_id": "filled_sixteenth",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "02_mechanism",
+      "action_index": 3,
+      "action_type": "set_value",
+      "entity_id": "term_label",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "03_proof",
+      "action_index": 0,
+      "action_type": "transform",
+      "entity_id": "remaining_region",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "03_proof",
+      "action_index": 1,
+      "action_type": "set_value",
+      "entity_id": "partial_sum_label",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "03_proof",
+      "action_index": 2,
+      "action_type": "pulse",
+      "entity_id": "remaining_region",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "04_payoff",
+      "action_index": 0,
+      "action_type": "fade_out",
+      "entity_id": "partial_sum_label",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "04_payoff",
+      "action_index": 1,
+      "action_type": "fade_in",
+      "entity_id": "final_equation",
+      "status": "EXECUTED"
+    },
+    {
+      "beat_id": "04_payoff",
+      "action_index": 2,
+      "action_type": "highlight",
+      "entity_id": "whole_region",
+      "status": "EXECUTED"
+    }
+  ]
+}

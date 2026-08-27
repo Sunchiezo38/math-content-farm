@@ -1,0 +1,167 @@
+[
+  {
+    "archetype": "CONTRADICTION",
+    "concept_id": "concept.geometric_series_half.v1",
+    "first_frame_description": "целый квадрат",
+    "heuristic_scores": {
+      "curiosity_or_contradiction": 0.92,
+      "engineering_score": 3.7231,
+      "immediacy": 0.9,
+      "payoff_clarity": 0.78,
+      "silent_comprehensibility": 0.84,
+      "text_load": 0.829,
+      "visual_complexity": 0.32,
+      "visual_motion": 0.76
+    },
+    "hook_id": "hook.c1cf574d5b8b",
+    "on_screen_text": "бесконечно много частей могут заполнить ровно один квадрат",
+    "opening_visual_action": "scatter_then_resolve",
+    "payoff_promise": "зазор уменьшается к нулю",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal"
+    ],
+    "required_entities": [
+      "hero",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "бесконечно много частей могут заполнить ровно один квадрат.",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "Как бесконечная сумма может закончиться ровно на единице?"
+  },
+  {
+    "archetype": "IMPOSSIBLE_MOTION",
+    "concept_id": "concept.geometric_series_half.v1",
+    "first_frame_description": "целый квадрат",
+    "heuristic_scores": {
+      "curiosity_or_contradiction": 0.72,
+      "engineering_score": 3.8307,
+      "immediacy": 0.88,
+      "payoff_clarity": 0.78,
+      "silent_comprehensibility": 0.84,
+      "text_load": 0.271,
+      "visual_complexity": 0.375,
+      "visual_motion": 0.8
+    },
+    "hook_id": "hook.63efa012786a",
+    "on_screen_text": "1/2, 1/4, 1/8, 1/16",
+    "opening_visual_action": "assemble",
+    "payoff_promise": "зазор уменьшается к нулю",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal"
+    ],
+    "required_entities": [
+      "hero",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "Как бесконечная сумма может закончиться ровно на единице?",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "Как бесконечная сумма может закончиться ровно на единице?"
+  },
+  {
+    "archetype": "QUESTION",
+    "concept_id": "concept.geometric_series_half.v1",
+    "first_frame_description": "целый квадрат",
+    "heuristic_scores": {
+      "curiosity_or_contradiction": 0.92,
+      "engineering_score": 3.7218,
+      "immediacy": 0.86,
+      "payoff_clarity": 0.78,
+      "silent_comprehensibility": 0.84,
+      "text_load": 0.814,
+      "visual_complexity": 0.43,
+      "visual_motion": 0.83
+    },
+    "hook_id": "hook.1b940bfeb7e0",
+    "on_screen_text": "Как бесконечная сумма может закончиться ровно на единице?",
+    "opening_visual_action": "deconstruct",
+    "payoff_promise": "зазор уменьшается к нулю",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal"
+    ],
+    "required_entities": [
+      "hero",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "Как бесконечная сумма может закончиться ровно на единице?",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "Как бесконечная сумма может закончиться ровно на единице?"
+  },
+  {
+    "archetype": "HIDDEN_MECHANISM",
+    "concept_id": "concept.geometric_series_half.v1",
+    "first_frame_description": "целый квадрат",
+    "heuristic_scores": {
+      "curiosity_or_contradiction": 0.72,
+      "engineering_score": 3.5665,
+      "immediacy": 0.84,
+      "payoff_clarity": 0.78,
+      "silent_comprehensibility": 0.84,
+      "text_load": 0.714,
+      "visual_complexity": 0.485,
+      "visual_motion": 0.86
+    },
+    "hook_id": "hook.fd65f5a4201f",
+    "on_screen_text": "каждый раз заполняется половина того, что осталось",
+    "opening_visual_action": "isolate",
+    "payoff_promise": "зазор уменьшается к нулю",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal"
+    ],
+    "required_entities": [
+      "hero",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "каждый раз заполняется половина того, что осталось.",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "Как бесконечная сумма может закончиться ровно на единице?"
+  },
+  {
+    "archetype": "PATTERN_PAYOFF",
+    "concept_id": "concept.geometric_series_half.v1",
+    "first_frame_description": "целый квадрат",
+    "heuristic_scores": {
+      "curiosity_or_contradiction": 0.72,
+      "engineering_score": 3.8663,
+      "immediacy": 0.82,
+      "payoff_clarity": 0.88,
+      "silent_comprehensibility": 0.84,
+      "text_load": 0.343,
+      "visual_complexity": 0.54,
+      "visual_motion": 0.9
+    },
+    "hook_id": "hook.86bf07c090b6",
+    "on_screen_text": "зазор уменьшается к нулю",
+    "opening_visual_action": "sequence",
+    "payoff_promise": "зазор уменьшается к нулю",
+    "rejection_reasons": [],
+    "required_actions": [
+      "create",
+      "reveal"
+    ],
+    "required_entities": [
+      "hero",
+      "hook_text"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "spoken_hook": "зазор уменьшается к нулю.",
+    "target_hook_duration_seconds": 2.5,
+    "visual_question": "Как бесконечная сумма может закончиться ровно на единице?"
+  }
+]

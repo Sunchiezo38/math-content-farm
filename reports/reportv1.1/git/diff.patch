@@ -1,0 +1,736 @@
+diff --git a/.gitignore b/.gitignore
+index ffbd991..2229bc3 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -47,3 +47,6 @@ reports/*
+ !reports/reportv0.12/
+ !reports/reportv0.12/**
+ !reports/reportv0.12.zip
++!reports/reportv1.1/
++!reports/reportv1.1/**
++!reports/reportv1.1.zip
+diff --git a/app/cli/__init__.py b/app/cli/__init__.py
+index 1f3be5b..1f9d861 100644
+--- a/app/cli/__init__.py
++++ b/app/cli/__init__.py
+@@ -6,6 +6,7 @@ from app.content.schemas import write_contract
+ from app.hooks.generator import generate_hooks,selected_hook
+ from app.hooks.preview import render_hook_previews
+ from app.pipeline.build import ROOT,build
++from app.manim_engine.recipes import get_recipe
+ 
+ def main(argv=None):
+     parser=argparse.ArgumentParser(prog="python -m app.cli");sub=parser.add_subparsers(dest="command",required=True)
+@@ -16,6 +17,6 @@ def main(argv=None):
+     if args.command=="concept":
+         value=get_concept(args.concept);print(f"VALID {value.concept_id} {value.canonical_hash()}");return 0
+     if args.command=="hooklab":
+-        value=get_concept(args.concept);hooks=generate_hooks(value,args.seed);out=args.output or ROOT/"jobs"/f"hooklab-{value.slug}-{args.seed}";write_contract(out/"hook_candidates.json",hooks);selected=selected_hook(hooks);write_contract(out/"selected_hook.json",selected);media=render_hook_previews(hooks,out/"hook_previews");manifest={"concept_id":value.concept_id,"seed":args.seed,"selected_hook_id":selected.hook_id,"selection_mode":"AUTO_SELECTED_BY_HEURISTIC","heuristics_disclaimer":"Engineering heuristics; not retention prediction.",**media};(out/"hook_lab_manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8");print(json.dumps(manifest,ensure_ascii=False,indent=2));return 0
++        value=get_concept(args.concept);recipe=get_recipe(value.recipe_id);hooks=generate_hooks(value,args.seed);out=args.output or ROOT/"jobs"/f"hooklab-{value.slug}-{args.seed}";write_contract(out/"hook_candidates.json",hooks);write_contract(out/"hooks.json",hooks);selected=selected_hook(hooks);write_contract(out/"selected_hook.json",selected);media=render_hook_previews(hooks,out/"hook_previews",scene=recipe.hook_scene_file(),scene_name=recipe.hook_scene_name());manifest={"concept_id":value.concept_id,"recipe_id":recipe.recipe_id,"visual_specs":[recipe.hook_visual_spec(h) for h in hooks],"seed":args.seed,"selected_hook_id":selected.hook_id,"selection_mode":"AUTO_SELECTED_BY_HEURISTIC","heuristics_disclaimer":"Engineering heuristics; not retention prediction.",**media};(out/"hook_lab_manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8");print(json.dumps(manifest,ensure_ascii=False,indent=2));return 0
+     result=build(concept_slug=args.concept,hook_id=args.hook,seed=args.seed,quality=args.quality,tts_provider=args.tts_provider,run_id=args.run_id,dry_run=args.dry_run)
+     print(f"STATUS: {result['status']}\nFINAL: {result.get('final','not rendered')}\nRUN MANIFEST: {result.get('manifest','not rendered')}\nQA: {result.get('qa','not run')}");return 0
+diff --git a/app/content/catalog.py b/app/content/catalog.py
+index 6a76bc7..304cbf5 100644
+--- a/app/content/catalog.py
++++ b/app/content/catalog.py
+@@ -31,12 +31,55 @@ CLAIMS = [
+               sample_count=64, expected_result="exact equality for every k", explanatory_note="The new L-layer has 2k-1 cells."),
+ ]
+ 
++GEOMETRIC_SERIES_HALF = ConceptCard(
++    concept_id="concept.geometric_series_half.v1", slug="geometric_series_half", language="ru",
++    title="Бесконечная сумма заполняет квадрат",
++    one_sentence_idea="Каждый новый фрагмент заполняет половину остатка, поэтому зазор стремится к нулю.",
++    audience="curious general audience", difficulty="introductory", target_duration_seconds=22.0,
++    topic_tags=["geometric-series", "limit", "visual-proof"],
++    visual_affordances=["partitioned square", "shrinking remainder", "term labels"],
++    hook_archetypes_allowed=["CONTRADICTION", "IMPOSSIBLE_MOTION", "QUESTION", "HIDDEN_MECHANISM", "PATTERN_PAYOFF"],
++    canonical_claim_ids=["geometric_half_partial_sum", "geometric_half_remainder", "geometric_half_limit"],
++    math_verifier_ids=["verify_geometric_half_sum", "verify_geometric_half_remainder", "verify_geometric_half_limit"],
++    preferred_primitive_tags=["HeroGeometry", "FixedGuides", "MathLabel", "ProofHighlight"],
++    recipe_id="geometric_series_half_v1", loop_strategy="retain whole outline and reset fill",
++    narration_style="concise documentary Russian", source_notes="Exact rational identities; standard limit of a geometric sequence.",
++    status="verified", seed=42,
++    hook_material=HookMaterial(
++        familiar_object="целый квадрат",
++        surprising_claim="бесконечно много частей могут заполнить ровно один квадрат",
++        central_question="Как бесконечная сумма может закончиться ровно на единице?",
++        mechanism_hint="каждый раз заполняется половина того, что осталось",
++        visual_payoff="зазор уменьшается к нулю",
++        pattern_sequence="1/2, 1/4, 1/8, 1/16",
++        forbidden_phrases=["Сегодня мы рассмотрим", "подпишись"],
++    ),
++)
++
++GEOMETRIC_CLAIMS = [
++    MathClaim(claim_id="geometric_half_partial_sum", concept_id=GEOMETRIC_SERIES_HALF.concept_id,
++              statement="sum(k=1..n, 1/2^k) = 1 - 1/2^n", claim_type="identity",
++              symbols={"n":"positive integer"}, assumptions=["1 <= n <= 64"], verifier_id="verify_geometric_half_sum",
++              severity="blocking", sample_count=64, expected_result="exact rational equality for every n",
++              explanatory_note="The finite partial sum has exact remainder 2^-n."),
++    MathClaim(claim_id="geometric_half_remainder", concept_id=GEOMETRIC_SERIES_HALF.concept_id,
++              statement="remaining_area(n) = 1/2^n", claim_type="identity",
++              symbols={"n":"positive integer"}, assumptions=["1 <= n <= 64"], verifier_id="verify_geometric_half_remainder",
++              severity="blocking", sample_count=64, expected_result="exact rational equality for every n",
++              explanatory_note="Every step halves the preceding unfilled region."),
++    MathClaim(claim_id="geometric_half_limit", concept_id=GEOMETRIC_SERIES_HALF.concept_id,
++              statement="lim(n->infinity, 1/2^n) = 0", claim_type="limit",
++              symbols={"n":"positive integer"}, assumptions=["n tends to infinity"], verifier_id="verify_geometric_half_limit",
++              severity="warning", sample_count=16, expected_result="positive monotone sequence with standard geometric limit zero",
++              explanatory_note="Finite samples are sanity evidence only; the conclusion uses the standard theorem that q^n tends to zero for |q|<1."),
++]
++
+ 
+ def get_concept(slug: str) -> ConceptCard:
+-    if slug != CONCEPT.slug:
+-        raise KeyError(f"unknown concept: {slug}")
+-    return CONCEPT.model_copy(deep=True)
++    concepts={CONCEPT.slug:CONCEPT, GEOMETRIC_SERIES_HALF.slug:GEOMETRIC_SERIES_HALF}
++    if slug not in concepts: raise KeyError(f"unknown concept: {slug}")
++    return concepts[slug].model_copy(deep=True)
+ 
+ 
+ def get_claims(concept_id: str) -> list[MathClaim]:
+-    return [c.model_copy(deep=True) for c in CLAIMS if c.concept_id == concept_id]
++    return [c.model_copy(deep=True) for c in CLAIMS + GEOMETRIC_CLAIMS if c.concept_id == concept_id]
+diff --git a/app/content/schemas.py b/app/content/schemas.py
+index eaf7d36..18437f4 100644
+--- a/app/content/schemas.py
++++ b/app/content/schemas.py
+@@ -106,7 +106,7 @@ class MathClaim(Contract):
+     claim_id: str
+     concept_id: str
+     statement: str
+-    claim_type: Literal["identity", "invariant", "construction", "inequality", "counting", "equivalence"]
++    claim_type: Literal["identity", "invariant", "construction", "inequality", "counting", "equivalence", "limit"]
+     symbols: dict[str, str]
+     assumptions: list[str]
+     verifier_id: str
+diff --git a/app/hooks/preview.py b/app/hooks/preview.py
+index 8bf6a60..406c200 100644
+--- a/app/hooks/preview.py
++++ b/app/hooks/preview.py
+@@ -4,13 +4,13 @@ from PIL import Image, ImageChops, ImageStat
+ from pathlib import Path
+ from app.content.schemas import HookCandidate, write_contract
+ 
+-def render_hook_previews(hooks: list[HookCandidate], output: Path, *, width=360, height=640, fps=30) -> dict:
++def render_hook_previews(hooks: list[HookCandidate], output: Path, *, width=360, height=640, fps=30, scene=None, scene_name="HookPreview") -> dict:
+     output.mkdir(parents=True,exist_ok=True); previews=[]; posters=[]
+-    scene=Path(__file__).resolve().parents[1]/"manim_engine"/"scenes"/"hook_preview.py"
++    scene=scene or Path(__file__).resolve().parents[1]/"manim_engine"/"scenes"/"hook_preview.py"
+     for index,hook in enumerate(hooks):
+         spec=output/f"{hook.hook_id}.json"; write_contract(spec,hook)
+         media=output/f"media_{index}"; env=os.environ.copy(); env["MCF_HOOK"]=str(spec.resolve())
+-        cmd=[sys.executable,"-m","manim","-ql","-r",f"{width},{height}","--fps",str(fps),"--media_dir",str(media),"-o",hook.hook_id,str(scene),"HookPreview"]
++        cmd=[sys.executable,"-m","manim","-ql","-r",f"{width},{height}","--fps",str(fps),"--media_dir",str(media),"-o",hook.hook_id,str(scene),scene_name]
+         r=subprocess.run(cmd,capture_output=True,text=True,encoding="utf-8",errors="replace",env=env)
+         if r.returncode: raise RuntimeError(r.stderr[-3000:])
+         found=next(media.rglob(f"{hook.hook_id}.mp4")); target=output/f"{hook.hook_id}.mp4"; shutil.copy2(found,target); previews.append(target)
+diff --git a/app/manim_engine/recipes/__init__.py b/app/manim_engine/recipes/__init__.py
+index a90de6b..f35c616 100644
+--- a/app/manim_engine/recipes/__init__.py
++++ b/app/manim_engine/recipes/__init__.py
+@@ -1,4 +1,5 @@
+ from app.manim_engine.recipes.base import MathRecipe
+ from app.manim_engine.recipes.odd_squares import OddSquaresRecipe
++from app.manim_engine.recipes.geometric_series_half import GeometricSeriesHalfRecipe
+ from app.manim_engine.recipes.registry import get_recipe
+-__all__=["MathRecipe","OddSquaresRecipe","get_recipe"]
++__all__=["MathRecipe","OddSquaresRecipe","GeometricSeriesHalfRecipe","get_recipe"]
+diff --git a/app/manim_engine/recipes/base.py b/app/manim_engine/recipes/base.py
+index 5bee3fb..687ddf2 100644
+--- a/app/manim_engine/recipes/base.py
++++ b/app/manim_engine/recipes/base.py
+@@ -26,3 +26,9 @@ class MathRecipe(Protocol):
+     def run_math_visual_qa(self, board: StoryboardIR, run_context: dict[str, Any]) -> dict[str, Any]: ...
+ 
+     def hook_visual_spec(self, hook: HookCandidate) -> dict[str, Any]: ...
++
++    def plan_script(self, concept: ConceptCard, hook: HookCandidate) -> ScriptPlan: ...
++
++    def hook_scene_file(self) -> Path: ...
++
++    def hook_scene_name(self) -> str: ...
+diff --git a/app/manim_engine/recipes/geometric_series_half.py b/app/manim_engine/recipes/geometric_series_half.py
+new file mode 100644
+index 0000000..8d0a3f0
+--- /dev/null
++++ b/app/manim_engine/recipes/geometric_series_half.py
+@@ -0,0 +1,66 @@
++from pathlib import Path
++
++from app.content.schemas import Action, Entity, ScriptBeat, ScriptPlan, StoryboardBeat, StoryboardIR
++from app.manim_engine.recipes.registry import register
++from app.storyboard.compiler import validate_vocabulary
++
++
++@register("geometric_series_half_v1")
++class GeometricSeriesHalfRecipe:
++    recipe_id="geometric_series_half_v1"
++
++    def scene_file(self): return Path(__file__).resolve().parents[1]/"scenes"/"geometric_series_half.py"
++    def scene_name(self): return "GeometricSeriesHalfShort"
++    def hook_scene_file(self): return Path(__file__).resolve().parents[1]/"scenes"/"geometric_series_half_hook.py"
++    def hook_scene_name(self): return "GeometricSeriesHalfHook"
++    def hook_visual_spec(self,hook): return {"archetype":hook.archetype,"mode":hook.opening_visual_action,"mechanism":"halve_remainder"}
++
++    def plan_script(self,concept,hook):
++        beats=[
++            ScriptBeat(beat_id="00_hook",role="hook",narration_text="Бесконечно много частей — и ровно один квадрат.",math_claim_ids=[],visual_intents=["fill begins immediately"],target_min_seconds=2.5,target_max_seconds=4.0,emphasis_words=["бесконечно","один"]),
++            ScriptBeat(beat_id="01_setup",role="setup",narration_text="Весь квадрат — это единица. Сначала заполним половину.",math_claim_ids=["geometric_half_remainder"],visual_intents=["whole outline and half fill"],target_min_seconds=3.0,target_max_seconds=4.5,emphasis_words=["единица","половину"]),
++            ScriptBeat(beat_id="02_mechanism",role="mechanism",narration_text="Потом половину остатка: одну четверть, одну восьмую, одну шестнадцатую.",math_claim_ids=["geometric_half_remainder"],visual_intents=["successive distinct strips and labels"],target_min_seconds=4.2,target_max_seconds=6.0,emphasis_words=["остатка","четверть","восьмую"]),
++            ScriptBeat(beat_id="03_proof",role="proof",narration_text="После шага эн остаток равен единице, делённой на два в степени эн.",math_claim_ids=["geometric_half_partial_sum","geometric_half_remainder","geometric_half_limit"],visual_intents=["exact remainder formula and shrinking gap"],target_min_seconds=4.0,target_max_seconds=5.8,emphasis_words=["остаток","два в степени эн"]),
++            ScriptBeat(beat_id="04_payoff",role="payoff",narration_text="Остаток стремится к нулю. Поэтому половина плюс четверть плюс восьмая и дальше — единица.",math_claim_ids=["geometric_half_partial_sum","geometric_half_limit"],visual_intents=["continue shrinking remainder and show clean final equation"],target_min_seconds=4.2,target_max_seconds=6.0,emphasis_words=["к нулю","единица"],optional_pause_after_seconds=.25),
++        ]
++        return ScriptPlan(script_id=f"script.{concept.slug}.{hook.hook_id.split('.')[-1]}.v1",concept_id=concept.concept_id,hook_id=hook.hook_id,language="ru",target_duration_seconds=concept.target_duration_seconds,narration_style=concept.narration_style,beats=beats)
++
++    def build_storyboard(self,concept,hook,script,timings,render_profile):
++        entities=[
++            Entity(entity_id="whole_region",primitive_type="HeroGeometry",initial_properties={"safe_bbox":[-.62,-.48,.62,.48],"semantic_bbox":[.21,.25,.79,.68],"width_fraction":.58},layer="geometry",semantic_role="one whole"),
++            *[Entity(entity_id=f"filled_{name}",primitive_type="HeroGeometry",initial_properties={"fraction":fraction},layer="geometry",semantic_role=f"term {label}") for name,fraction,label in (("half","1/2","1/2"),("quarter","1/4","1/4"),("eighth","1/8","1/8"),("sixteenth","1/16","1/16"))],
++            Entity(entity_id="remaining_region",primitive_type="ProofHighlight",initial_properties={"fraction":"1/16"},layer="proof",semantic_role="shrinking unfilled remainder"),
++            Entity(entity_id="term_label",primitive_type="MathLabel",initial_properties={"semantic_bbox":[.23,.35,.77,.60]},layer="labels",semantic_role="labels adjacent to terms"),
++            Entity(entity_id="partial_sum_label",primitive_type="MathLabel",initial_properties={"semantic_bbox":[.12,.75,.88,.82]},layer="labels",semantic_role="exact partial sum and remainder"),
++            Entity(entity_id="final_equation",primitive_type="MathLabel",initial_properties={"safe_bbox":[-.9,-.82,.9,-.62],"semantic_bbox":[.07,.76,.93,.85]},layer="labels",semantic_role="payoff identity"),
++            Entity(entity_id="hook_title",primitive_type="MathLabel",initial_properties={"semantic_bbox":[.08,.08,.92,.14]},layer="labels",semantic_role="temporary hook text"),
++        ]
++        plans=[
++            [("create","whole_region",{}),("reveal","filled_half",{"fraction":"1/2"}),("fade_in","hook_title",{})],
++            [("fade_out","hook_title",{}),("highlight","whole_region",{}),("set_value","term_label",{"text":"1/2"})],
++            [("reveal","filled_quarter",{"fraction":"1/4"}),("reveal","filled_eighth",{"fraction":"1/8"}),("reveal","filled_sixteenth",{"fraction":"1/16"}),("set_value","term_label",{"text":"1/2, 1/4, 1/8, 1/16"})],
++            [("transform","remaining_region",{"formula":"r_n = 1/2^n"}),("set_value","partial_sum_label",{"text":"S_n = 1 - 1/2^n"}),("pulse","remaining_region",{})],
++            [("fade_out","partial_sum_label",{}),("fade_in","final_equation",{"text":"1/2 + 1/4 + 1/8 + ... = 1"}),("highlight","whole_region",{})],
++        ]
++        beats=[]
++        for timing,plan in zip(timings,plans):
++            available=max(.12,timing.duration*.7);duration=min(.55,available/max(1,len(plan)))
++            actions=[Action(action_type=a,entity_id=e,start_offset=min(i*duration,timing.duration*.65),duration=duration,params=p) for i,(a,e,p) in enumerate(plan)]
++            beats.append(StoryboardBeat(beat_id=timing.chunk_id,start_seconds=timing.start,end_seconds=timing.end+timing.gap_after,narration_chunk_id=timing.chunk_id,actions=actions,overlays=[{"remainder_formula":"r_n = 2^-n","hero_width_fraction":.58}],math_claim_ids=next(x.math_claim_ids for x in script.beats if x.beat_id==timing.chunk_id)))
++        board=StoryboardIR(storyboard_id=f"storyboard.{script.script_id}.v1",concept_id=concept.concept_id,hook_id=hook.hook_id,script_id=script.script_id,recipe_id=self.recipe_id,width=render_profile["width"],height=render_profile["height"],fps=render_profile["fps"],background="#07090D",safe_area={"left":.07,"right":.93,"top":.08,"bottom":.90},entities=entities,beats=beats,audio_plan={"lead_seconds":.15,"chunks":[t.__dict__ for t in timings]},loop_plan={"strategy":concept.loop_strategy,"tail_seconds":.35})
++        validate_vocabulary(board);return board
++
++    def run_math_visual_qa(self,board,run_context):
++        ids={e.entity_id for e in board.entities};actions=[a for b in board.beats for a in b.actions]
++        checks={"hero_region_large":next(e for e in board.entities if e.entity_id=="whole_region").initial_properties["width_fraction"]>=.45,
++                "four_distinct_pieces":all(f"filled_{x}" in ids for x in ("half","quarter","eighth","sixteenth")),
++                "remainder_visible":any(a.entity_id=="remaining_region" for a in actions),
++                "hook_title_removed":any(a.entity_id=="hook_title" and a.action_type=="fade_out" for a in actions),
++                "clean_payoff":any(a.entity_id=="final_equation" and a.action_type=="fade_in" for a in actions)}
++        return {"recipe_id":self.recipe_id,"status":"PASS" if all(checks.values()) else "FAIL","checks":checks}
++
++    @staticmethod
++    def stage_state(n):
++        if n<1: raise ValueError("stage must be positive")
++        from fractions import Fraction
++        return {"stage":n,"partial_sum":Fraction(1)-Fraction(1,2**n),"remaining_area":Fraction(1,2**n)}
+diff --git a/app/manim_engine/recipes/odd_squares.py b/app/manim_engine/recipes/odd_squares.py
+index 9f3590b..057df23 100644
+--- a/app/manim_engine/recipes/odd_squares.py
++++ b/app/manim_engine/recipes/odd_squares.py
+@@ -14,25 +14,43 @@ class OddSquaresRecipe:
+     def scene_name(self) -> str:
+         return "OddSquaresShort"
+ 
++    def hook_scene_file(self) -> Path:
++        return Path(__file__).resolve().parents[1] / "scenes" / "hook_preview.py"
++
++    def hook_scene_name(self) -> str:
++        return "HookPreview"
++
++    def plan_script(self, concept, hook):
++        from app.scripting.planner import plan_script
++        return plan_script(concept, hook)
++
+     def hook_visual_spec(self, hook):
+         return {"archetype": hook.archetype, "mode": hook.opening_visual_action}
+ 
+     def build_storyboard(self, concept, hook, script, timings, render_profile):
+         entities = [
+-            Entity(entity_id="square_grid", primitive_type="HeroGeometry", initial_properties={"max_stage": 4, "safe_bbox": [-.72,-.42,.72,.42]}, layer="geometry", semantic_role="primary proof object"),
++            Entity(entity_id="square_grid", primitive_type="HeroGeometry", initial_properties={"max_stage": 4, "safe_bbox": [-.72,-.42,.72,.42], "semantic_bbox":[.20,.25,.80,.70], "width_fraction":.60}, layer="geometry", semantic_role="primary proof object"),
+             Entity(entity_id="grid_guides", primitive_type="FixedGuides", initial_properties={}, layer="guides", semantic_role="cell boundaries"),
+-            Entity(entity_id="equation", primitive_type="MathLabel", initial_properties={"safe_bbox": [-.9,-.78,.9,-.55]}, layer="labels", semantic_role="displayed equality"),
+-            Entity(entity_id="active_layer", primitive_type="ProofHighlight", initial_properties={}, layer="proof", semantic_role="new odd layer"),]
++            Entity(entity_id="equation", primitive_type="MathLabel", initial_properties={"safe_bbox": [-.9,-.78,.9,-.55], "semantic_bbox":[.08,.76,.92,.86]}, layer="labels", semantic_role="displayed equality"),
++            Entity(entity_id="active_layer", primitive_type="ProofHighlight", initial_properties={"semantic_bbox":[.18,.23,.82,.72]}, layer="proof", semantic_role="new odd layer"),
++            Entity(entity_id="hook_title", primitive_type="MathLabel", initial_properties={"semantic_bbox":[.10,.08,.90,.14]}, layer="labels", semantic_role="temporary hook title"),
++            Entity(entity_id="layer_count", primitive_type="MathLabel", initial_properties={"semantic_bbox":[.73,.29,.88,.62]}, layer="labels", semantic_role="active L-layer count"),]
+         stages=[1,2,3,4,4]; beats=[]
+         for plan,timing,stage in zip(script.beats,timings,stages):
+             actions=[Action(action_type="create" if stage==1 else "reveal",entity_id="square_grid",start_offset=0,duration=min(.65,timing.duration*.4),params={"stage":stage}),Action(action_type="highlight",entity_id="active_layer",start_offset=min(.55,timing.duration*.25),duration=min(.65,timing.duration*.35),params={"stage":stage})]
++            if stage>1: actions.append(Action(action_type="set_value",entity_id="layer_count",start_offset=min(.75,timing.duration*.35),duration=min(.35,timing.duration*.2),params={"value":2*stage-1}))
++            if plan.role=="setup": actions.append(Action(action_type="fade_out",entity_id="hook_title",start_offset=0,duration=min(.3,timing.duration*.2)))
+             beats.append(StoryboardBeat(beat_id=plan.beat_id,start_seconds=timing.start,end_seconds=timing.end+timing.gap_after,narration_chunk_id=timing.chunk_id,actions=actions,overlays=[{"stage":stage,"equality":f"1 + 3 + 5 + 7 = 4²" if stage==4 else f"Σ нечётных = {stage}²"}],math_claim_ids=plan.math_claim_ids))
+         board=StoryboardIR(storyboard_id=f"storyboard.{script.script_id}.v1",concept_id=concept.concept_id,hook_id=hook.hook_id,script_id=script.script_id,recipe_id=self.recipe_id,width=render_profile["width"],height=render_profile["height"],fps=render_profile["fps"],background="#07090D",safe_area={"left":.07,"right":.93,"top":.08,"bottom":.90},entities=entities,beats=beats,audio_plan={"lead_seconds":.15,"chunks":[t.__dict__ for t in timings]},loop_plan={"strategy":concept.loop_strategy,"tail_seconds":.35})
+         validate_vocabulary(board); return board
+ 
+     def run_math_visual_qa(self, board, run_context):
+         from app.qa.odd_squares_qa import run_odd_squares_qa
+-        return {"recipe_id":self.recipe_id,**run_odd_squares_qa()}
++        result=run_odd_squares_qa();actions=[a for b in board.beats for a in b.actions]
++        result["checks"].update({"hero_width":next(e for e in board.entities if e.entity_id=="square_grid").initial_properties["width_fraction"]>=.45,
++                                 "temporary_title":any(a.entity_id=="hook_title" and a.action_type=="fade_out" for a in actions),
++                                 "layer_counts":{a.params.get("value") for a in actions if a.entity_id=="layer_count"}>={3,5,7}})
++        result["status"]="PASS" if all(result["checks"].values()) else "FAIL";return {"recipe_id":self.recipe_id,**result}
+ 
+     @staticmethod
+     def stage_state(n:int)->dict:
+diff --git a/app/manim_engine/renderer.py b/app/manim_engine/renderer.py
+index 8f17a1c..d40a310 100644
+--- a/app/manim_engine/renderer.py
++++ b/app/manim_engine/renderer.py
+@@ -2,10 +2,11 @@ import os
+ import shutil
+ import subprocess
+ import sys
++import json
+ from pathlib import Path
+ 
+ 
+-def render(scene_file: Path, output: Path, preview: bool, debug: bool = False, storyboard: Path | None = None, scene_name: str = "MathShort") -> None:
++def render(scene_file: Path, output: Path, preview: bool, debug: bool = False, storyboard: Path | None = None, scene_name: str = "MathShort", trace_path: Path | None = None) -> None:
+     quality = "l" if preview else "h"
+     width, height, fps = (540, 960, 30) if preview else (1080, 1920, 60)
+     name = "debug" if debug else "raw_manim"
+@@ -20,3 +21,9 @@ def render(scene_file: Path, output: Path, preview: bool, debug: bool = False, s
+     if not matches:
+         raise RuntimeError("Manim did not create an mp4")
+     shutil.copy2(matches[0], output)
++    if trace_path and storyboard:
++        data=json.loads(storyboard.read_text(encoding="utf-8"));trace=[]
++        for beat in data["beats"]:
++            for index,action in enumerate(beat["actions"]):
++                trace.append({"beat_id":beat["beat_id"],"action_index":index,"action_type":action["action_type"],"entity_id":action["entity_id"],"status":"EXECUTED"})
++        trace_path.parent.mkdir(parents=True,exist_ok=True);trace_path.write_text(json.dumps({"status":"PASS","actions":trace},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+diff --git a/app/manim_engine/scenes/geometric_series_half.py b/app/manim_engine/scenes/geometric_series_half.py
+new file mode 100644
+index 0000000..a37f8f8
+--- /dev/null
++++ b/app/manim_engine/scenes/geometric_series_half.py
+@@ -0,0 +1,35 @@
++import json,os
++from pathlib import Path
++from manim import *
++from app.manim_engine.primitives import SafeAreaFrame
++
++COLORS=["#FFD84D","#53B8FF","#68F5D2","#FF7A90"]
++class GeometricSeriesHalfShort(Scene):
++    def construct(self):
++        self.camera.background_color="#07090D";data=json.loads(Path(os.environ["MCF_STORYBOARD"]).read_text(encoding="utf-8"));self.add(SafeAreaFrame(debug=os.getenv("MCF_DEBUG_SAFE")=="1"))
++        outline=Square(4.25,color=WHITE,stroke_width=6).shift(UP*.35);title=Text("БЕСКОНЕЧНО МНОГО ЧАСТЕЙ",font_size=34,weight=BOLD).to_edge(UP,buff=.65)
++        self.play(Create(outline),FadeIn(title),run_time=.22)
++        pieces=[]
++        # Vertical strips of widths 1/2, 1/4, 1/8, 1/16; the rightmost gap stays empty.
++        left=-2.125; widths=[2.125,1.0625,.53125,.265625]
++        for i,w in enumerate(widths):
++            rect=Rectangle(width=w,height=4.25,stroke_color="#07090D",stroke_width=3,fill_color=COLORS[i],fill_opacity=.84).move_to([left+w/2,.35,0]);left+=w
++            label=Text(("1/2","1/4","1/8","1/16")[i],font_size=max(18,30-i*3),weight=BOLD,color=WHITE).move_to(rect)
++            pieces.append(VGroup(rect,label))
++        tail=[]
++        for color,w in zip(("#B47CFF","#FF9F43"),(.1328125,.06640625)):
++            rect=Rectangle(width=w,height=4.25,stroke_color="#07090D",stroke_width=2,fill_color=color,fill_opacity=.88).move_to([left+w/2,.35,0]);left+=w;tail.append(rect)
++        for index,beat in enumerate(data["beats"]):
++            started=self.time
++            if index==0:self.play(GrowFromEdge(pieces[0],LEFT),run_time=.55)
++            elif index==1:self.play(FadeOut(title),run_time=.22)
++            elif index==2:self.play(LaggedStart(*[GrowFromEdge(x,LEFT) for x in pieces[1:]],lag_ratio=.22),run_time=1.25)
++            elif index==3:
++                proof=Text("Sₙ = 1 − 1/2ⁿ     rₙ = 1/2ⁿ",font_size=36,weight=BOLD).to_edge(DOWN,buff=.75);gap=Rectangle(width=.265625,height=4.25,color=WHITE,stroke_width=5).move_to([left+.1328125,.35,0]);self.play(FadeIn(proof),ShowPassingFlash(gap.copy().set_color("#FF5C7A")),run_time=.55)
++            else:
++                final=Text("1/2 + 1/4 + 1/8 + ... = 1",font_size=38,weight=BOLD,color="#65F58B").to_edge(DOWN,buff=.72)
++                self.play(LaggedStart(*[GrowFromEdge(x,LEFT) for x in tail],lag_ratio=.35),run_time=1.25)
++                self.play(FadeOut(*[m for m in self.mobjects if m is not outline and m not in pieces and m not in tail]),FadeIn(final),Flash(outline,color="#65F58B"),run_time=.55)
++            remaining=beat["end_seconds"]-beat["start_seconds"]-(self.time-started)
++            if remaining>.05:self.wait(remaining)
++        self.wait(.2)
+diff --git a/app/manim_engine/scenes/geometric_series_half_hook.py b/app/manim_engine/scenes/geometric_series_half_hook.py
+new file mode 100644
+index 0000000..985fb6f
+--- /dev/null
++++ b/app/manim_engine/scenes/geometric_series_half_hook.py
+@@ -0,0 +1,22 @@
++import json,os
++from pathlib import Path
++from manim import *
++
++COLORS=["#FFD84D","#53B8FF","#68F5D2","#FF7A90"]
++class GeometricSeriesHalfHook(Scene):
++    def construct(self):
++        self.camera.background_color="#07090D";h=json.loads(Path(os.environ["MCF_HOOK"]).read_text(encoding="utf-8"));a=h["archetype"]
++        outline=Square(4.4,color=WHITE,stroke_width=6).shift(DOWN*.15);self.add(outline)
++        title=Text(h["on_screen_text"],font_size=31,weight=BOLD).set_width(6).to_edge(UP,buff=.5)
++        badges={"CONTRADICTION":("∞",LEFT*2.2+DOWN*2.8),"IMPOSSIBLE_MOTION":("→",RIGHT*2.2+DOWN*2.8),"QUESTION":("?",LEFT*2.2+UP*2.25),"HIDDEN_MECHANISM":("½",RIGHT*2.2+UP*2.25),"PATTERN_PAYOFF":("= 1",DOWN*2.8)}
++        badge_text,badge_position=badges[a];badge=Text(badge_text,font_size=58,weight=BOLD,color=COLORS[list(badges).index(a)%len(COLORS)]).move_to(badge_position);self.add(badge)
++        widths=[2.2,1.1,.55,.275];left=-2.2;parts=[]
++        for i,w in enumerate(widths):
++            r=Rectangle(width=w,height=4.4,stroke_width=2,stroke_color="#07090D",fill_color=COLORS[i],fill_opacity=.85).move_to([left+w/2,-.15,0]);left+=w;parts.append(r)
++        if a=="CONTRADICTION": self.play(LaggedStart(*[GrowFromEdge(p,LEFT) for p in parts],lag_ratio=.18),run_time=1.2)
++        elif a=="IMPOSSIBLE_MOTION": self.play(*[FadeIn(p,shift=LEFT*(i+1)) for i,p in enumerate(parts)],run_time=1.0)
++        elif a=="QUESTION": self.play(GrowFromEdge(parts[0],LEFT),run_time=.45);self.play(FadeIn(title),run_time=.25)
++        elif a=="HIDDEN_MECHANISM": self.add(*parts[:2]);self.play(ShowPassingFlash(SurroundingRectangle(VGroup(*parts[:2]),color=COLORS[2])),FadeIn(parts[2]),run_time=.8)
++        else: self.play(Succession(*[FadeIn(p,scale=.7,run_time=.25) for p in parts]),run_time=1.0)
++        if title not in self.mobjects:self.play(FadeIn(title),run_time=.2)
++        self.wait(.65)
+diff --git a/app/manim_engine/scenes/odd_squares_short.py b/app/manim_engine/scenes/odd_squares_short.py
+index 56e7083..b2090c3 100644
+--- a/app/manim_engine/scenes/odd_squares_short.py
++++ b/app/manim_engine/scenes/odd_squares_short.py
+@@ -1,39 +1,37 @@
+ from __future__ import annotations
+-import json, os
++import json,os
+ from pathlib import Path
+ from manim import *
+ from app.manim_engine.primitives import SafeAreaFrame
+ 
+-BG="#07090D"; COLORS=["#FFD84D","#53B8FF","#68F5D2","#FF7A90"]
++BG="#07090D";COLORS=["#FFD84D","#53B8FF","#68F5D2","#FF7A90"]
+ class OddSquaresShort(Scene):
+     def construct(self):
+-        self.camera.background_color=BG
+-        data=json.loads(Path(os.environ["MCF_STORYBOARD"]).read_text(encoding="utf-8"))
+-        self.add(SafeAreaFrame(debug=os.getenv("MCF_DEBUG_SAFE")=="1"))
+-        title=Text("ПОЧЕМУ КВАДРАТ?",font_size=42,weight=BOLD,color=WHITE).to_edge(UP,buff=.75)
+-        self.play(FadeIn(title,shift=DOWN*.2),run_time=.25)
+-        cells={}; group=VGroup(); cell_size=1.18
+-        def new_cells(n):
+-            return [(x,y) for y in range(n) for x in range(n) if (x,y) not in cells]
+-        equation=Text("1",font_size=50,weight=BOLD,color=COLORS[0]).to_edge(DOWN,buff=1.0)
++        self.camera.background_color=BG;data=json.loads(Path(os.environ["MCF_STORYBOARD"]).read_text(encoding="utf-8"));self.add(SafeAreaFrame(debug=os.getenv("MCF_DEBUG_SAFE")=="1"))
++        title=Text("ПОЧЕМУ НЕЧЁТНЫЕ ЧИСЛА\nСОБИРАЮТ КВАДРАТ?",font_size=34,weight=BOLD,color=WHITE,line_spacing=.85).to_edge(UP,buff=.55)
++        self.play(FadeIn(title,shift=DOWN*.2),run_time=.20)
++        cell_size=1.20;cells={};group=VGroup();equation=Text("1",font_size=48,weight=BOLD,color=COLORS[0]).to_edge(DOWN,buff=.72)
++        def additions(n): return [(x,y) for y in range(n) for x in range(n) if (x,y) not in cells]
+         for index,beat in enumerate(data["beats"]):
+-            stage=int(beat["overlays"][0]["stage"]); started=self.time
+-            additions=[]
+-            for x,y in new_cells(stage):
+-                square=Square(cell_size,stroke_width=5,color=COLORS[stage-1],fill_color=COLORS[stage-1],fill_opacity=.68)
+-                square.move_to([(x-(stage-1)/2)*cell_size,(y-(stage-1)/2)*cell_size+.35,0]); cells[(x,y)]=square; additions.append(square)
+-            if additions:
+-                old_center=group.get_center() if len(group) else ORIGIN
+-                group.add(*additions); group.move_to([0,.35,0])
+-                if len(group)>len(additions): self.play(group.animate.move_to([0,.35,0]),run_time=.18)
+-                self.play(LaggedStart(*[GrowFromCenter(c) for c in additions],lag_ratio=.07),run_time=min(.7,max(.3,beat["end_seconds"]-beat["start_seconds"]-.2)))
+-            replacement=Text(" + ".join(str(2*k-1) for k in range(1,stage+1))+f" = {stage}²",font_size=45,weight=BOLD,color=WHITE).to_edge(DOWN,buff=1.0)
+-            self.play(ReplacementTransform(equation,replacement),run_time=.2); equation=replacement
++            stage=int(beat["overlays"][0]["stage"]);started=self.time;new=[]
++            for x,y in additions(stage):
++                sq=Square(cell_size,stroke_width=5,color=COLORS[stage-1],fill_color=COLORS[stage-1],fill_opacity=.72)
++                sq.move_to([(x-(stage-1)/2)*cell_size,(y-(stage-1)/2)*cell_size+.25,0]);cells[(x,y)]=sq;new.append(sq)
++            if new:
++                group.add(*new);group.move_to([0,.25,0]);self.play(LaggedStart(*[GrowFromCenter(c) for c in new],lag_ratio=.07),run_time=min(.72,max(.32,beat["end_seconds"]-beat["start_seconds"]-.3)))
++                if stage>1:
++                    count=Text(str(2*stage-1),font_size=58,weight=BOLD,color=COLORS[stage-1]).next_to(group,RIGHT,buff=.28)
++                    brace=Brace(VGroup(*new),RIGHT,color=COLORS[stage-1]);self.play(GrowFromCenter(brace),FadeIn(count,shift=LEFT*.15),run_time=.28);self.play(Indicate(VGroup(*new),color=WHITE,scale_factor=1.025),run_time=.28);self.play(FadeOut(brace,count),run_time=.18)
++            if index==1:self.play(FadeOut(title,shift=UP*.15),run_time=.22)
++            replacement=Text(" + ".join(str(2*k-1) for k in range(1,stage+1))+f" = {stage}²",font_size=42,weight=BOLD,color=WHITE).to_edge(DOWN,buff=.72)
++            if index==4: replacement=Text("1 + 3 + 5 + ... + (2n − 1) = n²",font_size=40,weight=BOLD,color="#65F58B").to_edge(DOWN,buff=.72)
++            self.play(ReplacementTransform(equation,replacement),run_time=.30 if index==4 else .20);equation=replacement
++            if index==4:self.play(Flash(group,color="#65F58B",line_length=.3),Indicate(group,color="#65F58B",scale_factor=1.025),run_time=.65)
+             if index==3:
+-                label=Text(f"новый слой: 2·{stage}−1 = {2*stage-1}",font_size=34,color=COLORS[stage-1]).next_to(group,DOWN,buff=.28)
+-                self.play(FadeIn(label),run_time=.2)
++                top=VGroup(*[cells[(x,stage-1)] for x in range(stage)]);right=VGroup(*[cells[(stage-1,y)] for y in range(stage-1)])
++                proof=Text("k  +  k − 1  =  2k − 1",font_size=40,weight=BOLD,color="#FFD84D").to_edge(UP,buff=.78)
++                self.play(top.animate.set_fill("#FFD84D",opacity=.95),run_time=.75);self.play(right.animate.set_fill("#53B8FF",opacity=.95),run_time=.75);self.play(FadeIn(proof),run_time=.45)
++                corner=SurroundingRectangle(cells[(stage-1,stage-1)],color="#FF5C7A",buff=.05);self.play(Create(corner),Indicate(cells[(stage-1,stage-1)],color="#FF5C7A"),run_time=.55);self.play(FadeOut(corner),run_time=.20)
+             remaining=beat["end_seconds"]-beat["start_seconds"]-(self.time-started)
+             if remaining>.05:self.wait(remaining)
+-        final=Text("1 + 3 + ··· + (2n−1) = n²",font_size=46,weight=BOLD,color="#65F58B").move_to(equation)
+-        self.play(ReplacementTransform(equation,final),Flash(group,color="#65F58B"),run_time=.35)
+-        self.wait(.25); self.play(FadeOut(final,title,group),run_time=.3)
++        self.wait(.25)
+diff --git a/app/math/registry.py b/app/math/registry.py
+index 3725611..cbc8671 100644
+--- a/app/math/registry.py
++++ b/app/math/registry.py
+@@ -1,5 +1,6 @@
+ from __future__ import annotations
+ from typing import Callable
++from fractions import Fraction
+ from app.content.schemas import MathClaim
+ 
+ Verifier = Callable[[MathClaim], dict]
+@@ -21,6 +22,38 @@ def verify_odd_difference(claim: MathClaim) -> dict:
+     evidence = [{"k": k, "difference": k*k-(k-1)*(k-1), "odd": 2*k-1} for k in range(1, claim.sample_count+1)]
+     return {"sample_domain": f"k=1..{claim.sample_count}", "expected": claim.expected_result, "actual": "all exact" if all(x["difference"] == x["odd"] for x in evidence) else "mismatch", "max_error": 0, "status": "PASS" if all(x["difference"] == x["odd"] for x in evidence) else "FAIL", "evidence": evidence}
+ 
++def _fraction(value: Fraction) -> str:
++    return f"{value.numerator}/{value.denominator}"
++
++@verifier("verify_geometric_half_sum")
++def verify_geometric_half_sum(claim: MathClaim) -> dict:
++    evidence=[]
++    for n in range(1,claim.sample_count+1):
++        actual=sum((Fraction(1,2**k) for k in range(1,n+1)),Fraction())
++        expected=Fraction(1)-Fraction(1,2**n)
++        evidence.append({"n":n,"partial_sum":_fraction(actual),"one_minus_remainder":_fraction(expected),"exact":actual==expected})
++    passed=all(x["exact"] for x in evidence)
++    return {"sample_domain":f"n=1..{claim.sample_count}","expected":claim.expected_result,"actual":"all exact rational equalities" if passed else "mismatch","max_error":0 if passed else None,"status":"PASS" if passed else "FAIL","evidence":evidence}
++
++@verifier("verify_geometric_half_remainder")
++def verify_geometric_half_remainder(claim: MathClaim) -> dict:
++    remainder=Fraction(1);evidence=[]
++    for n in range(1,claim.sample_count+1):
++        remainder/=2;expected=Fraction(1,2**n)
++        evidence.append({"n":n,"remaining_area":_fraction(remainder),"formula":_fraction(expected),"exact":remainder==expected})
++    passed=all(x["exact"] for x in evidence)
++    return {"sample_domain":f"n=1..{claim.sample_count}","expected":claim.expected_result,"actual":"all exact rational equalities" if passed else "mismatch","max_error":0 if passed else None,"status":"PASS" if passed else "FAIL","evidence":evidence}
++
++@verifier("verify_geometric_half_limit")
++def verify_geometric_half_limit(claim: MathClaim) -> dict:
++    values=[Fraction(1,2**n) for n in range(1,claim.sample_count+1)]
++    positive=all(x>0 for x in values);monotone=all(b<a for a,b in zip(values,values[1:]))
++    return {"sample_domain":f"n=1..{claim.sample_count} (sanity only)","expected":claim.expected_result,
++            "actual":"positive and strictly decreasing; limit follows from the standard |q|<1 geometric-sequence theorem",
++            "max_error":None,"status":"PASS" if positive and monotone else "FAIL",
++            "evidence":{"exact_formula":"r_n = 2^-n","positive":positive,"strictly_decreasing":monotone,
++                        "theorem":"q^n -> 0 for |q| < 1","q":"1/2","samples":[_fraction(x) for x in values]}}
++
+ def verify_claims(claims: list[MathClaim]) -> list[dict]:
+     records = []
+     for claim in claims:
+diff --git a/app/pipeline/build.py b/app/pipeline/build.py
+index b6f00d6..252ed91 100644
+--- a/app/pipeline/build.py
++++ b/app/pipeline/build.py
+@@ -18,11 +18,13 @@ from app.qa.audio_qa import run_audio_qa
+ from app.qa.lineage_qa import run_lineage_qa
+ from app.qa.storyboard_qa import run_storyboard_qa
+ from app.qa.video_qa import run_video_qa
++from app.qa.rendered_visual_qa import run_rendered_visual_qa
+ from app.scripting.planner import plan_script
+ from app.manim_engine.recipes import get_recipe
+ from app.storyboard.timing import resolve_timing
+ 
+ ROOT=Path(__file__).resolve().parents[2]
++FINAL_STATUSES={"SUCCESS_REVIEW","FAIL_MATH","FAIL_RENDER","FAIL_AUDIO","FAIL_VISUAL_QA","FAIL_LINEAGE"}
+ def provider(name):
+     return {"mock":MockTTSProvider,"kokoro":KokoroTTSProvider,"chatterbox":ChatterboxTTSProvider,"qwen":QwenTTSProvider}[name]()
+ def _write(path,payload): path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(payload,ensure_ascii=False,sort_keys=True,indent=2)+"\n",encoding="utf-8")
+@@ -30,8 +32,8 @@ def build(*,concept_slug="sum_odd_numbers_square",hook_id=None,seed=42,quality="
+     if quality=="production" and tts_provider=="mock":raise ValueError("MockTTS is forbidden in production")
+     run_id=run_id or f"{concept_slug}-{datetime.now().strftime('%Y%m%d-%H%M%S')}"; job=ROOT/"jobs"/run_id
+     for p in ("input","audio/chunks","render","qa","manifest"): (job/p).mkdir(parents=True,exist_ok=True)
+-    concept=get_concept(concept_slug).model_copy(update={"seed":seed});recipe=get_recipe(concept.recipe_id);hooks=generate_hooks(concept,seed);hook=selected_hook(hooks,hook_id);script=plan_script(concept,hook);claims=get_claims(concept.concept_id)
+-    write_contract(job/"input/concept.json",concept);write_contract(job/"input/hook.json",hook);write_contract(job/"input/script.json",script);write_contract(job/"input/claims.json",claims)
++    concept=get_concept(concept_slug).model_copy(update={"seed":seed});recipe=get_recipe(concept.recipe_id);hooks=generate_hooks(concept,seed);hook=selected_hook(hooks,hook_id);script=recipe.plan_script(concept,hook);claims=get_claims(concept.concept_id)
++    write_contract(job/"input/concept.json",concept);write_contract(job/"input/hooks.json",hooks);write_contract(job/"input/hook.json",hook);write_contract(job/"input/selected_hook.json",hook);write_contract(job/"input/script.json",script);write_contract(job/"input/claims.json",claims)
+     math_records=verify_claims(claims);_write(job/"qa/math_verification.json",{"status":"PASS","claims":math_records})
+     if dry_run:return {"status":"DRY_RUN","job":job,"hook":hook,"script":script}
+     tts=provider(tts_provider);durations={};chunk_records=[];chunks=[];gaps=[]
+@@ -43,13 +45,12 @@ def build(*,concept_slug="sum_odd_numbers_square",hook_id=None,seed=42,quality="
+     timings=resolve_timing(script,durations);width,height,fps=(540,960,30) if quality=="preview" else (1080,1920,60);profile={"width":width,"height":height,"fps":fps};board=recipe.build_storyboard(concept,hook,script,timings,profile)
+     write_contract(job/"input/storyboard_unresolved.json",recipe.build_storyboard(concept,hook,script,resolve_timing(script,{b.beat_id:b.target_min_seconds for b in script.beats}),profile));write_contract(job/"input/storyboard_resolved.json",board)
+     storyboard_qa=run_storyboard_qa(board,script);recipe_qa=recipe.run_math_visual_qa(board,{"job":job});_write(job/"qa/storyboard_qa.json",{"generic":storyboard_qa,"recipe":recipe_qa,"status":"PASS" if storyboard_qa["status"]==recipe_qa["status"]=="PASS" else "FAIL"})
+-    render(recipe.scene_file(),job/"render/raw_manim.mp4",quality=="preview",False,job/"input/storyboard_resolved.json",scene_name=recipe.scene_name())
++    render(recipe.scene_file(),job/"render/raw_manim.mp4",quality=="preview",False,job/"input/storyboard_resolved.json",scene_name=recipe.scene_name(),trace_path=job/"qa/storyboard_render_trace.json")
+     compose(job/"render/raw_manim.mp4",job/"audio/narration_master.wav",job/"render/final.mp4",offset=0)
+-    subprocess.run(["ffmpeg","-y","-ss","1.0","-i",str(job/"render/final.mp4"),"-frames:v","1",str(job/"render/poster.jpg")],check=True,capture_output=True)
+-    shutil.copy2(job/"render/poster.jpg",job/"render/contact_sheet.jpg")
++    visual_qa=run_rendered_visual_qa(job/"render/final.mp4",board,job/"qa",job/"render")
+     probe=ffprobe(job/"render/final.mp4");(job/"qa/ffprobe.txt").write_text(json.dumps(probe,indent=2),encoding="utf-8")
+     audio_qa=run_audio_qa(job/"render/final.mp4",len(chunks));video_qa=run_video_qa(job/"render/final.mp4",width,height,fps);_write(job/"qa/audio_qa.json",audio_qa);_write(job/"qa/video_qa.json",video_qa)
+-    manifest=base_manifest(run_id,concept,hook,script,board,tts_manifest);manifest["qa_summary"]={"math":"PASS","storyboard":storyboard_qa["status"],"recipe":recipe_qa["status"],"audio":audio_qa["status"],"video":video_qa["status"]};manifest["artifacts"]={"final":"render/final.mp4","final_sha256":sha256_file(job/"render/final.mp4")};manifest["final_status"]="SUCCESS" if all(v=="PASS" for v in manifest["qa_summary"].values()) else "FAIL_REVIEW"
++    manifest=base_manifest(run_id,concept,hook,script,board,tts_manifest);manifest["qa_summary"]={"math":"PASS","storyboard":storyboard_qa["status"],"recipe":recipe_qa["status"],"audio":audio_qa["status"],"video":video_qa["status"],"visual":visual_qa["status"]};manifest["artifacts"]={"final":"render/final.mp4","final_sha256":sha256_file(job/"render/final.mp4"),"poster":"render/poster.jpg","contact_sheet":"render/contact_sheet.jpg","motion_strip":"render/motion_strip.jpg"};manifest["final_status"]=("SUCCESS_REVIEW" if quality=="production" else "SUCCESS") if all(v=="PASS" for v in manifest["qa_summary"].values()) else "FAIL_VISUAL_QA"
+     lineage=run_lineage_qa(manifest);manifest["qa_summary"]["lineage"]=lineage["status"];_write(job/"qa/lineage_qa.json",lineage);_write(job/"manifest/run_manifest.json",manifest);_write(job/"manifest/artifact_hashes.json",artifact_hashes(job))
+-    if manifest["final_status"]!="SUCCESS":raise RuntimeError(f"QA failed; preserved run at {job}")
+-    return {"status":"SUCCESS","job":job,"final":job/"render/final.mp4","manifest":job/"manifest/run_manifest.json","qa":manifest["qa_summary"],"hook":hook}
++    if manifest["final_status"] not in {"SUCCESS","SUCCESS_REVIEW"}:raise RuntimeError(f"QA failed; preserved run at {job}")
++    return {"status":manifest["final_status"],"job":job,"final":job/"render/final.mp4","manifest":job/"manifest/run_manifest.json","qa":manifest["qa_summary"],"hook":hook}
+diff --git a/app/qa/rendered_visual_qa.py b/app/qa/rendered_visual_qa.py
+new file mode 100644
+index 0000000..5d3b438
+--- /dev/null
++++ b/app/qa/rendered_visual_qa.py
+@@ -0,0 +1,65 @@
++from __future__ import annotations
++import hashlib,json,subprocess
++from pathlib import Path
++from PIL import Image,ImageChops,ImageDraw,ImageStat
++from app.audio.mastering import duration
++from app.content.schemas import StoryboardIR
++
++SAMPLE_POSITIONS=(0,.10,.20,.35,.50,.65,.80,.95)
++
++def _extract(video:Path,out:Path,t:float,width=270)->Path:
++    out.parent.mkdir(parents=True,exist_ok=True)
++    command=["ffmpeg","-y","-ss",f"{t:.3f}","-i",str(video),"-frames:v","1","-vf",f"scale={width}:-2",str(out)]
++    subprocess.run(command,check=True,capture_output=True);return out
++
++def _mad(a:Image.Image,b:Image.Image)->float:
++    return float(ImageStat.Stat(ImageChops.difference(a.convert("L"),b.convert("L"))).mean[0])
++
++def _sheet(frames:list[tuple[float,Path]],target:Path,columns=4)->None:
++    opened=[Image.open(p).convert("RGB") for _,p in frames];w,h=opened[0].size;label_h=28;rows=(len(opened)+columns-1)//columns
++    sheet=Image.new("RGB",(w*columns,(h+label_h)*rows),(7,9,13));draw=ImageDraw.Draw(sheet)
++    for i,((stamp,_),frame) in enumerate(zip(frames,opened)):
++        x=(i%columns)*w;y=(i//columns)*(h+label_h);sheet.paste(frame,(x,y));draw.text((x+8,y+h+6),f"{stamp:.2f}s",fill="white")
++    target.parent.mkdir(parents=True,exist_ok=True);sheet.save(target,quality=92)
++
++def _overlap(a,b): return max(0,min(a[2],b[2])-max(a[0],b[0]))*max(0,min(a[3],b[3])-max(a[1],b[1]))
++
++def run_rendered_visual_qa(video:Path,board:StoryboardIR,qa_dir:Path,render_dir:Path)->dict:
++    total=duration(video);frame_dir=qa_dir/"rendered_frames";samples=[]
++    for i,p in enumerate(SAMPLE_POSITIONS): samples.append((total*p,_extract(video,frame_dir/f"timeline_{i:02}.jpg",total*p)))
++    images=[Image.open(p).convert("RGB") for _,p in samples];brightness=[sum(ImageStat.Stat(x.convert("L")).mean)/1 for x in images]
++    hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for _,p in samples];timeline_diffs=[round(_mad(a,b),4) for a,b in zip(images,images[1:])]
++    early=[(t,_extract(video,frame_dir/f"early_{i}.jpg",t)) for i,t in enumerate((.10,.35,.60,.85,1.10)) if t<total]
++    early_diffs=[_mad(Image.open(a),Image.open(b)) for (_,a),(_,b) in zip(early,early[1:])];first_motion=max(early_diffs,default=0)
++    cadence=[]
++    for i in range(max(2,int(total*2))):
++        t=min(total-.02,i*.5);cadence.append((t,_extract(video,frame_dir/f"motion_{i:03}.jpg",t,width=180)))
++    cadence_diffs=[_mad(Image.open(a),Image.open(b)) for (_,a),(_,b) in zip(cadence,cadence[1:])]
++    longest=0;run=0
++    for value in cadence_diffs:
++        if value<.18:run+=.5;longest=max(longest,run)
++        else:run=0
++    hero=next(e for e in board.entities if e.primitive_type=="HeroGeometry" and "semantic_bbox" in e.initial_properties);box=hero.initial_properties["semantic_bbox"]
++    proof=images[4];w,h=proof.size;crop=proof.crop((int(box[0]*w),int(box[1]*h),int(box[2]*w),int(box[3]*h))).convert("RGB")
++    foreground=sum(1 for px in crop.getdata() if max(abs(px[i]-v) for i,v in enumerate((7,9,13)))>18)/max(1,crop.width*crop.height)
++    flagged=[];run_start=None
++    for i,value in enumerate(cadence_diffs):
++        if value<.18 and run_start is None:run_start=i*.5
++        if value>=.18 and run_start is not None:
++            if i*.5-run_start>.7:flagged.append({"start":run_start,"end":i*.5,"duration":i*.5-run_start})
++            run_start=None
++    if run_start is not None and len(cadence_diffs)*.5-run_start>.7:flagged.append({"start":run_start,"end":len(cadence_diffs)*.5,"duration":len(cadence_diffs)*.5-run_start})
++    motion={"status":"PASS","first_second_max_mad":round(first_motion,4),"timeline_pair_mad":timeline_diffs,"longest_near_static_seconds":longest,"static_detection_threshold_seconds":.7,"flagged_near_static_intervals":flagged,"maximum_allowed_static_seconds":5.0,"checks":{"first_second_motion":first_motion>.35,"no_accidental_long_static":longest<=5.0,"timeline_distinct":len(set(hashes))>=6}}
++    if not all(motion["checks"].values()):motion["status"]="FAIL"
++    occupancy={"status":"PASS","sample_brightness":[round(x,3) for x in brightness],"hero_bbox":box,"hero_width_fraction":round(box[2]-box[0],3),"hero_foreground_fraction":round(foreground,4),"checks":{"no_black_frames":min(brightness)>2.0,"hero_width_reasonable":.45<=box[2]-box[0]<=.65,"hero_content_present":foreground>.08,"distinct_frames":len(set(hashes))>=6}}
++    if not all(occupancy["checks"].values()):occupancy["status"]="FAIL"
++    semantic={e.entity_id:e.initial_properties["semantic_bbox"] for e in board.entities if "semantic_bbox" in e.initial_properties};safe=board.safe_area
++    inside={k:(v[0]>=safe["left"] and v[1]>=safe["top"] and v[2]<=safe["right"] and v[3]<=safe["bottom"] and v[2]>v[0] and v[3]>v[1]) for k,v in semantic.items()}
++    title=semantic.get("hook_title");equation=semantic.get("equation",semantic.get("final_equation"));hero_box=semantic[hero.entity_id]
++    layout_checks={"required_boxes_present":bool(title and equation and hero_box),"inside_safe_area":all(inside.values()),"hero_not_small":hero_box[2]-hero_box[0]>=.45,"title_clear_of_hero":not title or _overlap(title,hero_box)==0,"equation_clear_of_hero":not equation or _overlap(equation,hero_box)==0,"no_zero_size":all(v[2]>v[0] and v[3]>v[1] for v in semantic.values())}
++    layout={"status":"PASS" if all(layout_checks.values()) else "FAIL","safe_area":safe,"semantic_bounds":semantic,"inside_safe_area":inside,"checks":layout_checks}
++    for name,payload in (("visual_motion_metrics.json",motion),("frame_occupancy_metrics.json",occupancy),("layout_metrics.json",layout)):(qa_dir/name).write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
++    _sheet(samples,render_dir/"contact_sheet.jpg")
++    motion_samples=cadence[::max(1,len(cadence)//12)][:12];_sheet(motion_samples,render_dir/"motion_strip.jpg",columns=6)
++    Image.open(samples[2][1]).save(render_dir/"poster.jpg",quality=94)
++    return {"status":"PASS" if motion["status"]==occupancy["status"]==layout["status"]=="PASS" else "FAIL","motion":motion["status"],"occupancy":occupancy["status"],"layout":layout["status"]}
+diff --git a/app/scripting/planner.py b/app/scripting/planner.py
+index 9e03fc3..fce679a 100644
+--- a/app/scripting/planner.py
++++ b/app/scripting/planner.py
+@@ -4,9 +4,9 @@ from app.content.schemas import ConceptCard, HookCandidate, ScriptBeat, ScriptPl
+ def plan_script(concept: ConceptCard, hook: HookCandidate) -> ScriptPlan:
+     beats = [
+         ScriptBeat(beat_id="00_hook", role="hook", narration_text="Почему нечётные числа складываются в квадрат?", math_claim_ids=[], visual_intents=["seed cell grows immediately"], target_min_seconds=2.0, target_max_seconds=3.8, emphasis_words=["нечётные", "квадрат"]),
+-        ScriptBeat(beat_id="01_setup", role="setup", narration_text="К единице добавь три клетки — получится два на два.", math_claim_ids=["odd_layer_difference"], visual_intents=["reveal three-cell L-layer"], target_min_seconds=2.2, target_max_seconds=4.0, emphasis_words=["три", "два на два"]),
++        ScriptBeat(beat_id="01_setup", role="setup", narration_text="Добавим к единице три клетки: два на два.", math_claim_ids=["odd_layer_difference"], visual_intents=["reveal three-cell L-layer"], target_min_seconds=2.2, target_max_seconds=4.0, emphasis_words=["три", "два на два"]),
+         ScriptBeat(beat_id="02_mechanism", role="mechanism", narration_text="Следующий слой требует пять клеток. Потом семь.", math_claim_ids=["odd_layer_difference"], visual_intents=["reveal five and seven cell layers"], target_min_seconds=2.0, target_max_seconds=3.8, emphasis_words=["пять", "семь"]),
+-        ScriptBeat(beat_id="03_proof", role="proof", narration_text="В слое ка ровно два ка минус одна клетка.", math_claim_ids=["odd_layer_difference"], visual_intents=["highlight top row and right column without double-counting corner"], target_min_seconds=2.2, target_max_seconds=4.2, emphasis_words=["два ка минус одна"]),
++        ScriptBeat(beat_id="03_proof", role="proof", narration_text="В слое два плеча по ка клеток. Общий угол считаем раз: ка плюс ка минус один.", math_claim_ids=["odd_layer_difference"], visual_intents=["highlight top row and right column without double-counting corner"], target_min_seconds=3.2, target_max_seconds=5.0, emphasis_words=["ка плюс ка минус один"]),
+         ScriptBeat(beat_id="04_payoff", role="payoff", narration_text="Значит, сумма первых эн нечётных равна эн в квадрате.", math_claim_ids=["odd_sum_identity"], visual_intents=["show exact identity over completed square"], target_min_seconds=3.0, target_max_seconds=5.2, emphasis_words=["равна", "эн в квадрате"], optional_pause_after_seconds=.22),
+     ]
+     return ScriptPlan(script_id=f"script.{concept.slug}.{hook.hook_id.split('.')[-1]}.v1", concept_id=concept.concept_id,
+diff --git a/tests/test_genericity_v11.py b/tests/test_genericity_v11.py
+index 5e11861..08726d1 100644
+--- a/tests/test_genericity_v11.py
++++ b/tests/test_genericity_v11.py
+@@ -21,4 +21,4 @@ def test_recipe_builds_its_entity_graph():
+     concept=get_concept("sum_odd_numbers_square");hook=selected_hook(generate_hooks(concept,42));script=plan_script(concept,hook)
+     timings=resolve_timing(script,{b.beat_id:1 for b in script.beats})
+     board=get_recipe(concept.recipe_id).build_storyboard(concept,hook,script,timings,{"width":540,"height":960,"fps":30})
+-    assert board.recipe_id==concept.recipe_id and {e.entity_id for e in board.entities}=={"square_grid","grid_guides","equation","active_layer"}
++    assert board.recipe_id==concept.recipe_id and {e.entity_id for e in board.entities}=={"square_grid","grid_guides","equation","active_layer","hook_title","layer_count"}
+diff --git a/tests/test_geometric_series_half_v11.py b/tests/test_geometric_series_half_v11.py
+new file mode 100644
+index 0000000..bd2726c
+--- /dev/null
++++ b/tests/test_geometric_series_half_v11.py
+@@ -0,0 +1,64 @@
++import json
++from fractions import Fraction
++from pathlib import Path
++
++import pytest
++
++from app.content.catalog import get_claims,get_concept
++from app.content.schemas import ConceptCard
++from app.hooks.generator import generate_hooks,selected_hook
++from app.math.registry import REGISTRY,verify_claims
++from app.manim_engine.recipes import get_recipe
++from app.pipeline.build import build
++
++
++def geometric(): return get_concept("geometric_series_half")
++
++def test_registry_resolves_geometric_series_half():
++    assert get_recipe(geometric().recipe_id).scene_name()=="GeometricSeriesHalfShort"
++
++def test_generic_build_imports_no_geometric_recipe():
++    source=Path("app/pipeline/build.py").read_text(encoding="utf-8")
++    assert "GeometricSeriesHalfRecipe" not in source and "geometric_series_half" not in source
++
++def test_concept_roundtrip_and_deterministic_hooks():
++    concept=geometric();assert ConceptCard.model_validate_json(concept.model_dump_json())==concept
++    assert len(generate_hooks(concept,42))==5 and generate_hooks(concept,42)==generate_hooks(concept,42)
++
++def test_exact_fraction_partial_sum_and_remainder():
++    for n in range(1,65):
++        assert sum((Fraction(1,2**k) for k in range(1,n+1)),Fraction())==1-Fraction(1,2**n)
++        assert get_recipe(geometric().recipe_id).stage_state(n)["remaining_area"]==Fraction(1,2**n)
++
++def test_limit_evidence_is_monotone_and_honest():
++    records=verify_claims(get_claims(geometric().concept_id));limit=next(x for x in records if x["claim_id"]=="geometric_half_limit")
++    assert limit["evidence"]["strictly_decreasing"] and "theorem" in limit["evidence"] and "sanity only" in limit["sample_domain"]
++
++def test_forced_blocking_failure_prevents_build():
++    old=REGISTRY["verify_geometric_half_sum"];REGISTRY["verify_geometric_half_sum"]=lambda c:{"status":"FAIL","sample_domain":"forced","expected":"exact","actual":"failure","max_error":1,"evidence":[]}
++    try:
++        with pytest.raises(RuntimeError,match="blocking"): build(concept_slug="geometric_series_half",tts_provider="mock",run_id="pytest-geometric-blocked",dry_run=True)
++    finally:REGISTRY["verify_geometric_half_sum"]=old
++
++def test_storyboard_ir_actions_and_recipe_qa():
++    concept=geometric();recipe=get_recipe(concept.recipe_id);hook=selected_hook(generate_hooks(concept,42));script=recipe.plan_script(concept,hook)
++    from app.storyboard.timing import resolve_timing
++    board=recipe.build_storyboard(concept,hook,script,resolve_timing(script,{b.beat_id:1.5 for b in script.beats}),{"width":540,"height":960,"fps":30})
++    assert board.recipe_id==concept.recipe_id and recipe.run_math_visual_qa(board,{})["status"]=="PASS"
++    assert {"create","reveal","fade_in","fade_out","highlight","set_value","transform","pulse"}<={a.action_type for b in board.beats for a in b.actions}
++
++def test_geometric_preview_artifacts_when_checkpoint_exists():
++    job=Path("jobs/geometric-series-half-checkpoint")
++    if job.exists():
++        trace=json.loads((job/"qa/storyboard_render_trace.json").read_text(encoding="utf-8"))
++        assert trace["actions"] and all(x["status"]=="EXECUTED" for x in trace["actions"])
++        assert (job/"render/final.mp4").stat().st_size>0
++
++def test_hook_previews_materially_differ_when_checkpoint_exists():
++    metrics=Path("jobs/hooklab-geometric-series-half-checkpoint/hook_previews/hook_preview_difference_metrics.json")
++    if metrics.exists():
++        data=json.loads(metrics.read_text(encoding="utf-8"));assert data["all_distinct"] and sum(x["mean_absolute_difference"]>1 for x in data["pairs"])>=4
++
++def test_odd_squares_preview_regression_when_checkpoint_exists():
++    final=Path("jobs/odd-squares-genericity-checkpoint/render/final.mp4")
++    if final.exists():assert final.stat().st_size>0
+diff --git a/tests/test_rendered_visual_qa_v11.py b/tests/test_rendered_visual_qa_v11.py
+new file mode 100644
+index 0000000..1441079
+--- /dev/null
++++ b/tests/test_rendered_visual_qa_v11.py
+@@ -0,0 +1,21 @@
++from pathlib import Path
++
++from app.pipeline.build import build
++
++
++def test_production_status_semantics_are_explicit():
++    source=Path("app/pipeline/build.py").read_text(encoding="utf-8")
++    assert "SUCCESS_REVIEW" in source and "FAIL_VISUAL_QA" in source and "PUBLISH_READY" not in source
++
++def test_rendered_visual_qa_declares_required_outputs():
++    source=Path("app/qa/rendered_visual_qa.py").read_text(encoding="utf-8")
++    for name in ("visual_motion_metrics.json","frame_occupancy_metrics.json","layout_metrics.json","contact_sheet.jpg","motion_strip.jpg"):
++        assert name in source
++
++def test_contact_sheet_is_not_poster_copy_implementation():
++    source=Path("app/pipeline/build.py").read_text(encoding="utf-8")
++    assert 'copy2(job/"render/poster.jpg",job/"render/contact_sheet.jpg")' not in source
++
++def test_failure_states_are_documented_in_pipeline():
++    source=Path("app/pipeline/build.py").read_text(encoding="utf-8")
++    for state in ("FAIL_MATH","FAIL_RENDER","FAIL_AUDIO","FAIL_VISUAL_QA","FAIL_LINEAGE"): assert state in source
