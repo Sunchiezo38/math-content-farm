@@ -43,7 +43,7 @@ def test_candidate_contract_round_trip():
 
 
 def test_scoring_weights_are_controlled_and_sum_to_100():
-    assert set(WEIGHTS) == set(generate_candidates(contracts(ENTRIES[0])[2], ENTRIES[0])[0].scores) - {"total"}
+    assert set(WEIGHTS) == set(generate_candidates(contracts(ENTRIES[0])[2], ENTRIES[0])[0].scores) - {"total", "penalties"}
     assert sum(WEIGHTS.values()) == 100
     assert len(STORIES) == 10
 
@@ -124,10 +124,9 @@ def test_diversity_gate_passes_for_selected_benchmark_candidates():
     assert all(result["checks"].values())
 
 
-def test_fixture_declares_supported_funnel_modes_and_verifier_blocks():
-    modes = {e["render_mode"] for e in ENTRIES}
-    assert modes == {"declarative", "specialized", "hook_only", "plan_only"}
-    assert all(e["verifier"] != "needs_verifier" for e in ENTRIES if e["render_mode"] == "declarative")
+def test_fixture_declares_inputs_not_final_routing_answers():
+    assert all("render_mode" not in e for e in ENTRIES)
+    assert all(e["verifier"] != "needs_verifier" for e in ENTRIES if e.get("declarative_scene_spec_id"))
 
 
 def test_topic_lab_output_contract_when_generated():
