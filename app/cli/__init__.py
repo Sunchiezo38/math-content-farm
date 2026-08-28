@@ -13,10 +13,14 @@ def main(argv=None):
     concept=sub.add_parser("concept");csub=concept.add_subparsers(dest="concept_command",required=True);validate=csub.add_parser("validate");validate.add_argument("--concept",required=True)
     hooklab=sub.add_parser("hooklab");hooklab.add_argument("--concept",required=True);hooklab.add_argument("--seed",type=int,default=42);hooklab.add_argument("--output",type=Path)
     buildp=sub.add_parser("build");buildp.add_argument("--concept",required=True);buildp.add_argument("--hook");buildp.add_argument("--seed",type=int,default=42);buildp.add_argument("--quality",choices=["preview","production"],default="preview");buildp.add_argument("--tts-provider",choices=["kokoro","chatterbox","qwen","mock"],default="kokoro");buildp.add_argument("--run-id");buildp.add_argument("--dry-run",action="store_true")
+    topiclab=sub.add_parser("topiclab");topiclab.add_argument("--benchmark",choices=["content_director_v1"],required=True);topiclab.add_argument("--seed",type=int,default=42);topiclab.add_argument("--run-id",default="content-director-v1")
     args=parser.parse_args(argv)
     if args.command=="concept":
         value=get_concept(args.concept);print(f"VALID {value.concept_id} {value.canonical_hash()}");return 0
     if args.command=="hooklab":
         value=get_concept(args.concept);recipe=get_recipe(value.recipe_id);hooks=generate_hooks(value,args.seed);out=args.output or ROOT/"jobs"/f"hooklab-{value.slug}-{args.seed}";write_contract(out/"hook_candidates.json",hooks);write_contract(out/"hooks.json",hooks);selected=selected_hook(hooks);write_contract(out/"selected_hook.json",selected);media=render_hook_previews(hooks,out/"hook_previews",scene=recipe.hook_scene_file(),scene_name=recipe.hook_scene_name());manifest={"concept_id":value.concept_id,"recipe_id":recipe.recipe_id,"visual_specs":[recipe.hook_visual_spec(h) for h in hooks],"seed":args.seed,"selected_hook_id":selected.hook_id,"selection_mode":"AUTO_SELECTED_BY_HEURISTIC","heuristics_disclaimer":"Engineering heuristics; not retention prediction.",**media};(out/"hook_lab_manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8");print(json.dumps(manifest,ensure_ascii=False,indent=2));return 0
+    if args.command=="topiclab":
+        from app.director.topic_lab import run_topic_lab
+        result=run_topic_lab(ROOT/"jobs"/f"topiclab-{args.run_id}",args.seed);print(json.dumps({**result,"output":str(result["output"])},ensure_ascii=False,indent=2));return 0
     result=build(concept_slug=args.concept,hook_id=args.hook,seed=args.seed,quality=args.quality,tts_provider=args.tts_provider,run_id=args.run_id,dry_run=args.dry_run)
     print(f"STATUS: {result['status']}\nFINAL: {result.get('final','not rendered')}\nRUN MANIFEST: {result.get('manifest','not rendered')}\nQA: {result.get('qa','not run')}");return 0

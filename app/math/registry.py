@@ -54,6 +54,15 @@ def verify_geometric_half_limit(claim: MathClaim) -> dict:
             "evidence":{"exact_formula":"r_n = 2^-n","positive":positive,"strictly_decreasing":monotone,
                         "theorem":"q^n -> 0 for |q| < 1","q":"1/2","samples":[_fraction(x) for x in values]}}
 
+@verifier("verify_triangular_sum")
+def verify_triangular_sum(claim):
+    evidence=[{"n":n,"sum":sum(range(1,n+1)),"formula":n*(n+1)//2} for n in range(1,claim.sample_count+1)];passed=all(x["sum"]==x["formula"] for x in evidence)
+    return {"sample_domain":f"n=1..{claim.sample_count}","expected":claim.expected_result,"actual":"all exact" if passed else "mismatch","max_error":0,"status":"PASS" if passed else "FAIL","evidence":evidence}
+@verifier("verify_powers_two_sum")
+def verify_powers_two_sum(claim):
+    evidence=[{"n":n,"sum":sum(2**k for k in range(n)),"formula":2**n-1} for n in range(1,claim.sample_count+1)];passed=all(x["sum"]==x["formula"] for x in evidence)
+    return {"sample_domain":f"n=1..{claim.sample_count}","expected":claim.expected_result,"actual":"all exact" if passed else "mismatch","max_error":0,"status":"PASS" if passed else "FAIL","evidence":evidence}
+
 def verify_claims(claims: list[MathClaim]) -> list[dict]:
     records = []
     for claim in claims:

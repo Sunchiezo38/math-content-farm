@@ -77,9 +77,16 @@ GEOMETRIC_CLAIMS = [
 
 def get_concept(slug: str) -> ConceptCard:
     concepts={CONCEPT.slug:CONCEPT, GEOMETRIC_SERIES_HALF.slug:GEOMETRIC_SERIES_HALF}
-    if slug not in concepts: raise KeyError(f"unknown concept: {slug}")
+    if slug not in concepts:
+        from app.content.benchmark import benchmark_concept
+        found=benchmark_concept(slug)
+        if found:return found
+        raise KeyError(f"unknown concept: {slug}")
     return concepts[slug].model_copy(deep=True)
 
 
 def get_claims(concept_id: str) -> list[MathClaim]:
-    return [c.model_copy(deep=True) for c in CLAIMS + GEOMETRIC_CLAIMS if c.concept_id == concept_id]
+    found=[c.model_copy(deep=True) for c in CLAIMS + GEOMETRIC_CLAIMS if c.concept_id == concept_id]
+    if found:return found
+    from app.content.benchmark import benchmark_claims
+    return benchmark_claims(concept_id)

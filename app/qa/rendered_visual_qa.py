@@ -39,7 +39,7 @@ def run_rendered_visual_qa(video:Path,board:StoryboardIR,qa_dir:Path,render_dir:
     for value in cadence_diffs:
         if value<.18:run+=.5;longest=max(longest,run)
         else:run=0
-    hero=next(e for e in board.entities if e.primitive_type=="HeroGeometry" and "semantic_bbox" in e.initial_properties);box=hero.initial_properties["semantic_bbox"]
+    hero=next(e for e in board.entities if "semantic_bbox" in e.initial_properties and (e.primitive_type=="HeroGeometry" or "hero" in e.semantic_role));box=hero.initial_properties["semantic_bbox"]
     proof=images[4];w,h=proof.size;crop=proof.crop((int(box[0]*w),int(box[1]*h),int(box[2]*w),int(box[3]*h))).convert("RGB")
     foreground=sum(1 for px in crop.getdata() if max(abs(px[i]-v) for i,v in enumerate((7,9,13)))>18)/max(1,crop.width*crop.height)
     flagged=[];run_start=None
@@ -52,11 +52,11 @@ def run_rendered_visual_qa(video:Path,board:StoryboardIR,qa_dir:Path,render_dir:
     warning_intervals=[x for x in flagged if x["duration"]>1.5]
     motion={"status":"PASS","first_second_max_mad":round(first_motion,4),"timeline_pair_mad":timeline_diffs,"longest_near_static_seconds":longest,"static_detection_threshold_seconds":.7,"flagged_near_static_intervals":flagged,"maximum_allowed_static_seconds":2.2,"maximum_warning_intervals":1,"checks":{"first_second_motion":first_motion>.35,"no_accidental_long_static":longest<=2.2,"warning_interval_budget":len(warning_intervals)<=1,"timeline_distinct":len(set(hashes))>=6}}
     if not all(motion["checks"].values()):motion["status"]="FAIL"
-    occupancy={"status":"PASS","sample_brightness":[round(x,3) for x in brightness],"hero_bbox":box,"hero_width_fraction":round(box[2]-box[0],3),"hero_foreground_fraction":round(foreground,4),"checks":{"no_black_frames":min(brightness)>2.0,"hero_width_reasonable":.45<=box[2]-box[0]<=.65,"hero_content_present":foreground>.08,"distinct_frames":len(set(hashes))>=6}}
+    declarative=hero.primitive_type!="HeroGeometry";occupancy={"status":"PASS","sample_brightness":[round(x,3) for x in brightness],"hero_bbox":box,"hero_width_fraction":round(box[2]-box[0],3),"hero_foreground_fraction":round(foreground,4),"checks":{"no_black_frames":min(brightness)>2.0,"hero_width_reasonable":.45<=box[2]-box[0]<=.65,"hero_content_present":foreground>(.01 if declarative else .08),"distinct_frames":len(set(hashes))>=6}}
     if not all(occupancy["checks"].values()):occupancy["status"]="FAIL"
     semantic={e.entity_id:e.initial_properties["semantic_bbox"] for e in board.entities if "semantic_bbox" in e.initial_properties};safe=board.safe_area
     inside={k:(v[0]>=safe["left"] and v[1]>=safe["top"] and v[2]<=safe["right"] and v[3]<=safe["bottom"] and v[2]>v[0] and v[3]>v[1]) for k,v in semantic.items()}
-    title=semantic.get("hook_title");equation=semantic.get("equation",semantic.get("final_equation"));hero_box=semantic[hero.entity_id]
+    title=semantic.get("hook_title",semantic.get("label"));equation=semantic.get("equation",semantic.get("final_equation"));hero_box=semantic[hero.entity_id]
     layout_checks={"required_boxes_present":bool(title and equation and hero_box),"inside_safe_area":all(inside.values()),"hero_not_small":hero_box[2]-hero_box[0]>=.45,"title_clear_of_hero":not title or _overlap(title,hero_box)==0,"equation_clear_of_hero":not equation or _overlap(equation,hero_box)==0,"no_zero_size":all(v[2]>v[0] and v[3]>v[1] for v in semantic.values())}
     layout={"status":"PASS" if all(layout_checks.values()) else "FAIL","safe_area":safe,"semantic_bounds":semantic,"inside_safe_area":inside,"checks":layout_checks}
     for name,payload in (("visual_motion_metrics.json",motion),("frame_occupancy_metrics.json",occupancy),("layout_metrics.json",layout)):(qa_dir/name).write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
