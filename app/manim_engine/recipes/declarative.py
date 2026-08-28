@@ -27,6 +27,7 @@ class DeclarativeRecipe:
             actions=[];event_index=0;camera_index=0
             for x in (a for a in spec.actions if a.beat==index):
                 is_camera=x.action_type.startswith("CAMERA_");identifier=f"{sb.beat_id}.camera.{camera_index}" if is_camera else f"{sb.beat_id}.event.{event_index+1}";camera_index+=int(is_camera);event_index+=int(not is_camera);actions.append(Action(action_type=x.action_type,entity_id=x.entity_id,start_offset=min(x.relative_start*timing.duration,max(0,timing.duration-.1)),duration=min(x.duration,max(.1,timing.duration*.25)),params={**x.params,"event_id":identifier}))
+            actions.append(Action(action_type="pulse",entity_id=pacing_target,start_offset=min(timing.duration*.86,max(0,timing.duration-.45)),duration=.36,params={"event_id":f"{sb.beat_id}.event.{event_index+1}","pacing_guard":True}))
             occupied=[a.start_offset for a in actions]
             tick=1.25
             while tick<timing.duration-.25:
