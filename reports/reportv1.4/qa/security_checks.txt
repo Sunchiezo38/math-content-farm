@@ -1,0 +1,1 @@
+PASS: strict enum dispatch; no eval/exec/arbitrary imports; bounded declarative data.

@@ -1,0 +1,129 @@
+ app/cli/__init__.py                                |    4 +
+ app/content/benchmark.py                           |   12 +
+ app/content/catalog.py                             |   11 +-
+ app/director/__init__.py                           |    1 +
+ app/director/capabilities.py                       |   27 +
+ app/director/contracts.py                          |   27 +
+ app/director/engine.py                             |   69 +
+ app/director/scene_specs.py                        |   12 +
+ app/director/topic_lab.py                          |   42 +
+ app/manim_engine/recipes/__init__.py               |    3 +-
+ app/manim_engine/recipes/declarative.py            |   38 +
+ app/manim_engine/scenes/generic_math_scene.py      |   72 +
+ app/math/registry.py                               |    9 +
+ app/qa/rendered_visual_qa.py                       |   25 +-
+ app/qa/template_similarity.py                      |   11 +
+ app/storyboard/compiler.py                         |    6 +-
+ .../benchmark/content_director_v1/benchmark.json   |   15 +
+ .../benchmark/content_director_v1/scene_specs.json |   22 +
+ reports/reportv1.4.zip                             |  Bin 0 -> 9362890 bytes
+ reports/reportv1.4/BASELINE_SHA.txt                |    1 +
+ reports/reportv1.4/BRANCH_HEAD_SHA.txt             |    1 +
+ .../reportv1.4/architecture/candidate_scoring.md   |    1 +
+ .../reportv1.4/architecture/capability_routing.md  |    1 +
+ .../content_director_candidate_generation.md       |    1 +
+ .../architecture/declarative_scene_spec.md         |    1 +
+ .../architecture/generic_action_dispatcher.md      |    1 +
+ .../architecture/generic_entity_factory.md         |    1 +
+ .../reportv1.4/architecture/pairwise_tournament.md |    1 +
+ .../reportv1.4/architecture/rendered_layout_qa.md  |    1 +
+ .../architecture/template_diversity_qa.md          |    1 +
+ .../benchmark/candidate_feature_vectors.json       |  422 +++++
+ .../benchmark/candidate_score_explanations.json    |  512 ++++++
+ reports/reportv1.4/benchmark/candidates.json       | 1634 ++++++++++++++++++++
+ reports/reportv1.4/benchmark/capability_matrix.csv |   11 +
+ .../benchmark/cross_concept_template_qa.json       |  120 ++
+ reports/reportv1.4/benchmark/diversity_qa.json     |   33 +
+ reports/reportv1.4/benchmark/funnel_metrics.json   |   13 +
+ .../benchmark/math_feasibility_matrix.json         |   72 +
+ .../reportv1.4/benchmark/pairwise_tournament.json  |  492 ++++++
+ reports/reportv1.4/benchmark/phenomena.json        |  336 ++++
+ reports/reportv1.4/benchmark/rankings.json         |  202 +++
+ reports/reportv1.4/benchmark/research_packets.json |  592 +++++++
+ .../reportv1.4/benchmark/routing_explanations.json |  180 +++
+ reports/reportv1.4/benchmark/topic_seeds.json      |  212 +++
+ .../difference_of_squares/concept_card.json        |   51 +
+ .../creative_direction_plan.json                   |  365 +++++
+ .../difference_of_squares/run_manifest.json        |  240 +++
+ .../examples/difference_of_squares/scene_spec.json |  180 +++
+ .../examples/difference_of_squares/script.json     |   85 +
+ .../difference_of_squares/selected_candidate.json  |   54 +
+ .../examples/difference_of_squares/storyboard.json |  512 ++++++
+ .../examples/powers_of_two/concept_card.json       |   51 +
+ .../powers_of_two/creative_direction_plan.json     |  431 ++++++
+ .../examples/powers_of_two/run_manifest.json       |  240 +++
+ .../examples/powers_of_two/scene_spec.json         |  310 ++++
+ .../reportv1.4/examples/powers_of_two/script.json  |   85 +
+ .../examples/powers_of_two/selected_candidate.json |   56 +
+ .../examples/powers_of_two/storyboard.json         |  635 ++++++++
+ .../examples/triangular_numbers/concept_card.json  |   51 +
+ .../creative_direction_plan.json                   |  365 +++++
+ .../examples/triangular_numbers/run_manifest.json  |  240 +++
+ .../examples/triangular_numbers/scene_spec.json    |  217 +++
+ .../examples/triangular_numbers/script.json        |   85 +
+ .../triangular_numbers/selected_candidate.json     |   56 +
+ .../examples/triangular_numbers/storyboard.json    |  606 ++++++++
+ reports/reportv1.4/git/branch.txt                  |    1 +
+ reports/reportv1.4/git/changed_files.txt           |  225 +++
+ reports/reportv1.4/git/diff_stat.txt               |  226 +++
+ reports/reportv1.4/git/log.txt                     |   20 +
+ reports/reportv1.4/git/status.txt                  |  111 ++
+ .../media/CONTENT_DIRECTOR_V1_1_REVIEW.mp4         |  Bin 0 -> 2128750 bytes
+ .../reportv1.4/media/POWERS_V13_V14_COMPARE.mp4    |  Bin 0 -> 2064272 bytes
+ reports/reportv1.4/media/TOPIC_LAB_HOOKS.jpg       |  Bin 0 -> 65892 bytes
+ .../media/TRIANGULAR_V13_V14_COMPARE.mp4           |  Bin 0 -> 2846421 bytes
+ .../media/difference_of_squares/contact_sheet.jpg  |  Bin 0 -> 56493 bytes
+ .../difference_of_squares/creative_event_strip.jpg |  Bin 0 -> 69612 bytes
+ .../media/difference_of_squares/final.mp4          |  Bin 0 -> 1671942 bytes
+ .../media/difference_of_squares/motion_strip.jpg   |  Bin 0 -> 49339 bytes
+ .../media/difference_of_squares/poster.jpg         |  Bin 0 -> 8262 bytes
+ .../media/powers_of_two/contact_sheet.jpg          |  Bin 0 -> 39810 bytes
+ .../media/powers_of_two/creative_event_strip.jpg   |  Bin 0 -> 62600 bytes
+ reports/reportv1.4/media/powers_of_two/final.mp4   |  Bin 0 -> 1171036 bytes
+ .../media/powers_of_two/motion_strip.jpg           |  Bin 0 -> 32376 bytes
+ reports/reportv1.4/media/powers_of_two/poster.jpg  |  Bin 0 -> 4598 bytes
+ .../media/triangular_numbers/contact_sheet.jpg     |  Bin 0 -> 52644 bytes
+ .../triangular_numbers/creative_event_strip.jpg    |  Bin 0 -> 71130 bytes
+ .../reportv1.4/media/triangular_numbers/final.mp4  |  Bin 0 -> 1706123 bytes
+ .../media/triangular_numbers/motion_strip.jpg      |  Bin 0 -> 47246 bytes
+ .../reportv1.4/media/triangular_numbers/poster.jpg |  Bin 0 -> 6137 bytes
+ .../qa/difference_of_squares/audio_qa.json         |   22 +
+ .../creative_direction_trace.json                  |  274 ++++
+ .../qa/difference_of_squares/creative_qa.json      |  205 +++
+ .../frame_occupancy_metrics.json                   |  144 ++
+ .../qa/difference_of_squares/layout_metrics.json   |  160 ++
+ .../qa/difference_of_squares/lineage_qa.json       |    4 +
+ .../difference_of_squares/math_verification.json   |  337 ++++
+ .../measured_render_bounds.json                    |  125 ++
+ .../difference_of_squares/mobile_legibility.json   |   15 +
+ .../storyboard_render_trace.json                   |  173 +++
+ .../qa/difference_of_squares/video_qa.json         |  147 ++
+ .../visual_motion_metrics.json                     |   45 +
+ reports/reportv1.4/qa/powers_of_two/audio_qa.json  |   22 +
+ .../qa/powers_of_two/creative_direction_trace.json |  340 ++++
+ .../reportv1.4/qa/powers_of_two/creative_qa.json   |  243 +++
+ .../qa/powers_of_two/frame_occupancy_metrics.json  |  144 ++
+ .../qa/powers_of_two/layout_metrics.json           |  160 ++
+ .../reportv1.4/qa/powers_of_two/lineage_qa.json    |    4 +
+ .../qa/powers_of_two/math_verification.json        |  337 ++++
+ .../qa/powers_of_two/measured_render_bounds.json   |  125 ++
+ .../qa/powers_of_two/mobile_legibility.json        |   15 +
+ .../qa/powers_of_two/storyboard_render_trace.json  |  197 +++
+ reports/reportv1.4/qa/powers_of_two/video_qa.json  |  147 ++
+ .../qa/powers_of_two/visual_motion_metrics.json    |   50 +
+ .../reportv1.4/qa/triangular_numbers/audio_qa.json |   22 +
+ .../creative_direction_trace.json                  |  274 ++++
+ .../qa/triangular_numbers/creative_qa.json         |  205 +++
+ .../frame_occupancy_metrics.json                   |  144 ++
+ .../qa/triangular_numbers/layout_metrics.json      |  167 ++
+ .../qa/triangular_numbers/lineage_qa.json          |    4 +
+ .../qa/triangular_numbers/math_verification.json   |  337 ++++
+ .../triangular_numbers/measured_render_bounds.json |  125 ++
+ .../qa/triangular_numbers/mobile_legibility.json   |   15 +
+ .../storyboard_render_trace.json                   |  189 +++
+ .../reportv1.4/qa/triangular_numbers/video_qa.json |  147 ++
+ .../triangular_numbers/visual_motion_metrics.json  |   45 +
+ tests/test_content_director_v1.py                  |  141 ++
+ tests/test_v14_hardening.py                        |   83 +
+ tools/package_report_v14.py                        |  164 ++
+ 128 files changed, 16231 insertions(+), 12 deletions(-)

@@ -1,0 +1,492 @@
+[
+  {
+    "topic_id": "topic.odd_squares_declarative",
+    "comparisons": [
+      {
+        "a": "candidate.odd_squares_declarative.1",
+        "b": "candidate.odd_squares_declarative.2",
+        "winner": "candidate.odd_squares_declarative.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 0.0,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 0.7
+        }
+      },
+      {
+        "a": "candidate.odd_squares_declarative.1",
+        "b": "candidate.odd_squares_declarative.3",
+        "winner": "candidate.odd_squares_declarative.3",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -1.125,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 0.7222222222222222
+        }
+      },
+      {
+        "a": "candidate.odd_squares_declarative.2",
+        "b": "candidate.odd_squares_declarative.3",
+        "winner": "candidate.odd_squares_declarative.3",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -1.125,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 0.7222222222222222
+        }
+      }
+    ],
+    "wins": {
+      "candidate.odd_squares_declarative.1": 1,
+      "candidate.odd_squares_declarative.2": 0,
+      "candidate.odd_squares_declarative.3": 2
+    }
+  },
+  {
+    "topic_id": "topic.geometric_series_half",
+    "comparisons": [
+      {
+        "a": "candidate.geometric_series_half.1",
+        "b": "candidate.geometric_series_half.2",
+        "winner": "candidate.geometric_series_half.2",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -8.625,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 0.9523809523809523
+        }
+      },
+      {
+        "a": "candidate.geometric_series_half.1",
+        "b": "candidate.geometric_series_half.3",
+        "winner": "candidate.geometric_series_half.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -0.375,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 1.0
+        }
+      },
+      {
+        "a": "candidate.geometric_series_half.2",
+        "b": "candidate.geometric_series_half.3",
+        "winner": "candidate.geometric_series_half.2",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 8.25,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 0.875
+        }
+      }
+    ],
+    "wins": {
+      "candidate.geometric_series_half.1": 1,
+      "candidate.geometric_series_half.2": 2,
+      "candidate.geometric_series_half.3": 0
+    }
+  },
+  {
+    "topic_id": "topic.triangular_numbers_pairing",
+    "comparisons": [
+      {
+        "a": "candidate.triangular_numbers_pairing.1",
+        "b": "candidate.triangular_numbers_pairing.2",
+        "winner": "candidate.triangular_numbers_pairing.2",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -6.75,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 0.8947368421052632
+        }
+      },
+      {
+        "a": "candidate.triangular_numbers_pairing.1",
+        "b": "candidate.triangular_numbers_pairing.3",
+        "winner": "candidate.triangular_numbers_pairing.3",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -7.5,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 0.8888888888888888
+        }
+      },
+      {
+        "a": "candidate.triangular_numbers_pairing.2",
+        "b": "candidate.triangular_numbers_pairing.3",
+        "winner": "candidate.triangular_numbers_pairing.3",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -0.75,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 0.5
+        }
+      }
+    ],
+    "wins": {
+      "candidate.triangular_numbers_pairing.1": 0,
+      "candidate.triangular_numbers_pairing.2": 1,
+      "candidate.triangular_numbers_pairing.3": 2
+    }
+  },
+  {
+    "topic_id": "topic.powers_of_two_sum",
+    "comparisons": [
+      {
+        "a": "candidate.powers_of_two_sum.1",
+        "b": "candidate.powers_of_two_sum.2",
+        "winner": "candidate.powers_of_two_sum.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 2.625,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 1.0
+        }
+      },
+      {
+        "a": "candidate.powers_of_two_sum.1",
+        "b": "candidate.powers_of_two_sum.3",
+        "winner": "candidate.powers_of_two_sum.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 1.5,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 1.0
+        }
+      },
+      {
+        "a": "candidate.powers_of_two_sum.2",
+        "b": "candidate.powers_of_two_sum.3",
+        "winner": "candidate.powers_of_two_sum.3",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -1.125,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 0.7391304347826086
+        }
+      }
+    ],
+    "wins": {
+      "candidate.powers_of_two_sum.1": 2,
+      "candidate.powers_of_two_sum.2": 0,
+      "candidate.powers_of_two_sum.3": 1
+    }
+  },
+  {
+    "topic_id": "topic.difference_of_squares",
+    "comparisons": [
+      {
+        "a": "candidate.difference_of_squares.1",
+        "b": "candidate.difference_of_squares.2",
+        "winner": "candidate.difference_of_squares.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 6.75,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 1.0
+        }
+      },
+      {
+        "a": "candidate.difference_of_squares.1",
+        "b": "candidate.difference_of_squares.3",
+        "winner": "candidate.difference_of_squares.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 0.375,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 0.9523809523809523
+        }
+      },
+      {
+        "a": "candidate.difference_of_squares.2",
+        "b": "candidate.difference_of_squares.3",
+        "winner": "candidate.difference_of_squares.3",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -6.375,
+          "production_complexity": 0.0,
+          "math_confidence": 0,
+          "sibling_novelty": 0.9565217391304348
+        }
+      }
+    ],
+    "wins": {
+      "candidate.difference_of_squares.1": 2,
+      "candidate.difference_of_squares.2": 0,
+      "candidate.difference_of_squares.3": 1
+    }
+  },
+  {
+    "topic_id": "topic.pythagorean_rearrangement",
+    "comparisons": [
+      {
+        "a": "candidate.pythagorean_rearrangement.1",
+        "b": "candidate.pythagorean_rearrangement.2",
+        "winner": "candidate.pythagorean_rearrangement.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -0.375,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 0.8125
+        }
+      },
+      {
+        "a": "candidate.pythagorean_rearrangement.1",
+        "b": "candidate.pythagorean_rearrangement.3",
+        "winner": "candidate.pythagorean_rearrangement.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 0.0,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 0.8
+        }
+      },
+      {
+        "a": "candidate.pythagorean_rearrangement.2",
+        "b": "candidate.pythagorean_rearrangement.3",
+        "winner": "candidate.pythagorean_rearrangement.2",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 0.375,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 0.75
+        }
+      }
+    ],
+    "wins": {
+      "candidate.pythagorean_rearrangement.1": 2,
+      "candidate.pythagorean_rearrangement.2": 1,
+      "candidate.pythagorean_rearrangement.3": 0
+    }
+  },
+  {
+    "topic_id": "topic.sinx_over_x_limit",
+    "comparisons": [
+      {
+        "a": "candidate.sinx_over_x_limit.1",
+        "b": "candidate.sinx_over_x_limit.2",
+        "winner": "candidate.sinx_over_x_limit.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 0.75,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 0.9090909090909091
+        }
+      },
+      {
+        "a": "candidate.sinx_over_x_limit.1",
+        "b": "candidate.sinx_over_x_limit.3",
+        "winner": "candidate.sinx_over_x_limit.3",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -1.125,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 1.0
+        }
+      },
+      {
+        "a": "candidate.sinx_over_x_limit.2",
+        "b": "candidate.sinx_over_x_limit.3",
+        "winner": "candidate.sinx_over_x_limit.3",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -1.875,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 1.0
+        }
+      }
+    ],
+    "wins": {
+      "candidate.sinx_over_x_limit.1": 1,
+      "candidate.sinx_over_x_limit.2": 0,
+      "candidate.sinx_over_x_limit.3": 2
+    }
+  },
+  {
+    "topic_id": "topic.complex_multiplication_rotation",
+    "comparisons": [
+      {
+        "a": "candidate.complex_multiplication_rotation.1",
+        "b": "candidate.complex_multiplication_rotation.2",
+        "winner": "candidate.complex_multiplication_rotation.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 0.75,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 0.9090909090909091
+        }
+      },
+      {
+        "a": "candidate.complex_multiplication_rotation.1",
+        "b": "candidate.complex_multiplication_rotation.3",
+        "winner": "candidate.complex_multiplication_rotation.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 0.0,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 1.0
+        }
+      },
+      {
+        "a": "candidate.complex_multiplication_rotation.2",
+        "b": "candidate.complex_multiplication_rotation.3",
+        "winner": "candidate.complex_multiplication_rotation.2",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -0.75,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 1.0
+        }
+      }
+    ],
+    "wins": {
+      "candidate.complex_multiplication_rotation.1": 2,
+      "candidate.complex_multiplication_rotation.2": 1,
+      "candidate.complex_multiplication_rotation.3": 0
+    }
+  },
+  {
+    "topic_id": "topic.monty_hall",
+    "comparisons": [
+      {
+        "a": "candidate.monty_hall.1",
+        "b": "candidate.monty_hall.2",
+        "winner": "candidate.monty_hall.2",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -7.5,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 0.8947368421052632
+        }
+      },
+      {
+        "a": "candidate.monty_hall.1",
+        "b": "candidate.monty_hall.3",
+        "winner": "candidate.monty_hall.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 0.75,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 1.0
+        }
+      },
+      {
+        "a": "candidate.monty_hall.2",
+        "b": "candidate.monty_hall.3",
+        "winner": "candidate.monty_hall.2",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 8.25,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 0.875
+        }
+      }
+    ],
+    "wins": {
+      "candidate.monty_hall.1": 1,
+      "candidate.monty_hall.2": 2,
+      "candidate.monty_hall.3": 0
+    }
+  },
+  {
+    "topic_id": "topic.eigenvector_direction",
+    "comparisons": [
+      {
+        "a": "candidate.eigenvector_direction.1",
+        "b": "candidate.eigenvector_direction.2",
+        "winner": "candidate.eigenvector_direction.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 6.75,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 1.0
+        }
+      },
+      {
+        "a": "candidate.eigenvector_direction.1",
+        "b": "candidate.eigenvector_direction.3",
+        "winner": "candidate.eigenvector_direction.1",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": 0.0,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 0.8421052631578947
+        }
+      },
+      {
+        "a": "candidate.eigenvector_direction.2",
+        "b": "candidate.eigenvector_direction.3",
+        "winner": "candidate.eigenvector_direction.3",
+        "reasons": {
+          "visual_clarity": 0.0,
+          "proof_simplicity": 0.0,
+          "hook_strength": -6.75,
+          "production_complexity": 0.0,
+          "math_confidence": 0.0,
+          "sibling_novelty": 0.95
+        }
+      }
+    ],
+    "wins": {
+      "candidate.eigenvector_direction.1": 2,
+      "candidate.eigenvector_direction.2": 0,
+      "candidate.eigenvector_direction.3": 1
+    }
+  }
+]

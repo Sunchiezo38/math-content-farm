@@ -1,0 +1,217 @@
+{
+  "scene_spec_id": "scene.triangular.v2",
+  "concept_id": "concept.triangular_numbers_pairing.director.v1",
+  "entities": [
+    {
+      "entity_id": "stairs",
+      "type": "GRID",
+      "geometry": {
+        "rows": 5,
+        "columns": 5,
+        "cell_size": 0.92,
+        "row_lengths": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "position": [
+        0,
+        0.2
+      ],
+      "style": {
+        "fill_color": "#53B8FF",
+        "fill_opacity": 0.9,
+        "stroke_color": "#FFFFFF",
+        "stroke_width": 4
+      },
+      "semantic_role": "hero staircase",
+      "initial_visibility": false,
+      "intended_bounds": [
+        0.14,
+        0.24,
+        0.86,
+        0.68
+      ],
+      "states": {
+        "left": {
+          "position": [
+            -2.05,
+            0.2
+          ]
+        },
+        "center": {
+          "position": [
+            0,
+            0.2
+          ]
+        }
+      }
+    },
+    {
+      "entity_id": "mirror",
+      "type": "GRID",
+      "geometry": {
+        "rows": 5,
+        "columns": 5,
+        "cell_size": 0.92,
+        "row_lengths": [
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "position": [
+        2.05,
+        0.2
+      ],
+      "style": {
+        "fill_color": "#FFD84D",
+        "fill_opacity": 0.88,
+        "stroke_color": "#FFFFFF",
+        "stroke_width": 4
+      },
+      "semantic_role": "mirrored staircase",
+      "initial_visibility": false,
+      "intended_bounds": [
+        0.14,
+        0.24,
+        0.86,
+        0.68
+      ]
+    },
+    {
+      "entity_id": "formula",
+      "type": "MATH_TEXT",
+      "geometry": {
+        "text": "1 + 2 + ... + n = n(n+1)/2",
+        "font_size": 46
+      },
+      "position": [
+        0,
+        -3.1
+      ],
+      "style": {
+        "fill_color": "#65F58B",
+        "stroke_color": "#65F58B",
+        "stroke_width": 2
+      },
+      "semantic_role": "payoff equation",
+      "initial_visibility": false,
+      "intended_bounds": [
+        0.08,
+        0.78,
+        0.92,
+        0.87
+      ]
+    }
+  ],
+  "groups": {
+    "proof": [
+      "stairs",
+      "mirror"
+    ]
+  },
+  "initial_camera": {},
+  "constraints": {
+    "max_objects": 40
+  },
+  "formulas": [],
+  "actions": [
+    {
+      "beat": 0,
+      "action_type": "reveal",
+      "entity_id": "stairs",
+      "relative_start": 0.05,
+      "duration": 0.8
+    },
+    {
+      "beat": 0,
+      "action_type": "CAMERA_ZOOM_IN",
+      "entity_id": "stairs",
+      "relative_start": 0.48,
+      "duration": 0.7,
+      "params": {
+        "factor": 0.82
+      }
+    },
+    {
+      "beat": 1,
+      "action_type": "transform",
+      "entity_id": "stairs",
+      "relative_start": 0.12,
+      "duration": 0.8,
+      "params": {
+        "target_state": "left"
+      }
+    },
+    {
+      "beat": 1,
+      "action_type": "reveal",
+      "entity_id": "mirror",
+      "relative_start": 0.58,
+      "duration": 0.8
+    },
+    {
+      "beat": 2,
+      "action_type": "assemble",
+      "entity_id": "stairs",
+      "relative_start": 0.18,
+      "duration": 1,
+      "params": {
+        "target_state": "center"
+      }
+    },
+    {
+      "beat": 2,
+      "action_type": "highlight",
+      "entity_id": "mirror",
+      "relative_start": 0.65,
+      "duration": 0.7,
+      "params": {
+        "color": "#FFD84D"
+      }
+    },
+    {
+      "beat": 3,
+      "action_type": "CAMERA_RESET",
+      "entity_id": "stairs",
+      "relative_start": 0.1,
+      "duration": 0.8
+    },
+    {
+      "beat": 3,
+      "action_type": "pulse",
+      "entity_id": "stairs",
+      "relative_start": 0.58,
+      "duration": 0.7,
+      "params": {
+        "factor": 1.12
+      }
+    },
+    {
+      "beat": 4,
+      "action_type": "reveal",
+      "entity_id": "formula",
+      "relative_start": 0.18,
+      "duration": 0.8
+    },
+    {
+      "beat": 4,
+      "action_type": "recolor",
+      "entity_id": "mirror",
+      "relative_start": 0.62,
+      "duration": 0.7,
+      "params": {
+        "color": "#65F58B"
+      }
+    }
+  ],
+  "metadata": {
+    "opening": "duplicate construction"
+  }
+}

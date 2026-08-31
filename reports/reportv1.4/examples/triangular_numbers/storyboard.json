@@ -1,0 +1,606 @@
+{
+  "audio_plan": {
+    "chunks": [
+      {
+        "chunk_id": "00_hook",
+        "duration": 5.475,
+        "end": 5.625,
+        "gap_after": 0.16,
+        "start": 0.15
+      },
+      {
+        "chunk_id": "01_setup",
+        "duration": 8.05,
+        "end": 13.835,
+        "gap_after": 0.16,
+        "start": 5.785
+      },
+      {
+        "chunk_id": "02_mechanism",
+        "duration": 3.6,
+        "end": 17.595000000000002,
+        "gap_after": 0.16,
+        "start": 13.995000000000001
+      },
+      {
+        "chunk_id": "03_proof",
+        "duration": 6.1,
+        "end": 23.855000000000004,
+        "gap_after": 0.16,
+        "start": 17.755000000000003
+      },
+      {
+        "chunk_id": "04_payoff",
+        "duration": 4.55,
+        "end": 28.565,
+        "gap_after": 0.16,
+        "start": 24.015
+      }
+    ]
+  },
+  "background": "#07090D",
+  "beats": [
+    {
+      "actions": [
+        {
+          "action_type": "reveal",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "event_id": "00_hook.event.1"
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.27375
+        },
+        {
+          "action_type": "CAMERA_ZOOM_IN",
+          "duration": 0.7,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "event_id": "00_hook.camera.0",
+            "factor": 0.82
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.6279999999999997
+        },
+        {
+          "action_type": "pulse",
+          "duration": 0.36,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "event_id": "00_hook.event.2",
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 4.7085
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 1.25
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 3.75
+        }
+      ],
+      "beat_id": "00_hook",
+      "end_seconds": 5.785,
+      "math_claim_ids": [],
+      "narration_chunk_id": "00_hook",
+      "overlays": [],
+      "schema_version": "1.0",
+      "start_seconds": 0.15
+    },
+    {
+      "actions": [
+        {
+          "action_type": "transform",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "event_id": "01_setup.event.1",
+            "target_state": "left"
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.9660000000000001
+        },
+        {
+          "action_type": "reveal",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "mirror",
+          "params": {
+            "event_id": "01_setup.event.2"
+          },
+          "schema_version": "1.0",
+          "start_offset": 4.6690000000000005
+        },
+        {
+          "action_type": "pulse",
+          "duration": 0.36,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "event_id": "01_setup.event.3",
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 6.923000000000001
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.5
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 3.75
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 6.25
+        }
+      ],
+      "beat_id": "01_setup",
+      "end_seconds": 13.995000000000001,
+      "math_claim_ids": [],
+      "narration_chunk_id": "01_setup",
+      "overlays": [],
+      "schema_version": "1.0",
+      "start_seconds": 5.785
+    },
+    {
+      "actions": [
+        {
+          "action_type": "assemble",
+          "duration": 0.9,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "event_id": "02_mechanism.event.1",
+            "target_state": "center"
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.648
+        },
+        {
+          "action_type": "highlight",
+          "duration": 0.7,
+          "easing": "smooth",
+          "entity_id": "mirror",
+          "params": {
+            "color": "#FFD84D",
+            "event_id": "02_mechanism.event.2"
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.3400000000000003
+        },
+        {
+          "action_type": "pulse",
+          "duration": 0.36,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "event_id": "02_mechanism.event.3",
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 3.096
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 1.25
+        }
+      ],
+      "beat_id": "02_mechanism",
+      "end_seconds": 17.755000000000003,
+      "math_claim_ids": [],
+      "narration_chunk_id": "02_mechanism",
+      "overlays": [],
+      "schema_version": "1.0",
+      "start_seconds": 13.995000000000001
+    },
+    {
+      "actions": [
+        {
+          "action_type": "CAMERA_RESET",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "event_id": "03_proof.camera.0"
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.61
+        },
+        {
+          "action_type": "pulse",
+          "duration": 0.7,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "event_id": "03_proof.event.1",
+            "factor": 1.12
+          },
+          "schema_version": "1.0",
+          "start_offset": 3.5379999999999994
+        },
+        {
+          "action_type": "pulse",
+          "duration": 0.36,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "event_id": "03_proof.event.2",
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 5.2459999999999996
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 1.25
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.5
+        }
+      ],
+      "beat_id": "03_proof",
+      "end_seconds": 24.015000000000004,
+      "math_claim_ids": [
+        "claim.triangular_numbers_pairing.core"
+      ],
+      "narration_chunk_id": "03_proof",
+      "overlays": [],
+      "schema_version": "1.0",
+      "start_seconds": 17.755000000000003
+    },
+    {
+      "actions": [
+        {
+          "action_type": "reveal",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "formula",
+          "params": {
+            "event_id": "04_payoff.event.1"
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.819
+        },
+        {
+          "action_type": "recolor",
+          "duration": 0.7,
+          "easing": "smooth",
+          "entity_id": "mirror",
+          "params": {
+            "color": "#65F58B",
+            "event_id": "04_payoff.event.2"
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.8209999999999997
+        },
+        {
+          "action_type": "pulse",
+          "duration": 0.36,
+          "easing": "smooth",
+          "entity_id": "stairs",
+          "params": {
+            "event_id": "04_payoff.event.3",
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 3.913
+        }
+      ],
+      "beat_id": "04_payoff",
+      "end_seconds": 28.725,
+      "math_claim_ids": [
+        "claim.triangular_numbers_pairing.core"
+      ],
+      "narration_chunk_id": "04_payoff",
+      "overlays": [],
+      "schema_version": "1.0",
+      "start_seconds": 24.015
+    }
+  ],
+  "concept_id": "concept.triangular_numbers_pairing.director.v1",
+  "entities": [
+    {
+      "entity_id": "stairs",
+      "initial_properties": {
+        "font_size": null,
+        "scene_entity": {
+          "entity_id": "stairs",
+          "geometry": {
+            "cell_size": 0.92,
+            "columns": 5,
+            "row_lengths": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "rows": 5
+          },
+          "group_ids": [],
+          "initial_visibility": false,
+          "intended_bounds": [
+            0.14,
+            0.24,
+            0.86,
+            0.68
+          ],
+          "position": [
+            0.0,
+            0.2
+          ],
+          "scale": 1.0,
+          "schema_version": "1.0",
+          "semantic_role": "hero staircase",
+          "states": {
+            "center": {
+              "position": [
+                0,
+                0.2
+              ]
+            },
+            "left": {
+              "position": [
+                -2.05,
+                0.2
+              ]
+            }
+          },
+          "style": {
+            "fill_color": "#53B8FF",
+            "fill_opacity": 0.9,
+            "stroke_color": "#FFFFFF",
+            "stroke_width": 4
+          },
+          "type": "GRID"
+        },
+        "semantic_bbox": [
+          0.14,
+          0.24,
+          0.86,
+          0.68
+        ],
+        "stroke_width": 4
+      },
+      "layer": "geometry",
+      "primitive_type": "GRID",
+      "schema_version": "1.0",
+      "semantic_role": "hero staircase"
+    },
+    {
+      "entity_id": "mirror",
+      "initial_properties": {
+        "font_size": null,
+        "scene_entity": {
+          "entity_id": "mirror",
+          "geometry": {
+            "cell_size": 0.92,
+            "columns": 5,
+            "row_lengths": [
+              5,
+              4,
+              3,
+              2,
+              1
+            ],
+            "rows": 5
+          },
+          "group_ids": [],
+          "initial_visibility": false,
+          "intended_bounds": [
+            0.14,
+            0.24,
+            0.86,
+            0.68
+          ],
+          "position": [
+            2.05,
+            0.2
+          ],
+          "scale": 1.0,
+          "schema_version": "1.0",
+          "semantic_role": "mirrored staircase",
+          "states": {},
+          "style": {
+            "fill_color": "#FFD84D",
+            "fill_opacity": 0.88,
+            "stroke_color": "#FFFFFF",
+            "stroke_width": 4
+          },
+          "type": "GRID"
+        },
+        "semantic_bbox": [
+          0.14,
+          0.24,
+          0.86,
+          0.68
+        ],
+        "stroke_width": 4
+      },
+      "layer": "geometry",
+      "primitive_type": "GRID",
+      "schema_version": "1.0",
+      "semantic_role": "mirrored staircase"
+    },
+    {
+      "entity_id": "formula",
+      "initial_properties": {
+        "font_size": 46,
+        "scene_entity": {
+          "entity_id": "formula",
+          "geometry": {
+            "font_size": 46,
+            "text": "1 + 2 + ... + n = n(n+1)/2"
+          },
+          "group_ids": [],
+          "initial_visibility": false,
+          "intended_bounds": [
+            0.08,
+            0.78,
+            0.92,
+            0.87
+          ],
+          "position": [
+            0.0,
+            -3.1
+          ],
+          "scale": 1.0,
+          "schema_version": "1.0",
+          "semantic_role": "payoff equation",
+          "states": {},
+          "style": {
+            "fill_color": "#65F58B",
+            "stroke_color": "#65F58B",
+            "stroke_width": 2
+          },
+          "type": "MATH_TEXT"
+        },
+        "semantic_bbox": [
+          0.08,
+          0.78,
+          0.92,
+          0.87
+        ],
+        "stroke_width": 2
+      },
+      "layer": "labels",
+      "primitive_type": "MATH_TEXT",
+      "schema_version": "1.0",
+      "semantic_role": "payoff equation"
+    },
+    {
+      "entity_id": "proof",
+      "initial_properties": {
+        "scene_entity": {
+          "entity_id": "proof",
+          "geometry": {
+            "members": [
+              "stairs",
+              "mirror"
+            ]
+          },
+          "group_ids": [],
+          "initial_visibility": false,
+          "intended_bounds": [
+            0.1,
+            0.1,
+            0.9,
+            0.9
+          ],
+          "position": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "semantic_role": "declarative group",
+          "states": {},
+          "style": {},
+          "type": "GROUP"
+        },
+        "semantic_bbox": [
+          0.1,
+          0.1,
+          0.9,
+          0.9
+        ]
+      },
+      "layer": "geometry",
+      "primitive_type": "GROUP",
+      "schema_version": "1.0",
+      "semantic_role": "declarative group"
+    }
+  ],
+  "fps": 60,
+  "height": 1920,
+  "hook_id": "hook.c266e6bc2696",
+  "loop_plan": {
+    "scene_spec_id": "scene.triangular.v2",
+    "strategy": "callback"
+  },
+  "recipe_id": "declarative_v1",
+  "safe_area": {
+    "bottom": 0.9,
+    "left": 0.06,
+    "right": 0.94,
+    "top": 0.07
+  },
+  "schema_version": "1.0",
+  "script_id": "script.triangular_numbers_pairing.e6bc2696.director.v1.1",
+  "storyboard_id": "storyboard.script.triangular_numbers_pairing.e6bc2696.director.v1.1",
+  "width": 1080
+}

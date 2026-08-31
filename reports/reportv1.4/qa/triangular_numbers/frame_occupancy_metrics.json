@@ -1,0 +1,144 @@
+{
+  "status": "PASS",
+  "measurement_source": "pixel_foreground_difference",
+  "sample_brightness": [
+    9.0,
+    15.529,
+    19.136,
+    19.129,
+    30.026,
+    23.681,
+    22.143,
+    21.981
+  ],
+  "intended_hero_bbox": [
+    0.14,
+    0.24,
+    0.86,
+    0.68
+  ],
+  "measured_proof_width_fraction": 0.5444,
+  "hero_foreground_fraction": 0.3659,
+  "per_sample": [
+    null,
+    {
+      "bbox": [
+        0.3185,
+        0.3917,
+        0.6815,
+        0.5958
+      ],
+      "measured_width_fraction": 0.363,
+      "measured_height_fraction": 0.2042,
+      "measured_area_fraction": 0.0741,
+      "centroid": [
+        0.5,
+        0.4938
+      ],
+      "foreground_pixel_fraction": 0.0457
+    },
+    {
+      "bbox": [
+        0.2741,
+        0.3729,
+        0.7259,
+        0.6271
+      ],
+      "measured_width_fraction": 0.4519,
+      "measured_height_fraction": 0.2542,
+      "measured_area_fraction": 0.1148,
+      "centroid": [
+        0.5,
+        0.5
+      ],
+      "foreground_pixel_fraction": 0.0704
+    },
+    {
+      "bbox": [
+        0.1,
+        0.3729,
+        0.5481,
+        0.6271
+      ],
+      "measured_width_fraction": 0.4481,
+      "measured_height_fraction": 0.2542,
+      "measured_area_fraction": 0.1139,
+      "centroid": [
+        0.3241,
+        0.5
+      ],
+      "foreground_pixel_fraction": 0.0699
+    },
+    {
+      "bbox": [
+        0.0852,
+        0.3667,
+        0.8778,
+        0.6333
+      ],
+      "measured_width_fraction": 0.7926,
+      "measured_height_fraction": 0.2667,
+      "measured_area_fraction": 0.2114,
+      "centroid": [
+        0.4815,
+        0.5
+      ],
+      "foreground_pixel_fraction": 0.1307
+    },
+    {
+      "bbox": [
+        0.3037,
+        0.3854,
+        0.8481,
+        0.6062
+      ],
+      "measured_width_fraction": 0.5444,
+      "measured_height_fraction": 0.2208,
+      "measured_area_fraction": 0.1202,
+      "centroid": [
+        0.5759,
+        0.4958
+      ],
+      "foreground_pixel_fraction": 0.0884
+    },
+    {
+      "bbox": [
+        0.3037,
+        0.3812,
+        0.8111,
+        0.6021
+      ],
+      "measured_width_fraction": 0.5074,
+      "measured_height_fraction": 0.2208,
+      "measured_area_fraction": 0.1121,
+      "centroid": [
+        0.5574,
+        0.4917
+      ],
+      "foreground_pixel_fraction": 0.0805
+    },
+    {
+      "bbox": [
+        0.1889,
+        0.3812,
+        0.8111,
+        0.6354
+      ],
+      "measured_width_fraction": 0.6222,
+      "measured_height_fraction": 0.2542,
+      "measured_area_fraction": 0.1581,
+      "centroid": [
+        0.5,
+        0.5083
+      ],
+      "foreground_pixel_fraction": 0.0865
+    }
+  ],
+  "checks": {
+    "no_black_frames": true,
+    "measured_hero_not_tiny": true,
+    "measured_majority_mobile_scale": true,
+    "hero_content_present": true,
+    "distinct_frames": true
+  }
+}

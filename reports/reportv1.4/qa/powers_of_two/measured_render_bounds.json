@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "background": [
+    7,
+    9,
+    13
+  ],
+  "threshold": 24,
+  "samples": [
+    null,
+    {
+      "bbox": [
+        0.2815,
+        0.4229,
+        0.7185,
+        0.5479
+      ],
+      "measured_width_fraction": 0.437,
+      "measured_height_fraction": 0.125,
+      "measured_area_fraction": 0.0546,
+      "centroid": [
+        0.5,
+        0.4854
+      ],
+      "foreground_pixel_fraction": 0.0267
+    },
+    {
+      "bbox": [
+        0.263,
+        0.4188,
+        0.737,
+        0.5542
+      ],
+      "measured_width_fraction": 0.4741,
+      "measured_height_fraction": 0.1354,
+      "measured_area_fraction": 0.0642,
+      "centroid": [
+        0.5,
+        0.4865
+      ],
+      "foreground_pixel_fraction": 0.0317
+    },
+    {
+      "bbox": [
+        0.2593,
+        0.4167,
+        0.7407,
+        0.5563
+      ],
+      "measured_width_fraction": 0.4815,
+      "measured_height_fraction": 0.1396,
+      "measured_area_fraction": 0.0672,
+      "centroid": [
+        0.5,
+        0.4865
+      ],
+      "foreground_pixel_fraction": 0.0334
+    },
+    {
+      "bbox": [
+        0.2519,
+        0.4146,
+        0.7704,
+        0.5563
+      ],
+      "measured_width_fraction": 0.5185,
+      "measured_height_fraction": 0.1417,
+      "measured_area_fraction": 0.0735,
+      "centroid": [
+        0.5111,
+        0.4854
+      ],
+      "foreground_pixel_fraction": 0.0347
+    },
+    {
+      "bbox": [
+        0.2519,
+        0.4146,
+        0.7704,
+        0.5563
+      ],
+      "measured_width_fraction": 0.5185,
+      "measured_height_fraction": 0.1417,
+      "measured_area_fraction": 0.0735,
+      "centroid": [
+        0.5111,
+        0.4854
+      ],
+      "foreground_pixel_fraction": 0.0342
+    },
+    {
+      "bbox": [
+        0.237,
+        0.4146,
+        0.7704,
+        0.5646
+      ],
+      "measured_width_fraction": 0.5333,
+      "measured_height_fraction": 0.15,
+      "measured_area_fraction": 0.08,
+      "centroid": [
+        0.5037,
+        0.4896
+      ],
+      "foreground_pixel_fraction": 0.038
+    },
+    {
+      "bbox": [
+        0.2111,
+        0.4083,
+        0.7889,
+        0.6333
+      ],
+      "measured_width_fraction": 0.5778,
+      "measured_height_fraction": 0.225,
+      "measured_area_fraction": 0.13,
+      "centroid": [
+        0.5,
+        0.5208
+      ],
+      "foreground_pixel_fraction": 0.0468
+    }
+  ],
+  "proof_median_width_fraction": 0.5185
+}

@@ -1,0 +1,310 @@
+{
+  "scene_spec_id": "scene.powers.v2",
+  "concept_id": "concept.powers_of_two_sum.director.v1",
+  "entities": [
+    {
+      "entity_id": "bars",
+      "type": "GRID",
+      "geometry": {
+        "rows": 4,
+        "columns": 8,
+        "cell_size": 0.76,
+        "active_cells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ]
+        ]
+      },
+      "position": [
+        0,
+        0.3
+      ],
+      "style": {
+        "fill_color": "#B47CFF",
+        "fill_opacity": 0.9,
+        "stroke_color": "#FFFFFF",
+        "stroke_width": 4
+      },
+      "semantic_role": "hero doubling blocks",
+      "initial_visibility": false,
+      "intended_bounds": [
+        0.2,
+        0.25,
+        0.8,
+        0.64
+      ],
+      "states": {
+        "wide": {
+          "scale": 1.08,
+          "style": {
+            "fill_color": "#53B8FF"
+          }
+        }
+      }
+    },
+    {
+      "entity_id": "missing",
+      "type": "CELL",
+      "geometry": {
+        "size": 0.76
+      },
+      "position": [
+        3.42,
+        -0.84
+      ],
+      "style": {
+        "fill_color": "#07090D",
+        "fill_opacity": 1,
+        "stroke_color": "#FF5C7A",
+        "stroke_width": 7
+      },
+      "semantic_role": "missing one unit",
+      "initial_visibility": false,
+      "intended_bounds": [
+        0.78,
+        0.57,
+        0.9,
+        0.65
+      ]
+    },
+    {
+      "entity_id": "formula",
+      "type": "MATH_TEXT",
+      "geometry": {
+        "text": "1 + 2 + 4 + ... = 2^n - 1",
+        "font_size": 46
+      },
+      "position": [
+        0,
+        -3.1
+      ],
+      "style": {
+        "fill_color": "#65F58B",
+        "stroke_color": "#65F58B",
+        "stroke_width": 2
+      },
+      "semantic_role": "payoff equation",
+      "initial_visibility": false,
+      "intended_bounds": [
+        0.08,
+        0.78,
+        0.92,
+        0.87
+      ]
+    }
+  ],
+  "groups": {},
+  "initial_camera": {},
+  "constraints": {
+    "max_objects": 40
+  },
+  "formulas": [],
+  "actions": [
+    {
+      "beat": 0,
+      "action_type": "create",
+      "entity_id": "bars",
+      "relative_start": 0.04,
+      "duration": 1.2
+    },
+    {
+      "beat": 0,
+      "action_type": "CAMERA_PAN",
+      "entity_id": "bars",
+      "relative_start": 0.52,
+      "duration": 0.7,
+      "params": {
+        "delta": [
+          0,
+          -0.35,
+          0
+        ]
+      }
+    },
+    {
+      "beat": 0,
+      "action_type": "recolor",
+      "entity_id": "bars",
+      "relative_start": 0.82,
+      "duration": 0.7,
+      "params": {
+        "color": "#53B8FF"
+      }
+    },
+    {
+      "beat": 1,
+      "action_type": "pulse",
+      "entity_id": "bars",
+      "relative_start": 0.15,
+      "duration": 0.8,
+      "params": {
+        "factor": 1.1
+      }
+    },
+    {
+      "beat": 1,
+      "action_type": "transform",
+      "entity_id": "bars",
+      "relative_start": 0.62,
+      "duration": 0.8,
+      "params": {
+        "target_state": "wide"
+      }
+    },
+    {
+      "beat": 2,
+      "action_type": "reveal",
+      "entity_id": "missing",
+      "relative_start": 0.12,
+      "duration": 0.8
+    },
+    {
+      "beat": 2,
+      "action_type": "move",
+      "entity_id": "bars",
+      "relative_start": 0.38,
+      "duration": 0.7,
+      "params": {
+        "position": [
+          -0.35,
+          0.3,
+          0
+        ]
+      }
+    },
+    {
+      "beat": 2,
+      "action_type": "highlight",
+      "entity_id": "missing",
+      "relative_start": 0.62,
+      "duration": 0.8,
+      "params": {
+        "color": "#FF5C7A",
+        "factor": 1.25
+      }
+    },
+    {
+      "beat": 2,
+      "action_type": "move",
+      "entity_id": "bars",
+      "relative_start": 0.84,
+      "duration": 0.7,
+      "params": {
+        "position": [
+          0,
+          0.3,
+          0
+        ]
+      }
+    },
+    {
+      "beat": 3,
+      "action_type": "pulse",
+      "entity_id": "missing",
+      "relative_start": 0.12,
+      "duration": 0.8,
+      "params": {
+        "color": "#FF5C7A",
+        "factor": 1.3
+      }
+    },
+    {
+      "beat": 3,
+      "action_type": "CAMERA_PAN",
+      "entity_id": "bars",
+      "relative_start": 0.45,
+      "duration": 0.8,
+      "params": {
+        "delta": [
+          0,
+          -0.25,
+          0
+        ]
+      }
+    },
+    {
+      "beat": 3,
+      "action_type": "CAMERA_RESET",
+      "entity_id": "bars",
+      "relative_start": 0.78,
+      "duration": 0.8
+    },
+    {
+      "beat": 4,
+      "action_type": "reveal",
+      "entity_id": "formula",
+      "relative_start": 0.12,
+      "duration": 0.8
+    },
+    {
+      "beat": 4,
+      "action_type": "recolor",
+      "entity_id": "bars",
+      "relative_start": 0.62,
+      "duration": 0.8,
+      "params": {
+        "color": "#65F58B"
+      }
+    }
+  ],
+  "metadata": {
+    "opening": "vertical escalation"
+  }
+}

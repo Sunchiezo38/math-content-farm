@@ -1,0 +1,56 @@
+{
+  "audience": "curious general audience",
+  "candidate_id": "candidate.triangular_numbers_pairing.3",
+  "capability_requirements": [
+    "GRID_CELLS",
+    "LAYER_ASSEMBLY",
+    "LAYER_DECOMPOSITION",
+    "EQUATION_TRANSFORM",
+    "CAMERA_ZOOM"
+  ],
+  "explanation_goal": "show the intuitive mistake and a decisive counterexample: Two mirrored staircases form an n by n+1 rectangle.",
+  "formula_load": 0.3,
+  "hook_promise": "The obvious answer is wrong: Почему сумма 1+2+3 превращается в произведение?",
+  "knowledge_floor": "none",
+  "math_claim_ids": [
+    "claim.triangular_numbers_pairing.core"
+  ],
+  "narration_load": 0.22857142857142856,
+  "phenomenon_id": "phenomenon.triangular_numbers_pairing.v1",
+  "proof_goal": "replace intuition with the correct invariant: sum(k=1..n,k)=n(n+1)/2",
+  "reject_reasons": [],
+  "schema_version": "1.0",
+  "scores": {
+    "audience_breadth": 8.0,
+    "capability_fit": 10.0,
+    "hookability": 15.0,
+    "knowledge_floor": 7.0,
+    "math_confidence": 7.0,
+    "payoff_strength": 7.2,
+    "penalties": -2.261,
+    "proof_compactness": 8.7,
+    "silent_comprehensibility": 7.607,
+    "surprise": 9.0,
+    "total": 91.571,
+    "visualizability": 14.325
+  },
+  "seed": 42,
+  "source_fact_ids": [
+    "fact.triangular_numbers_pairing.core"
+  ],
+  "status": "full_render_ready",
+  "story_archetype": "MISCONCEPTION_REVERSAL",
+  "suggested_hook_archetypes": [
+    "CONTRADICTION",
+    "PATTERN_PAYOFF"
+  ],
+  "target_duration_seconds": 22.0,
+  "visual_complexity": 0.55,
+  "visual_strategy_sequence": [
+    "COUNTEREXAMPLE",
+    "COMPARE",
+    "TRACK_INVARIANT",
+    "TRANSFORM_PROOF"
+  ],
+  "working_title": "The obvious answer is wrong: Почему сумма 1+2+3 превращается в произведение"
+}

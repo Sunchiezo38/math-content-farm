@@ -1,0 +1,11 @@
+slug,required_capability,supported,hook_preview,full_render,verifier_ready,declarative_path,specialized_recipe_needed,final_decision,reason
+odd_squares_declarative,GRID_CELLS|NUMBER_LABELS|LAYER_ASSEMBLY|EQUATION_TRANSFORM|CAMERA_ZOOM,True,True,True,True,True,False,FULL_RENDER_READY,validated scene spec and all full capabilities available
+geometric_series_half,RECT_PARTITION|AREA_ACCUMULATION|CAMERA_ZOOM|EQUATION_TRANSFORM,True,True,True,True,False,True,FULL_RENDER_READY,registered specialized recipe available
+triangular_numbers_pairing,GRID_CELLS|LAYER_ASSEMBLY|LAYER_DECOMPOSITION|EQUATION_TRANSFORM|CAMERA_ZOOM,True,True,True,True,True,False,FULL_RENDER_READY,validated scene spec and all full capabilities available
+powers_of_two_sum,STACKED_BARS|SEQUENCE_ESCALATION|AREA_ACCUMULATION|NUMBER_LABELS|EQUATION_TRANSFORM,True,True,True,True,True,False,FULL_RENDER_READY,validated scene spec and all full capabilities available
+difference_of_squares,GRID_CELLS|LAYER_DECOMPOSITION|HIGHLIGHT_REGION,True,True,True,True,True,False,FULL_RENDER_READY,validated scene spec and all full capabilities available
+pythagorean_rearrangement,POLYGON_REARRANGEMENT|EQUATION_TRANSFORM,False,False,False,False,False,False,PLAN_ONLY,blocking verifier unavailable
+sinx_over_x_limit,CURVED_GEOMETRY|TANGENT_CONSTRUCTION,False,False,False,False,False,False,PLAN_ONLY,blocking verifier unavailable
+complex_multiplication_rotation,POINTS_AND_SEGMENTS|VECTOR_TRANSFORM|CAMERA_PAN,False,False,False,False,False,False,PLAN_ONLY,blocking verifier unavailable
+monty_hall,STATE_SIMULATION|PROBABILITY_TREE,False,False,False,False,False,False,PLAN_ONLY,blocking verifier unavailable
+eigenvector_direction,VECTOR_TRANSFORM|MATRIX_GRID|TRACK_INVARIANT,False,False,False,False,False,False,PLAN_ONLY,blocking verifier unavailable

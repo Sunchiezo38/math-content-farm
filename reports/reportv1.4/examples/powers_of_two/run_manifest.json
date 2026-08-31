@@ -1,0 +1,240 @@
+{
+  "artifacts": {
+    "contact_sheet": "render/contact_sheet.jpg",
+    "creative_event_strip": "render/creative_event_strip.jpg",
+    "final": "render/final.mp4",
+    "final_sha256": "9df89fdd11593ecc4e68d25c457ea680a044807838bf4c15b17453031dd88aa5",
+    "motion_strip": "render/motion_strip.jpg",
+    "poster": "render/poster.jpg"
+  },
+  "concept": {
+    "hash": "cc5c7c3efba984795016b35d7896d60e87d215c454856fa005308019d5c9eff4",
+    "id": "concept.powers_of_two_sum.director.v1"
+  },
+  "created_at": "2026-08-28T07:45:40.320621+00:00",
+  "creative_plan": {
+    "hash": "907f2a720a33c691c3f83e47fb2608a9430f08d8dbab95576a76989ecfd57969",
+    "id": "creative.script.powers_of_two_sum.ba1779ca.director.v1.1.1"
+  },
+  "dirty_worktree": false,
+  "final_status": "SUCCESS_REVIEW",
+  "git_branch": "feat/content-farm-v1",
+  "git_sha": "e9153cb42b91219fbd43af14b35a3e8be96081c0",
+  "hook": {
+    "hash": "3706697cf3bc504d0e0036b6acec25f0b4ac246ee8ed2ae577267731e9b59cc1",
+    "id": "hook.4f3aba1779ca"
+  },
+  "python_version": "3.12.10",
+  "qa_summary": {
+    "audio": "PASS",
+    "creative": "PASS",
+    "lineage": "PASS",
+    "math": "PASS",
+    "recipe": "PASS",
+    "storyboard": "PASS",
+    "video": "PASS",
+    "visual": "PASS"
+  },
+  "recipe_id": "declarative_v1",
+  "run_id": "v14-head-powers",
+  "script": {
+    "hash": "8ef7f58b802e74c891f6e3f478e89813c11f7a1198dc9a1d1fe22fc715aa9ebc",
+    "id": "script.powers_of_two_sum.ba1779ca.director.v1.1"
+  },
+  "seed": 42,
+  "storyboard": {
+    "hash": "100265686f716556108f5a4e4b5bd4b11d70f641dae3ef0362e7e9c15ce860df",
+    "id": "storyboard.script.powers_of_two_sum.ba1779ca.director.v1.1"
+  },
+  "tts": {
+    "chunks": [
+      {
+        "chunk_id": "00_hook",
+        "duration_seconds": 3.05,
+        "metadata": {
+          "engine_output": {
+            "duration_seconds": 3.05,
+            "engine": "zaakirio/kokoro-ru",
+            "ipa_characters": 37,
+            "oov": [],
+            "output": "F:\\codex\\manim farm\\jobs\\v14-head-powers\\audio\\chunks\\00_hook.wav",
+            "python": "3.12.10",
+            "sample_rate": 24000,
+            "samples": 73200,
+            "text_characters": 39,
+            "voice": "dima"
+          },
+          "model": "zaakirio/kokoro-ru-v2-dima",
+          "provider": "kokoro-ru",
+          "review_status": "REVIEW_ONLY",
+          "seed": 42,
+          "settings": {
+            "language": "ru",
+            "speed": 1.0
+          },
+          "text_sha256": "493f5e5ee4909c623743c6bf7f98b98e78c8e2607e4d98174358a50dcf35f700",
+          "voice": "dima"
+        },
+        "text": "Everything moves. What stays unchanged?",
+        "text_hash": "493f5e5ee4909c623743c6bf7f98b98e78c8e2607e4d98174358a50dcf35f700",
+        "wav_hash": "85d2f6703e52ace6a1d2ad3cb0dd1f36747ebc4a158a0d70c4233791f348ce55"
+      },
+      {
+        "chunk_id": "01_setup",
+        "duration_seconds": 8.325,
+        "metadata": {
+          "engine_output": {
+            "duration_seconds": 8.325,
+            "engine": "zaakirio/kokoro-ru",
+            "ipa_characters": 152,
+            "oov": [],
+            "output": "F:\\codex\\manim farm\\jobs\\v14-head-powers\\audio\\chunks\\01_setup.wav",
+            "python": "3.12.10",
+            "sample_rate": 24000,
+            "samples": 199800,
+            "text_characters": 146,
+            "voice": "dima"
+          },
+          "model": "zaakirio/kokoro-ru-v2-dima",
+          "provider": "kokoro-ru",
+          "review_status": "REVIEW_ONLY",
+          "seed": 43,
+          "settings": {
+            "language": "ru",
+            "speed": 1.0
+          },
+          "text_sha256": "f75b0570e34612902d7194cb3ebde1f749954d7ce69f63c35015faa795a7a154",
+          "voice": "dima"
+        },
+        "text": "Look closely: compare changing states while tracking one stable quantity: Accumulated doubling blocks are one unit short of the next power of two.",
+        "text_hash": "f75b0570e34612902d7194cb3ebde1f749954d7ce69f63c35015faa795a7a154",
+        "wav_hash": "80c2a64d1bddeecb75ee8d1ecd8842bc3488806897cd8a96f978a7122b664231"
+      },
+      {
+        "chunk_id": "02_mechanism",
+        "duration_seconds": 3.35,
+        "metadata": {
+          "engine_output": {
+            "duration_seconds": 3.35,
+            "engine": "zaakirio/kokoro-ru",
+            "ipa_characters": 47,
+            "oov": [],
+            "output": "F:\\codex\\manim farm\\jobs\\v14-head-powers\\audio\\chunks\\02_mechanism.wav",
+            "python": "3.12.10",
+            "sample_rate": 24000,
+            "samples": 80400,
+            "text_characters": 45,
+            "voice": "dima"
+          },
+          "model": "zaakirio/kokoro-ru-v2-dima",
+          "provider": "kokoro-ru",
+          "review_status": "REVIEW_ONLY",
+          "seed": 44,
+          "settings": {
+            "language": "ru",
+            "speed": 1.0
+          },
+          "text_sha256": "41a21ae0531f6672d968e93ed9a411b37ffc65e78ff876dd285e749fed79a7e7",
+          "voice": "dima"
+        },
+        "text": "The visual order is compare, track_invariant.",
+        "text_hash": "41a21ae0531f6672d968e93ed9a411b37ffc65e78ff876dd285e749fed79a7e7",
+        "wav_hash": "e0f5e24926f1f95ab83599eed289102cf23111eae4d2272d01d4131f96548430"
+      },
+      {
+        "chunk_id": "03_proof",
+        "duration_seconds": 6.15,
+        "metadata": {
+          "engine_output": {
+            "duration_seconds": 6.15,
+            "engine": "zaakirio/kokoro-ru",
+            "ipa_characters": 90,
+            "oov": [],
+            "output": "F:\\codex\\manim farm\\jobs\\v14-head-powers\\audio\\chunks\\03_proof.wav",
+            "python": "3.12.10",
+            "sample_rate": 24000,
+            "samples": 147600,
+            "text_characters": 61,
+            "voice": "dima"
+          },
+          "model": "zaakirio/kokoro-ru-v2-dima",
+          "provider": "kokoro-ru",
+          "review_status": "REVIEW_ONLY",
+          "seed": 45,
+          "settings": {
+            "language": "ru",
+            "speed": 1.0
+          },
+          "text_sha256": "bd4f3dca7fabfb86852e11cff870e9b59e648250c1f0b9a8acc3f7be56b42ce4",
+          "voice": "dima"
+        },
+        "text": "identify and formalize the invariant: sum(k=0..n-1,2^k)=2^n-1",
+        "text_hash": "bd4f3dca7fabfb86852e11cff870e9b59e648250c1f0b9a8acc3f7be56b42ce4",
+        "wav_hash": "a3c6990c14b26b8ea5cb7e3b700e955e96f2540e182c0daccefe8a26db8d3188"
+      },
+      {
+        "chunk_id": "04_payoff",
+        "duration_seconds": 4.05,
+        "metadata": {
+          "engine_output": {
+            "duration_seconds": 4.05,
+            "engine": "zaakirio/kokoro-ru",
+            "ipa_characters": 64,
+            "oov": [],
+            "output": "F:\\codex\\manim farm\\jobs\\v14-head-powers\\audio\\chunks\\04_payoff.wav",
+            "python": "3.12.10",
+            "sample_rate": 24000,
+            "samples": 97200,
+            "text_characters": 54,
+            "voice": "dima"
+          },
+          "model": "zaakirio/kokoro-ru-v2-dima",
+          "provider": "kokoro-ru",
+          "review_status": "REVIEW_ONLY",
+          "seed": 46,
+          "settings": {
+            "language": "ru",
+            "speed": 1.0
+          },
+          "text_sha256": "e211e2606f0a8df16f505634c0d4289c9f9369f0373dc430cf8dac5f54f627c3",
+          "voice": "dima"
+        },
+        "text": "The visible payoff is 1 + 2 + 4 + ... + 2ⁿ⁻¹ = 2ⁿ − 1.",
+        "text_hash": "e211e2606f0a8df16f505634c0d4289c9f9369f0373dc430cf8dac5f54f627c3",
+        "wav_hash": "9aa019c6d8cb484eb9f4cc3fdf3270818ae1ff857ce577f49afcd748f6e4cd27"
+      }
+    ],
+    "mastering": {
+      "command": [
+        "ffmpeg",
+        "-y",
+        "-i",
+        "F:\\codex\\manim farm\\jobs\\v14-head-powers\\audio\\chunks\\00_hook.wav",
+        "-i",
+        "F:\\codex\\manim farm\\jobs\\v14-head-powers\\audio\\chunks\\01_setup.wav",
+        "-i",
+        "F:\\codex\\manim farm\\jobs\\v14-head-powers\\audio\\chunks\\02_mechanism.wav",
+        "-i",
+        "F:\\codex\\manim farm\\jobs\\v14-head-powers\\audio\\chunks\\03_proof.wav",
+        "-i",
+        "F:\\codex\\manim farm\\jobs\\v14-head-powers\\audio\\chunks\\04_payoff.wav",
+        "-filter_complex",
+        "anullsrc=r=48000:cl=mono:d=0.16[g0];anullsrc=r=48000:cl=mono:d=0.16[g1];anullsrc=r=48000:cl=mono:d=0.16[g2];anullsrc=r=48000:cl=mono:d=0.16[g3];anullsrc=r=48000:cl=mono:d=0.16[g4];[0:a][g0][1:a][g1][2:a][g2][3:a][g3][4:a][g4]concat=n=10:v=0:a=1,loudnorm=I=-16:TP=-1.5:LRA=7[a]",
+        "-map",
+        "[a]",
+        "-ar",
+        "48000",
+        "-ac",
+        "1",
+        "-c:a",
+        "pcm_s16le",
+        "F:\\codex\\manim farm\\jobs\\v14-head-powers\\audio\\narration_master.wav"
+      ],
+      "duration_seconds": 25.725,
+      "target_lufs": -16.0,
+      "target_true_peak_dbtp": -1.5
+    },
+    "provider": "kokoro",
+    "voice_status": "REVIEW_ONLY"
+  }
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "slug": "odd_squares_declarative",
+    "decision": "FULL_RENDER_READY",
+    "render_path": "declarative",
+    "missing_capabilities": [],
+    "reason": "validated scene spec and all full capabilities available",
+    "requirements": [
+      "GRID_CELLS",
+      "NUMBER_LABELS",
+      "LAYER_ASSEMBLY",
+      "EQUATION_TRANSFORM",
+      "CAMERA_ZOOM"
+    ],
+    "verifier_ready": true,
+    "declarative_spec_state": "available",
+    "specialized_recipe_state": "absent",
+    "preview_capability": true
+  },
+  {
+    "slug": "geometric_series_half",
+    "decision": "FULL_RENDER_READY",
+    "render_path": "specialized",
+    "missing_capabilities": [],
+    "reason": "registered specialized recipe available",
+    "requirements": [
+      "RECT_PARTITION",
+      "AREA_ACCUMULATION",
+      "CAMERA_ZOOM",
+      "EQUATION_TRANSFORM"
+    ],
+    "verifier_ready": true,
+    "declarative_spec_state": "absent",
+    "specialized_recipe_state": "available",
+    "preview_capability": true
+  },
+  {
+    "slug": "triangular_numbers_pairing",
+    "decision": "FULL_RENDER_READY",
+    "render_path": "declarative",
+    "missing_capabilities": [],
+    "reason": "validated scene spec and all full capabilities available",
+    "requirements": [
+      "GRID_CELLS",
+      "LAYER_ASSEMBLY",
+      "LAYER_DECOMPOSITION",
+      "EQUATION_TRANSFORM",
+      "CAMERA_ZOOM"
+    ],
+    "verifier_ready": true,
+    "declarative_spec_state": "available",
+    "specialized_recipe_state": "absent",
+    "preview_capability": true
+  },
+  {
+    "slug": "powers_of_two_sum",
+    "decision": "FULL_RENDER_READY",
+    "render_path": "declarative",
+    "missing_capabilities": [],
+    "reason": "validated scene spec and all full capabilities available",
+    "requirements": [
+      "STACKED_BARS",
+      "SEQUENCE_ESCALATION",
+      "AREA_ACCUMULATION",
+      "NUMBER_LABELS",
+      "EQUATION_TRANSFORM"
+    ],
+    "verifier_ready": true,
+    "declarative_spec_state": "available",
+    "specialized_recipe_state": "absent",
+    "preview_capability": true
+  },
+  {
+    "slug": "difference_of_squares",
+    "decision": "FULL_RENDER_READY",
+    "render_path": "declarative",
+    "missing_capabilities": [],
+    "reason": "validated scene spec and all full capabilities available",
+    "requirements": [
+      "GRID_CELLS",
+      "LAYER_DECOMPOSITION",
+      "HIGHLIGHT_REGION"
+    ],
+    "verifier_ready": true,
+    "declarative_spec_state": "available",
+    "specialized_recipe_state": "absent",
+    "preview_capability": true
+  },
+  {
+    "slug": "pythagorean_rearrangement",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [
+      "POLYGON_REARRANGEMENT"
+    ],
+    "reason": "blocking verifier unavailable",
+    "requirements": [
+      "POLYGON_REARRANGEMENT",
+      "EQUATION_TRANSFORM"
+    ],
+    "verifier_ready": false,
+    "declarative_spec_state": "absent",
+    "specialized_recipe_state": "absent",
+    "preview_capability": false
+  },
+  {
+    "slug": "sinx_over_x_limit",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [
+      "CURVED_GEOMETRY",
+      "TANGENT_CONSTRUCTION"
+    ],
+    "reason": "blocking verifier unavailable",
+    "requirements": [
+      "CURVED_GEOMETRY",
+      "TANGENT_CONSTRUCTION"
+    ],
+    "verifier_ready": false,
+    "declarative_spec_state": "absent",
+    "specialized_recipe_state": "absent",
+    "preview_capability": false
+  },
+  {
+    "slug": "complex_multiplication_rotation",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [
+      "VECTOR_TRANSFORM"
+    ],
+    "reason": "blocking verifier unavailable",
+    "requirements": [
+      "POINTS_AND_SEGMENTS",
+      "VECTOR_TRANSFORM",
+      "CAMERA_PAN"
+    ],
+    "verifier_ready": false,
+    "declarative_spec_state": "absent",
+    "specialized_recipe_state": "absent",
+    "preview_capability": false
+  },
+  {
+    "slug": "monty_hall",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [
+      "STATE_SIMULATION",
+      "PROBABILITY_TREE"
+    ],
+    "reason": "blocking verifier unavailable",
+    "requirements": [
+      "STATE_SIMULATION",
+      "PROBABILITY_TREE"
+    ],
+    "verifier_ready": false,
+    "declarative_spec_state": "absent",
+    "specialized_recipe_state": "absent",
+    "preview_capability": false
+  },
+  {
+    "slug": "eigenvector_direction",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [
+      "VECTOR_TRANSFORM",
+      "MATRIX_GRID",
+      "TRACK_INVARIANT"
+    ],
+    "reason": "blocking verifier unavailable",
+    "requirements": [
+      "VECTOR_TRANSFORM",
+      "MATRIX_GRID",
+      "TRACK_INVARIANT"
+    ],
+    "verifier_ready": false,
+    "declarative_spec_state": "absent",
+    "specialized_recipe_state": "absent",
+    "preview_capability": false
+  }
+]

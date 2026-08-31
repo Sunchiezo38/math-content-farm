@@ -1,0 +1,85 @@
+{
+  "beats": [
+    {
+      "beat_id": "00_hook",
+      "emphasis_words": [],
+      "math_claim_ids": [],
+      "narration_text": "The obvious answer is wrong: Что остаётся между соседними квадратами?",
+      "optional_pause_after_seconds": 0.16,
+      "role": "hook",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "COUNTEREXAMPLE"
+      ]
+    },
+    {
+      "beat_id": "01_setup",
+      "emphasis_words": [],
+      "math_claim_ids": [],
+      "narration_text": "Look closely: show the intuitive mistake and a decisive counterexample: Removing consecutive squares leaves an odd L-layer.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "setup",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "COMPARE"
+      ]
+    },
+    {
+      "beat_id": "02_mechanism",
+      "emphasis_words": [],
+      "math_claim_ids": [],
+      "narration_text": "The visual order is counterexample, compare.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "mechanism",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "TRACK_INVARIANT"
+      ]
+    },
+    {
+      "beat_id": "03_proof",
+      "emphasis_words": [],
+      "math_claim_ids": [
+        "claim.difference_of_squares.core"
+      ],
+      "narration_text": "replace intuition with the correct invariant: n^2-(n-1)^2=2n-1",
+      "optional_pause_after_seconds": 0.16,
+      "role": "proof",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "TRANSFORM_PROOF"
+      ]
+    },
+    {
+      "beat_id": "04_payoff",
+      "emphasis_words": [],
+      "math_claim_ids": [
+        "claim.difference_of_squares.core"
+      ],
+      "narration_text": "The visible payoff is n² − (n−1)² = 2n−1.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "payoff",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "TRANSFORM_PROOF"
+      ]
+    }
+  ],
+  "concept_id": "concept.difference_of_squares.director.v1",
+  "hook_id": "hook.0cb08c655f32",
+  "language": "ru",
+  "narration_style": "concise documentary Russian",
+  "schema_version": "1.0",
+  "script_id": "script.difference_of_squares.8c655f32.director.v1.1",
+  "target_duration_seconds": 18.0
+}

@@ -1,0 +1,51 @@
+{
+  "audience": "curious general audience",
+  "canonical_claim_ids": [
+    "claim.triangular_numbers_pairing.core"
+  ],
+  "concept_id": "concept.triangular_numbers_pairing.director.v1",
+  "difficulty": "introductory",
+  "hook_archetypes_allowed": [
+    "CONTRADICTION",
+    "IMPOSSIBLE_MOTION",
+    "QUESTION",
+    "HIDDEN_MECHANISM",
+    "PATTERN_PAYOFF"
+  ],
+  "hook_material": {
+    "central_question": "The obvious answer is wrong: Почему сумма 1+2+3 превращается в произведение?",
+    "familiar_object": "Две лестницы — один прямоугольник",
+    "forbidden_phrases": [],
+    "mechanism_hint": "show the intuitive mistake and a decisive counterexample: Two mirrored staircases form an n by n+1 rectangle.",
+    "pattern_sequence": "replace intuition with the correct invariant: sum(k=1..n,k)=n(n+1)/2",
+    "schema_version": "1.0",
+    "surprising_claim": "1 + 2 + ... + n = n(n+1)/2",
+    "visual_payoff": "1 + 2 + ... + n = n(n+1)/2"
+  },
+  "language": "ru",
+  "loop_strategy": "visual callback",
+  "math_verifier_ids": [
+    "verify_triangular_sum"
+  ],
+  "narration_style": "concise documentary Russian",
+  "one_sentence_idea": "Two mirrored staircases form an n by n+1 rectangle.",
+  "preferred_primitive_tags": [
+    "HeroGeometry",
+    "MathLabel"
+  ],
+  "recipe_id": "declarative_v1",
+  "schema_version": "1.0",
+  "seed": 42,
+  "slug": "triangular_numbers_pairing",
+  "source_notes": "lineage:topic.triangular_numbers_pairing>research.triangular_numbers_pairing.v1>phenomenon.triangular_numbers_pairing.v1>candidate.triangular_numbers_pairing.3",
+  "status": "verified",
+  "target_duration_seconds": 22.0,
+  "title": "The obvious answer is wrong: Почему сумма 1+2+3 превращается в произведение",
+  "topic_tags": [
+    "combinatorics",
+    "content-director-v1.1"
+  ],
+  "visual_affordances": [
+    "duplicate and mirror a staircase into a rectangle"
+  ]
+}

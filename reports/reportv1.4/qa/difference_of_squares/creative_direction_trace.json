@@ -1,0 +1,274 @@
+{
+  "status": "PASS",
+  "creative_plan_id": "creative.script.difference_of_squares.8c655f32.director.v1.1.1",
+  "beats": [
+    {
+      "beat_id": "00_hook",
+      "visual_strategy": "COUNTEREXAMPLE",
+      "visual_events": [
+        {
+          "duration_hint": 1.0,
+          "event_id": "00_hook.event.1",
+          "event_type": "ENTITY_APPEAR",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "counterexample derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.05,
+          "schema_version": "1.0",
+          "semantic_importance": 5,
+          "target_entities": [
+            "outer"
+          ]
+        },
+        {
+          "duration_hint": 0.7,
+          "event_id": "00_hook.event.2",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "counterexample derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.62,
+          "schema_version": "1.0",
+          "semantic_importance": 5,
+          "target_entities": [
+            "outer"
+          ]
+        },
+        {
+          "duration_hint": 0.36,
+          "event_id": "00_hook.event.3",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1",
+            "pacing_guard": true
+          },
+          "purpose": "paced attention for counterexample",
+          "relative_start": 0.86,
+          "schema_version": "1.0",
+          "semantic_importance": 3,
+          "target_entities": [
+            "outer"
+          ]
+        }
+      ],
+      "camera_actions": []
+    },
+    {
+      "beat_id": "01_setup",
+      "visual_strategy": "COMPARE",
+      "visual_events": [
+        {
+          "duration_hint": 0.8,
+          "event_id": "01_setup.event.1",
+          "event_type": "ENTITY_APPEAR",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "compare derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.12,
+          "schema_version": "1.0",
+          "semantic_importance": 4,
+          "target_entities": [
+            "inner"
+          ]
+        },
+        {
+          "duration_hint": 0.8,
+          "event_id": "01_setup.event.2",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "compare derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.62,
+          "schema_version": "1.0",
+          "semantic_importance": 4,
+          "target_entities": [
+            "inner"
+          ]
+        },
+        {
+          "duration_hint": 0.36,
+          "event_id": "01_setup.event.3",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1",
+            "pacing_guard": true
+          },
+          "purpose": "paced attention for compare",
+          "relative_start": 0.86,
+          "schema_version": "1.0",
+          "semantic_importance": 3,
+          "target_entities": [
+            "outer"
+          ]
+        }
+      ],
+      "camera_actions": []
+    },
+    {
+      "beat_id": "02_mechanism",
+      "visual_strategy": "TRACK_INVARIANT",
+      "visual_events": [
+        {
+          "duration_hint": 0.8,
+          "event_id": "02_mechanism.event.1",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "track_invariant derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.62,
+          "schema_version": "1.0",
+          "semantic_importance": 4,
+          "target_entities": [
+            "outer"
+          ]
+        },
+        {
+          "duration_hint": 0.36,
+          "event_id": "02_mechanism.event.2",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1",
+            "pacing_guard": true
+          },
+          "purpose": "paced attention for track_invariant",
+          "relative_start": 0.86,
+          "schema_version": "1.0",
+          "semantic_importance": 3,
+          "target_entities": [
+            "outer"
+          ]
+        }
+      ],
+      "camera_actions": [
+        {
+          "action_type": "CAMERA_ZOOM_IN",
+          "duration_hint": 0.8,
+          "params": {
+            "factor": 0.86
+          },
+          "relative_start": 0.12,
+          "schema_version": "1.0",
+          "target": "outer"
+        }
+      ]
+    },
+    {
+      "beat_id": "03_proof",
+      "visual_strategy": "TRANSFORM_PROOF",
+      "visual_events": [
+        {
+          "duration_hint": 0.8,
+          "event_id": "03_proof.event.1",
+          "event_type": "ENTITY_DISAPPEAR",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "transform_proof derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.15,
+          "schema_version": "1.0",
+          "semantic_importance": 4,
+          "target_entities": [
+            "inner"
+          ]
+        },
+        {
+          "duration_hint": 0.36,
+          "event_id": "03_proof.event.2",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1",
+            "pacing_guard": true
+          },
+          "purpose": "paced attention for transform_proof",
+          "relative_start": 0.86,
+          "schema_version": "1.0",
+          "semantic_importance": 3,
+          "target_entities": [
+            "outer"
+          ]
+        }
+      ],
+      "camera_actions": [
+        {
+          "action_type": "CAMERA_RESET",
+          "duration_hint": 0.8,
+          "params": {},
+          "relative_start": 0.65,
+          "schema_version": "1.0",
+          "target": "outer"
+        }
+      ]
+    },
+    {
+      "beat_id": "04_payoff",
+      "visual_strategy": "TRANSFORM_PROOF",
+      "visual_events": [
+        {
+          "duration_hint": 0.8,
+          "event_id": "04_payoff.event.1",
+          "event_type": "ENTITY_APPEAR",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "transform_proof derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.12,
+          "schema_version": "1.0",
+          "semantic_importance": 5,
+          "target_entities": [
+            "formula"
+          ]
+        },
+        {
+          "duration_hint": 0.8,
+          "event_id": "04_payoff.event.2",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "transform_proof derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.62,
+          "schema_version": "1.0",
+          "semantic_importance": 5,
+          "target_entities": [
+            "outer"
+          ]
+        },
+        {
+          "duration_hint": 0.36,
+          "event_id": "04_payoff.event.3",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1",
+            "pacing_guard": true
+          },
+          "purpose": "paced attention for transform_proof",
+          "relative_start": 0.86,
+          "schema_version": "1.0",
+          "semantic_importance": 3,
+          "target_entities": [
+            "outer"
+          ]
+        }
+      ],
+      "camera_actions": []
+    }
+  ]
+}

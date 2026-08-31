@@ -1,0 +1,592 @@
+[
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.odd_squares_declarative.core",
+        "statement": "sum(k=1..n,2k-1)=n^2",
+        "verifier_id": "verify_odd_sum"
+      }
+    ],
+    "canonical_name": "Нечётные слои квадрата",
+    "copyright_notes": [
+      "No external copyrighted asset required"
+    ],
+    "definitions": [],
+    "misconceptions": [
+      "surface pattern mistaken for proof"
+    ],
+    "plain_language_summary": "Successive odd L-layers build exact squares.",
+    "possible_proofs": [
+      "colored L-layers assemble into a square"
+    ],
+    "prerequisites": [],
+    "research_id": "research.odd_squares_declarative.v1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-08-28",
+        "license_or_usage_note": "original factual summary",
+        "locator": "content/benchmark/content_director_v1/benchmark.json",
+        "notes": "",
+        "schema_version": "1.0",
+        "source_id": "source.curated.elementary",
+        "source_type": "curated_note",
+        "title": "Curated elementary mathematics fixture"
+      }
+    ],
+    "status": "verified",
+    "surprising_observations": [
+      "1 + 3 + 5 + ... + (2n-1) = n²"
+    ],
+    "topic_id": "topic.odd_squares_declarative",
+    "uncertainty_notes": [],
+    "verified_facts": [
+      {
+        "confidence": 1.0,
+        "fact_id": "fact.odd_squares_declarative.core",
+        "schema_version": "1.0",
+        "source_ref_ids": [
+          "source.curated.elementary"
+        ],
+        "statement": "The sum of the first n odd integers is n squared.",
+        "verification_type": "exact_verifier"
+      }
+    ],
+    "visual_affordances": [
+      "colored L-layers assemble into a square"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.geometric_series_half.core",
+        "statement": "sum(k=1..n,1/2^k)=1-1/2^n",
+        "verifier_id": "verify_geometric_half_sum"
+      }
+    ],
+    "canonical_name": "Половины заполняют целое",
+    "copyright_notes": [
+      "No external copyrighted asset required"
+    ],
+    "definitions": [],
+    "misconceptions": [
+      "surface pattern mistaken for proof"
+    ],
+    "plain_language_summary": "Repeatedly taking half the remainder fills one whole.",
+    "possible_proofs": [
+      "successive halves fill a rectangle"
+    ],
+    "prerequisites": [],
+    "research_id": "research.geometric_series_half.v1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-08-28",
+        "license_or_usage_note": "original factual summary",
+        "locator": "content/benchmark/content_director_v1/benchmark.json",
+        "notes": "",
+        "schema_version": "1.0",
+        "source_id": "source.curated.elementary",
+        "source_type": "curated_note",
+        "title": "Curated elementary mathematics fixture"
+      }
+    ],
+    "status": "verified",
+    "surprising_observations": [
+      "1/2 + 1/4 + 1/8 + ... = 1"
+    ],
+    "topic_id": "topic.geometric_series_half",
+    "uncertainty_notes": [],
+    "verified_facts": [
+      {
+        "confidence": 1.0,
+        "fact_id": "fact.geometric_series_half.core",
+        "schema_version": "1.0",
+        "source_ref_ids": [
+          "source.curated.elementary"
+        ],
+        "statement": "The finite remainder after n halvings is 2^-n.",
+        "verification_type": "exact_verifier"
+      }
+    ],
+    "visual_affordances": [
+      "successive halves fill a rectangle"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.triangular_numbers_pairing.core",
+        "statement": "sum(k=1..n,k)=n(n+1)/2",
+        "verifier_id": "verify_triangular_sum"
+      }
+    ],
+    "canonical_name": "Две лестницы — один прямоугольник",
+    "copyright_notes": [
+      "No external copyrighted asset required"
+    ],
+    "definitions": [],
+    "misconceptions": [
+      "surface pattern mistaken for proof"
+    ],
+    "plain_language_summary": "Two mirrored staircases form an n by n+1 rectangle.",
+    "possible_proofs": [
+      "duplicate and mirror a staircase into a rectangle"
+    ],
+    "prerequisites": [],
+    "research_id": "research.triangular_numbers_pairing.v1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-08-28",
+        "license_or_usage_note": "original factual summary",
+        "locator": "content/benchmark/content_director_v1/benchmark.json",
+        "notes": "",
+        "schema_version": "1.0",
+        "source_id": "source.curated.elementary",
+        "source_type": "curated_note",
+        "title": "Curated elementary mathematics fixture"
+      }
+    ],
+    "status": "verified",
+    "surprising_observations": [
+      "1 + 2 + ... + n = n(n+1)/2"
+    ],
+    "topic_id": "topic.triangular_numbers_pairing",
+    "uncertainty_notes": [],
+    "verified_facts": [
+      {
+        "confidence": 1.0,
+        "fact_id": "fact.triangular_numbers_pairing.core",
+        "schema_version": "1.0",
+        "source_ref_ids": [
+          "source.curated.elementary"
+        ],
+        "statement": "Twice the nth triangular number equals n(n+1).",
+        "verification_type": "exact_verifier"
+      }
+    ],
+    "visual_affordances": [
+      "duplicate and mirror a staircase into a rectangle"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.powers_of_two_sum.core",
+        "statement": "sum(k=0..n-1,2^k)=2^n-1",
+        "verifier_id": "verify_powers_two_sum"
+      }
+    ],
+    "canonical_name": "До следующей степени не хватает единицы",
+    "copyright_notes": [
+      "No external copyrighted asset required"
+    ],
+    "definitions": [],
+    "misconceptions": [
+      "surface pattern mistaken for proof"
+    ],
+    "plain_language_summary": "Accumulated doubling blocks are one unit short of the next power of two.",
+    "possible_proofs": [
+      "doubling bars assemble into a full bar missing one unit"
+    ],
+    "prerequisites": [],
+    "research_id": "research.powers_of_two_sum.v1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-08-28",
+        "license_or_usage_note": "original factual summary",
+        "locator": "content/benchmark/content_director_v1/benchmark.json",
+        "notes": "",
+        "schema_version": "1.0",
+        "source_id": "source.curated.elementary",
+        "source_type": "curated_note",
+        "title": "Curated elementary mathematics fixture"
+      }
+    ],
+    "status": "verified",
+    "surprising_observations": [
+      "1 + 2 + 4 + ... + 2ⁿ⁻¹ = 2ⁿ − 1"
+    ],
+    "topic_id": "topic.powers_of_two_sum",
+    "uncertainty_notes": [],
+    "verified_facts": [
+      {
+        "confidence": 1.0,
+        "fact_id": "fact.powers_of_two_sum.core",
+        "schema_version": "1.0",
+        "source_ref_ids": [
+          "source.curated.elementary"
+        ],
+        "statement": "The sum 1+2+...+2^(n-1) equals 2^n-1.",
+        "verification_type": "exact_verifier"
+      }
+    ],
+    "visual_affordances": [
+      "doubling bars assemble into a full bar missing one unit"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.difference_of_squares.core",
+        "statement": "n^2-(n-1)^2=2n-1",
+        "verifier_id": "verify_odd_difference"
+      }
+    ],
+    "canonical_name": "Разность квадратов — нечётная рамка",
+    "copyright_notes": [
+      "No external copyrighted asset required"
+    ],
+    "definitions": [],
+    "misconceptions": [
+      "surface pattern mistaken for proof"
+    ],
+    "plain_language_summary": "Removing consecutive squares leaves an odd L-layer.",
+    "possible_proofs": [
+      "remove inner square and expose L-layer"
+    ],
+    "prerequisites": [],
+    "research_id": "research.difference_of_squares.v1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-08-28",
+        "license_or_usage_note": "original factual summary",
+        "locator": "content/benchmark/content_director_v1/benchmark.json",
+        "notes": "",
+        "schema_version": "1.0",
+        "source_id": "source.curated.elementary",
+        "source_type": "curated_note",
+        "title": "Curated elementary mathematics fixture"
+      }
+    ],
+    "status": "verified",
+    "surprising_observations": [
+      "n² − (n−1)² = 2n−1"
+    ],
+    "topic_id": "topic.difference_of_squares",
+    "uncertainty_notes": [],
+    "verified_facts": [
+      {
+        "confidence": 1.0,
+        "fact_id": "fact.difference_of_squares.core",
+        "schema_version": "1.0",
+        "source_ref_ids": [
+          "source.curated.elementary"
+        ],
+        "statement": "n²-(n-1)²=2n-1.",
+        "verification_type": "exact_verifier"
+      }
+    ],
+    "visual_affordances": [
+      "remove inner square and expose L-layer"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.pythagorean_rearrangement.core",
+        "statement": "a^2+b^2=c^2",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Пифагорова перестановка",
+    "copyright_notes": [
+      "No external copyrighted asset required"
+    ],
+    "definitions": [],
+    "misconceptions": [
+      "surface pattern mistaken for proof"
+    ],
+    "plain_language_summary": "Four triangles rearrange to compare square areas.",
+    "possible_proofs": [
+      "rearrange four triangles"
+    ],
+    "prerequisites": [],
+    "research_id": "research.pythagorean_rearrangement.v1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-08-28",
+        "license_or_usage_note": "original factual summary",
+        "locator": "content/benchmark/content_director_v1/benchmark.json",
+        "notes": "",
+        "schema_version": "1.0",
+        "source_id": "source.curated.elementary",
+        "source_type": "curated_note",
+        "title": "Curated elementary mathematics fixture"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "a² + b² = c²"
+    ],
+    "topic_id": "topic.pythagorean_rearrangement",
+    "uncertainty_notes": [
+      "Blocking verifier not implemented"
+    ],
+    "verified_facts": [
+      {
+        "confidence": 1.0,
+        "fact_id": "fact.pythagorean_rearrangement.core",
+        "schema_version": "1.0",
+        "source_ref_ids": [
+          "source.curated.elementary"
+        ],
+        "statement": "For a right triangle a²+b²=c².",
+        "verification_type": "trusted_fixture_needs_code_verifier"
+      }
+    ],
+    "visual_affordances": [
+      "rearrange four triangles"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.sinx_over_x_limit.core",
+        "statement": "lim(x->0)sin(x)/x=1",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Синус догоняет угол",
+    "copyright_notes": [
+      "No external copyrighted asset required"
+    ],
+    "definitions": [],
+    "misconceptions": [
+      "surface pattern mistaken for proof"
+    ],
+    "plain_language_summary": "Arc, chord and tangent squeeze sin(x)/x toward one.",
+    "possible_proofs": [
+      "arc-chord-tangent squeeze"
+    ],
+    "prerequisites": [],
+    "research_id": "research.sinx_over_x_limit.v1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-08-28",
+        "license_or_usage_note": "original factual summary",
+        "locator": "content/benchmark/content_director_v1/benchmark.json",
+        "notes": "",
+        "schema_version": "1.0",
+        "source_id": "source.curated.elementary",
+        "source_type": "curated_note",
+        "title": "Curated elementary mathematics fixture"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "lim sin(x)/x = 1"
+    ],
+    "topic_id": "topic.sinx_over_x_limit",
+    "uncertainty_notes": [
+      "Blocking verifier not implemented"
+    ],
+    "verified_facts": [
+      {
+        "confidence": 1.0,
+        "fact_id": "fact.sinx_over_x_limit.core",
+        "schema_version": "1.0",
+        "source_ref_ids": [
+          "source.curated.elementary"
+        ],
+        "statement": "The limit of sin x over x at zero is one in radians.",
+        "verification_type": "trusted_fixture_needs_code_verifier"
+      }
+    ],
+    "visual_affordances": [
+      "arc-chord-tangent squeeze"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.complex_multiplication_rotation.core",
+        "statement": "i(x+iy)=-y+ix",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Умножение на i поворачивает",
+    "copyright_notes": [
+      "No external copyrighted asset required"
+    ],
+    "definitions": [],
+    "misconceptions": [
+      "surface pattern mistaken for proof"
+    ],
+    "plain_language_summary": "Multiplication by i rotates a point by ninety degrees.",
+    "possible_proofs": [
+      "vector rotates ninety degrees"
+    ],
+    "prerequisites": [],
+    "research_id": "research.complex_multiplication_rotation.v1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-08-28",
+        "license_or_usage_note": "original factual summary",
+        "locator": "content/benchmark/content_director_v1/benchmark.json",
+        "notes": "",
+        "schema_version": "1.0",
+        "source_id": "source.curated.elementary",
+        "source_type": "curated_note",
+        "title": "Curated elementary mathematics fixture"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "× i = поворот на 90°"
+    ],
+    "topic_id": "topic.complex_multiplication_rotation",
+    "uncertainty_notes": [
+      "Blocking verifier not implemented"
+    ],
+    "verified_facts": [
+      {
+        "confidence": 1.0,
+        "fact_id": "fact.complex_multiplication_rotation.core",
+        "schema_version": "1.0",
+        "source_ref_ids": [
+          "source.curated.elementary"
+        ],
+        "statement": "For z=x+iy, iz=-y+ix.",
+        "verification_type": "trusted_fixture_needs_code_verifier"
+      }
+    ],
+    "visual_affordances": [
+      "vector rotates ninety degrees"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.monty_hall.core",
+        "statement": "P(switch wins)=2/3",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Почему переключение выигрывает",
+    "copyright_notes": [
+      "No external copyrighted asset required"
+    ],
+    "definitions": [],
+    "misconceptions": [
+      "surface pattern mistaken for proof"
+    ],
+    "plain_language_summary": "Switching wins whenever the initial choice was wrong.",
+    "possible_proofs": [
+      "doors branch into conditional states"
+    ],
+    "prerequisites": [],
+    "research_id": "research.monty_hall.v1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-08-28",
+        "license_or_usage_note": "original factual summary",
+        "locator": "content/benchmark/content_director_v1/benchmark.json",
+        "notes": "",
+        "schema_version": "1.0",
+        "source_id": "source.curated.elementary",
+        "source_type": "curated_note",
+        "title": "Curated elementary mathematics fixture"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "переключение: 2/3"
+    ],
+    "topic_id": "topic.monty_hall",
+    "uncertainty_notes": [
+      "Blocking verifier not implemented"
+    ],
+    "verified_facts": [
+      {
+        "confidence": 1.0,
+        "fact_id": "fact.monty_hall.core",
+        "schema_version": "1.0",
+        "source_ref_ids": [
+          "source.curated.elementary"
+        ],
+        "statement": "Under standard Monty Hall assumptions switching wins with probability 2/3.",
+        "verification_type": "trusted_fixture_needs_code_verifier"
+      }
+    ],
+    "visual_affordances": [
+      "doors branch into conditional states"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.eigenvector_direction.core",
+        "statement": "Av=lambda v",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Направление, которое матрица сохраняет",
+    "copyright_notes": [
+      "No external copyrighted asset required"
+    ],
+    "definitions": [],
+    "misconceptions": [
+      "surface pattern mistaken for proof"
+    ],
+    "plain_language_summary": "An eigenvector changes scale but not direction under its matrix.",
+    "possible_proofs": [
+      "many vectors turn while one direction persists"
+    ],
+    "prerequisites": [],
+    "research_id": "research.eigenvector_direction.v1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-08-28",
+        "license_or_usage_note": "original factual summary",
+        "locator": "content/benchmark/content_director_v1/benchmark.json",
+        "notes": "",
+        "schema_version": "1.0",
+        "source_id": "source.curated.elementary",
+        "source_type": "curated_note",
+        "title": "Curated elementary mathematics fixture"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Av = λv"
+    ],
+    "topic_id": "topic.eigenvector_direction",
+    "uncertainty_notes": [
+      "Blocking verifier not implemented"
+    ],
+    "verified_facts": [
+      {
+        "confidence": 1.0,
+        "fact_id": "fact.eigenvector_direction.core",
+        "schema_version": "1.0",
+        "source_ref_ids": [
+          "source.curated.elementary"
+        ],
+        "statement": "Av=lambda v defines an eigenvector v.",
+        "verification_type": "trusted_fixture_needs_code_verifier"
+      }
+    ],
+    "visual_affordances": [
+      "many vectors turn while one direction persists"
+    ]
+  }
+]

@@ -1,0 +1,337 @@
+{
+  "claims": [
+    {
+      "actual": "all exact",
+      "claim_id": "claim.difference_of_squares.core",
+      "evidence": [
+        {
+          "difference": 1,
+          "k": 1,
+          "odd": 1
+        },
+        {
+          "difference": 3,
+          "k": 2,
+          "odd": 3
+        },
+        {
+          "difference": 5,
+          "k": 3,
+          "odd": 5
+        },
+        {
+          "difference": 7,
+          "k": 4,
+          "odd": 7
+        },
+        {
+          "difference": 9,
+          "k": 5,
+          "odd": 9
+        },
+        {
+          "difference": 11,
+          "k": 6,
+          "odd": 11
+        },
+        {
+          "difference": 13,
+          "k": 7,
+          "odd": 13
+        },
+        {
+          "difference": 15,
+          "k": 8,
+          "odd": 15
+        },
+        {
+          "difference": 17,
+          "k": 9,
+          "odd": 17
+        },
+        {
+          "difference": 19,
+          "k": 10,
+          "odd": 19
+        },
+        {
+          "difference": 21,
+          "k": 11,
+          "odd": 21
+        },
+        {
+          "difference": 23,
+          "k": 12,
+          "odd": 23
+        },
+        {
+          "difference": 25,
+          "k": 13,
+          "odd": 25
+        },
+        {
+          "difference": 27,
+          "k": 14,
+          "odd": 27
+        },
+        {
+          "difference": 29,
+          "k": 15,
+          "odd": 29
+        },
+        {
+          "difference": 31,
+          "k": 16,
+          "odd": 31
+        },
+        {
+          "difference": 33,
+          "k": 17,
+          "odd": 33
+        },
+        {
+          "difference": 35,
+          "k": 18,
+          "odd": 35
+        },
+        {
+          "difference": 37,
+          "k": 19,
+          "odd": 37
+        },
+        {
+          "difference": 39,
+          "k": 20,
+          "odd": 39
+        },
+        {
+          "difference": 41,
+          "k": 21,
+          "odd": 41
+        },
+        {
+          "difference": 43,
+          "k": 22,
+          "odd": 43
+        },
+        {
+          "difference": 45,
+          "k": 23,
+          "odd": 45
+        },
+        {
+          "difference": 47,
+          "k": 24,
+          "odd": 47
+        },
+        {
+          "difference": 49,
+          "k": 25,
+          "odd": 49
+        },
+        {
+          "difference": 51,
+          "k": 26,
+          "odd": 51
+        },
+        {
+          "difference": 53,
+          "k": 27,
+          "odd": 53
+        },
+        {
+          "difference": 55,
+          "k": 28,
+          "odd": 55
+        },
+        {
+          "difference": 57,
+          "k": 29,
+          "odd": 57
+        },
+        {
+          "difference": 59,
+          "k": 30,
+          "odd": 59
+        },
+        {
+          "difference": 61,
+          "k": 31,
+          "odd": 61
+        },
+        {
+          "difference": 63,
+          "k": 32,
+          "odd": 63
+        },
+        {
+          "difference": 65,
+          "k": 33,
+          "odd": 65
+        },
+        {
+          "difference": 67,
+          "k": 34,
+          "odd": 67
+        },
+        {
+          "difference": 69,
+          "k": 35,
+          "odd": 69
+        },
+        {
+          "difference": 71,
+          "k": 36,
+          "odd": 71
+        },
+        {
+          "difference": 73,
+          "k": 37,
+          "odd": 73
+        },
+        {
+          "difference": 75,
+          "k": 38,
+          "odd": 75
+        },
+        {
+          "difference": 77,
+          "k": 39,
+          "odd": 77
+        },
+        {
+          "difference": 79,
+          "k": 40,
+          "odd": 79
+        },
+        {
+          "difference": 81,
+          "k": 41,
+          "odd": 81
+        },
+        {
+          "difference": 83,
+          "k": 42,
+          "odd": 83
+        },
+        {
+          "difference": 85,
+          "k": 43,
+          "odd": 85
+        },
+        {
+          "difference": 87,
+          "k": 44,
+          "odd": 87
+        },
+        {
+          "difference": 89,
+          "k": 45,
+          "odd": 89
+        },
+        {
+          "difference": 91,
+          "k": 46,
+          "odd": 91
+        },
+        {
+          "difference": 93,
+          "k": 47,
+          "odd": 93
+        },
+        {
+          "difference": 95,
+          "k": 48,
+          "odd": 95
+        },
+        {
+          "difference": 97,
+          "k": 49,
+          "odd": 97
+        },
+        {
+          "difference": 99,
+          "k": 50,
+          "odd": 99
+        },
+        {
+          "difference": 101,
+          "k": 51,
+          "odd": 101
+        },
+        {
+          "difference": 103,
+          "k": 52,
+          "odd": 103
+        },
+        {
+          "difference": 105,
+          "k": 53,
+          "odd": 105
+        },
+        {
+          "difference": 107,
+          "k": 54,
+          "odd": 107
+        },
+        {
+          "difference": 109,
+          "k": 55,
+          "odd": 109
+        },
+        {
+          "difference": 111,
+          "k": 56,
+          "odd": 111
+        },
+        {
+          "difference": 113,
+          "k": 57,
+          "odd": 113
+        },
+        {
+          "difference": 115,
+          "k": 58,
+          "odd": 115
+        },
+        {
+          "difference": 117,
+          "k": 59,
+          "odd": 117
+        },
+        {
+          "difference": 119,
+          "k": 60,
+          "odd": 119
+        },
+        {
+          "difference": 121,
+          "k": 61,
+          "odd": 121
+        },
+        {
+          "difference": 123,
+          "k": 62,
+          "odd": 123
+        },
+        {
+          "difference": 125,
+          "k": 63,
+          "odd": 125
+        },
+        {
+          "difference": 127,
+          "k": 64,
+          "odd": 127
+        }
+      ],
+      "expected": "exact equality",
+      "max_error": 0,
+      "sample_domain": "k=1..64",
+      "severity": "blocking",
+      "status": "PASS",
+      "verifier_id": "verify_odd_difference"
+    }
+  ],
+  "status": "PASS"
+}

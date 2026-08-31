@@ -1,0 +1,240 @@
+{
+  "artifacts": {
+    "contact_sheet": "render/contact_sheet.jpg",
+    "creative_event_strip": "render/creative_event_strip.jpg",
+    "final": "render/final.mp4",
+    "final_sha256": "8d242e1c9068bc7370307ab518a22b57154b0e611bf3e90837503b4734b7c4b1",
+    "motion_strip": "render/motion_strip.jpg",
+    "poster": "render/poster.jpg"
+  },
+  "concept": {
+    "hash": "f4368b6d97842f56098ba30f1b02a871081019c45404e676534378b7b7aa7700",
+    "id": "concept.triangular_numbers_pairing.director.v1"
+  },
+  "created_at": "2026-08-31T05:28:31.027138+00:00",
+  "creative_plan": {
+    "hash": "2c2e3c1478414bfd446f44fa9cbe9d8397e50d53ea6b64c3f222b327b56e794b",
+    "id": "creative.script.triangular_numbers_pairing.e6bc2696.director.v1.1.3"
+  },
+  "dirty_worktree": false,
+  "final_status": "SUCCESS_REVIEW",
+  "git_branch": "feat/content-farm-v1",
+  "git_sha": "e9153cb42b91219fbd43af14b35a3e8be96081c0",
+  "hook": {
+    "hash": "41117b9d2d8c2edd0a59e8a755d23a8dba51d240ef89f2812d6102e9dd39c015",
+    "id": "hook.c266e6bc2696"
+  },
+  "python_version": "3.12.10",
+  "qa_summary": {
+    "audio": "PASS",
+    "creative": "PASS",
+    "lineage": "PASS",
+    "math": "PASS",
+    "recipe": "PASS",
+    "storyboard": "PASS",
+    "video": "PASS",
+    "visual": "PASS"
+  },
+  "recipe_id": "declarative_v1",
+  "run_id": "v14-review-triangular",
+  "script": {
+    "hash": "8e349dcb188e014fcb1d59c247da14bfba12071fadce1054142966b2b3e5e7d0",
+    "id": "script.triangular_numbers_pairing.e6bc2696.director.v1.1"
+  },
+  "seed": 42,
+  "storyboard": {
+    "hash": "c4b615c8dacdabbdb1d65a0e7e41436d798cd230dff380c16dd3402e689fcb3f",
+    "id": "storyboard.script.triangular_numbers_pairing.e6bc2696.director.v1.1"
+  },
+  "tts": {
+    "chunks": [
+      {
+        "chunk_id": "00_hook",
+        "duration_seconds": 5.475,
+        "metadata": {
+          "engine_output": {
+            "duration_seconds": 5.475,
+            "engine": "zaakirio/kokoro-ru",
+            "ipa_characters": 97,
+            "oov": [],
+            "output": "F:\\codex\\manim farm\\jobs\\v14-review-triangular\\audio\\chunks\\00_hook.wav",
+            "python": "3.12.10",
+            "sample_rate": 24000,
+            "samples": 131400,
+            "text_characters": 76,
+            "voice": "dima"
+          },
+          "model": "zaakirio/kokoro-ru-v2-dima",
+          "provider": "kokoro-ru",
+          "review_status": "REVIEW_ONLY",
+          "seed": 42,
+          "settings": {
+            "language": "ru",
+            "speed": 1.0
+          },
+          "text_sha256": "f3d722a7f3878af62892e7af40a5872b1855a469000167ed042122a38653c218",
+          "voice": "dima"
+        },
+        "text": "The obvious answer is wrong: Почему сумма 1+2+3 превращается в произведение?",
+        "text_hash": "f3d722a7f3878af62892e7af40a5872b1855a469000167ed042122a38653c218",
+        "wav_hash": "ee2e50bb91353c332507c1a2c8dfec16bb6f2475019c833b88428a361eb79688"
+      },
+      {
+        "chunk_id": "01_setup",
+        "duration_seconds": 8.05,
+        "metadata": {
+          "engine_output": {
+            "duration_seconds": 8.05,
+            "engine": "zaakirio/kokoro-ru",
+            "ipa_characters": 134,
+            "oov": [],
+            "output": "F:\\codex\\manim farm\\jobs\\v14-review-triangular\\audio\\chunks\\01_setup.wav",
+            "python": "3.12.10",
+            "sample_rate": 24000,
+            "samples": 193200,
+            "text_characters": 123,
+            "voice": "dima"
+          },
+          "model": "zaakirio/kokoro-ru-v2-dima",
+          "provider": "kokoro-ru",
+          "review_status": "REVIEW_ONLY",
+          "seed": 43,
+          "settings": {
+            "language": "ru",
+            "speed": 1.0
+          },
+          "text_sha256": "686cf6e37a7e24a6238f3125eb9c7dd161fd475cc559a5fee296cdfd0e1fc4c0",
+          "voice": "dima"
+        },
+        "text": "Look closely: show the intuitive mistake and a decisive counterexample: Two mirrored staircases form an n by n+1 rectangle.",
+        "text_hash": "686cf6e37a7e24a6238f3125eb9c7dd161fd475cc559a5fee296cdfd0e1fc4c0",
+        "wav_hash": "937f44c54f315757c72709496ba078ac312c5bdeb5a103dd5c794176de909725"
+      },
+      {
+        "chunk_id": "02_mechanism",
+        "duration_seconds": 3.6,
+        "metadata": {
+          "engine_output": {
+            "duration_seconds": 3.6,
+            "engine": "zaakirio/kokoro-ru",
+            "ipa_characters": 47,
+            "oov": [],
+            "output": "F:\\codex\\manim farm\\jobs\\v14-review-triangular\\audio\\chunks\\02_mechanism.wav",
+            "python": "3.12.10",
+            "sample_rate": 24000,
+            "samples": 86400,
+            "text_characters": 44,
+            "voice": "dima"
+          },
+          "model": "zaakirio/kokoro-ru-v2-dima",
+          "provider": "kokoro-ru",
+          "review_status": "REVIEW_ONLY",
+          "seed": 44,
+          "settings": {
+            "language": "ru",
+            "speed": 1.0
+          },
+          "text_sha256": "94d8485391204238bbfa791674fc812281767ce176bdb1628ab37f13de0779e7",
+          "voice": "dima"
+        },
+        "text": "The visual order is counterexample, compare.",
+        "text_hash": "94d8485391204238bbfa791674fc812281767ce176bdb1628ab37f13de0779e7",
+        "wav_hash": "20e3ad9589077389e3e46ac4a80263c4c14057317a04218b645351264a4707f2"
+      },
+      {
+        "chunk_id": "03_proof",
+        "duration_seconds": 6.1,
+        "metadata": {
+          "engine_output": {
+            "duration_seconds": 6.1,
+            "engine": "zaakirio/kokoro-ru",
+            "ipa_characters": 91,
+            "oov": [],
+            "output": "F:\\codex\\manim farm\\jobs\\v14-review-triangular\\audio\\chunks\\03_proof.wav",
+            "python": "3.12.10",
+            "sample_rate": 24000,
+            "samples": 146400,
+            "text_characters": 68,
+            "voice": "dima"
+          },
+          "model": "zaakirio/kokoro-ru-v2-dima",
+          "provider": "kokoro-ru",
+          "review_status": "REVIEW_ONLY",
+          "seed": 45,
+          "settings": {
+            "language": "ru",
+            "speed": 1.0
+          },
+          "text_sha256": "059e0bb18e2011901a6dfef29af012662b52b947b2323089d4de88bb1ea4052c",
+          "voice": "dima"
+        },
+        "text": "replace intuition with the correct invariant: sum(k=1..n,k)=n(n+1)/2",
+        "text_hash": "059e0bb18e2011901a6dfef29af012662b52b947b2323089d4de88bb1ea4052c",
+        "wav_hash": "764688ec8e9ef49246eaf984e612b78cc5cb815603bba45c777025c11c5dd0a8"
+      },
+      {
+        "chunk_id": "04_payoff",
+        "duration_seconds": 4.55,
+        "metadata": {
+          "engine_output": {
+            "duration_seconds": 4.55,
+            "engine": "zaakirio/kokoro-ru",
+            "ipa_characters": 62,
+            "oov": [],
+            "output": "F:\\codex\\manim farm\\jobs\\v14-review-triangular\\audio\\chunks\\04_payoff.wav",
+            "python": "3.12.10",
+            "sample_rate": 24000,
+            "samples": 109200,
+            "text_characters": 49,
+            "voice": "dima"
+          },
+          "model": "zaakirio/kokoro-ru-v2-dima",
+          "provider": "kokoro-ru",
+          "review_status": "REVIEW_ONLY",
+          "seed": 46,
+          "settings": {
+            "language": "ru",
+            "speed": 1.0
+          },
+          "text_sha256": "c23606ed40928a15a6910a7647b7c903173386bfb89d9bff8d7b9df2efc4561b",
+          "voice": "dima"
+        },
+        "text": "The visible payoff is 1 + 2 + ... + n = n(n+1)/2.",
+        "text_hash": "c23606ed40928a15a6910a7647b7c903173386bfb89d9bff8d7b9df2efc4561b",
+        "wav_hash": "f0f557ab37e54cb3885e31c7137ff6166913bd4e35fdf2355162c7d13d9a2b76"
+      }
+    ],
+    "mastering": {
+      "command": [
+        "ffmpeg",
+        "-y",
+        "-i",
+        "F:\\codex\\manim farm\\jobs\\v14-review-triangular\\audio\\chunks\\00_hook.wav",
+        "-i",
+        "F:\\codex\\manim farm\\jobs\\v14-review-triangular\\audio\\chunks\\01_setup.wav",
+        "-i",
+        "F:\\codex\\manim farm\\jobs\\v14-review-triangular\\audio\\chunks\\02_mechanism.wav",
+        "-i",
+        "F:\\codex\\manim farm\\jobs\\v14-review-triangular\\audio\\chunks\\03_proof.wav",
+        "-i",
+        "F:\\codex\\manim farm\\jobs\\v14-review-triangular\\audio\\chunks\\04_payoff.wav",
+        "-filter_complex",
+        "anullsrc=r=48000:cl=mono:d=0.16[g0];anullsrc=r=48000:cl=mono:d=0.16[g1];anullsrc=r=48000:cl=mono:d=0.16[g2];anullsrc=r=48000:cl=mono:d=0.16[g3];anullsrc=r=48000:cl=mono:d=0.16[g4];[0:a][g0][1:a][g1][2:a][g2][3:a][g3][4:a][g4]concat=n=10:v=0:a=1,loudnorm=I=-16:TP=-1.5:LRA=7[a]",
+        "-map",
+        "[a]",
+        "-ar",
+        "48000",
+        "-ac",
+        "1",
+        "-c:a",
+        "pcm_s16le",
+        "F:\\codex\\manim farm\\jobs\\v14-review-triangular\\audio\\narration_master.wav"
+      ],
+      "duration_seconds": 28.575,
+      "target_lufs": -16.0,
+      "target_true_peak_dbtp": -1.5
+    },
+    "provider": "kokoro",
+    "voice_status": "REVIEW_ONLY"
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "beats": [
+    {
+      "attention_target": "outer",
+      "beat_id": "00_hook",
+      "camera_actions": [],
+      "emotional_role": "hook",
+      "entry_state": "previous",
+      "formula_strategy": "replace intuition with the correct invariant: n^2-(n-1)^2=2n-1",
+      "max_hold_seconds": 1.5,
+      "minimum_meaningful_events": 3,
+      "narration_visual_relationship": "EXPLAIN_CAUSE",
+      "payoff_dependency": null,
+      "schema_version": "1.0",
+      "silence_allowance_seconds": 0.1,
+      "transition_out": "next",
+      "visual_events": [
+        {
+          "duration_hint": 1.0,
+          "event_id": "00_hook.event.1",
+          "event_type": "ENTITY_APPEAR",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "counterexample derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.05,
+          "schema_version": "1.0",
+          "semantic_importance": 5,
+          "target_entities": [
+            "outer"
+          ]
+        },
+        {
+          "duration_hint": 0.7,
+          "event_id": "00_hook.event.2",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "counterexample derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.62,
+          "schema_version": "1.0",
+          "semantic_importance": 5,
+          "target_entities": [
+            "outer"
+          ]
+        },
+        {
+          "duration_hint": 0.36,
+          "event_id": "00_hook.event.3",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1",
+            "pacing_guard": true
+          },
+          "purpose": "paced attention for counterexample",
+          "relative_start": 0.86,
+          "schema_version": "1.0",
+          "semantic_importance": 3,
+          "target_entities": [
+            "outer"
+          ]
+        }
+      ],
+      "visual_strategy": "COUNTEREXAMPLE"
+    },
+    {
+      "attention_target": "inner",
+      "beat_id": "01_setup",
+      "camera_actions": [],
+      "emotional_role": "setup",
+      "entry_state": "previous",
+      "formula_strategy": "replace intuition with the correct invariant: n^2-(n-1)^2=2n-1",
+      "max_hold_seconds": 1.5,
+      "minimum_meaningful_events": 3,
+      "narration_visual_relationship": "EXPLAIN_CAUSE",
+      "payoff_dependency": null,
+      "schema_version": "1.0",
+      "silence_allowance_seconds": 0.1,
+      "transition_out": "next",
+      "visual_events": [
+        {
+          "duration_hint": 0.8,
+          "event_id": "01_setup.event.1",
+          "event_type": "ENTITY_APPEAR",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "compare derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.12,
+          "schema_version": "1.0",
+          "semantic_importance": 4,
+          "target_entities": [
+            "inner"
+          ]
+        },
+        {
+          "duration_hint": 0.8,
+          "event_id": "01_setup.event.2",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "compare derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.62,
+          "schema_version": "1.0",
+          "semantic_importance": 4,
+          "target_entities": [
+            "inner"
+          ]
+        },
+        {
+          "duration_hint": 0.36,
+          "event_id": "01_setup.event.3",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1",
+            "pacing_guard": true
+          },
+          "purpose": "paced attention for compare",
+          "relative_start": 0.86,
+          "schema_version": "1.0",
+          "semantic_importance": 3,
+          "target_entities": [
+            "outer"
+          ]
+        }
+      ],
+      "visual_strategy": "COMPARE"
+    },
+    {
+      "attention_target": "outer",
+      "beat_id": "02_mechanism",
+      "camera_actions": [
+        {
+          "action_type": "CAMERA_ZOOM_IN",
+          "duration_hint": 0.8,
+          "params": {
+            "factor": 0.86
+          },
+          "relative_start": 0.12,
+          "schema_version": "1.0",
+          "target": "outer"
+        }
+      ],
+      "emotional_role": "mechanism",
+      "entry_state": "previous",
+      "formula_strategy": "replace intuition with the correct invariant: n^2-(n-1)^2=2n-1",
+      "max_hold_seconds": 1.5,
+      "minimum_meaningful_events": 2,
+      "narration_visual_relationship": "EXPLAIN_CAUSE",
+      "payoff_dependency": null,
+      "schema_version": "1.0",
+      "silence_allowance_seconds": 0.1,
+      "transition_out": "next",
+      "visual_events": [
+        {
+          "duration_hint": 0.8,
+          "event_id": "02_mechanism.event.1",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "track_invariant derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.62,
+          "schema_version": "1.0",
+          "semantic_importance": 4,
+          "target_entities": [
+            "outer"
+          ]
+        },
+        {
+          "duration_hint": 0.36,
+          "event_id": "02_mechanism.event.2",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1",
+            "pacing_guard": true
+          },
+          "purpose": "paced attention for track_invariant",
+          "relative_start": 0.86,
+          "schema_version": "1.0",
+          "semantic_importance": 3,
+          "target_entities": [
+            "outer"
+          ]
+        }
+      ],
+      "visual_strategy": "TRACK_INVARIANT"
+    },
+    {
+      "attention_target": "inner",
+      "beat_id": "03_proof",
+      "camera_actions": [
+        {
+          "action_type": "CAMERA_RESET",
+          "duration_hint": 0.8,
+          "params": {},
+          "relative_start": 0.65,
+          "schema_version": "1.0",
+          "target": "outer"
+        }
+      ],
+      "emotional_role": "proof",
+      "entry_state": "previous",
+      "formula_strategy": "replace intuition with the correct invariant: n^2-(n-1)^2=2n-1",
+      "max_hold_seconds": 1.5,
+      "minimum_meaningful_events": 2,
+      "narration_visual_relationship": "EXPLAIN_CAUSE",
+      "payoff_dependency": null,
+      "schema_version": "1.0",
+      "silence_allowance_seconds": 0.1,
+      "transition_out": "next",
+      "visual_events": [
+        {
+          "duration_hint": 0.8,
+          "event_id": "03_proof.event.1",
+          "event_type": "ENTITY_DISAPPEAR",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "transform_proof derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.15,
+          "schema_version": "1.0",
+          "semantic_importance": 4,
+          "target_entities": [
+            "inner"
+          ]
+        },
+        {
+          "duration_hint": 0.36,
+          "event_id": "03_proof.event.2",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1",
+            "pacing_guard": true
+          },
+          "purpose": "paced attention for transform_proof",
+          "relative_start": 0.86,
+          "schema_version": "1.0",
+          "semantic_importance": 3,
+          "target_entities": [
+            "outer"
+          ]
+        }
+      ],
+      "visual_strategy": "TRANSFORM_PROOF"
+    },
+    {
+      "attention_target": "formula",
+      "beat_id": "04_payoff",
+      "camera_actions": [],
+      "emotional_role": "payoff",
+      "entry_state": "previous",
+      "formula_strategy": "replace intuition with the correct invariant: n^2-(n-1)^2=2n-1",
+      "max_hold_seconds": 1.5,
+      "minimum_meaningful_events": 3,
+      "narration_visual_relationship": "FORMALIZE",
+      "payoff_dependency": null,
+      "schema_version": "1.0",
+      "silence_allowance_seconds": 0.1,
+      "transition_out": "next",
+      "visual_events": [
+        {
+          "duration_hint": 0.8,
+          "event_id": "04_payoff.event.1",
+          "event_type": "ENTITY_APPEAR",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "transform_proof derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.12,
+          "schema_version": "1.0",
+          "semantic_importance": 5,
+          "target_entities": [
+            "formula"
+          ]
+        },
+        {
+          "duration_hint": 0.8,
+          "event_id": "04_payoff.event.2",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1"
+          },
+          "purpose": "transform_proof derived from MISCONCEPTION_REVERSAL",
+          "relative_start": 0.62,
+          "schema_version": "1.0",
+          "semantic_importance": 5,
+          "target_entities": [
+            "outer"
+          ]
+        },
+        {
+          "duration_hint": 0.36,
+          "event_id": "04_payoff.event.3",
+          "event_type": "ATTENTION_CHANGE",
+          "must_be_visible_without_audio": true,
+          "params": {
+            "candidate_id": "candidate.difference_of_squares.1",
+            "pacing_guard": true
+          },
+          "purpose": "paced attention for transform_proof",
+          "relative_start": 0.86,
+          "schema_version": "1.0",
+          "semantic_importance": 3,
+          "target_entities": [
+            "outer"
+          ]
+        }
+      ],
+      "visual_strategy": "TRANSFORM_PROOF"
+    }
+  ],
+  "camera_policy": {
+    "story_archetype": "MISCONCEPTION_REVERSAL"
+  },
+  "concept_id": "concept.difference_of_squares.director.v1",
+  "creative_plan_id": "creative.script.difference_of_squares.8c655f32.director.v1.1.1",
+  "creative_profile": "MISCONCEPTION_REVERSAL",
+  "formula_policy": [
+    {
+      "explanation_time": 12.0,
+      "first_visible_time": 16.0,
+      "formula_id": "payoff",
+      "formula_text": "n² − (n−1)² = 2n−1",
+      "maximum_screen_duration": 5.0,
+      "role": "payoff",
+      "schema_version": "1.0",
+      "spoken_or_silent": "silent",
+      "visual_precondition": "replace intuition with the correct invariant: n^2-(n-1)^2=2n-1"
+    }
+  ],
+  "global_rules": {
+    "event_window_seconds": 3.0,
+    "first_event_max_seconds": 0.8,
+    "formula_order": "intuition_first",
+    "max_warning_intervals": 1,
+    "static_fail_seconds": 2.2,
+    "static_warning_seconds": 1.5,
+    "strong_event_max_seconds": 5.0
+  },
+  "hook_id": "hook.0cb08c655f32",
+  "pacing_metrics": {
+    "target_event_rate": 0.65
+  },
+  "payoff_policy": {
+    "framing": "replace intuition with the correct invariant: n^2-(n-1)^2=2n-1"
+  },
+  "schema_version": "1.0",
+  "script_id": "script.difference_of_squares.8c655f32.director.v1.1",
+  "seed": 42
+}

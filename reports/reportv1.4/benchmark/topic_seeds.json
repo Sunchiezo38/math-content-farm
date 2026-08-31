@@ -1,0 +1,212 @@
+[
+  {
+    "audience_floor": "none",
+    "desired_content_pillars": [
+      "surprise",
+      "visual proof"
+    ],
+    "difficulty_ceiling": "introductory",
+    "domain": "mathematics",
+    "language": "ru",
+    "schema_version": "1.0",
+    "seed": 42,
+    "slug": "odd_squares_declarative",
+    "status": "curated",
+    "subdomain": "arithmetic",
+    "tags": [
+      "arithmetic",
+      "visual-math"
+    ],
+    "title": "Нечётные слои квадрата",
+    "topic_id": "topic.odd_squares_declarative"
+  },
+  {
+    "audience_floor": "none",
+    "desired_content_pillars": [
+      "surprise",
+      "visual proof"
+    ],
+    "difficulty_ceiling": "introductory",
+    "domain": "mathematics",
+    "language": "ru",
+    "schema_version": "1.0",
+    "seed": 42,
+    "slug": "geometric_series_half",
+    "status": "curated",
+    "subdomain": "analysis",
+    "tags": [
+      "analysis",
+      "visual-math"
+    ],
+    "title": "Половины заполняют целое",
+    "topic_id": "topic.geometric_series_half"
+  },
+  {
+    "audience_floor": "none",
+    "desired_content_pillars": [
+      "surprise",
+      "visual proof"
+    ],
+    "difficulty_ceiling": "introductory",
+    "domain": "mathematics",
+    "language": "ru",
+    "schema_version": "1.0",
+    "seed": 42,
+    "slug": "triangular_numbers_pairing",
+    "status": "curated",
+    "subdomain": "combinatorics",
+    "tags": [
+      "combinatorics",
+      "visual-math"
+    ],
+    "title": "Две лестницы — один прямоугольник",
+    "topic_id": "topic.triangular_numbers_pairing"
+  },
+  {
+    "audience_floor": "none",
+    "desired_content_pillars": [
+      "surprise",
+      "visual proof"
+    ],
+    "difficulty_ceiling": "introductory",
+    "domain": "mathematics",
+    "language": "ru",
+    "schema_version": "1.0",
+    "seed": 42,
+    "slug": "powers_of_two_sum",
+    "status": "curated",
+    "subdomain": "arithmetic",
+    "tags": [
+      "arithmetic",
+      "visual-math"
+    ],
+    "title": "До следующей степени не хватает единицы",
+    "topic_id": "topic.powers_of_two_sum"
+  },
+  {
+    "audience_floor": "none",
+    "desired_content_pillars": [
+      "surprise",
+      "visual proof"
+    ],
+    "difficulty_ceiling": "introductory",
+    "domain": "mathematics",
+    "language": "ru",
+    "schema_version": "1.0",
+    "seed": 42,
+    "slug": "difference_of_squares",
+    "status": "curated",
+    "subdomain": "algebra",
+    "tags": [
+      "algebra",
+      "visual-math"
+    ],
+    "title": "Разность квадратов — нечётная рамка",
+    "topic_id": "topic.difference_of_squares"
+  },
+  {
+    "audience_floor": "none",
+    "desired_content_pillars": [
+      "surprise",
+      "visual proof"
+    ],
+    "difficulty_ceiling": "introductory",
+    "domain": "mathematics",
+    "language": "ru",
+    "schema_version": "1.0",
+    "seed": 42,
+    "slug": "pythagorean_rearrangement",
+    "status": "curated",
+    "subdomain": "geometry",
+    "tags": [
+      "geometry",
+      "visual-math"
+    ],
+    "title": "Пифагорова перестановка",
+    "topic_id": "topic.pythagorean_rearrangement"
+  },
+  {
+    "audience_floor": "none",
+    "desired_content_pillars": [
+      "surprise",
+      "visual proof"
+    ],
+    "difficulty_ceiling": "introductory",
+    "domain": "mathematics",
+    "language": "ru",
+    "schema_version": "1.0",
+    "seed": 42,
+    "slug": "sinx_over_x_limit",
+    "status": "curated",
+    "subdomain": "analysis",
+    "tags": [
+      "analysis",
+      "visual-math"
+    ],
+    "title": "Синус догоняет угол",
+    "topic_id": "topic.sinx_over_x_limit"
+  },
+  {
+    "audience_floor": "none",
+    "desired_content_pillars": [
+      "surprise",
+      "visual proof"
+    ],
+    "difficulty_ceiling": "introductory",
+    "domain": "mathematics",
+    "language": "ru",
+    "schema_version": "1.0",
+    "seed": 42,
+    "slug": "complex_multiplication_rotation",
+    "status": "curated",
+    "subdomain": "complex_numbers",
+    "tags": [
+      "complex_numbers",
+      "visual-math"
+    ],
+    "title": "Умножение на i поворачивает",
+    "topic_id": "topic.complex_multiplication_rotation"
+  },
+  {
+    "audience_floor": "none",
+    "desired_content_pillars": [
+      "surprise",
+      "visual proof"
+    ],
+    "difficulty_ceiling": "introductory",
+    "domain": "mathematics",
+    "language": "ru",
+    "schema_version": "1.0",
+    "seed": 42,
+    "slug": "monty_hall",
+    "status": "curated",
+    "subdomain": "probability",
+    "tags": [
+      "probability",
+      "visual-math"
+    ],
+    "title": "Почему переключение выигрывает",
+    "topic_id": "topic.monty_hall"
+  },
+  {
+    "audience_floor": "none",
+    "desired_content_pillars": [
+      "surprise",
+      "visual proof"
+    ],
+    "difficulty_ceiling": "introductory",
+    "domain": "mathematics",
+    "language": "ru",
+    "schema_version": "1.0",
+    "seed": 42,
+    "slug": "eigenvector_direction",
+    "status": "curated",
+    "subdomain": "linear_algebra",
+    "tags": [
+      "linear_algebra",
+      "visual-math"
+    ],
+    "title": "Направление, которое матрица сохраняет",
+    "topic_id": "topic.eigenvector_direction"
+  }
+]

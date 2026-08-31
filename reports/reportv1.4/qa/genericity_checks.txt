@@ -1,0 +1,1 @@
+PASS: generic scene and declarative recipe contain no known blueprint/topic dispatch strings.

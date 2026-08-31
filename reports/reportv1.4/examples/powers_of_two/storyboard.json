@@ -1,0 +1,635 @@
+{
+  "audio_plan": {
+    "chunks": [
+      {
+        "chunk_id": "00_hook",
+        "duration": 3.05,
+        "end": 3.1999999999999997,
+        "gap_after": 0.16,
+        "start": 0.15
+      },
+      {
+        "chunk_id": "01_setup",
+        "duration": 8.325,
+        "end": 11.684999999999999,
+        "gap_after": 0.16,
+        "start": 3.36
+      },
+      {
+        "chunk_id": "02_mechanism",
+        "duration": 3.35,
+        "end": 15.194999999999999,
+        "gap_after": 0.16,
+        "start": 11.844999999999999
+      },
+      {
+        "chunk_id": "03_proof",
+        "duration": 6.15,
+        "end": 21.505,
+        "gap_after": 0.16,
+        "start": 15.354999999999999
+      },
+      {
+        "chunk_id": "04_payoff",
+        "duration": 4.05,
+        "end": 25.715,
+        "gap_after": 0.16,
+        "start": 21.665
+      }
+    ]
+  },
+  "background": "#07090D",
+  "beats": [
+    {
+      "actions": [
+        {
+          "action_type": "create",
+          "duration": 0.7625,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "event_id": "00_hook.event.1"
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.122
+        },
+        {
+          "action_type": "CAMERA_PAN",
+          "duration": 0.7,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "delta": [
+              0,
+              -0.35,
+              0
+            ],
+            "event_id": "00_hook.camera.0"
+          },
+          "schema_version": "1.0",
+          "start_offset": 1.5859999999999999
+        },
+        {
+          "action_type": "recolor",
+          "duration": 0.7,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "color": "#53B8FF",
+            "event_id": "00_hook.event.2"
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.501
+        },
+        {
+          "action_type": "pulse",
+          "duration": 0.36,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "event_id": "00_hook.event.3",
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.5999999999999996
+        }
+      ],
+      "beat_id": "00_hook",
+      "end_seconds": 3.36,
+      "math_claim_ids": [],
+      "narration_chunk_id": "00_hook",
+      "overlays": [],
+      "schema_version": "1.0",
+      "start_seconds": 0.15
+    },
+    {
+      "actions": [
+        {
+          "action_type": "pulse",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "event_id": "01_setup.event.1",
+            "factor": 1.1
+          },
+          "schema_version": "1.0",
+          "start_offset": 1.2487499999999998
+        },
+        {
+          "action_type": "transform",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "event_id": "01_setup.event.2",
+            "target_state": "wide"
+          },
+          "schema_version": "1.0",
+          "start_offset": 5.161499999999999
+        },
+        {
+          "action_type": "pulse",
+          "duration": 0.36,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "event_id": "01_setup.event.3",
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 7.1594999999999995
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.5
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 3.75
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 6.25
+        }
+      ],
+      "beat_id": "01_setup",
+      "end_seconds": 11.844999999999999,
+      "math_claim_ids": [],
+      "narration_chunk_id": "01_setup",
+      "overlays": [],
+      "schema_version": "1.0",
+      "start_seconds": 3.36
+    },
+    {
+      "actions": [
+        {
+          "action_type": "reveal",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "missing",
+          "params": {
+            "event_id": "02_mechanism.event.1"
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.40199999999999997
+        },
+        {
+          "action_type": "move",
+          "duration": 0.7,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "event_id": "02_mechanism.event.2",
+            "position": [
+              -0.35,
+              0.3,
+              0
+            ]
+          },
+          "schema_version": "1.0",
+          "start_offset": 1.2730000000000001
+        },
+        {
+          "action_type": "highlight",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "missing",
+          "params": {
+            "color": "#FF5C7A",
+            "event_id": "02_mechanism.event.3",
+            "factor": 1.25
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.077
+        },
+        {
+          "action_type": "move",
+          "duration": 0.7,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "event_id": "02_mechanism.event.4",
+            "position": [
+              0,
+              0.3,
+              0
+            ]
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.814
+        },
+        {
+          "action_type": "pulse",
+          "duration": 0.36,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "event_id": "02_mechanism.event.5",
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.8810000000000002
+        }
+      ],
+      "beat_id": "02_mechanism",
+      "end_seconds": 15.354999999999999,
+      "math_claim_ids": [],
+      "narration_chunk_id": "02_mechanism",
+      "overlays": [],
+      "schema_version": "1.0",
+      "start_seconds": 11.844999999999999
+    },
+    {
+      "actions": [
+        {
+          "action_type": "pulse",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "missing",
+          "params": {
+            "color": "#FF5C7A",
+            "event_id": "03_proof.event.1",
+            "factor": 1.3
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.738
+        },
+        {
+          "action_type": "CAMERA_PAN",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "delta": [
+              0,
+              -0.25,
+              0
+            ],
+            "event_id": "03_proof.camera.0"
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.7675
+        },
+        {
+          "action_type": "CAMERA_RESET",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "event_id": "03_proof.camera.1"
+          },
+          "schema_version": "1.0",
+          "start_offset": 4.797000000000001
+        },
+        {
+          "action_type": "pulse",
+          "duration": 0.36,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "event_id": "03_proof.event.2",
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 5.289000000000001
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 3.75
+        }
+      ],
+      "beat_id": "03_proof",
+      "end_seconds": 21.665,
+      "math_claim_ids": [
+        "claim.powers_of_two_sum.core"
+      ],
+      "narration_chunk_id": "03_proof",
+      "overlays": [],
+      "schema_version": "1.0",
+      "start_seconds": 15.354999999999999
+    },
+    {
+      "actions": [
+        {
+          "action_type": "reveal",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "formula",
+          "params": {
+            "event_id": "04_payoff.event.1"
+          },
+          "schema_version": "1.0",
+          "start_offset": 0.486
+        },
+        {
+          "action_type": "recolor",
+          "duration": 0.8,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "color": "#65F58B",
+            "event_id": "04_payoff.event.2"
+          },
+          "schema_version": "1.0",
+          "start_offset": 2.5109999999999997
+        },
+        {
+          "action_type": "pulse",
+          "duration": 0.36,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "event_id": "04_payoff.event.3",
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 3.4829999999999997
+        },
+        {
+          "action_type": "scale",
+          "duration": 0.42,
+          "easing": "smooth",
+          "entity_id": "bars",
+          "params": {
+            "factor": 1.06,
+            "pacing_guard": true
+          },
+          "schema_version": "1.0",
+          "start_offset": 1.25
+        }
+      ],
+      "beat_id": "04_payoff",
+      "end_seconds": 25.875,
+      "math_claim_ids": [
+        "claim.powers_of_two_sum.core"
+      ],
+      "narration_chunk_id": "04_payoff",
+      "overlays": [],
+      "schema_version": "1.0",
+      "start_seconds": 21.665
+    }
+  ],
+  "concept_id": "concept.powers_of_two_sum.director.v1",
+  "entities": [
+    {
+      "entity_id": "bars",
+      "initial_properties": {
+        "font_size": null,
+        "scene_entity": {
+          "entity_id": "bars",
+          "geometry": {
+            "active_cells": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ]
+            ],
+            "cell_size": 0.76,
+            "columns": 8,
+            "rows": 4
+          },
+          "group_ids": [],
+          "initial_visibility": false,
+          "intended_bounds": [
+            0.2,
+            0.25,
+            0.8,
+            0.64
+          ],
+          "position": [
+            0.0,
+            0.3
+          ],
+          "scale": 1.0,
+          "schema_version": "1.0",
+          "semantic_role": "hero doubling blocks",
+          "states": {
+            "wide": {
+              "scale": 1.08,
+              "style": {
+                "fill_color": "#53B8FF"
+              }
+            }
+          },
+          "style": {
+            "fill_color": "#B47CFF",
+            "fill_opacity": 0.9,
+            "stroke_color": "#FFFFFF",
+            "stroke_width": 4
+          },
+          "type": "GRID"
+        },
+        "semantic_bbox": [
+          0.2,
+          0.25,
+          0.8,
+          0.64
+        ],
+        "stroke_width": 4
+      },
+      "layer": "geometry",
+      "primitive_type": "GRID",
+      "schema_version": "1.0",
+      "semantic_role": "hero doubling blocks"
+    },
+    {
+      "entity_id": "missing",
+      "initial_properties": {
+        "font_size": null,
+        "scene_entity": {
+          "entity_id": "missing",
+          "geometry": {
+            "size": 0.76
+          },
+          "group_ids": [],
+          "initial_visibility": false,
+          "intended_bounds": [
+            0.78,
+            0.57,
+            0.9,
+            0.65
+          ],
+          "position": [
+            3.42,
+            -0.84
+          ],
+          "scale": 1.0,
+          "schema_version": "1.0",
+          "semantic_role": "missing one unit",
+          "states": {},
+          "style": {
+            "fill_color": "#07090D",
+            "fill_opacity": 1,
+            "stroke_color": "#FF5C7A",
+            "stroke_width": 7
+          },
+          "type": "CELL"
+        },
+        "semantic_bbox": [
+          0.78,
+          0.57,
+          0.9,
+          0.65
+        ],
+        "stroke_width": 7
+      },
+      "layer": "geometry",
+      "primitive_type": "CELL",
+      "schema_version": "1.0",
+      "semantic_role": "missing one unit"
+    },
+    {
+      "entity_id": "formula",
+      "initial_properties": {
+        "font_size": 46,
+        "scene_entity": {
+          "entity_id": "formula",
+          "geometry": {
+            "font_size": 46,
+            "text": "1 + 2 + 4 + ... = 2^n - 1"
+          },
+          "group_ids": [],
+          "initial_visibility": false,
+          "intended_bounds": [
+            0.08,
+            0.78,
+            0.92,
+            0.87
+          ],
+          "position": [
+            0.0,
+            -3.1
+          ],
+          "scale": 1.0,
+          "schema_version": "1.0",
+          "semantic_role": "payoff equation",
+          "states": {},
+          "style": {
+            "fill_color": "#65F58B",
+            "stroke_color": "#65F58B",
+            "stroke_width": 2
+          },
+          "type": "MATH_TEXT"
+        },
+        "semantic_bbox": [
+          0.08,
+          0.78,
+          0.92,
+          0.87
+        ],
+        "stroke_width": 2
+      },
+      "layer": "labels",
+      "primitive_type": "MATH_TEXT",
+      "schema_version": "1.0",
+      "semantic_role": "payoff equation"
+    }
+  ],
+  "fps": 60,
+  "height": 1920,
+  "hook_id": "hook.4f3aba1779ca",
+  "loop_plan": {
+    "scene_spec_id": "scene.powers.v2",
+    "strategy": "callback"
+  },
+  "recipe_id": "declarative_v1",
+  "safe_area": {
+    "bottom": 0.9,
+    "left": 0.06,
+    "right": 0.94,
+    "top": 0.07
+  },
+  "schema_version": "1.0",
+  "script_id": "script.powers_of_two_sum.ba1779ca.director.v1.1",
+  "storyboard_id": "storyboard.script.powers_of_two_sum.ba1779ca.director.v1.1",
+  "width": 1080
+}

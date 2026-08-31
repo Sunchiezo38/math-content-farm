@@ -1,0 +1,13 @@
+{
+  "raw_topics": 10,
+  "phenomena": 10,
+  "generated_candidates": 30,
+  "rejected_candidates": 0,
+  "plan_ready": 5,
+  "hooklab_ready": 0,
+  "full_render_ready": 5,
+  "hook_previews_rendered": 25,
+  "topic_lab_production_renders": 0,
+  "elapsed_seconds": 86.594,
+  "review_production_renders": 3
+}

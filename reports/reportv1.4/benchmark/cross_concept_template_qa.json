@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "signatures": {
+    "triangular_numbers": {
+      "beats": 5,
+      "actions": [
+        "reveal",
+        "CAMERA_ZOOM_IN",
+        "transform",
+        "reveal",
+        "assemble",
+        "highlight",
+        "CAMERA_RESET",
+        "pulse",
+        "reveal",
+        "recolor"
+      ],
+      "camera": [
+        "CAMERA_ZOOM_IN",
+        "CAMERA_RESET"
+      ],
+      "timing": [
+        5.6,
+        8.2,
+        3.8,
+        6.3,
+        4.7
+      ]
+    },
+    "powers_of_two": {
+      "beats": 5,
+      "actions": [
+        "create",
+        "CAMERA_PAN",
+        "recolor",
+        "pulse",
+        "transform",
+        "reveal",
+        "move",
+        "highlight",
+        "move",
+        "pulse",
+        "CAMERA_PAN",
+        "CAMERA_RESET",
+        "reveal",
+        "recolor"
+      ],
+      "camera": [
+        "CAMERA_PAN",
+        "CAMERA_PAN",
+        "CAMERA_RESET"
+      ],
+      "timing": [
+        3.2,
+        8.5,
+        3.5,
+        6.3,
+        4.2
+      ]
+    },
+    "difference_of_squares": {
+      "beats": 5,
+      "actions": [
+        "create",
+        "pulse",
+        "reveal",
+        "highlight",
+        "CAMERA_ZOOM_IN",
+        "recolor",
+        "fade_out",
+        "CAMERA_RESET",
+        "reveal",
+        "pulse"
+      ],
+      "camera": [
+        "CAMERA_ZOOM_IN",
+        "CAMERA_RESET"
+      ],
+      "timing": [
+        5.0,
+        7.7,
+        3.8,
+        6.1,
+        4.1
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "a": "triangular_numbers",
+      "b": "powers_of_two",
+      "scores": {
+        "actions": 0.0,
+        "camera": 0.0,
+        "timing": 0.2
+      },
+      "near_clone": false
+    },
+    {
+      "a": "triangular_numbers",
+      "b": "difference_of_squares",
+      "scores": {
+        "actions": 0.1,
+        "camera": 1.0,
+        "timing": 0.2
+      },
+      "near_clone": false
+    },
+    {
+      "a": "powers_of_two",
+      "b": "difference_of_squares",
+      "scores": {
+        "actions": 0.1429,
+        "camera": 0.0,
+        "timing": 0.0
+      },
+      "near_clone": false
+    }
+  ]
+}

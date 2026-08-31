@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "checks": {
+    "story_not_dominant": true,
+    "hook_not_dominant": true,
+    "opening_reported": true,
+    "no_strong_duplicates": true
+  },
+  "story_archetypes": {
+    "LOCAL_TO_GLOBAL": 1,
+    "VISUAL_PARADOX": 2,
+    "MISCONCEPTION_REVERSAL": 3,
+    "INVARIANT_HUNT": 1,
+    "CONSTRUCTION_REVEAL": 1,
+    "FAMILIAR_TO_IMPOSSIBLE": 1,
+    "PATTERN_TO_RULE": 1
+  },
+  "hook_archetypes": {
+    "IMPOSSIBLE_MOTION": 3,
+    "CONTRADICTION": 5,
+    "HIDDEN_MECHANISM": 1,
+    "PATTERN_PAYOFF": 1
+  },
+  "opening_strategies": {
+    "ZOOM_INTO_PATTERN": 1,
+    "PREDICT_THEN_REVEAL": 2,
+    "COUNTEREXAMPLE": 3,
+    "COMPARE": 2,
+    "ZOOM_OUT_REVEAL": 1,
+    "ESCALATE_SEQUENCE": 1
+  },
+  "near_duplicates": []
+}

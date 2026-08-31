@@ -1,0 +1,56 @@
+{
+  "audience": "curious general audience",
+  "candidate_id": "candidate.powers_of_two_sum.1",
+  "capability_requirements": [
+    "STACKED_BARS",
+    "SEQUENCE_ESCALATION",
+    "AREA_ACCUMULATION",
+    "NUMBER_LABELS",
+    "EQUATION_TRANSFORM"
+  ],
+  "explanation_goal": "compare changing states while tracking one stable quantity: Accumulated doubling blocks are one unit short of the next power of two.",
+  "formula_load": 0.42,
+  "hook_promise": "Everything moves. What stays unchanged?",
+  "knowledge_floor": "none",
+  "math_claim_ids": [
+    "claim.powers_of_two_sum.core"
+  ],
+  "narration_load": 0.22857142857142856,
+  "phenomenon_id": "phenomenon.powers_of_two_sum.v1",
+  "proof_goal": "identify and formalize the invariant: sum(k=0..n-1,2^k)=2^n-1",
+  "reject_reasons": [],
+  "schema_version": "1.0",
+  "scores": {
+    "audience_breadth": 8.0,
+    "capability_fit": 10.0,
+    "hookability": 6.0,
+    "knowledge_floor": 7.0,
+    "math_confidence": 7.0,
+    "payoff_strength": 7.2,
+    "penalties": -2.561,
+    "proof_compactness": 8.7,
+    "silent_comprehensibility": 7.25,
+    "surprise": 5.5,
+    "total": 78.414,
+    "visualizability": 14.325
+  },
+  "seed": 42,
+  "source_fact_ids": [
+    "fact.powers_of_two_sum.core"
+  ],
+  "status": "full_render_ready",
+  "story_archetype": "INVARIANT_HUNT",
+  "suggested_hook_archetypes": [
+    "IMPOSSIBLE_MOTION",
+    "CONTRADICTION"
+  ],
+  "target_duration_seconds": 20.0,
+  "visual_complexity": 0.55,
+  "visual_strategy_sequence": [
+    "COMPARE",
+    "TRACK_INVARIANT",
+    "ASSEMBLE",
+    "PAYOFF_TRANSFORM"
+  ],
+  "working_title": "Everything moves. What stays unchanged"
+}

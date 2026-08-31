@@ -1,0 +1,202 @@
+[
+  {
+    "topic_id": "topic.odd_squares_declarative",
+    "ordered_candidate_ids": [
+      "candidate.odd_squares_declarative.3",
+      "candidate.odd_squares_declarative.1",
+      "candidate.odd_squares_declarative.2"
+    ],
+    "winner": "candidate.odd_squares_declarative.3",
+    "wins": {
+      "candidate.odd_squares_declarative.1": 1,
+      "candidate.odd_squares_declarative.2": 0,
+      "candidate.odd_squares_declarative.3": 2
+    },
+    "scores": [
+      79.125,
+      78.051,
+      78.051
+    ],
+    "tie_break": "pairwise wins, absolute score, production cost, candidate_id"
+  },
+  {
+    "topic_id": "topic.geometric_series_half",
+    "ordered_candidate_ids": [
+      "candidate.geometric_series_half.2",
+      "candidate.geometric_series_half.1",
+      "candidate.geometric_series_half.3"
+    ],
+    "winner": "candidate.geometric_series_half.2",
+    "wins": {
+      "candidate.geometric_series_half.1": 1,
+      "candidate.geometric_series_half.2": 2,
+      "candidate.geometric_series_half.3": 0
+    },
+    "scores": [
+      88.621,
+      76.599,
+      76.82
+    ],
+    "tie_break": "pairwise wins, absolute score, production cost, candidate_id"
+  },
+  {
+    "topic_id": "topic.triangular_numbers_pairing",
+    "ordered_candidate_ids": [
+      "candidate.triangular_numbers_pairing.3",
+      "candidate.triangular_numbers_pairing.2",
+      "candidate.triangular_numbers_pairing.1"
+    ],
+    "winner": "candidate.triangular_numbers_pairing.3",
+    "wins": {
+      "candidate.triangular_numbers_pairing.1": 0,
+      "candidate.triangular_numbers_pairing.2": 1,
+      "candidate.triangular_numbers_pairing.3": 2
+    },
+    "scores": [
+      91.571,
+      90.872,
+      80.571
+    ],
+    "tie_break": "pairwise wins, absolute score, production cost, candidate_id"
+  },
+  {
+    "topic_id": "topic.powers_of_two_sum",
+    "ordered_candidate_ids": [
+      "candidate.powers_of_two_sum.1",
+      "candidate.powers_of_two_sum.3",
+      "candidate.powers_of_two_sum.2"
+    ],
+    "winner": "candidate.powers_of_two_sum.1",
+    "wins": {
+      "candidate.powers_of_two_sum.1": 2,
+      "candidate.powers_of_two_sum.2": 0,
+      "candidate.powers_of_two_sum.3": 1
+    },
+    "scores": [
+      78.414,
+      76.862,
+      75.737
+    ],
+    "tie_break": "pairwise wins, absolute score, production cost, candidate_id"
+  },
+  {
+    "topic_id": "topic.difference_of_squares",
+    "ordered_candidate_ids": [
+      "candidate.difference_of_squares.1",
+      "candidate.difference_of_squares.3",
+      "candidate.difference_of_squares.2"
+    ],
+    "winner": "candidate.difference_of_squares.1",
+    "wins": {
+      "candidate.difference_of_squares.1": 2,
+      "candidate.difference_of_squares.2": 0,
+      "candidate.difference_of_squares.3": 1
+    },
+    "scores": [
+      90.819,
+      90.392,
+      80.62
+    ],
+    "tie_break": "pairwise wins, absolute score, production cost, candidate_id"
+  },
+  {
+    "topic_id": "topic.pythagorean_rearrangement",
+    "ordered_candidate_ids": [
+      "candidate.pythagorean_rearrangement.1",
+      "candidate.pythagorean_rearrangement.2",
+      "candidate.pythagorean_rearrangement.3"
+    ],
+    "winner": "candidate.pythagorean_rearrangement.1",
+    "wins": {
+      "candidate.pythagorean_rearrangement.1": 2,
+      "candidate.pythagorean_rearrangement.2": 1,
+      "candidate.pythagorean_rearrangement.3": 0
+    },
+    "scores": [
+      59.514,
+      59.838,
+      59.566
+    ],
+    "tie_break": "pairwise wins, absolute score, production cost, candidate_id"
+  },
+  {
+    "topic_id": "topic.sinx_over_x_limit",
+    "ordered_candidate_ids": [
+      "candidate.sinx_over_x_limit.3",
+      "candidate.sinx_over_x_limit.1",
+      "candidate.sinx_over_x_limit.2"
+    ],
+    "winner": "candidate.sinx_over_x_limit.3",
+    "wins": {
+      "candidate.sinx_over_x_limit.1": 1,
+      "candidate.sinx_over_x_limit.2": 0,
+      "candidate.sinx_over_x_limit.3": 2
+    },
+    "scores": [
+      53.295,
+      52.119,
+      51.472
+    ],
+    "tie_break": "pairwise wins, absolute score, production cost, candidate_id"
+  },
+  {
+    "topic_id": "topic.complex_multiplication_rotation",
+    "ordered_candidate_ids": [
+      "candidate.complex_multiplication_rotation.1",
+      "candidate.complex_multiplication_rotation.2",
+      "candidate.complex_multiplication_rotation.3"
+    ],
+    "winner": "candidate.complex_multiplication_rotation.1",
+    "wins": {
+      "candidate.complex_multiplication_rotation.1": 2,
+      "candidate.complex_multiplication_rotation.2": 1,
+      "candidate.complex_multiplication_rotation.3": 0
+    },
+    "scores": [
+      61.125,
+      60.478,
+      61.176
+    ],
+    "tie_break": "pairwise wins, absolute score, production cost, candidate_id"
+  },
+  {
+    "topic_id": "topic.monty_hall",
+    "ordered_candidate_ids": [
+      "candidate.monty_hall.2",
+      "candidate.monty_hall.1",
+      "candidate.monty_hall.3"
+    ],
+    "winner": "candidate.monty_hall.2",
+    "wins": {
+      "candidate.monty_hall.1": 1,
+      "candidate.monty_hall.2": 2,
+      "candidate.monty_hall.3": 0
+    },
+    "scores": [
+      64.097,
+      53.2,
+      52.296
+    ],
+    "tie_break": "pairwise wins, absolute score, production cost, candidate_id"
+  },
+  {
+    "topic_id": "topic.eigenvector_direction",
+    "ordered_candidate_ids": [
+      "candidate.eigenvector_direction.1",
+      "candidate.eigenvector_direction.3",
+      "candidate.eigenvector_direction.2"
+    ],
+    "winner": "candidate.eigenvector_direction.1",
+    "wins": {
+      "candidate.eigenvector_direction.1": 2,
+      "candidate.eigenvector_direction.2": 0,
+      "candidate.eigenvector_direction.3": 1
+    },
+    "scores": [
+      63.634,
+      63.582,
+      53.435
+    ],
+    "tie_break": "pairwise wins, absolute score, production cost, candidate_id"
+  }
+]

@@ -1,0 +1,205 @@
+{
+  "status": "PASS",
+  "policy": {
+    "first_event_max_seconds": 0.8,
+    "static_warning_seconds": 1.5,
+    "static_fail_seconds": 2.2,
+    "max_warning_intervals": 1,
+    "event_window_seconds": 3.0,
+    "strong_event_max_seconds": 5.0,
+    "formula_order": "intuition_first"
+  },
+  "checks": {
+    "first_event": true,
+    "strong_event_early": true,
+    "static_hard_limit": true,
+    "static_warning_budget": true,
+    "event_density": true,
+    "formula_timing": true,
+    "trace_complete": true,
+    "payoff_distinct": true,
+    "silent_comprehensibility": true
+  },
+  "meaningful_event_count": 13,
+  "meaningful_events_per_second": 0.453,
+  "first_meaningful_event_time": 0.432,
+  "strongest_event_time": 0.432,
+  "max_static_interval": 1.0,
+  "static_intervals": [
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "duration": 1.0
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "duration": 1.0
+    },
+    {
+      "start": 23.5,
+      "end": 24.5,
+      "duration": 1.0
+    },
+    {
+      "start": 25.5,
+      "end": 26.5,
+      "duration": 1.0
+    }
+  ],
+  "camera_action_count": 2,
+  "hero_scale_variation": 0,
+  "composition_change_count": 1,
+  "formula_first_violations": [],
+  "narration_screen_redundancy_flags": [],
+  "payoff_frame_difference": 15.649,
+  "proof_frame_difference": 17.5,
+  "hook_to_proof_visual_change": 21.021,
+  "silent_comprehensibility_checks": true,
+  "missing_trace_events": [],
+  "semantic_event_timeline": [
+    {
+      "event_id": "00_hook.event.1",
+      "beat_id": "00_hook",
+      "event_type": "ENTITY_APPEAR",
+      "time": 0.43174999999999997,
+      "importance": 5,
+      "targets": [
+        "stairs"
+      ],
+      "purpose": "counterexample derived from MISCONCEPTION_REVERSAL"
+    },
+    {
+      "event_id": "00_hook.event.2",
+      "beat_id": "00_hook",
+      "event_type": "ATTENTION_CHANGE",
+      "time": 4.9961,
+      "importance": 3,
+      "targets": [
+        "stairs"
+      ],
+      "purpose": "paced attention for counterexample"
+    },
+    {
+      "event_id": "01_setup.event.1",
+      "beat_id": "01_setup",
+      "event_type": "FORMULA_TRANSFORM",
+      "time": 6.7702,
+      "importance": 4,
+      "targets": [
+        "stairs"
+      ],
+      "purpose": "compare derived from MISCONCEPTION_REVERSAL"
+    },
+    {
+      "event_id": "01_setup.event.2",
+      "beat_id": "01_setup",
+      "event_type": "ENTITY_APPEAR",
+      "time": 10.546800000000001,
+      "importance": 4,
+      "targets": [
+        "mirror"
+      ],
+      "purpose": "compare derived from MISCONCEPTION_REVERSAL"
+    },
+    {
+      "event_id": "01_setup.event.3",
+      "beat_id": "01_setup",
+      "event_type": "ATTENTION_CHANGE",
+      "time": 12.845600000000001,
+      "importance": 3,
+      "targets": [
+        "stairs"
+      ],
+      "purpose": "paced attention for compare"
+    },
+    {
+      "event_id": "02_mechanism.event.1",
+      "beat_id": "02_mechanism",
+      "event_type": "ASSEMBLY",
+      "time": 14.671800000000001,
+      "importance": 4,
+      "targets": [
+        "stairs"
+      ],
+      "purpose": "track_invariant derived from MISCONCEPTION_REVERSAL"
+    },
+    {
+      "event_id": "02_mechanism.event.2",
+      "beat_id": "02_mechanism",
+      "event_type": "ATTENTION_CHANGE",
+      "time": 16.439000000000004,
+      "importance": 4,
+      "targets": [
+        "mirror"
+      ],
+      "purpose": "track_invariant derived from MISCONCEPTION_REVERSAL"
+    },
+    {
+      "event_id": "02_mechanism.event.3",
+      "beat_id": "02_mechanism",
+      "event_type": "ATTENTION_CHANGE",
+      "time": 17.228600000000004,
+      "importance": 3,
+      "targets": [
+        "stairs"
+      ],
+      "purpose": "paced attention for track_invariant"
+    },
+    {
+      "event_id": "03_proof.event.1",
+      "beat_id": "03_proof",
+      "event_type": "ATTENTION_CHANGE",
+      "time": 21.385800000000003,
+      "importance": 4,
+      "targets": [
+        "stairs"
+      ],
+      "purpose": "transform_proof derived from MISCONCEPTION_REVERSAL"
+    },
+    {
+      "event_id": "03_proof.event.2",
+      "beat_id": "03_proof",
+      "event_type": "ATTENTION_CHANGE",
+      "time": 23.138600000000004,
+      "importance": 3,
+      "targets": [
+        "stairs"
+      ],
+      "purpose": "paced attention for transform_proof"
+    },
+    {
+      "event_id": "04_payoff.event.1",
+      "beat_id": "04_payoff",
+      "event_type": "ENTITY_APPEAR",
+      "time": 24.8628,
+      "importance": 5,
+      "targets": [
+        "formula"
+      ],
+      "purpose": "transform_proof derived from MISCONCEPTION_REVERSAL"
+    },
+    {
+      "event_id": "04_payoff.event.2",
+      "beat_id": "04_payoff",
+      "event_type": "ATTENTION_CHANGE",
+      "time": 26.935200000000002,
+      "importance": 5,
+      "targets": [
+        "mirror"
+      ],
+      "purpose": "transform_proof derived from MISCONCEPTION_REVERSAL"
+    },
+    {
+      "event_id": "04_payoff.event.3",
+      "beat_id": "04_payoff",
+      "event_type": "ATTENTION_CHANGE",
+      "time": 28.065600000000003,
+      "importance": 3,
+      "targets": [
+        "stairs"
+      ],
+      "purpose": "paced attention for transform_proof"
+    }
+  ]
+}

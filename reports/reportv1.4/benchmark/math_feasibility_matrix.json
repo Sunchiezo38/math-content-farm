@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "odd_squares_declarative",
+    "claim": "sum(k=1..n,2k-1)=n^2",
+    "verifier": "verify_odd_sum",
+    "status": "VERIFIED",
+    "full_render_blocked": false
+  },
+  {
+    "slug": "geometric_series_half",
+    "claim": "sum(k=1..n,1/2^k)=1-1/2^n",
+    "verifier": "verify_geometric_half_sum",
+    "status": "VERIFIED",
+    "full_render_blocked": false
+  },
+  {
+    "slug": "triangular_numbers_pairing",
+    "claim": "sum(k=1..n,k)=n(n+1)/2",
+    "verifier": "verify_triangular_sum",
+    "status": "VERIFIED",
+    "full_render_blocked": false
+  },
+  {
+    "slug": "powers_of_two_sum",
+    "claim": "sum(k=0..n-1,2^k)=2^n-1",
+    "verifier": "verify_powers_two_sum",
+    "status": "VERIFIED",
+    "full_render_blocked": false
+  },
+  {
+    "slug": "difference_of_squares",
+    "claim": "n^2-(n-1)^2=2n-1",
+    "verifier": "verify_odd_difference",
+    "status": "VERIFIED",
+    "full_render_blocked": false
+  },
+  {
+    "slug": "pythagorean_rearrangement",
+    "claim": "a^2+b^2=c^2",
+    "verifier": "needs_verifier",
+    "status": "NEEDS_VERIFIER",
+    "full_render_blocked": true
+  },
+  {
+    "slug": "sinx_over_x_limit",
+    "claim": "lim(x->0)sin(x)/x=1",
+    "verifier": "needs_verifier",
+    "status": "NEEDS_VERIFIER",
+    "full_render_blocked": true
+  },
+  {
+    "slug": "complex_multiplication_rotation",
+    "claim": "i(x+iy)=-y+ix",
+    "verifier": "needs_verifier",
+    "status": "NEEDS_VERIFIER",
+    "full_render_blocked": true
+  },
+  {
+    "slug": "monty_hall",
+    "claim": "P(switch wins)=2/3",
+    "verifier": "needs_verifier",
+    "status": "NEEDS_VERIFIER",
+    "full_render_blocked": true
+  },
+  {
+    "slug": "eigenvector_direction",
+    "claim": "Av=lambda v",
+    "verifier": "needs_verifier",
+    "status": "NEEDS_VERIFIER",
+    "full_render_blocked": true
+  }
+]

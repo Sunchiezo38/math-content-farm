@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "thresholds": {
+    "font_size": 32,
+    "stroke_width": 2,
+    "hero_width": 0.35
+  },
+  "checks": {
+    "minimum_label_font_size": true,
+    "minimum_stroke_width": true,
+    "equation_rendered_height": true,
+    "object_scale": true,
+    "no_persistent_tiny_detail": true
+  }
+}

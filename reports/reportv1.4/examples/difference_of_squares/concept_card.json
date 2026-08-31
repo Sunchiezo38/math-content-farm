@@ -1,0 +1,51 @@
+{
+  "audience": "curious general audience",
+  "canonical_claim_ids": [
+    "claim.difference_of_squares.core"
+  ],
+  "concept_id": "concept.difference_of_squares.director.v1",
+  "difficulty": "introductory",
+  "hook_archetypes_allowed": [
+    "CONTRADICTION",
+    "IMPOSSIBLE_MOTION",
+    "QUESTION",
+    "HIDDEN_MECHANISM",
+    "PATTERN_PAYOFF"
+  ],
+  "hook_material": {
+    "central_question": "The obvious answer is wrong: Что остаётся между соседними квадратами?",
+    "familiar_object": "Разность квадратов — нечётная рамка",
+    "forbidden_phrases": [],
+    "mechanism_hint": "show the intuitive mistake and a decisive counterexample: Removing consecutive squares leaves an odd L-layer.",
+    "pattern_sequence": "replace intuition with the correct invariant: n^2-(n-1)^2=2n-1",
+    "schema_version": "1.0",
+    "surprising_claim": "n² − (n−1)² = 2n−1",
+    "visual_payoff": "n² − (n−1)² = 2n−1"
+  },
+  "language": "ru",
+  "loop_strategy": "visual callback",
+  "math_verifier_ids": [
+    "verify_odd_difference"
+  ],
+  "narration_style": "concise documentary Russian",
+  "one_sentence_idea": "Removing consecutive squares leaves an odd L-layer.",
+  "preferred_primitive_tags": [
+    "HeroGeometry",
+    "MathLabel"
+  ],
+  "recipe_id": "declarative_v1",
+  "schema_version": "1.0",
+  "seed": 42,
+  "slug": "difference_of_squares",
+  "source_notes": "lineage:topic.difference_of_squares>research.difference_of_squares.v1>phenomenon.difference_of_squares.v1>candidate.difference_of_squares.1",
+  "status": "verified",
+  "target_duration_seconds": 18.0,
+  "title": "The obvious answer is wrong: Что остаётся между соседними квадратами",
+  "topic_tags": [
+    "algebra",
+    "content-director-v1.1"
+  ],
+  "visual_affordances": [
+    "remove inner square and expose L-layer"
+  ]
+}

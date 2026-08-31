@@ -1,0 +1,180 @@
+{
+  "scene_spec_id": "scene.difference.v2",
+  "concept_id": "concept.difference_of_squares.director.v1",
+  "entities": [
+    {
+      "entity_id": "outer",
+      "type": "GRID",
+      "geometry": {
+        "rows": 5,
+        "columns": 5,
+        "cell_size": 1.2
+      },
+      "position": [
+        0,
+        0.2
+      ],
+      "style": {
+        "fill_color": "#53B8FF",
+        "fill_opacity": 0.86,
+        "stroke_color": "#FFFFFF",
+        "stroke_width": 4
+      },
+      "semantic_role": "hero outer square",
+      "initial_visibility": false,
+      "intended_bounds": [
+        0.19,
+        0.2,
+        0.81,
+        0.7
+      ]
+    },
+    {
+      "entity_id": "inner",
+      "type": "RECT",
+      "geometry": {
+        "width": 4.6,
+        "height": 4.6
+      },
+      "position": [
+        -0.575,
+        0.775
+      ],
+      "style": {
+        "fill_color": "#07090D",
+        "fill_opacity": 1,
+        "stroke_color": "#FF5C7A",
+        "stroke_width": 6
+      },
+      "semantic_role": "removed inner square",
+      "initial_visibility": false,
+      "intended_bounds": [
+        0.15,
+        0.21,
+        0.76,
+        0.62
+      ]
+    },
+    {
+      "entity_id": "formula",
+      "type": "MATH_TEXT",
+      "geometry": {
+        "text": "n^2 - (n-1)^2 = 2n - 1",
+        "font_size": 48
+      },
+      "position": [
+        0,
+        -3.1
+      ],
+      "style": {
+        "fill_color": "#FFD84D",
+        "stroke_color": "#FFD84D",
+        "stroke_width": 2
+      },
+      "semantic_role": "payoff equation",
+      "initial_visibility": false,
+      "intended_bounds": [
+        0.08,
+        0.78,
+        0.92,
+        0.87
+      ]
+    }
+  ],
+  "groups": {},
+  "initial_camera": {},
+  "constraints": {
+    "max_objects": 32
+  },
+  "formulas": [],
+  "actions": [
+    {
+      "beat": 0,
+      "action_type": "create",
+      "entity_id": "outer",
+      "relative_start": 0.05,
+      "duration": 1
+    },
+    {
+      "beat": 0,
+      "action_type": "pulse",
+      "entity_id": "outer",
+      "relative_start": 0.62,
+      "duration": 0.7,
+      "params": {
+        "factor": 1.06
+      }
+    },
+    {
+      "beat": 1,
+      "action_type": "reveal",
+      "entity_id": "inner",
+      "relative_start": 0.12,
+      "duration": 0.8
+    },
+    {
+      "beat": 1,
+      "action_type": "highlight",
+      "entity_id": "inner",
+      "relative_start": 0.62,
+      "duration": 0.8,
+      "params": {
+        "color": "#FF5C7A"
+      }
+    },
+    {
+      "beat": 2,
+      "action_type": "CAMERA_ZOOM_IN",
+      "entity_id": "outer",
+      "relative_start": 0.12,
+      "duration": 0.8,
+      "params": {
+        "factor": 0.86
+      }
+    },
+    {
+      "beat": 2,
+      "action_type": "recolor",
+      "entity_id": "outer",
+      "relative_start": 0.62,
+      "duration": 0.8,
+      "params": {
+        "color": "#FFD84D"
+      }
+    },
+    {
+      "beat": 3,
+      "action_type": "fade_out",
+      "entity_id": "inner",
+      "relative_start": 0.15,
+      "duration": 0.8
+    },
+    {
+      "beat": 3,
+      "action_type": "CAMERA_RESET",
+      "entity_id": "outer",
+      "relative_start": 0.65,
+      "duration": 0.8
+    },
+    {
+      "beat": 4,
+      "action_type": "reveal",
+      "entity_id": "formula",
+      "relative_start": 0.12,
+      "duration": 0.8
+    },
+    {
+      "beat": 4,
+      "action_type": "pulse",
+      "entity_id": "outer",
+      "relative_start": 0.62,
+      "duration": 0.8,
+      "params": {
+        "factor": 1.1
+      }
+    }
+  ],
+  "metadata": {
+    "opening": "subtractive reveal"
+  }
+}

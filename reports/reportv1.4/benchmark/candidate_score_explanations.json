@@ -1,0 +1,512 @@
+[
+  {
+    "candidate_id": "candidate.odd_squares_declarative.1",
+    "dimensions": {
+      "hookability": 5.25,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.489,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.413,
+      "total": 78.051
+    }
+  },
+  {
+    "candidate_id": "candidate.odd_squares_declarative.2",
+    "dimensions": {
+      "hookability": 5.25,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.489,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.413,
+      "total": 78.051
+    }
+  },
+  {
+    "candidate_id": "candidate.odd_squares_declarative.3",
+    "dimensions": {
+      "hookability": 6.375,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.489,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.464,
+      "total": 79.125
+    }
+  },
+  {
+    "candidate_id": "candidate.geometric_series_half.1",
+    "dimensions": {
+      "hookability": 6.375,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 4.769,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.27,
+      "total": 76.599
+    }
+  },
+  {
+    "candidate_id": "candidate.geometric_series_half.2",
+    "dimensions": {
+      "hookability": 15,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 4.769,
+      "surprise": 9.0,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.373,
+      "total": 88.621
+    }
+  },
+  {
+    "candidate_id": "candidate.geometric_series_half.3",
+    "dimensions": {
+      "hookability": 6.75,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 4.769,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.424,
+      "total": 76.82
+    }
+  },
+  {
+    "candidate_id": "candidate.triangular_numbers_pairing.1",
+    "dimensions": {
+      "hookability": 7.5,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.607,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.261,
+      "total": 80.571
+    }
+  },
+  {
+    "candidate_id": "candidate.triangular_numbers_pairing.2",
+    "dimensions": {
+      "hookability": 14.25,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.607,
+      "surprise": 9.0,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.21,
+      "total": 90.872
+    }
+  },
+  {
+    "candidate_id": "candidate.triangular_numbers_pairing.3",
+    "dimensions": {
+      "hookability": 15,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.607,
+      "surprise": 9.0,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.261,
+      "total": 91.571
+    }
+  },
+  {
+    "candidate_id": "candidate.powers_of_two_sum.1",
+    "dimensions": {
+      "hookability": 6.0,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.25,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.561,
+      "total": 78.414
+    }
+  },
+  {
+    "candidate_id": "candidate.powers_of_two_sum.2",
+    "dimensions": {
+      "hookability": 3.375,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.25,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.613,
+      "total": 75.737
+    }
+  },
+  {
+    "candidate_id": "candidate.powers_of_two_sum.3",
+    "dimensions": {
+      "hookability": 4.5,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.25,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.613,
+      "total": 76.862
+    }
+  },
+  {
+    "candidate_id": "candidate.difference_of_squares.1",
+    "dimensions": {
+      "hookability": 14.625,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.25,
+      "surprise": 9.0,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.281,
+      "total": 90.819
+    }
+  },
+  {
+    "candidate_id": "candidate.difference_of_squares.2",
+    "dimensions": {
+      "hookability": 7.875,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.25,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.23,
+      "total": 80.62
+    }
+  },
+  {
+    "candidate_id": "candidate.difference_of_squares.3",
+    "dimensions": {
+      "hookability": 14.25,
+      "visualizability": 14.325,
+      "silent_comprehensibility": 7.25,
+      "surprise": 9.0,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 10,
+      "math_confidence": 7,
+      "penalties": -2.333,
+      "total": 90.392
+    }
+  },
+  {
+    "candidate_id": "candidate.pythagorean_rearrangement.1",
+    "dimensions": {
+      "hookability": 7.5,
+      "visualizability": 7.838,
+      "silent_comprehensibility": 4.769,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 3.0,
+      "math_confidence": 2.1,
+      "penalties": -2.093,
+      "total": 59.514
+    }
+  },
+  {
+    "candidate_id": "candidate.pythagorean_rearrangement.2",
+    "dimensions": {
+      "hookability": 7.875,
+      "visualizability": 7.838,
+      "silent_comprehensibility": 4.769,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 3.0,
+      "math_confidence": 2.1,
+      "penalties": -2.144,
+      "total": 59.838
+    }
+  },
+  {
+    "candidate_id": "candidate.pythagorean_rearrangement.3",
+    "dimensions": {
+      "hookability": 7.5,
+      "visualizability": 7.838,
+      "silent_comprehensibility": 4.769,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 3.0,
+      "math_confidence": 2.1,
+      "penalties": -2.041,
+      "total": 59.566
+    }
+  },
+  {
+    "candidate_id": "candidate.sinx_over_x_limit.1",
+    "dimensions": {
+      "hookability": 6.75,
+      "visualizability": 3.713,
+      "silent_comprehensibility": 5.0,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 0,
+      "math_confidence": 2.1,
+      "penalties": -1.844,
+      "total": 52.119
+    }
+  },
+  {
+    "candidate_id": "candidate.sinx_over_x_limit.2",
+    "dimensions": {
+      "hookability": 6.0,
+      "visualizability": 3.713,
+      "silent_comprehensibility": 5.0,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 0,
+      "math_confidence": 2.1,
+      "penalties": -1.741,
+      "total": 51.472
+    }
+  },
+  {
+    "candidate_id": "candidate.sinx_over_x_limit.3",
+    "dimensions": {
+      "hookability": 7.875,
+      "visualizability": 3.713,
+      "silent_comprehensibility": 5.0,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 0,
+      "math_confidence": 2.1,
+      "penalties": -1.793,
+      "total": 53.295
+    }
+  },
+  {
+    "candidate_id": "candidate.complex_multiplication_rotation.1",
+    "dimensions": {
+      "hookability": 6.75,
+      "visualizability": 9.213,
+      "silent_comprehensibility": 4.846,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 4.0,
+      "math_confidence": 2.1,
+      "penalties": -2.184,
+      "total": 61.125
+    }
+  },
+  {
+    "candidate_id": "candidate.complex_multiplication_rotation.2",
+    "dimensions": {
+      "hookability": 6.0,
+      "visualizability": 9.213,
+      "silent_comprehensibility": 4.846,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 4.0,
+      "math_confidence": 2.1,
+      "penalties": -2.081,
+      "total": 60.478
+    }
+  },
+  {
+    "candidate_id": "candidate.complex_multiplication_rotation.3",
+    "dimensions": {
+      "hookability": 6.75,
+      "visualizability": 9.213,
+      "silent_comprehensibility": 4.846,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 4.0,
+      "math_confidence": 2.1,
+      "penalties": -2.133,
+      "total": 61.176
+    }
+  },
+  {
+    "candidate_id": "candidate.monty_hall.1",
+    "dimensions": {
+      "hookability": 7.5,
+      "visualizability": 3.713,
+      "silent_comprehensibility": 5.077,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 0,
+      "math_confidence": 2.1,
+      "penalties": -1.59,
+      "total": 53.2
+    }
+  },
+  {
+    "candidate_id": "candidate.monty_hall.2",
+    "dimensions": {
+      "hookability": 15,
+      "visualizability": 3.713,
+      "silent_comprehensibility": 5.077,
+      "surprise": 9.0,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 0,
+      "math_confidence": 2.1,
+      "penalties": -1.693,
+      "total": 64.097
+    }
+  },
+  {
+    "candidate_id": "candidate.monty_hall.3",
+    "dimensions": {
+      "hookability": 6.75,
+      "visualizability": 3.713,
+      "silent_comprehensibility": 5.077,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 0,
+      "math_confidence": 2.1,
+      "penalties": -1.744,
+      "total": 52.296
+    }
+  },
+  {
+    "candidate_id": "candidate.eigenvector_direction.1",
+    "dimensions": {
+      "hookability": 14.625,
+      "visualizability": 3.713,
+      "silent_comprehensibility": 5.077,
+      "surprise": 9.0,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 0,
+      "math_confidence": 2.1,
+      "penalties": -1.781,
+      "total": 63.634
+    }
+  },
+  {
+    "candidate_id": "candidate.eigenvector_direction.2",
+    "dimensions": {
+      "hookability": 7.875,
+      "visualizability": 3.713,
+      "silent_comprehensibility": 5.077,
+      "surprise": 5.5,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 0,
+      "math_confidence": 2.1,
+      "penalties": -1.73,
+      "total": 53.435
+    }
+  },
+  {
+    "candidate_id": "candidate.eigenvector_direction.3",
+    "dimensions": {
+      "hookability": 14.625,
+      "visualizability": 3.713,
+      "silent_comprehensibility": 5.077,
+      "surprise": 9.0,
+      "proof_compactness": 8.7,
+      "audience_breadth": 8,
+      "knowledge_floor": 7,
+      "payoff_strength": 7.2,
+      "capability_fit": 0,
+      "math_confidence": 2.1,
+      "penalties": -1.833,
+      "total": 63.582
+    }
+  }
+]

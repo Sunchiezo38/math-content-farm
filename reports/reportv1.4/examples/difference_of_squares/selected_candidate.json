@@ -1,0 +1,54 @@
+{
+  "audience": "curious general audience",
+  "candidate_id": "candidate.difference_of_squares.1",
+  "capability_requirements": [
+    "GRID_CELLS",
+    "LAYER_DECOMPOSITION",
+    "HIGHLIGHT_REGION"
+  ],
+  "explanation_goal": "show the intuitive mistake and a decisive counterexample: Removing consecutive squares leaves an odd L-layer.",
+  "formula_load": 0.42,
+  "hook_promise": "The obvious answer is wrong: Что остаётся между соседними квадратами?",
+  "knowledge_floor": "none",
+  "math_claim_ids": [
+    "claim.difference_of_squares.core"
+  ],
+  "narration_load": 0.22857142857142856,
+  "phenomenon_id": "phenomenon.difference_of_squares.v1",
+  "proof_goal": "replace intuition with the correct invariant: n^2-(n-1)^2=2n-1",
+  "reject_reasons": [],
+  "schema_version": "1.0",
+  "scores": {
+    "audience_breadth": 8.0,
+    "capability_fit": 10.0,
+    "hookability": 14.625,
+    "knowledge_floor": 7.0,
+    "math_confidence": 7.0,
+    "payoff_strength": 7.2,
+    "penalties": -2.281,
+    "proof_compactness": 8.7,
+    "silent_comprehensibility": 7.25,
+    "surprise": 9.0,
+    "total": 90.819,
+    "visualizability": 14.325
+  },
+  "seed": 42,
+  "source_fact_ids": [
+    "fact.difference_of_squares.core"
+  ],
+  "status": "full_render_ready",
+  "story_archetype": "MISCONCEPTION_REVERSAL",
+  "suggested_hook_archetypes": [
+    "CONTRADICTION",
+    "PATTERN_PAYOFF"
+  ],
+  "target_duration_seconds": 18.0,
+  "visual_complexity": 0.41000000000000003,
+  "visual_strategy_sequence": [
+    "COUNTEREXAMPLE",
+    "COMPARE",
+    "TRACK_INVARIANT",
+    "TRANSFORM_PROOF"
+  ],
+  "working_title": "The obvious answer is wrong: Что остаётся между соседними квадратами"
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "first_second_max_mad": 3.2489,
+  "timeline_pair_mad": [
+    6.5726,
+    5.2879,
+    11.9519,
+    12.2491,
+    13.8968,
+    2.7063,
+    1.435
+  ],
+  "longest_near_static_seconds": 1.0,
+  "static_detection_threshold_seconds": 0.7,
+  "flagged_near_static_intervals": [
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "duration": 1.0
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "duration": 1.0
+    },
+    {
+      "start": 23.5,
+      "end": 24.5,
+      "duration": 1.0
+    },
+    {
+      "start": 25.5,
+      "end": 26.5,
+      "duration": 1.0
+    }
+  ],
+  "maximum_allowed_static_seconds": 2.2,
+  "maximum_warning_intervals": 1,
+  "checks": {
+    "first_second_motion": true,
+    "no_accidental_long_static": true,
+    "warning_interval_budget": true,
+    "timeline_distinct": true
+  }
+}

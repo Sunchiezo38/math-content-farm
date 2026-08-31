@@ -1,0 +1,1 @@
+Scores are weighted feature scores: hookability 15, visualizability 15, silent comprehension 10, surprise 10, proof compactness 10, audience breadth 8, knowledge floor 7, payoff 8, capability fit 10, math confidence 7, minus formula/narration/object penalties.

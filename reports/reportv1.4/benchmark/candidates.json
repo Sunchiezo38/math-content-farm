@@ -1,0 +1,1634 @@
+[
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.odd_squares_declarative.1",
+    "capability_requirements": [
+      "GRID_CELLS",
+      "NUMBER_LABELS",
+      "LAYER_ASSEMBLY",
+      "EQUATION_TRANSFORM",
+      "CAMERA_ZOOM"
+    ],
+    "explanation_goal": "start with the familiar object, then expose the contradiction: Successive odd L-layers build exact squares.",
+    "formula_load": 0.33999999999999997,
+    "hook_promise": "How can Нечётные слои квадрата possibly lead to 1 + 3 + 5 + ... + (2n-1) = n²?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.odd_squares_declarative.core"
+    ],
+    "narration_load": 0.2571428571428571,
+    "phenomenon_id": "phenomenon.odd_squares_declarative.v1",
+    "proof_goal": "resolve the apparent impossibility: sum(k=1..n,2k-1)=n^2",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 5.25,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.413,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.489,
+      "surprise": 5.5,
+      "total": 78.051,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.odd_squares_declarative.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "FAMILIAR_TO_IMPOSSIBLE",
+    "suggested_hook_archetypes": [
+      "IMPOSSIBLE_MOTION",
+      "CONTRADICTION"
+    ],
+    "target_duration_seconds": 20.0,
+    "visual_complexity": 0.55,
+    "visual_strategy_sequence": [
+      "COMPARE",
+      "ZOOM_INTO_PATTERN",
+      "TRANSFORM_PROOF",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "How can Нечётные слои квадрата possibly lead to 1 + 3 + 5 + ... + (2n-1) = n²"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.odd_squares_declarative.2",
+    "capability_requirements": [
+      "GRID_CELLS",
+      "NUMBER_LABELS",
+      "LAYER_ASSEMBLY",
+      "EQUATION_TRANSFORM",
+      "CAMERA_ZOOM"
+    ],
+    "explanation_goal": "show the completed object first and reconstruct it backwards: Successive odd L-layers build exact squares.",
+    "formula_load": 0.33999999999999997,
+    "hook_promise": "The finished result is 1 + 3 + 5 + ... + (2n-1) = n². How was it built?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.odd_squares_declarative.core"
+    ],
+    "narration_load": 0.2571428571428571,
+    "phenomenon_id": "phenomenon.odd_squares_declarative.v1",
+    "proof_goal": "prove the result through construction: sum(k=1..n,2k-1)=n^2",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 5.25,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.413,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.489,
+      "surprise": 5.5,
+      "total": 78.051,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.odd_squares_declarative.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "CONSTRUCTION_REVEAL",
+    "suggested_hook_archetypes": [
+      "HIDDEN_MECHANISM",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 20.0,
+    "visual_complexity": 0.55,
+    "visual_strategy_sequence": [
+      "ZOOM_OUT_REVEAL",
+      "DECOMPOSE",
+      "ASSEMBLE",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "The finished result is 1 + 3 + 5 + ... + (2n-1) = n². How was it built"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.odd_squares_declarative.3",
+    "capability_requirements": [
+      "GRID_CELLS",
+      "NUMBER_LABELS",
+      "LAYER_ASSEMBLY",
+      "EQUATION_TRANSFORM",
+      "CAMERA_ZOOM"
+    ],
+    "explanation_goal": "isolate one local mechanism and zoom back to the whole: Successive odd L-layers build exact squares.",
+    "formula_load": 0.33999999999999997,
+    "hook_promise": "Which tiny local move forces 1 + 3 + 5 + ... + (2n-1) = n²?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.odd_squares_declarative.core"
+    ],
+    "narration_load": 0.2857142857142857,
+    "phenomenon_id": "phenomenon.odd_squares_declarative.v1",
+    "proof_goal": "propagate the local rule globally: sum(k=1..n,2k-1)=n^2",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 6.375,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.464,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.489,
+      "surprise": 5.5,
+      "total": 79.125,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.odd_squares_declarative.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "LOCAL_TO_GLOBAL",
+    "suggested_hook_archetypes": [
+      "IMPOSSIBLE_MOTION",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 20.0,
+    "visual_complexity": 0.55,
+    "visual_strategy_sequence": [
+      "ZOOM_INTO_PATTERN",
+      "DECOMPOSE",
+      "ZOOM_OUT_REVEAL",
+      "TRANSFORM_PROOF"
+    ],
+    "working_title": "Which tiny local move forces 1 + 3 + 5 + ... + (2n-1) = n²"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.geometric_series_half.1",
+    "capability_requirements": [
+      "RECT_PARTITION",
+      "AREA_ACCUMULATION",
+      "CAMERA_ZOOM",
+      "EQUATION_TRANSFORM"
+    ],
+    "explanation_goal": "accumulate successive pieces while tracking what remains: Repeatedly taking half the remainder fills one whole.",
+    "formula_load": 0.38,
+    "hook_promise": "How close can repeated pieces get to 1/2 + 1/4 + 1/8 + ... = 1?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.geometric_series_half.core"
+    ],
+    "narration_load": 0.2,
+    "phenomenon_id": "phenomenon.geometric_series_half.v1",
+    "proof_goal": "turn the remainder into the proof: sum(k=1..n,1/2^k)=1-1/2^n",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 6.375,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.27,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 4.769,
+      "surprise": 5.5,
+      "total": 76.599,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.geometric_series_half.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "ACCUMULATION_TO_LIMIT",
+    "suggested_hook_archetypes": [
+      "PATTERN_PAYOFF",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 23.0,
+    "visual_complexity": 0.48000000000000004,
+    "visual_strategy_sequence": [
+      "ACCUMULATE",
+      "ESCALATE_SEQUENCE",
+      "ZOOM_INTO_PATTERN",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "How close can repeated pieces get to 1/2 + 1/4 + 1/8 + ... = 1"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.geometric_series_half.2",
+    "capability_requirements": [
+      "RECT_PARTITION",
+      "AREA_ACCUMULATION",
+      "CAMERA_ZOOM",
+      "EQUATION_TRANSFORM"
+    ],
+    "explanation_goal": "hold the contradictory state before revealing its missing structure: Repeatedly taking half the remainder fills one whole.",
+    "formula_load": 0.38,
+    "hook_promise": "This picture appears to contradict Половины заполняют целое. What is hidden?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.geometric_series_half.core"
+    ],
+    "narration_load": 0.2571428571428571,
+    "phenomenon_id": "phenomenon.geometric_series_half.v1",
+    "proof_goal": "remove the visual contradiction: sum(k=1..n,1/2^k)=1-1/2^n",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 15.0,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.373,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 4.769,
+      "surprise": 9.0,
+      "total": 88.621,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.geometric_series_half.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "VISUAL_PARADOX",
+    "suggested_hook_archetypes": [
+      "CONTRADICTION",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 23.0,
+    "visual_complexity": 0.48000000000000004,
+    "visual_strategy_sequence": [
+      "PREDICT_THEN_REVEAL",
+      "COUNTEREXAMPLE",
+      "DECOMPOSE",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "This picture appears to contradict Половины заполняют целое. What is hidden"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.geometric_series_half.3",
+    "capability_requirements": [
+      "RECT_PARTITION",
+      "AREA_ACCUMULATION",
+      "CAMERA_ZOOM",
+      "EQUATION_TRANSFORM"
+    ],
+    "explanation_goal": "escalate several spatial cases and compress them into one rule: Repeatedly taking half the remainder fills one whole.",
+    "formula_load": 0.38,
+    "hook_promise": "What compact rule explains this growing pattern?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.geometric_series_half.core"
+    ],
+    "narration_load": 0.2857142857142857,
+    "phenomenon_id": "phenomenon.geometric_series_half.v1",
+    "proof_goal": "generalize the repeated spatial mechanism: sum(k=1..n,1/2^k)=1-1/2^n",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 6.75,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.424,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 4.769,
+      "surprise": 5.5,
+      "total": 76.82,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.geometric_series_half.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "PATTERN_TO_RULE",
+    "suggested_hook_archetypes": [
+      "PATTERN_PAYOFF",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 23.0,
+    "visual_complexity": 0.48000000000000004,
+    "visual_strategy_sequence": [
+      "ESCALATE_SEQUENCE",
+      "ZOOM_INTO_PATTERN",
+      "TRACK_INVARIANT",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "What compact rule explains this growing pattern"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.triangular_numbers_pairing.1",
+    "capability_requirements": [
+      "GRID_CELLS",
+      "LAYER_ASSEMBLY",
+      "LAYER_DECOMPOSITION",
+      "EQUATION_TRANSFORM",
+      "CAMERA_ZOOM"
+    ],
+    "explanation_goal": "let the geometry transform directly into the relation: Two mirrored staircases form an n by n+1 rectangle.",
+    "formula_load": 0.3,
+    "hook_promise": "Can one rearrangement prove 1 + 2 + ... + n = n(n+1)/2?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.triangular_numbers_pairing.core"
+    ],
+    "narration_load": 0.22857142857142856,
+    "phenomenon_id": "phenomenon.triangular_numbers_pairing.v1",
+    "proof_goal": "make the final transform the proof: sum(k=1..n,k)=n(n+1)/2",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 7.5,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.261,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.607,
+      "surprise": 5.5,
+      "total": 80.571,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.triangular_numbers_pairing.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "TRANSFORM_TO_PROOF",
+    "suggested_hook_archetypes": [
+      "IMPOSSIBLE_MOTION",
+      "HIDDEN_MECHANISM"
+    ],
+    "target_duration_seconds": 22.0,
+    "visual_complexity": 0.55,
+    "visual_strategy_sequence": [
+      "ASSEMBLE",
+      "DECOMPOSE",
+      "TRANSFORM_PROOF",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "Can one rearrangement prove 1 + 2 + ... + n = n(n+1)/2"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.triangular_numbers_pairing.2",
+    "capability_requirements": [
+      "GRID_CELLS",
+      "LAYER_ASSEMBLY",
+      "LAYER_DECOMPOSITION",
+      "EQUATION_TRANSFORM",
+      "CAMERA_ZOOM"
+    ],
+    "explanation_goal": "invite a prediction before changing the construction: Two mirrored staircases form an n by n+1 rectangle.",
+    "formula_load": 0.3,
+    "hook_promise": "Predict the shape after the next move: Почему сумма 1+2+3 превращается в произведение?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.triangular_numbers_pairing.core"
+    ],
+    "narration_load": 0.2,
+    "phenomenon_id": "phenomenon.triangular_numbers_pairing.v1",
+    "proof_goal": "make the prediction test visible: sum(k=1..n,k)=n(n+1)/2",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 14.25,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.21,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.607,
+      "surprise": 9.0,
+      "total": 90.872,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.triangular_numbers_pairing.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "PREDICTION_CHALLENGE",
+    "suggested_hook_archetypes": [
+      "QUESTION",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 22.0,
+    "visual_complexity": 0.55,
+    "visual_strategy_sequence": [
+      "PREDICT_THEN_REVEAL",
+      "ESCALATE_SEQUENCE",
+      "ASSEMBLE",
+      "TRANSFORM_PROOF"
+    ],
+    "working_title": "Predict the shape after the next move: Почему сумма 1+2+3 превращается в произведение"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.triangular_numbers_pairing.3",
+    "capability_requirements": [
+      "GRID_CELLS",
+      "LAYER_ASSEMBLY",
+      "LAYER_DECOMPOSITION",
+      "EQUATION_TRANSFORM",
+      "CAMERA_ZOOM"
+    ],
+    "explanation_goal": "show the intuitive mistake and a decisive counterexample: Two mirrored staircases form an n by n+1 rectangle.",
+    "formula_load": 0.3,
+    "hook_promise": "The obvious answer is wrong: Почему сумма 1+2+3 превращается в произведение?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.triangular_numbers_pairing.core"
+    ],
+    "narration_load": 0.22857142857142856,
+    "phenomenon_id": "phenomenon.triangular_numbers_pairing.v1",
+    "proof_goal": "replace intuition with the correct invariant: sum(k=1..n,k)=n(n+1)/2",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 15.0,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.261,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.607,
+      "surprise": 9.0,
+      "total": 91.571,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.triangular_numbers_pairing.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "MISCONCEPTION_REVERSAL",
+    "suggested_hook_archetypes": [
+      "CONTRADICTION",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 22.0,
+    "visual_complexity": 0.55,
+    "visual_strategy_sequence": [
+      "COUNTEREXAMPLE",
+      "COMPARE",
+      "TRACK_INVARIANT",
+      "TRANSFORM_PROOF"
+    ],
+    "working_title": "The obvious answer is wrong: Почему сумма 1+2+3 превращается в произведение"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.powers_of_two_sum.1",
+    "capability_requirements": [
+      "STACKED_BARS",
+      "SEQUENCE_ESCALATION",
+      "AREA_ACCUMULATION",
+      "NUMBER_LABELS",
+      "EQUATION_TRANSFORM"
+    ],
+    "explanation_goal": "compare changing states while tracking one stable quantity: Accumulated doubling blocks are one unit short of the next power of two.",
+    "formula_load": 0.42,
+    "hook_promise": "Everything moves. What stays unchanged?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.powers_of_two_sum.core"
+    ],
+    "narration_load": 0.22857142857142856,
+    "phenomenon_id": "phenomenon.powers_of_two_sum.v1",
+    "proof_goal": "identify and formalize the invariant: sum(k=0..n-1,2^k)=2^n-1",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 6.0,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.561,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.25,
+      "surprise": 5.5,
+      "total": 78.414,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.powers_of_two_sum.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "INVARIANT_HUNT",
+    "suggested_hook_archetypes": [
+      "IMPOSSIBLE_MOTION",
+      "CONTRADICTION"
+    ],
+    "target_duration_seconds": 20.0,
+    "visual_complexity": 0.55,
+    "visual_strategy_sequence": [
+      "COMPARE",
+      "TRACK_INVARIANT",
+      "ASSEMBLE",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "Everything moves. What stays unchanged"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.powers_of_two_sum.2",
+    "capability_requirements": [
+      "STACKED_BARS",
+      "SEQUENCE_ESCALATION",
+      "AREA_ACCUMULATION",
+      "NUMBER_LABELS",
+      "EQUATION_TRANSFORM"
+    ],
+    "explanation_goal": "start with the familiar object, then expose the contradiction: Accumulated doubling blocks are one unit short of the next power of two.",
+    "formula_load": 0.42,
+    "hook_promise": "How can До следующей степени не хватает единицы possibly lead to 1 + 2 + 4 + ... + 2ⁿ⁻¹ = 2ⁿ − 1?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.powers_of_two_sum.core"
+    ],
+    "narration_load": 0.2571428571428571,
+    "phenomenon_id": "phenomenon.powers_of_two_sum.v1",
+    "proof_goal": "resolve the apparent impossibility: sum(k=0..n-1,2^k)=2^n-1",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 3.375,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.613,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.25,
+      "surprise": 5.5,
+      "total": 75.737,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.powers_of_two_sum.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "FAMILIAR_TO_IMPOSSIBLE",
+    "suggested_hook_archetypes": [
+      "IMPOSSIBLE_MOTION",
+      "CONTRADICTION"
+    ],
+    "target_duration_seconds": 20.0,
+    "visual_complexity": 0.55,
+    "visual_strategy_sequence": [
+      "COMPARE",
+      "ZOOM_INTO_PATTERN",
+      "TRANSFORM_PROOF",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "How can До следующей степени не хватает единицы possibly lead to 1 + 2 + 4 + ... + 2ⁿ⁻¹ = "
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.powers_of_two_sum.3",
+    "capability_requirements": [
+      "STACKED_BARS",
+      "SEQUENCE_ESCALATION",
+      "AREA_ACCUMULATION",
+      "NUMBER_LABELS",
+      "EQUATION_TRANSFORM"
+    ],
+    "explanation_goal": "show the completed object first and reconstruct it backwards: Accumulated doubling blocks are one unit short of the next power of two.",
+    "formula_load": 0.42,
+    "hook_promise": "The finished result is 1 + 2 + 4 + ... + 2ⁿ⁻¹ = 2ⁿ − 1. How was it built?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.powers_of_two_sum.core"
+    ],
+    "narration_load": 0.2571428571428571,
+    "phenomenon_id": "phenomenon.powers_of_two_sum.v1",
+    "proof_goal": "prove the result through construction: sum(k=0..n-1,2^k)=2^n-1",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 4.5,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.613,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.25,
+      "surprise": 5.5,
+      "total": 76.862,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.powers_of_two_sum.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "CONSTRUCTION_REVEAL",
+    "suggested_hook_archetypes": [
+      "HIDDEN_MECHANISM",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 20.0,
+    "visual_complexity": 0.55,
+    "visual_strategy_sequence": [
+      "ZOOM_OUT_REVEAL",
+      "DECOMPOSE",
+      "ASSEMBLE",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "The finished result is 1 + 2 + 4 + ... + 2ⁿ⁻¹ = 2ⁿ − 1. How was it built"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.difference_of_squares.1",
+    "capability_requirements": [
+      "GRID_CELLS",
+      "LAYER_DECOMPOSITION",
+      "HIGHLIGHT_REGION"
+    ],
+    "explanation_goal": "show the intuitive mistake and a decisive counterexample: Removing consecutive squares leaves an odd L-layer.",
+    "formula_load": 0.42,
+    "hook_promise": "The obvious answer is wrong: Что остаётся между соседними квадратами?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.difference_of_squares.core"
+    ],
+    "narration_load": 0.22857142857142856,
+    "phenomenon_id": "phenomenon.difference_of_squares.v1",
+    "proof_goal": "replace intuition with the correct invariant: n^2-(n-1)^2=2n-1",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 14.625,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.281,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.25,
+      "surprise": 9.0,
+      "total": 90.819,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.difference_of_squares.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "MISCONCEPTION_REVERSAL",
+    "suggested_hook_archetypes": [
+      "CONTRADICTION",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 18.0,
+    "visual_complexity": 0.41000000000000003,
+    "visual_strategy_sequence": [
+      "COUNTEREXAMPLE",
+      "COMPARE",
+      "TRACK_INVARIANT",
+      "TRANSFORM_PROOF"
+    ],
+    "working_title": "The obvious answer is wrong: Что остаётся между соседними квадратами"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.difference_of_squares.2",
+    "capability_requirements": [
+      "GRID_CELLS",
+      "LAYER_DECOMPOSITION",
+      "HIGHLIGHT_REGION"
+    ],
+    "explanation_goal": "accumulate successive pieces while tracking what remains: Removing consecutive squares leaves an odd L-layer.",
+    "formula_load": 0.42,
+    "hook_promise": "How close can repeated pieces get to n² − (n−1)² = 2n−1?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.difference_of_squares.core"
+    ],
+    "narration_load": 0.2,
+    "phenomenon_id": "phenomenon.difference_of_squares.v1",
+    "proof_goal": "turn the remainder into the proof: n^2-(n-1)^2=2n-1",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 7.875,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.23,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.25,
+      "surprise": 5.5,
+      "total": 80.62,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.difference_of_squares.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "ACCUMULATION_TO_LIMIT",
+    "suggested_hook_archetypes": [
+      "PATTERN_PAYOFF",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 18.0,
+    "visual_complexity": 0.41000000000000003,
+    "visual_strategy_sequence": [
+      "ACCUMULATE",
+      "ESCALATE_SEQUENCE",
+      "ZOOM_INTO_PATTERN",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "How close can repeated pieces get to n² − (n−1)² = 2n−1"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.difference_of_squares.3",
+    "capability_requirements": [
+      "GRID_CELLS",
+      "LAYER_DECOMPOSITION",
+      "HIGHLIGHT_REGION"
+    ],
+    "explanation_goal": "hold the contradictory state before revealing its missing structure: Removing consecutive squares leaves an odd L-layer.",
+    "formula_load": 0.42,
+    "hook_promise": "This picture appears to contradict Разность квадратов — нечётная рамка. What is hidden?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.difference_of_squares.core"
+    ],
+    "narration_load": 0.2571428571428571,
+    "phenomenon_id": "phenomenon.difference_of_squares.v1",
+    "proof_goal": "remove the visual contradiction: n^2-(n-1)^2=2n-1",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 10.0,
+      "hookability": 14.25,
+      "knowledge_floor": 7.0,
+      "math_confidence": 7.0,
+      "payoff_strength": 7.2,
+      "penalties": -2.333,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 7.25,
+      "surprise": 9.0,
+      "total": 90.392,
+      "visualizability": 14.325
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.difference_of_squares.core"
+    ],
+    "status": "full_render_ready",
+    "story_archetype": "VISUAL_PARADOX",
+    "suggested_hook_archetypes": [
+      "CONTRADICTION",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 18.0,
+    "visual_complexity": 0.41000000000000003,
+    "visual_strategy_sequence": [
+      "PREDICT_THEN_REVEAL",
+      "COUNTEREXAMPLE",
+      "DECOMPOSE",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "This picture appears to contradict Разность квадратов — нечётная рамка. What is hidden"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.pythagorean_rearrangement.1",
+    "capability_requirements": [
+      "POLYGON_REARRANGEMENT",
+      "EQUATION_TRANSFORM"
+    ],
+    "explanation_goal": "show the completed object first and reconstruct it backwards: Four triangles rearrange to compare square areas.",
+    "formula_load": 0.38,
+    "hook_promise": "The finished result is a² + b² = c². How was it built?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.pythagorean_rearrangement.core"
+    ],
+    "narration_load": 0.2571428571428571,
+    "phenomenon_id": "phenomenon.pythagorean_rearrangement.v1",
+    "proof_goal": "prove the result through construction: a^2+b^2=c^2",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 3.0,
+      "hookability": 7.5,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -2.093,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 4.769,
+      "surprise": 5.5,
+      "total": 59.514,
+      "visualizability": 7.838
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.pythagorean_rearrangement.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "CONSTRUCTION_REVEAL",
+    "suggested_hook_archetypes": [
+      "HIDDEN_MECHANISM",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 25.0,
+    "visual_complexity": 0.34,
+    "visual_strategy_sequence": [
+      "ZOOM_OUT_REVEAL",
+      "DECOMPOSE",
+      "ASSEMBLE",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "The finished result is a² + b² = c². How was it built"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.pythagorean_rearrangement.2",
+    "capability_requirements": [
+      "POLYGON_REARRANGEMENT",
+      "EQUATION_TRANSFORM"
+    ],
+    "explanation_goal": "isolate one local mechanism and zoom back to the whole: Four triangles rearrange to compare square areas.",
+    "formula_load": 0.38,
+    "hook_promise": "Which tiny local move forces a² + b² = c²?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.pythagorean_rearrangement.core"
+    ],
+    "narration_load": 0.2857142857142857,
+    "phenomenon_id": "phenomenon.pythagorean_rearrangement.v1",
+    "proof_goal": "propagate the local rule globally: a^2+b^2=c^2",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 3.0,
+      "hookability": 7.875,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -2.144,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 4.769,
+      "surprise": 5.5,
+      "total": 59.838,
+      "visualizability": 7.838
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.pythagorean_rearrangement.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "LOCAL_TO_GLOBAL",
+    "suggested_hook_archetypes": [
+      "IMPOSSIBLE_MOTION",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 25.0,
+    "visual_complexity": 0.34,
+    "visual_strategy_sequence": [
+      "ZOOM_INTO_PATTERN",
+      "DECOMPOSE",
+      "ZOOM_OUT_REVEAL",
+      "TRANSFORM_PROOF"
+    ],
+    "working_title": "Which tiny local move forces a² + b² = c²"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.pythagorean_rearrangement.3",
+    "capability_requirements": [
+      "POLYGON_REARRANGEMENT",
+      "EQUATION_TRANSFORM"
+    ],
+    "explanation_goal": "let the geometry transform directly into the relation: Four triangles rearrange to compare square areas.",
+    "formula_load": 0.38,
+    "hook_promise": "Can one rearrangement prove a² + b² = c²?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.pythagorean_rearrangement.core"
+    ],
+    "narration_load": 0.22857142857142856,
+    "phenomenon_id": "phenomenon.pythagorean_rearrangement.v1",
+    "proof_goal": "make the final transform the proof: a^2+b^2=c^2",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 3.0,
+      "hookability": 7.5,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -2.041,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 4.769,
+      "surprise": 5.5,
+      "total": 59.566,
+      "visualizability": 7.838
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.pythagorean_rearrangement.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "TRANSFORM_TO_PROOF",
+    "suggested_hook_archetypes": [
+      "IMPOSSIBLE_MOTION",
+      "HIDDEN_MECHANISM"
+    ],
+    "target_duration_seconds": 25.0,
+    "visual_complexity": 0.34,
+    "visual_strategy_sequence": [
+      "ASSEMBLE",
+      "DECOMPOSE",
+      "TRANSFORM_PROOF",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "Can one rearrangement prove a² + b² = c²"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.sinx_over_x_limit.1",
+    "capability_requirements": [
+      "CURVED_GEOMETRY",
+      "TANGENT_CONSTRUCTION"
+    ],
+    "explanation_goal": "escalate several spatial cases and compress them into one rule: Arc, chord and tangent squeeze sin(x)/x toward one.",
+    "formula_load": 0.26,
+    "hook_promise": "What compact rule explains this growing pattern?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.sinx_over_x_limit.core"
+    ],
+    "narration_load": 0.2857142857142857,
+    "phenomenon_id": "phenomenon.sinx_over_x_limit.v1",
+    "proof_goal": "generalize the repeated spatial mechanism: lim(x->0)sin(x)/x=1",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 0.0,
+      "hookability": 6.75,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -1.844,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 5.0,
+      "surprise": 5.5,
+      "total": 52.119,
+      "visualizability": 3.713
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.sinx_over_x_limit.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "PATTERN_TO_RULE",
+    "suggested_hook_archetypes": [
+      "PATTERN_PAYOFF",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 26.0,
+    "visual_complexity": 0.34,
+    "visual_strategy_sequence": [
+      "ESCALATE_SEQUENCE",
+      "ZOOM_INTO_PATTERN",
+      "TRACK_INVARIANT",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "What compact rule explains this growing pattern"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.sinx_over_x_limit.2",
+    "capability_requirements": [
+      "CURVED_GEOMETRY",
+      "TANGENT_CONSTRUCTION"
+    ],
+    "explanation_goal": "compare changing states while tracking one stable quantity: Arc, chord and tangent squeeze sin(x)/x toward one.",
+    "formula_load": 0.26,
+    "hook_promise": "Everything moves. What stays unchanged?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.sinx_over_x_limit.core"
+    ],
+    "narration_load": 0.22857142857142856,
+    "phenomenon_id": "phenomenon.sinx_over_x_limit.v1",
+    "proof_goal": "identify and formalize the invariant: lim(x->0)sin(x)/x=1",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 0.0,
+      "hookability": 6.0,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -1.741,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 5.0,
+      "surprise": 5.5,
+      "total": 51.472,
+      "visualizability": 3.713
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.sinx_over_x_limit.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "INVARIANT_HUNT",
+    "suggested_hook_archetypes": [
+      "IMPOSSIBLE_MOTION",
+      "CONTRADICTION"
+    ],
+    "target_duration_seconds": 26.0,
+    "visual_complexity": 0.34,
+    "visual_strategy_sequence": [
+      "COMPARE",
+      "TRACK_INVARIANT",
+      "ASSEMBLE",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "Everything moves. What stays unchanged"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.sinx_over_x_limit.3",
+    "capability_requirements": [
+      "CURVED_GEOMETRY",
+      "TANGENT_CONSTRUCTION"
+    ],
+    "explanation_goal": "start with the familiar object, then expose the contradiction: Arc, chord and tangent squeeze sin(x)/x toward one.",
+    "formula_load": 0.26,
+    "hook_promise": "How can Синус догоняет угол possibly lead to lim sin(x)/x = 1?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.sinx_over_x_limit.core"
+    ],
+    "narration_load": 0.2571428571428571,
+    "phenomenon_id": "phenomenon.sinx_over_x_limit.v1",
+    "proof_goal": "resolve the apparent impossibility: lim(x->0)sin(x)/x=1",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 0.0,
+      "hookability": 7.875,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -1.793,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 5.0,
+      "surprise": 5.5,
+      "total": 53.295,
+      "visualizability": 3.713
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.sinx_over_x_limit.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "FAMILIAR_TO_IMPOSSIBLE",
+    "suggested_hook_archetypes": [
+      "IMPOSSIBLE_MOTION",
+      "CONTRADICTION"
+    ],
+    "target_duration_seconds": 26.0,
+    "visual_complexity": 0.34,
+    "visual_strategy_sequence": [
+      "COMPARE",
+      "ZOOM_INTO_PATTERN",
+      "TRANSFORM_PROOF",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "How can Синус догоняет угол possibly lead to lim sin(x)/x = 1"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.complex_multiplication_rotation.1",
+    "capability_requirements": [
+      "POINTS_AND_SEGMENTS",
+      "VECTOR_TRANSFORM",
+      "CAMERA_PAN"
+    ],
+    "explanation_goal": "escalate several spatial cases and compress them into one rule: Multiplication by i rotates a point by ninety degrees.",
+    "formula_load": 0.33999999999999997,
+    "hook_promise": "What compact rule explains this growing pattern?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.complex_multiplication_rotation.core"
+    ],
+    "narration_load": 0.2857142857142857,
+    "phenomenon_id": "phenomenon.complex_multiplication_rotation.v1",
+    "proof_goal": "generalize the repeated spatial mechanism: i(x+iy)=-y+ix",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 4.0,
+      "hookability": 6.75,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -2.184,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 4.846,
+      "surprise": 5.5,
+      "total": 61.125,
+      "visualizability": 9.213
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.complex_multiplication_rotation.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "PATTERN_TO_RULE",
+    "suggested_hook_archetypes": [
+      "PATTERN_PAYOFF",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 20.0,
+    "visual_complexity": 0.41000000000000003,
+    "visual_strategy_sequence": [
+      "ESCALATE_SEQUENCE",
+      "ZOOM_INTO_PATTERN",
+      "TRACK_INVARIANT",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "What compact rule explains this growing pattern"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.complex_multiplication_rotation.2",
+    "capability_requirements": [
+      "POINTS_AND_SEGMENTS",
+      "VECTOR_TRANSFORM",
+      "CAMERA_PAN"
+    ],
+    "explanation_goal": "compare changing states while tracking one stable quantity: Multiplication by i rotates a point by ninety degrees.",
+    "formula_load": 0.33999999999999997,
+    "hook_promise": "Everything moves. What stays unchanged?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.complex_multiplication_rotation.core"
+    ],
+    "narration_load": 0.22857142857142856,
+    "phenomenon_id": "phenomenon.complex_multiplication_rotation.v1",
+    "proof_goal": "identify and formalize the invariant: i(x+iy)=-y+ix",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 4.0,
+      "hookability": 6.0,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -2.081,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 4.846,
+      "surprise": 5.5,
+      "total": 60.478,
+      "visualizability": 9.213
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.complex_multiplication_rotation.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "INVARIANT_HUNT",
+    "suggested_hook_archetypes": [
+      "IMPOSSIBLE_MOTION",
+      "CONTRADICTION"
+    ],
+    "target_duration_seconds": 20.0,
+    "visual_complexity": 0.41000000000000003,
+    "visual_strategy_sequence": [
+      "COMPARE",
+      "TRACK_INVARIANT",
+      "ASSEMBLE",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "Everything moves. What stays unchanged"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.complex_multiplication_rotation.3",
+    "capability_requirements": [
+      "POINTS_AND_SEGMENTS",
+      "VECTOR_TRANSFORM",
+      "CAMERA_PAN"
+    ],
+    "explanation_goal": "start with the familiar object, then expose the contradiction: Multiplication by i rotates a point by ninety degrees.",
+    "formula_load": 0.33999999999999997,
+    "hook_promise": "How can Умножение на i поворачивает possibly lead to × i = поворот на 90°?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.complex_multiplication_rotation.core"
+    ],
+    "narration_load": 0.2571428571428571,
+    "phenomenon_id": "phenomenon.complex_multiplication_rotation.v1",
+    "proof_goal": "resolve the apparent impossibility: i(x+iy)=-y+ix",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 4.0,
+      "hookability": 6.75,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -2.133,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 4.846,
+      "surprise": 5.5,
+      "total": 61.176,
+      "visualizability": 9.213
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.complex_multiplication_rotation.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "FAMILIAR_TO_IMPOSSIBLE",
+    "suggested_hook_archetypes": [
+      "IMPOSSIBLE_MOTION",
+      "CONTRADICTION"
+    ],
+    "target_duration_seconds": 20.0,
+    "visual_complexity": 0.41000000000000003,
+    "visual_strategy_sequence": [
+      "COMPARE",
+      "ZOOM_INTO_PATTERN",
+      "TRANSFORM_PROOF",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "How can Умножение на i поворачивает possibly lead to × i = поворот на 90°"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.monty_hall.1",
+    "capability_requirements": [
+      "STATE_SIMULATION",
+      "PROBABILITY_TREE"
+    ],
+    "explanation_goal": "accumulate successive pieces while tracking what remains: Switching wins whenever the initial choice was wrong.",
+    "formula_load": 0.22,
+    "hook_promise": "How close can repeated pieces get to переключение: 2/3?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.monty_hall.core"
+    ],
+    "narration_load": 0.2,
+    "phenomenon_id": "phenomenon.monty_hall.v1",
+    "proof_goal": "turn the remainder into the proof: P(switch wins)=2/3",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 0.0,
+      "hookability": 7.5,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -1.59,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 5.077,
+      "surprise": 5.5,
+      "total": 53.2,
+      "visualizability": 3.713
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.monty_hall.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "ACCUMULATION_TO_LIMIT",
+    "suggested_hook_archetypes": [
+      "PATTERN_PAYOFF",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 28.0,
+    "visual_complexity": 0.34,
+    "visual_strategy_sequence": [
+      "ACCUMULATE",
+      "ESCALATE_SEQUENCE",
+      "ZOOM_INTO_PATTERN",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "How close can repeated pieces get to переключение: 2/3"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.monty_hall.2",
+    "capability_requirements": [
+      "STATE_SIMULATION",
+      "PROBABILITY_TREE"
+    ],
+    "explanation_goal": "hold the contradictory state before revealing its missing structure: Switching wins whenever the initial choice was wrong.",
+    "formula_load": 0.22,
+    "hook_promise": "This picture appears to contradict Почему переключение выигрывает. What is hidden?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.monty_hall.core"
+    ],
+    "narration_load": 0.2571428571428571,
+    "phenomenon_id": "phenomenon.monty_hall.v1",
+    "proof_goal": "remove the visual contradiction: P(switch wins)=2/3",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 0.0,
+      "hookability": 15.0,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -1.693,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 5.077,
+      "surprise": 9.0,
+      "total": 64.097,
+      "visualizability": 3.713
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.monty_hall.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "VISUAL_PARADOX",
+    "suggested_hook_archetypes": [
+      "CONTRADICTION",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 28.0,
+    "visual_complexity": 0.34,
+    "visual_strategy_sequence": [
+      "PREDICT_THEN_REVEAL",
+      "COUNTEREXAMPLE",
+      "DECOMPOSE",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "This picture appears to contradict Почему переключение выигрывает. What is hidden"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.monty_hall.3",
+    "capability_requirements": [
+      "STATE_SIMULATION",
+      "PROBABILITY_TREE"
+    ],
+    "explanation_goal": "escalate several spatial cases and compress them into one rule: Switching wins whenever the initial choice was wrong.",
+    "formula_load": 0.22,
+    "hook_promise": "What compact rule explains this growing pattern?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.monty_hall.core"
+    ],
+    "narration_load": 0.2857142857142857,
+    "phenomenon_id": "phenomenon.monty_hall.v1",
+    "proof_goal": "generalize the repeated spatial mechanism: P(switch wins)=2/3",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 0.0,
+      "hookability": 6.75,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -1.744,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 5.077,
+      "surprise": 5.5,
+      "total": 52.296,
+      "visualizability": 3.713
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.monty_hall.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "PATTERN_TO_RULE",
+    "suggested_hook_archetypes": [
+      "PATTERN_PAYOFF",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 28.0,
+    "visual_complexity": 0.34,
+    "visual_strategy_sequence": [
+      "ESCALATE_SEQUENCE",
+      "ZOOM_INTO_PATTERN",
+      "TRACK_INVARIANT",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "What compact rule explains this growing pattern"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.eigenvector_direction.1",
+    "capability_requirements": [
+      "VECTOR_TRANSFORM",
+      "MATRIX_GRID",
+      "TRACK_INVARIANT"
+    ],
+    "explanation_goal": "show the intuitive mistake and a decisive counterexample: An eigenvector changes scale but not direction under its matrix.",
+    "formula_load": 0.22,
+    "hook_promise": "The obvious answer is wrong: Какое направление матрица не поворачивает?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.eigenvector_direction.core"
+    ],
+    "narration_load": 0.22857142857142856,
+    "phenomenon_id": "phenomenon.eigenvector_direction.v1",
+    "proof_goal": "replace intuition with the correct invariant: Av=lambda v",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 0.0,
+      "hookability": 14.625,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -1.781,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 5.077,
+      "surprise": 9.0,
+      "total": 63.634,
+      "visualizability": 3.713
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.eigenvector_direction.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "MISCONCEPTION_REVERSAL",
+    "suggested_hook_archetypes": [
+      "CONTRADICTION",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 25.0,
+    "visual_complexity": 0.41000000000000003,
+    "visual_strategy_sequence": [
+      "COUNTEREXAMPLE",
+      "COMPARE",
+      "TRACK_INVARIANT",
+      "TRANSFORM_PROOF"
+    ],
+    "working_title": "The obvious answer is wrong: Какое направление матрица не поворачивает"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.eigenvector_direction.2",
+    "capability_requirements": [
+      "VECTOR_TRANSFORM",
+      "MATRIX_GRID",
+      "TRACK_INVARIANT"
+    ],
+    "explanation_goal": "accumulate successive pieces while tracking what remains: An eigenvector changes scale but not direction under its matrix.",
+    "formula_load": 0.22,
+    "hook_promise": "How close can repeated pieces get to Av = λv?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.eigenvector_direction.core"
+    ],
+    "narration_load": 0.2,
+    "phenomenon_id": "phenomenon.eigenvector_direction.v1",
+    "proof_goal": "turn the remainder into the proof: Av=lambda v",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 0.0,
+      "hookability": 7.875,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -1.73,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 5.077,
+      "surprise": 5.5,
+      "total": 53.435,
+      "visualizability": 3.713
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.eigenvector_direction.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "ACCUMULATION_TO_LIMIT",
+    "suggested_hook_archetypes": [
+      "PATTERN_PAYOFF",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 25.0,
+    "visual_complexity": 0.41000000000000003,
+    "visual_strategy_sequence": [
+      "ACCUMULATE",
+      "ESCALATE_SEQUENCE",
+      "ZOOM_INTO_PATTERN",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "How close can repeated pieces get to Av = λv"
+  },
+  {
+    "audience": "curious general audience",
+    "candidate_id": "candidate.eigenvector_direction.3",
+    "capability_requirements": [
+      "VECTOR_TRANSFORM",
+      "MATRIX_GRID",
+      "TRACK_INVARIANT"
+    ],
+    "explanation_goal": "hold the contradictory state before revealing its missing structure: An eigenvector changes scale but not direction under its matrix.",
+    "formula_load": 0.22,
+    "hook_promise": "This picture appears to contradict Направление, которое матрица сохраняет. What is hidden?",
+    "knowledge_floor": "none",
+    "math_claim_ids": [
+      "claim.eigenvector_direction.core"
+    ],
+    "narration_load": 0.2571428571428571,
+    "phenomenon_id": "phenomenon.eigenvector_direction.v1",
+    "proof_goal": "remove the visual contradiction: Av=lambda v",
+    "reject_reasons": [],
+    "schema_version": "1.0",
+    "scores": {
+      "audience_breadth": 8.0,
+      "capability_fit": 0.0,
+      "hookability": 14.625,
+      "knowledge_floor": 7.0,
+      "math_confidence": 2.1,
+      "payoff_strength": 7.2,
+      "penalties": -1.833,
+      "proof_compactness": 8.7,
+      "silent_comprehensibility": 5.077,
+      "surprise": 9.0,
+      "total": 63.582,
+      "visualizability": 3.713
+    },
+    "seed": 42,
+    "source_fact_ids": [
+      "fact.eigenvector_direction.core"
+    ],
+    "status": "plan_ready",
+    "story_archetype": "VISUAL_PARADOX",
+    "suggested_hook_archetypes": [
+      "CONTRADICTION",
+      "PATTERN_PAYOFF"
+    ],
+    "target_duration_seconds": 25.0,
+    "visual_complexity": 0.41000000000000003,
+    "visual_strategy_sequence": [
+      "PREDICT_THEN_REVEAL",
+      "COUNTEREXAMPLE",
+      "DECOMPOSE",
+      "PAYOFF_TRANSFORM"
+    ],
+    "working_title": "This picture appears to contradict Направление, которое матрица сохраняет. What is hidden"
+  }
+]

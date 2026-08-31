@@ -1,0 +1,337 @@
+{
+  "claims": [
+    {
+      "actual": "all exact",
+      "claim_id": "claim.triangular_numbers_pairing.core",
+      "evidence": [
+        {
+          "formula": 1,
+          "n": 1,
+          "sum": 1
+        },
+        {
+          "formula": 3,
+          "n": 2,
+          "sum": 3
+        },
+        {
+          "formula": 6,
+          "n": 3,
+          "sum": 6
+        },
+        {
+          "formula": 10,
+          "n": 4,
+          "sum": 10
+        },
+        {
+          "formula": 15,
+          "n": 5,
+          "sum": 15
+        },
+        {
+          "formula": 21,
+          "n": 6,
+          "sum": 21
+        },
+        {
+          "formula": 28,
+          "n": 7,
+          "sum": 28
+        },
+        {
+          "formula": 36,
+          "n": 8,
+          "sum": 36
+        },
+        {
+          "formula": 45,
+          "n": 9,
+          "sum": 45
+        },
+        {
+          "formula": 55,
+          "n": 10,
+          "sum": 55
+        },
+        {
+          "formula": 66,
+          "n": 11,
+          "sum": 66
+        },
+        {
+          "formula": 78,
+          "n": 12,
+          "sum": 78
+        },
+        {
+          "formula": 91,
+          "n": 13,
+          "sum": 91
+        },
+        {
+          "formula": 105,
+          "n": 14,
+          "sum": 105
+        },
+        {
+          "formula": 120,
+          "n": 15,
+          "sum": 120
+        },
+        {
+          "formula": 136,
+          "n": 16,
+          "sum": 136
+        },
+        {
+          "formula": 153,
+          "n": 17,
+          "sum": 153
+        },
+        {
+          "formula": 171,
+          "n": 18,
+          "sum": 171
+        },
+        {
+          "formula": 190,
+          "n": 19,
+          "sum": 190
+        },
+        {
+          "formula": 210,
+          "n": 20,
+          "sum": 210
+        },
+        {
+          "formula": 231,
+          "n": 21,
+          "sum": 231
+        },
+        {
+          "formula": 253,
+          "n": 22,
+          "sum": 253
+        },
+        {
+          "formula": 276,
+          "n": 23,
+          "sum": 276
+        },
+        {
+          "formula": 300,
+          "n": 24,
+          "sum": 300
+        },
+        {
+          "formula": 325,
+          "n": 25,
+          "sum": 325
+        },
+        {
+          "formula": 351,
+          "n": 26,
+          "sum": 351
+        },
+        {
+          "formula": 378,
+          "n": 27,
+          "sum": 378
+        },
+        {
+          "formula": 406,
+          "n": 28,
+          "sum": 406
+        },
+        {
+          "formula": 435,
+          "n": 29,
+          "sum": 435
+        },
+        {
+          "formula": 465,
+          "n": 30,
+          "sum": 465
+        },
+        {
+          "formula": 496,
+          "n": 31,
+          "sum": 496
+        },
+        {
+          "formula": 528,
+          "n": 32,
+          "sum": 528
+        },
+        {
+          "formula": 561,
+          "n": 33,
+          "sum": 561
+        },
+        {
+          "formula": 595,
+          "n": 34,
+          "sum": 595
+        },
+        {
+          "formula": 630,
+          "n": 35,
+          "sum": 630
+        },
+        {
+          "formula": 666,
+          "n": 36,
+          "sum": 666
+        },
+        {
+          "formula": 703,
+          "n": 37,
+          "sum": 703
+        },
+        {
+          "formula": 741,
+          "n": 38,
+          "sum": 741
+        },
+        {
+          "formula": 780,
+          "n": 39,
+          "sum": 780
+        },
+        {
+          "formula": 820,
+          "n": 40,
+          "sum": 820
+        },
+        {
+          "formula": 861,
+          "n": 41,
+          "sum": 861
+        },
+        {
+          "formula": 903,
+          "n": 42,
+          "sum": 903
+        },
+        {
+          "formula": 946,
+          "n": 43,
+          "sum": 946
+        },
+        {
+          "formula": 990,
+          "n": 44,
+          "sum": 990
+        },
+        {
+          "formula": 1035,
+          "n": 45,
+          "sum": 1035
+        },
+        {
+          "formula": 1081,
+          "n": 46,
+          "sum": 1081
+        },
+        {
+          "formula": 1128,
+          "n": 47,
+          "sum": 1128
+        },
+        {
+          "formula": 1176,
+          "n": 48,
+          "sum": 1176
+        },
+        {
+          "formula": 1225,
+          "n": 49,
+          "sum": 1225
+        },
+        {
+          "formula": 1275,
+          "n": 50,
+          "sum": 1275
+        },
+        {
+          "formula": 1326,
+          "n": 51,
+          "sum": 1326
+        },
+        {
+          "formula": 1378,
+          "n": 52,
+          "sum": 1378
+        },
+        {
+          "formula": 1431,
+          "n": 53,
+          "sum": 1431
+        },
+        {
+          "formula": 1485,
+          "n": 54,
+          "sum": 1485
+        },
+        {
+          "formula": 1540,
+          "n": 55,
+          "sum": 1540
+        },
+        {
+          "formula": 1596,
+          "n": 56,
+          "sum": 1596
+        },
+        {
+          "formula": 1653,
+          "n": 57,
+          "sum": 1653
+        },
+        {
+          "formula": 1711,
+          "n": 58,
+          "sum": 1711
+        },
+        {
+          "formula": 1770,
+          "n": 59,
+          "sum": 1770
+        },
+        {
+          "formula": 1830,
+          "n": 60,
+          "sum": 1830
+        },
+        {
+          "formula": 1891,
+          "n": 61,
+          "sum": 1891
+        },
+        {
+          "formula": 1953,
+          "n": 62,
+          "sum": 1953
+        },
+        {
+          "formula": 2016,
+          "n": 63,
+          "sum": 2016
+        },
+        {
+          "formula": 2080,
+          "n": 64,
+          "sum": 2080
+        }
+      ],
+      "expected": "exact equality",
+      "max_error": 0,
+      "sample_domain": "n=1..64",
+      "severity": "blocking",
+      "status": "PASS",
+      "verifier_id": "verify_triangular_sum"
+    }
+  ],
+  "status": "PASS"
+}

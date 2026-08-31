@@ -1,0 +1,85 @@
+{
+  "beats": [
+    {
+      "beat_id": "00_hook",
+      "emphasis_words": [],
+      "math_claim_ids": [],
+      "narration_text": "Everything moves. What stays unchanged?",
+      "optional_pause_after_seconds": 0.16,
+      "role": "hook",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "COMPARE"
+      ]
+    },
+    {
+      "beat_id": "01_setup",
+      "emphasis_words": [],
+      "math_claim_ids": [],
+      "narration_text": "Look closely: compare changing states while tracking one stable quantity: Accumulated doubling blocks are one unit short of the next power of two.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "setup",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "TRACK_INVARIANT"
+      ]
+    },
+    {
+      "beat_id": "02_mechanism",
+      "emphasis_words": [],
+      "math_claim_ids": [],
+      "narration_text": "The visual order is compare, track_invariant.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "mechanism",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "ASSEMBLE"
+      ]
+    },
+    {
+      "beat_id": "03_proof",
+      "emphasis_words": [],
+      "math_claim_ids": [
+        "claim.powers_of_two_sum.core"
+      ],
+      "narration_text": "identify and formalize the invariant: sum(k=0..n-1,2^k)=2^n-1",
+      "optional_pause_after_seconds": 0.16,
+      "role": "proof",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "PAYOFF_TRANSFORM"
+      ]
+    },
+    {
+      "beat_id": "04_payoff",
+      "emphasis_words": [],
+      "math_claim_ids": [
+        "claim.powers_of_two_sum.core"
+      ],
+      "narration_text": "The visible payoff is 1 + 2 + 4 + ... + 2ⁿ⁻¹ = 2ⁿ − 1.",
+      "optional_pause_after_seconds": 0.16,
+      "role": "payoff",
+      "schema_version": "1.0",
+      "target_max_seconds": 6.0,
+      "target_min_seconds": 3.0,
+      "visual_intents": [
+        "PAYOFF_TRANSFORM"
+      ]
+    }
+  ],
+  "concept_id": "concept.powers_of_two_sum.director.v1",
+  "hook_id": "hook.4f3aba1779ca",
+  "language": "ru",
+  "narration_style": "concise documentary Russian",
+  "schema_version": "1.0",
+  "script_id": "script.powers_of_two_sum.ba1779ca.director.v1.1",
+  "target_duration_seconds": 20.0
+}

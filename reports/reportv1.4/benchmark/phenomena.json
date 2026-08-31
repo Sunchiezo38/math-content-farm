@@ -1,0 +1,336 @@
+[
+  {
+    "candidate_claim_ids": [
+      "claim.odd_squares_declarative.core"
+    ],
+    "capability_tags": [
+      "GRID_CELLS",
+      "NUMBER_LABELS",
+      "LAYER_ASSEMBLY",
+      "EQUATION_TRANSFORM",
+      "CAMERA_ZOOM"
+    ],
+    "causal_mechanism": "Successive odd L-layers build exact squares.",
+    "central_question": "Почему квадрат растёт нечётными слоями?",
+    "familiar_anchor": "Нечётные слои квадрата",
+    "mathematical_depth": "introductory",
+    "novelty_notes": "curated benchmark",
+    "one_sentence_phenomenon": "Successive odd L-layers build exact squares.",
+    "payoff": "1 + 3 + 5 + ... + (2n-1) = n²",
+    "phenomenon_id": "phenomenon.odd_squares_declarative.v1",
+    "prerequisite_floor": "none",
+    "proof_compactness": 0.9,
+    "research_id": "research.odd_squares_declarative.v1",
+    "risk_flags": [],
+    "schema_version": "1.0",
+    "seed": 42,
+    "silent_explainability": 0.85,
+    "source_fact_ids": [
+      "fact.odd_squares_declarative.core"
+    ],
+    "surprising_observation": "1 + 3 + 5 + ... + (2n-1) = n²",
+    "topic_id": "topic.odd_squares_declarative",
+    "visual_mechanism": "colored L-layers assemble into a square",
+    "visualizability": 0.9
+  },
+  {
+    "candidate_claim_ids": [
+      "claim.geometric_series_half.core"
+    ],
+    "capability_tags": [
+      "RECT_PARTITION",
+      "AREA_ACCUMULATION",
+      "CAMERA_ZOOM",
+      "EQUATION_TRANSFORM"
+    ],
+    "causal_mechanism": "Repeatedly taking half the remainder fills one whole.",
+    "central_question": "Останется ли пустое место?",
+    "familiar_anchor": "Половины заполняют целое",
+    "mathematical_depth": "introductory",
+    "novelty_notes": "curated benchmark",
+    "one_sentence_phenomenon": "Repeatedly taking half the remainder fills one whole.",
+    "payoff": "1/2 + 1/4 + 1/8 + ... = 1",
+    "phenomenon_id": "phenomenon.geometric_series_half.v1",
+    "prerequisite_floor": "none",
+    "proof_compactness": 0.9,
+    "research_id": "research.geometric_series_half.v1",
+    "risk_flags": [],
+    "schema_version": "1.0",
+    "seed": 42,
+    "silent_explainability": 0.55,
+    "source_fact_ids": [
+      "fact.geometric_series_half.core"
+    ],
+    "surprising_observation": "1/2 + 1/4 + 1/8 + ... = 1",
+    "topic_id": "topic.geometric_series_half",
+    "visual_mechanism": "successive halves fill a rectangle",
+    "visualizability": 0.9
+  },
+  {
+    "candidate_claim_ids": [
+      "claim.triangular_numbers_pairing.core"
+    ],
+    "capability_tags": [
+      "GRID_CELLS",
+      "LAYER_ASSEMBLY",
+      "LAYER_DECOMPOSITION",
+      "EQUATION_TRANSFORM",
+      "CAMERA_ZOOM"
+    ],
+    "causal_mechanism": "Two mirrored staircases form an n by n+1 rectangle.",
+    "central_question": "Почему сумма 1+2+3 превращается в произведение?",
+    "familiar_anchor": "Две лестницы — один прямоугольник",
+    "mathematical_depth": "introductory",
+    "novelty_notes": "curated benchmark",
+    "one_sentence_phenomenon": "Two mirrored staircases form an n by n+1 rectangle.",
+    "payoff": "1 + 2 + ... + n = n(n+1)/2",
+    "phenomenon_id": "phenomenon.triangular_numbers_pairing.v1",
+    "prerequisite_floor": "none",
+    "proof_compactness": 0.9,
+    "research_id": "research.triangular_numbers_pairing.v1",
+    "risk_flags": [],
+    "schema_version": "1.0",
+    "seed": 42,
+    "silent_explainability": 0.85,
+    "source_fact_ids": [
+      "fact.triangular_numbers_pairing.core"
+    ],
+    "surprising_observation": "1 + 2 + ... + n = n(n+1)/2",
+    "topic_id": "topic.triangular_numbers_pairing",
+    "visual_mechanism": "duplicate and mirror a staircase into a rectangle",
+    "visualizability": 0.9
+  },
+  {
+    "candidate_claim_ids": [
+      "claim.powers_of_two_sum.core"
+    ],
+    "capability_tags": [
+      "STACKED_BARS",
+      "SEQUENCE_ESCALATION",
+      "AREA_ACCUMULATION",
+      "NUMBER_LABELS",
+      "EQUATION_TRANSFORM"
+    ],
+    "causal_mechanism": "Accumulated doubling blocks are one unit short of the next power of two.",
+    "central_question": "Почему удвоениям всегда не хватает ровно единицы?",
+    "familiar_anchor": "До следующей степени не хватает единицы",
+    "mathematical_depth": "introductory",
+    "novelty_notes": "curated benchmark",
+    "one_sentence_phenomenon": "Accumulated doubling blocks are one unit short of the next power of two.",
+    "payoff": "1 + 2 + 4 + ... + 2ⁿ⁻¹ = 2ⁿ − 1",
+    "phenomenon_id": "phenomenon.powers_of_two_sum.v1",
+    "prerequisite_floor": "none",
+    "proof_compactness": 0.9,
+    "research_id": "research.powers_of_two_sum.v1",
+    "risk_flags": [],
+    "schema_version": "1.0",
+    "seed": 42,
+    "silent_explainability": 0.85,
+    "source_fact_ids": [
+      "fact.powers_of_two_sum.core"
+    ],
+    "surprising_observation": "1 + 2 + 4 + ... + 2ⁿ⁻¹ = 2ⁿ − 1",
+    "topic_id": "topic.powers_of_two_sum",
+    "visual_mechanism": "doubling bars assemble into a full bar missing one unit",
+    "visualizability": 0.9
+  },
+  {
+    "candidate_claim_ids": [
+      "claim.difference_of_squares.core"
+    ],
+    "capability_tags": [
+      "GRID_CELLS",
+      "LAYER_DECOMPOSITION",
+      "HIGHLIGHT_REGION"
+    ],
+    "causal_mechanism": "Removing consecutive squares leaves an odd L-layer.",
+    "central_question": "Что остаётся между соседними квадратами?",
+    "familiar_anchor": "Разность квадратов — нечётная рамка",
+    "mathematical_depth": "introductory",
+    "novelty_notes": "curated benchmark",
+    "one_sentence_phenomenon": "Removing consecutive squares leaves an odd L-layer.",
+    "payoff": "n² − (n−1)² = 2n−1",
+    "phenomenon_id": "phenomenon.difference_of_squares.v1",
+    "prerequisite_floor": "none",
+    "proof_compactness": 0.9,
+    "research_id": "research.difference_of_squares.v1",
+    "risk_flags": [],
+    "schema_version": "1.0",
+    "seed": 42,
+    "silent_explainability": 0.85,
+    "source_fact_ids": [
+      "fact.difference_of_squares.core"
+    ],
+    "surprising_observation": "n² − (n−1)² = 2n−1",
+    "topic_id": "topic.difference_of_squares",
+    "visual_mechanism": "remove inner square and expose L-layer",
+    "visualizability": 0.9
+  },
+  {
+    "candidate_claim_ids": [
+      "claim.pythagorean_rearrangement.core"
+    ],
+    "capability_tags": [
+      "POLYGON_REARRANGEMENT",
+      "EQUATION_TRANSFORM"
+    ],
+    "causal_mechanism": "Four triangles rearrange to compare square areas.",
+    "central_question": "Куда исчезает площадь?",
+    "familiar_anchor": "Пифагорова перестановка",
+    "mathematical_depth": "introductory",
+    "novelty_notes": "curated benchmark",
+    "one_sentence_phenomenon": "Four triangles rearrange to compare square areas.",
+    "payoff": "a² + b² = c²",
+    "phenomenon_id": "phenomenon.pythagorean_rearrangement.v1",
+    "prerequisite_floor": "none",
+    "proof_compactness": 0.45,
+    "research_id": "research.pythagorean_rearrangement.v1",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "silent_explainability": 0.55,
+    "source_fact_ids": [
+      "fact.pythagorean_rearrangement.core"
+    ],
+    "surprising_observation": "a² + b² = c²",
+    "topic_id": "topic.pythagorean_rearrangement",
+    "visual_mechanism": "rearrange four triangles",
+    "visualizability": 0.55
+  },
+  {
+    "candidate_claim_ids": [
+      "claim.sinx_over_x_limit.core"
+    ],
+    "capability_tags": [
+      "CURVED_GEOMETRY",
+      "TANGENT_CONSTRUCTION"
+    ],
+    "causal_mechanism": "Arc, chord and tangent squeeze sin(x)/x toward one.",
+    "central_question": "Почему синус почти равен углу?",
+    "familiar_anchor": "Синус догоняет угол",
+    "mathematical_depth": "introductory",
+    "novelty_notes": "curated benchmark",
+    "one_sentence_phenomenon": "Arc, chord and tangent squeeze sin(x)/x toward one.",
+    "payoff": "lim sin(x)/x = 1",
+    "phenomenon_id": "phenomenon.sinx_over_x_limit.v1",
+    "prerequisite_floor": "none",
+    "proof_compactness": 0.45,
+    "research_id": "research.sinx_over_x_limit.v1",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "silent_explainability": 0.55,
+    "source_fact_ids": [
+      "fact.sinx_over_x_limit.core"
+    ],
+    "surprising_observation": "lim sin(x)/x = 1",
+    "topic_id": "topic.sinx_over_x_limit",
+    "visual_mechanism": "arc-chord-tangent squeeze",
+    "visualizability": 0.55
+  },
+  {
+    "candidate_claim_ids": [
+      "claim.complex_multiplication_rotation.core"
+    ],
+    "capability_tags": [
+      "POINTS_AND_SEGMENTS",
+      "VECTOR_TRANSFORM",
+      "CAMERA_PAN"
+    ],
+    "causal_mechanism": "Multiplication by i rotates a point by ninety degrees.",
+    "central_question": "Как умножение становится поворотом?",
+    "familiar_anchor": "Умножение на i поворачивает",
+    "mathematical_depth": "introductory",
+    "novelty_notes": "curated benchmark",
+    "one_sentence_phenomenon": "Multiplication by i rotates a point by ninety degrees.",
+    "payoff": "× i = поворот на 90°",
+    "phenomenon_id": "phenomenon.complex_multiplication_rotation.v1",
+    "prerequisite_floor": "none",
+    "proof_compactness": 0.45,
+    "research_id": "research.complex_multiplication_rotation.v1",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "silent_explainability": 0.55,
+    "source_fact_ids": [
+      "fact.complex_multiplication_rotation.core"
+    ],
+    "surprising_observation": "× i = поворот на 90°",
+    "topic_id": "topic.complex_multiplication_rotation",
+    "visual_mechanism": "vector rotates ninety degrees",
+    "visualizability": 0.55
+  },
+  {
+    "candidate_claim_ids": [
+      "claim.monty_hall.core"
+    ],
+    "capability_tags": [
+      "STATE_SIMULATION",
+      "PROBABILITY_TREE"
+    ],
+    "causal_mechanism": "Switching wins whenever the initial choice was wrong.",
+    "central_question": "Почему одна открытая дверь меняет шанс?",
+    "familiar_anchor": "Почему переключение выигрывает",
+    "mathematical_depth": "introductory",
+    "novelty_notes": "curated benchmark",
+    "one_sentence_phenomenon": "Switching wins whenever the initial choice was wrong.",
+    "payoff": "переключение: 2/3",
+    "phenomenon_id": "phenomenon.monty_hall.v1",
+    "prerequisite_floor": "none",
+    "proof_compactness": 0.45,
+    "research_id": "research.monty_hall.v1",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "silent_explainability": 0.55,
+    "source_fact_ids": [
+      "fact.monty_hall.core"
+    ],
+    "surprising_observation": "переключение: 2/3",
+    "topic_id": "topic.monty_hall",
+    "visual_mechanism": "doors branch into conditional states",
+    "visualizability": 0.55
+  },
+  {
+    "candidate_claim_ids": [
+      "claim.eigenvector_direction.core"
+    ],
+    "capability_tags": [
+      "VECTOR_TRANSFORM",
+      "MATRIX_GRID",
+      "TRACK_INVARIANT"
+    ],
+    "causal_mechanism": "An eigenvector changes scale but not direction under its matrix.",
+    "central_question": "Какое направление матрица не поворачивает?",
+    "familiar_anchor": "Направление, которое матрица сохраняет",
+    "mathematical_depth": "introductory",
+    "novelty_notes": "curated benchmark",
+    "one_sentence_phenomenon": "An eigenvector changes scale but not direction under its matrix.",
+    "payoff": "Av = λv",
+    "phenomenon_id": "phenomenon.eigenvector_direction.v1",
+    "prerequisite_floor": "none",
+    "proof_compactness": 0.45,
+    "research_id": "research.eigenvector_direction.v1",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "seed": 42,
+    "silent_explainability": 0.55,
+    "source_fact_ids": [
+      "fact.eigenvector_direction.core"
+    ],
+    "surprising_observation": "Av = λv",
+    "topic_id": "topic.eigenvector_direction",
+    "visual_mechanism": "many vectors turn while one direction persists",
+    "visualizability": 0.55
+  }
+]
