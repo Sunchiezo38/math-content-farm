@@ -1,0 +1,1 @@
+{"status":"CLIENT_LIBRARY_BUG","detail":"None responses are now converted to a typed failure; use standalone probe matrix for environment classification."}
