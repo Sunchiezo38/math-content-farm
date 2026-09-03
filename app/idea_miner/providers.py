@@ -1,12 +1,13 @@
 from __future__ import annotations
 
 import re
+import xml.etree.ElementTree as ET
 from abc import ABC, abstractmethod
 from datetime import datetime, timezone
 from html import unescape
 from urllib.parse import quote
 
-from .http import SafeHttpClient, digest
+from .http import ProviderError, SafeHttpClient, digest
 from .schemas import SourceDocument, SourceSearchResult
 
 
@@ -50,7 +51,13 @@ class WikimediaPageviewsProvider(SourceProvider):
     def search(self, query, *, limit=5, language="en", date_range=None):
         return [SourceSearchResult(result_id=query,provider_id=self.provider_id,source_type=self.source_type,title=query,locator=f"https://{language}.wikipedia.org/wiki/{quote(query.replace(' ','_'))}")]
     def fetch(self, result):
-        article=quote(result.title.replace(" ","_")); data=self.client.get_json(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/{article}/monthly/20250101/20251231",provider_id=self.provider_id,allowed_domains={self.base_domain},params={})
+        article=quote(result.title.replace(" ","_"))
+        try:
+            data=self.client.get_json(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/{article}/monthly/20250101/20251231",provider_id=self.provider_id,allowed_domains={self.base_domain},params={})
+        except ProviderError as exc:
+            if exc.code == "PROVIDER_UNAVAILABLE" and "404" in str(exc):
+                return self._document(result,excerpt="",metadata={"page":result.title,"signal_name":"public_interest_signal","data_status":"no_page"},license={"license_name":"API metadata","excerpt_storage_allowed":False},role="POPULARITY_SIGNAL")
+            raise
         views=sum(x.get("views",0) for x in data.get("items",[])); return self._document(result,excerpt="",metadata={"page":result.title,"date_window":"2025-01-01/2025-12-31","views":views,"signal_name":"public_interest_signal"},license={"license_name":"API metadata","excerpt_storage_allowed":False})
 
 
@@ -65,9 +72,15 @@ class StackExchangeProvider(SourceProvider):
 class ArxivProvider(SourceProvider):
     provider_id, source_type, base_domain, authority_role = "arxiv", "ARXIV_METADATA", "export.arxiv.org", "DISCOVERY_ONLY"
     def search(self, query, *, limit=5, language="en", date_range=None):
-        data=self.client.get_json(f"https://{self.base_domain}/api/query",provider_id=self.provider_id,allowed_domains={self.base_domain},params={"search_query":f"all:{query}","max_results":min(limit,10),"start":0})
-        text=data.get("feed",{}).get("entry",[]); text=text if isinstance(text,list) else [text]
-        return [SourceSearchResult(result_id=str(x.get("id")),provider_id=self.provider_id,source_type=self.source_type,title=str(x.get("title","")).strip(),locator=str(x.get("id")),structured_metadata={"summary":str(x.get("summary","")).strip(),"authors":[str(a.get("name")) for a in x.get("author",[])]}) for x in text if x]
+        text=self.client.get_json(f"https://{self.base_domain}/api/query",provider_id=self.provider_id,allowed_domains={self.base_domain},allow_content_types={"application/atom+xml","application/xml","text/xml"},raw_text=True,params={"search_query":f"all:{query}","max_results":min(limit,10),"start":0})
+        try: root=ET.fromstring(text)
+        except ET.ParseError: return []
+        ns={"a":"http://www.w3.org/2005/Atom"}; out=[]
+        for entry in root.findall("a:entry",ns):
+            get=lambda tag: (entry.findtext(f"a:{tag}",default="",namespaces=ns) or "").strip()
+            authors=[(x.findtext("a:name",default="",namespaces=ns) or "").strip() for x in entry.findall("a:author",ns)]
+            identifier=get("id"); out.append(SourceSearchResult(result_id=identifier,provider_id=self.provider_id,source_type=self.source_type,title=get("title"),locator=identifier,structured_metadata={"summary":get("summary"),"authors":authors,"published_at":get("published"),"updated_at":get("updated")}))
+        return out
     def fetch(self,result): return self._document(result,excerpt=result.structured_metadata.get("summary","")[:1000],metadata=result.structured_metadata,authors=result.structured_metadata.get("authors"),license={"license_name":"metadata/API terms","excerpt_storage_allowed":True})
 
 
