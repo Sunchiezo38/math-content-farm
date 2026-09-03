@@ -118,28 +118,31 @@ class OEISProvider(StructuredMathProvider):
 
     def normalize_record(self, payload: dict[str, Any]) -> MathRecord:
         number = int(payload["number"]); aid = f"A{number:06d}"
-        formulas = [{"name": "formula", "value": str(x)[:MAX_FIELD_LENGTH]} for x in payload.get("formula", []) if str(x).strip()][:MAX_RECORD_FIELDS]
-        recurrences = [{"name": "recurrence", "value": str(x)[:MAX_FIELD_LENGTH]} for x in payload.get("formula", []) if "recurrence" in str(x).casefold()][:MAX_RECORD_FIELDS]
+        formulas = [{"name": f"formula[{i}]", "value": str(x)[:MAX_FIELD_LENGTH]} for i,x in enumerate(payload.get("formula", [])) if str(x).strip()][:MAX_RECORD_FIELDS]
+        # Structural classification lives here without a circular import.
+        recurrence_re=re.compile(r"^\s*([A-Za-z]\w*)\s*\(\s*n\s*\)\s*=.*\1\s*\(\s*n\s*[-+]\s*\d+\s*\)",re.S)
+        recurrences = [x for x in formulas if recurrence_re.search(x["value"].split("._")[0].replace(" ",""))]
         terms = [int(x) for x in str(payload.get("data", "")).split(",") if re.fullmatch(r"-?\d+", x.strip())][:128]
         content = "\n".join(x["value"] for x in formulas)
         return MathRecord(math_record_id=f"oeis.{aid}", provider_id=self.provider_id, record_type="SEQUENCE",
             canonical_locator=f"https://oeis.org/{aid}", title=str(payload.get("name", aid))[:512], description=str(payload.get("comment", [""])[0] if payload.get("comment") else "")[:2000],
-            subject_tags=list(payload.get("keyword", []))[:32], formula_fields=formulas, sequence_terms=terms, recurrence_fields=recurrences,
+            subject_tags=list(dict.fromkeys(x.strip() for x in (payload.get("keyword", "").split(",") if isinstance(payload.get("keyword", ""),str) else payload.get("keyword", [])) if x.strip()))[:32], formula_fields=formulas, sequence_terms=terms, recurrence_fields=recurrences,
             variable_metadata={"n": "nonnegative integer"}, source_refs=[{"locator": f"https://oeis.org/{aid}", "label": aid}], related_record_ids=[], authority_role="AUTHORITATIVE_SEQUENCE_DATABASE",
             license={"license_name": "OEIS terms; attribution required", "redistribution": "bounded metadata snapshot"}, attribution={"required": True, "text": f"OEIS {aid}"},
             retrieved_at=datetime.now(timezone.utc).isoformat(), source_revision=str(payload.get("revision", "")) or None, content_hash=digest(content), snapshot_path="")
 
     def extract_structured_claims(self, record: MathRecord) -> list[StructuredClaimRecord]:
         claims=[]
-        for field in [*record.formula_fields, *record.recurrence_fields]:
+        recurrence_ids={x['name'] for x in record.recurrence_fields}
+        for field in record.formula_fields:
             raw=field["value"]
             if any(word in raw.casefold() for word in ("conjecture", "conjectural", "probably", "empirical")):
                 status="CONJECTURAL"
             else: status="EXTRACTED"
             # A formula field can contain prose, but is still provenance-qualified; parser decides later.
             claims.append(StructuredClaimRecord(structured_claim_id=_id("structured", record.math_record_id + field["name"] + raw), math_record_id=record.math_record_id,
-                claim_kind="RECURRENCE" if field["name"] == "recurrence" else "CLOSED_FORM", raw_formula=raw, raw_context=record.title, formula_field_name=field["name"],
-                variable_bindings=record.variable_metadata, provenance={"provider": record.provider_id, "locator": record.canonical_locator, "revision": record.source_revision or "", "field": field["name"]}, parse_status=status))
+                claim_kind="RECURRENCE" if field["name"] in recurrence_ids else "CLOSED_FORM", raw_formula=raw, raw_context=record.title, formula_field_name=field["name"],
+                variable_bindings=record.variable_metadata, provenance={"provider": record.provider_id, "locator": record.canonical_locator, "revision": record.source_revision or "", "field": "formula", "field_index": field["name"]}, parse_status=status))
         return claims
 
 

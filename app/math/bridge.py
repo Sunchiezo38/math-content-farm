@@ -49,6 +49,13 @@ class Symbol(Node):
     name: str = Field(pattern=r"^[A-Za-z][A-Za-z0-9_]{0,15}$")
 
 
+class SequenceRef(Node):
+    """Formal sequence notation only; it is never resolved as a callable."""
+    type: Literal["SequenceRef"] = "SequenceRef"
+    sequence_name: str = Field(pattern=r"^[A-Za-z][A-Za-z0-9_]{0,15}$")
+    index_ast: "MathNode"
+
+
 class Add(Node):
     type: Literal["Add"] = "Add"
     terms: list["MathNode"] = Field(min_length=1, max_length=16)
@@ -121,12 +128,12 @@ class Inequality(Node):
     rhs: "MathNode"
 
 
-MathNode = Integer | Rational | Symbol | Add | Subtract | Multiply | Divide | Power | FiniteSum | Product | Equality | Inequality
-for cls in (Add, Subtract, Multiply, Divide, Power, FiniteSum, Product, Equality, Inequality): cls.model_rebuild()
+MathNode = Integer | Rational | Symbol | SequenceRef | Add | Subtract | Multiply | Divide | Power | FiniteSum | Product | Equality | Inequality
+for cls in (SequenceRef, Add, Subtract, Multiply, Divide, Power, FiniteSum, Product, Equality, Inequality): cls.model_rebuild()
 
 
 def node_from_dict(data: dict[str, Any]) -> MathNode:
-    classes = {x.model_fields["type"].default: x for x in (Integer, Rational, Symbol, Add, Subtract, Multiply, Divide, Power, FiniteSum, Product, Equality, Inequality)}
+    classes = {x.model_fields["type"].default: x for x in (Integer, Rational, Symbol, SequenceRef, Add, Subtract, Multiply, Divide, Power, FiniteSum, Product, Equality, Inequality)}
     try: node = classes[data["type"]].model_validate(data)
     except KeyError as exc: raise ValueError(f"unknown AST node: {data.get('type')}") from exc
     if node.depth() > MAX_DEPTH: raise ValueError("AST nesting depth exceeds bound")
