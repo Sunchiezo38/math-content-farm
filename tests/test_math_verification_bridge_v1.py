@@ -1,6 +1,9 @@
 import pytest
 
 from app.math.bridge import Add, Divide, FiniteSum, Integer, Power, Rational, Symbol, evaluate, node_from_dict, normalize_statement, verify_normalized
+from app.idea_miner.http import ProviderError
+from app.idea_miner.providers import ArxivProvider, WikimediaPageviewsProvider
+from app.idea_miner.schemas import SourceSearchResult
 
 
 def test_ast_round_trip_and_canonical_hash():
@@ -44,3 +47,29 @@ def test_false_identity_counterexample():
 def test_no_arbitrary_string_parser_in_bridge():
     source = open("app/math/bridge.py", encoding="utf-8").read().lower()
     assert "eval(" not in source and "sympify(" not in source and "parse_expr(" not in source
+
+
+class _AtomClient:
+    def get_json(self, *args, **kwargs):
+        return """<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom">
+        <entry><id>http://arxiv.org/abs/1234.5678</id><title>Bounded sums</title>
+        <summary>A summary.</summary><published>2025-01-01T00:00:00Z</published>
+        <author><name>A. Researcher</name></author></entry></feed>"""
+
+
+def test_arxiv_atom_parser_handles_namespaces():
+    results = ArxivProvider(_AtomClient()).search("bounded sums")
+    assert len(results) == 1
+    assert results[0].result_id.endswith("1234.5678")
+    assert results[0].structured_metadata["authors"] == ["A. Researcher"]
+
+
+class _NotFoundClient:
+    def get_json(self, *args, **kwargs):
+        raise ProviderError("PROVIDER_UNAVAILABLE", "HTTP 404")
+
+
+def test_pageviews_404_is_a_no_page_signal():
+    result = SourceSearchResult(result_id="x", provider_id="wikimedia_pageviews", source_type="WIKIMEDIA_PAGEVIEWS", title="Missing", locator="https://en.wikipedia.org/wiki/Missing")
+    document = WikimediaPageviewsProvider(_NotFoundClient()).fetch(result)
+    assert document.structured_metadata["data_status"] == "no_page"
