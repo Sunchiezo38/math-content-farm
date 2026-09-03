@@ -1,0 +1,5 @@
+ app/math/bridge.py                | 13 ++++++--
+ app/math/sequence_proofs.py       | 68 +++++++++++++++++++++++++++++++++++++++
+ app/math/structured.py            | 15 +++++----
+ tests/test_sequence_proofs_v20.py | 15 +++++++++
+ 4 files changed, 102 insertions(+), 9 deletions(-)

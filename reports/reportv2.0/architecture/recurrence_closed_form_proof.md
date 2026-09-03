@@ -1,0 +1,1 @@
+Controlled V2.0 implementation: formal SequenceRef, bounded constant-coefficient recurrence grammar, exact rational evaluation, polynomial residual identity theorem, and explicit report-generation lineage.

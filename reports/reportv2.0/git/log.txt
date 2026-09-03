@@ -1,0 +1,20 @@
+4117462 test: correct recurrence proof fixture
+e19d5ac feat: add linear recurrence proof bridge
+062a562 docs: add authoritative formula source report
+63b1b26 feat: add structured math record ingestion
+b3157ec docs: package formula corpus report
+4b09278 feat: add formula corpus claim harvesting
+0af3fa8 docs: package structured math extraction report
+ce44099 feat: add structured math claim extraction
+b54176d test: harden math bridge provider coverage
+f71f4a4 docs: add math verification bridge report
+dd94f8d fix: support bounded Atom provider responses
+0a4b736 feat: add safe math verification bridge
+01224b3 docs: correct live miner report provenance
+37e3cd6 docs: add live idea miner V1.5 review package
+b492266 feat: add grounded live idea miner pipeline
+277fdbd feat: add live idea miner provider framework
+ee9278e docs: package V1.4 hardening review evidence
+e9153cb fix: align declarative pacing with creative trace
+2fddd28 refactor: harden declarative director architecture
+b9ba035 feat: add content director topic lab and declarative renderer

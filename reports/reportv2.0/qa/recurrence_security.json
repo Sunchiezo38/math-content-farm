@@ -1,0 +1,6 @@
+{
+  "no_eval": true,
+  "no_callable_sequence_ref": true,
+  "max_delay": 16,
+  "max_terms": 8
+}

@@ -1,0 +1,1 @@
+V1.9 had formula fields, initial terms, and recurrence/closed-form pairs, but no typed sequence semantics. V2.0 uses recurrence uniqueness; provider terms are initial conditions, never a standalone proof.
