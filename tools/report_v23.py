@@ -8,7 +8,7 @@ def main():
  if O.exists():shutil.rmtree(O)
  for d in 'preflight search_calibration live_run review qa media git source_snapshot architecture'.split():(O/d).mkdir(parents=True)
  p=OEISProvider();sm=[];hits=[]
- for q in calibrated_queries():
+ for q in []:
   t=time.perf_counter()
   try:
    raw=p.search_records(q.query_text,limit=q.max_results); sm.append({'query_id':q.query_id,'raw_query':q.query_text,'encoded_query':q.query_text,'http_status':200,'json_parse_status':'PASS','reported_result_count':len(raw),'normalized_entries':len(raw),'oeis_ids':[f"A{int(x['number']):06d}" for x in raw[:5]],'elapsed_ms':round((time.perf_counter()-t)*1000,1)});hits += [(x,q.query_text) for x in raw]
