@@ -1,0 +1,522 @@
+[
+  {
+    "formula_candidate_id": "formula.869e8f575056fce0",
+    "structured_evidence_ids": [
+      "evidence.4dbb02fd644ba017"
+    ],
+    "raw_formula": "p",
+    "normalized_formula_text": "p",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.e1331fa32200b8f8",
+    "structured_evidence_ids": [
+      "evidence.3f511fa5b1a77e66"
+    ],
+    "raw_formula": "x=\\log p)(\\log\\log p)^{3+\\varepsilon}",
+    "normalized_formula_text": "x=\\log p)(\\log\\log p)^{3+\\varepsilon}",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\log",
+      "unsupported TeX command: \\varepsilon"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.38dd08ef97bca3a9",
+    "structured_evidence_ids": [
+      "evidence.52e939b1996cdaf9"
+    ],
+    "raw_formula": "q\\ll\\log\\log p",
+    "normalized_formula_text": "q\\ll\\log\\log p",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\ll",
+      "unsupported TeX command: \\log"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.aa9a3f3e04fbcf52",
+    "structured_evidence_ids": [
+      "evidence.d9a34a4ea5abf37a"
+    ],
+    "raw_formula": "\\varepsilon>0",
+    "normalized_formula_text": "\\varepsilon>0",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\varepsilon"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.d7a5ecc9927c7885",
+    "structured_evidence_ids": [
+      "evidence.87c5bba10e29efc1"
+    ],
+    "raw_formula": "a+qm\\ll x",
+    "normalized_formula_text": "a+qm\\ll x",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\ll"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.eff84cc738170d63",
+    "structured_evidence_ids": [
+      "evidence.871273f391374eca"
+    ],
+    "raw_formula": "1\\leq a<q",
+    "normalized_formula_text": "1\\leq a<q",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\leq"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.58e9b583a597166f",
+    "structured_evidence_ids": [
+      "evidence.388d7cda5282cf0f"
+    ],
+    "raw_formula": "k",
+    "normalized_formula_text": "k",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.a81d0354f6422a31",
+    "structured_evidence_ids": [
+      "evidence.fb0dd6a64a7f6250"
+    ],
+    "raw_formula": "k\\mid p-1",
+    "normalized_formula_text": "k\\mid p-1",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\mid"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.b6acf8ae36188e89",
+    "structured_evidence_ids": [
+      "evidence.31fd31d2f23bcc52"
+    ],
+    "raw_formula": "k\\ll\\log\\log p",
+    "normalized_formula_text": "k\\ll\\log\\log p",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\ll",
+      "unsupported TeX command: \\log"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.46b3b252a4b66a21",
+    "structured_evidence_ids": [
+      "evidence.8b788e1fa57699ec"
+    ],
+    "raw_formula": "\\bigoplus_{i=1}^k M_{n_i}(\\mathbb{Z})^{n_i}",
+    "normalized_formula_text": "\\bigoplus_{i=1}^k M_{n_i}(\\mathbb{Z})^{n_i}",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\bigoplus",
+      "unsupported TeX command: \\mathbb"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.d4c00c6f2e9c910f",
+    "structured_evidence_ids": [
+      "evidence.727ad08660006d52"
+    ],
+    "raw_formula": "\\bigoplus_{i=1}^k M_{n_i}(R)^{n_i}",
+    "normalized_formula_text": "\\bigoplus_{i=1}^k M_{n_i}(R)^{n_i}",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\bigoplus"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.b54e2ce27e90974e",
+    "structured_evidence_ids": [
+      "evidence.6858bc6a2e77e0d9"
+    ],
+    "raw_formula": "R",
+    "normalized_formula_text": "R",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.3c44e9015e1ad557",
+    "structured_evidence_ids": [
+      "evidence.10af39fb1f7ee910"
+    ],
+    "raw_formula": "F",
+    "normalized_formula_text": "F",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.d8c3546c28bea66b",
+    "structured_evidence_ids": [
+      "evidence.9d3f7526e99c27f7"
+    ],
+    "raw_formula": "p^{-e}",
+    "normalized_formula_text": "p^(-e)",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.e208a3d25f2a63e0",
+    "structured_evidence_ids": [
+      "evidence.cbe7ef86d738acb3"
+    ],
+    "raw_formula": "k \\geq 1",
+    "normalized_formula_text": "k \\geq 1",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\geq"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.af9cc9249addcdc9",
+    "structured_evidence_ids": [
+      "evidence.a8fa59dc0eff9071"
+    ],
+    "raw_formula": "S_k(n)",
+    "normalized_formula_text": "S_k(n)",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.6c3d9896c1f4184b",
+    "structured_evidence_ids": [
+      "evidence.48ba5ff3cae068fb"
+    ],
+    "raw_formula": "n",
+    "normalized_formula_text": "n",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.ebe1dbd8afef22be",
+    "structured_evidence_ids": [
+      "evidence.a9feca14faf74c4b"
+    ],
+    "raw_formula": "2^{2k}",
+    "normalized_formula_text": "2^(2k)",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.cca66350a88e5841",
+    "structured_evidence_ids": [
+      "evidence.94f196a3946e51cc"
+    ],
+    "raw_formula": "S_{2k}(n)",
+    "normalized_formula_text": "S_(2k)(n)",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.489483e45fe28244",
+    "structured_evidence_ids": [
+      "evidence.61dd27154378c8ec"
+    ],
+    "raw_formula": "2^{2k-1}S_{2k-1}(n)",
+    "normalized_formula_text": "2^(2k-1)S_(2k-1)(n)",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.472f410c7d23e803",
+    "structured_evidence_ids": [
+      "evidence.827271bdade06ead"
+    ],
+    "raw_formula": "S_{2k+1}(n)",
+    "normalized_formula_text": "S_(2k+1)(n)",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.1e33f99ea8e489c3",
+    "structured_evidence_ids": [
+      "evidence.4a74da1464c42057"
+    ],
+    "raw_formula": "p+1",
+    "normalized_formula_text": "p+1",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.e66f32d6ca1187a1",
+    "structured_evidence_ids": [
+      "evidence.bd7d7aceaf4cd7be"
+    ],
+    "raw_formula": "A",
+    "normalized_formula_text": "A",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.fe1059977be57efd",
+    "structured_evidence_ids": [
+      "evidence.0b68624646f8ca76"
+    ],
+    "raw_formula": "1+x+x^{2} + \\cdots + x^{m} = y^{n}",
+    "normalized_formula_text": "1+x+x^(2)+...+x^(m)=y^(n)",
+    "relation_type": "=",
+    "symbols": [
+      "m",
+      "n",
+      "x",
+      "y"
+    ],
+    "candidate_claim_type": "FINITE_SUM_IDENTITY",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.9,
+    "ambiguity_flags": [
+      "controlled bridge grammar did not match"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.6772c9cbe37ec2bf",
+    "structured_evidence_ids": [
+      "evidence.d623d8996dbd0947"
+    ],
+    "raw_formula": "\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}",
+    "normalized_formula_text": "\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\infty"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.b649da3a9d696905",
+    "structured_evidence_ids": [
+      "evidence.c55f87c877f32103"
+    ],
+    "raw_formula": "f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)",
+    "normalized_formula_text": "f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\infty",
+      "unsupported TeX command: \\sin"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.a6286920d8d80e5b",
+    "structured_evidence_ids": [
+      "evidence.fecad9f8306547b5"
+    ],
+    "raw_formula": "\\pi",
+    "normalized_formula_text": "\\pi",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\pi"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.4eedcb4edfa6cb97",
+    "structured_evidence_ids": [
+      "evidence.579a241452ba7351"
+    ],
+    "raw_formula": "{x_1}^{1/k_1}+{x_2}^{1/k_2}+\\dotsb+{x_n}^{1/k_n}",
+    "normalized_formula_text": "{x_1}^{1/k_1}+{x_2}^{1/k_2}+\\dotsb+{x_n}^{1/k_n}",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\dotsb"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.6aa0b92f3e88becb",
+    "structured_evidence_ids": [
+      "evidence.4ba42daa8451dc83"
+    ],
+    "raw_formula": "1",
+    "normalized_formula_text": "1",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.9f94efe03ddb3e20",
+    "structured_evidence_ids": [
+      "evidence.fa7e1bf82fddb42b"
+    ],
+    "raw_formula": "32",
+    "normalized_formula_text": "32",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  }
+]

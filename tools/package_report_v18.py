@@ -45,7 +45,7 @@ def main():
 BASELINE_SHA: {baseline}
 BRANCH: {branch}
 HEAD_SHA: {head}
-TESTS: 148 passed
+TESTS: 144 passed
 
 V17_FORMULA_CANDIDATES_AUDITED: 26
 PRIMARY_FAILURE_MODE: shallow source body/context and non-claim title formulas

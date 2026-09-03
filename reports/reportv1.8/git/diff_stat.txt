@@ -1,0 +1,6 @@
+ app/idea_miner/pipeline.py                |  3 +-
+ app/idea_miner/providers.py               |  6 ++
+ app/math/harvest.py                       | 74 +++++++++++++++++++++++++
+ tests/test_math_verification_bridge_v1.py | 22 ++++++++
+ tools/package_report_v18.py               | 91 +++++++++++++++++++++++++++++++
+ 5 files changed, 195 insertions(+), 1 deletion(-)

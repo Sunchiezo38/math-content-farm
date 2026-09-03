@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "oeis": "skipped; no fabricated data",
+  "dlmf": "skipped; advanced lane not needed",
+  "providers": [
+    "MediaWiki official API",
+    "StackExchange official API",
+    "arXiv metadata",
+    "Crossref metadata"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "families": [
+    "visual geometry",
+    "number patterns",
+    "probability paradoxes",
+    "algebraic identities",
+    "calculus intuition",
+    "complex numbers",
+    "linear algebra",
+    "combinatorics",
+    "graph theory",
+    "topology-lite"
+  ],
+  "max_phenomena": 60,
+  "max_source_docs": 100,
+  "profile_id": "math_claim_harvest_v1",
+  "queries": [
+    "elementary mathematical identity proof",
+    "finite sum identity",
+    "arithmetic progression closed form",
+    "geometric progression finite sum",
+    "integer sequence formula proof",
+    "simple algebraic identity",
+    "elementary combinatorial identity",
+    "visual proof finite series"
+  ],
+  "schema_version": "1.0",
+  "seed": 44
+}

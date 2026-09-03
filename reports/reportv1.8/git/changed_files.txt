@@ -1,0 +1,5 @@
+app/idea_miner/pipeline.py
+app/idea_miner/providers.py
+app/math/harvest.py
+tests/test_math_verification_bridge_v1.py
+tools/package_report_v18.py

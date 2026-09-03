@@ -1,0 +1,2602 @@
+[
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Elementary proof (https://en.wikipedia.org/wiki/Elementary_proof)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Elementary_proof",
+    "content_excerpt": "In mathematics, an elementary proof is a mathematical proof that only uses basic techniques. More specifically, the term is used in number theory to refer to proofs that make no use of complex analysis. Historically, it was once thought that certain theorems, like the prime number theorem, could only be proved by invoking \"higher\" mathematical theorems or techniques. However, as time progresses, many of these results have also been subsequently reproven using only elementary techniques. While there is generally no consensus as to what counts as elementary, the term is nevertheless a common part of the mathematical jargon. An elementary proof is not necessarily simple, in the sense of being easy to understand or trivial. In fact, some elementary proofs can be quite complicated — and this is especially true when a statement of notable importance is involved.",
+    "content_hash": "4b131e22693097281f678ec93ee8cf2570f11d612c84d5ad209c7a0e02a5bd27",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "1911f6de6a6ff0dc0ae899a43f451047918f7603983c97bf0cfece946238942f",
+    "retrieved_at": "2026-09-03T06:14:03.647153+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.b9306689bb921bc8.json",
+    "source_document_id": "source.mediawiki.b9306689bb921bc8",
+    "source_quality_flags": [],
+    "source_revision": "1319492852",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Elementary_proof",
+      "categories": [
+        "Category:Articles with short description",
+        "Category:Elementary mathematics",
+        "Category:Mathematical proofs",
+        "Category:Short description is different from Wikidata"
+      ],
+      "pageid": 9318685
+    },
+    "title": "Elementary proof",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Identity (mathematics) (https://en.wikipedia.org/wiki/Identity_%28mathematics%29)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Identity_%28mathematics%29",
+    "content_excerpt": "In mathematics, an identity is an equality relating one mathematical expression A to another mathematical expression B, such that A and B (which might contain some variables) produce the same value for all values of the variables within a certain domain of discourse. In other words, A = B is an identity if A and B define the same functions, and an identity is an equality between functions that are differently defined. For example, ( a + b ) 2 = a 2 + 2 a b + b 2 {\\displaystyle (a+b)^{2}=a^{2}+2ab+b^{2}} and cos 2 ⁡ θ + sin 2 ⁡ θ = 1 {\\displaystyle \\cos ^{2}\\theta +\\sin ^{2}\\theta =1} are identities. Identities are sometimes indicated by the triple bar symbol ≡ instead of =, the equals sign. Formally, an identity is a universally quantified equality.",
+    "content_hash": "8c0ef03cc29a69249873fde35eba3fe2de980efba2cb9a88166d833f3a1a610d",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "13d3c670a5c807064b3e3ea829effdd5f6de3167acb85c991bd1d204b1d95fcc",
+    "retrieved_at": "2026-09-03T06:14:04.582653+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.164fcc5d83367135.json",
+    "source_document_id": "source.mediawiki.164fcc5d83367135",
+    "source_quality_flags": [],
+    "source_revision": "1366788818",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Identity_(mathematics)",
+      "categories": [
+        "Category:Articles with short description",
+        "Category:CS1 maint: periodical has ISBN",
+        "Category:Elementary algebra",
+        "Category:Equivalence (mathematics)",
+        "Category:Mathematical identities",
+        "Category:Short description matches Wikidata",
+        "Category:Webarchive template wayback links"
+      ],
+      "pageid": 298428
+    },
+    "title": "Identity (mathematics)",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: List of trigonometric identities (https://en.wikipedia.org/wiki/List_of_trigonometric_identities)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/List_of_trigonometric_identities",
+    "content_excerpt": "In trigonometry, trigonometric identities are equalities that involve trigonometric functions and are true for every value of the occurring variables for which both sides of the equality are defined. Geometrically, these are identities involving certain functions of one or more angles. They are distinct from triangle identities, which are identities potentially involving angles but also involving side lengths or other lengths of a triangle. These identities are useful whenever expressions involving trigonometric functions need to be simplified. An important application is the integration of non-trigonometric functions: a common technique involves first using the substitution rule with a trigonometric function, and then simplifying the resulting integral with a trigonometric identity.",
+    "content_hash": "9848a6a46ed4ee863272fbd5e689519ded3a7b74db90d4772d2c40f8d1bed8e3",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "93afbfac2417b13d1fc682b5fe7a840a4d10598040d175883f83b0547d20a2a8",
+    "retrieved_at": "2026-09-03T06:14:06.680828+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.6461c3510fac79cc.json",
+    "source_document_id": "source.mediawiki.6461c3510fac79cc",
+    "source_quality_flags": [],
+    "source_revision": "1370644300",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/List_of_trigonometric_identities",
+      "categories": [
+        "Category:All articles with unsourced statements",
+        "Category:Articles with short description",
+        "Category:Articles with unsourced statements from August 2025",
+        "Category:Articles with unsourced statements from October 2023",
+        "Category:Mathematical identities",
+        "Category:Mathematics-related lists",
+        "Category:Pages with broken reference names",
+        "Category:Pages with reference errors",
+        "Category:Short description is different from Wikidata",
+        "Category:Trigonometry"
+      ],
+      "pageid": 25804104
+    },
+    "title": "List of trigonometric identities",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Summation (https://en.wikipedia.org/wiki/Summation)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Summation",
+    "content_excerpt": "In mathematics, summation is the addition of a sequence of numbers, called addends or summands; the result is their sum or total. Beside numbers, other types of values can be summed as well: functions, vectors, matrices, polynomials and, in general, elements of any type of mathematical objects on which an operation denoted \"+\" is defined. Summations of infinite sequences are called series. They involve the concept of limit, and are not considered in this article. The summation of an explicit sequence is denoted as a succession of additions. For example, summation of [1, 2, 4, 2] is denoted 1 + 2 + 4 + 2, and results in 9, that is, 1 + 2 + 4 + 2 = 9. Because addition is associative and commutative, there is no need for parentheses, and the result is the same irrespective of the order of the summands. Summation of a sequence of only one summand results in the summand itself. Summation of an empty sequence (a sequence with no elements), by convention, results in 0. Very often, the elements of a sequence are defined, through a regular pattern, as a function of their place in the sequence. For simple patterns, summation of long sequences may be represented with most summands replaced by",
+    "content_hash": "b8d911dc105de1de8cf00cf54856b50a16332854f069b5f0f746f2fa2d159412",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "c0cb2acb8775616667db2b8c6b364800a056d3c8f1bbb8d2c5094d8cccd1cb5c",
+    "retrieved_at": "2026-09-03T06:14:07.665589+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.6881cc5a55667c0c.json",
+    "source_document_id": "source.mediawiki.6881cc5a55667c0c",
+    "source_quality_flags": [],
+    "source_revision": "1352035191",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Summation",
+      "categories": [
+        "Category:Addition",
+        "Category:Articles with short description",
+        "Category:CS1 French-language sources (fr)",
+        "Category:CS1 Latin-language sources (la)",
+        "Category:CS1 errors: ISBN date",
+        "Category:CS1 maint: location missing publisher",
+        "Category:Commons category link from Wikidata",
+        "Category:Mathematical notation",
+        "Category:Short description is different from Wikidata"
+      ],
+      "pageid": 246160
+    },
+    "title": "Summation",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Arithmetic progression (https://en.wikipedia.org/wiki/Arithmetic_progression)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Arithmetic_progression",
+    "content_excerpt": "An arithmetic progression, arithmetic sequence or linear sequence is a sequence of numbers such that the difference from any succeeding term to its preceding term remains constant throughout the sequence. The constant difference is called common difference of that arithmetic progression. For instance, the sequence 5, 7, 9, 11, 13, 15, ... is an arithmetic progression with a common difference of 2. If the initial term of an arithmetic progression is a 1 {\\displaystyle a_{1}} and the common difference of successive members is d {\\displaystyle d} , then the n {\\displaystyle n} -th term of the sequence ( a n {\\displaystyle a_{n}} ) is given by a n = a 1 + ( n − 1 ) d . {\\displaystyle a_{n}=a_{1}+(n-1)d.} A finite portion of an arithmetic progression is called a finite arithmetic progression and sometimes just called an arithmetic progression. The sum of a finite arithmetic progression is called an arithmetic series.",
+    "content_hash": "f4d2d4e61c74804e3ee98d70a25c8c6c0d6da215ba387146e5349989ee6bbfc9",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "7e91a3909b8a0a8a9c6b866cc61326a85ca70d28ef5358472eb27634ba18c370",
+    "retrieved_at": "2026-09-03T06:14:09.738460+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.a8cf992f51eda2d3.json",
+    "source_document_id": "source.mediawiki.a8cf992f51eda2d3",
+    "source_quality_flags": [],
+    "source_revision": "1358612798",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Arithmetic_progression",
+      "categories": [
+        "Category:Arithmetic series",
+        "Category:Articles containing proofs",
+        "Category:Articles with short description",
+        "Category:CS1 errors: ISBN date",
+        "Category:Sequences and series",
+        "Category:Short description is different from Wikidata"
+      ],
+      "pageid": 168389
+    },
+    "title": "Arithmetic progression",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Arithmetic progression topologies (https://en.wikipedia.org/wiki/Arithmetic_progression_topologies)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Arithmetic_progression_topologies",
+    "content_excerpt": "In general topology and number theory, branches of mathematics, one can define various topologies on the set Z {\\displaystyle \\mathbb {Z} } of integers or the set Z > 0 {\\displaystyle \\mathbb {Z} _{>0}} of positive integers by taking as a base a suitable collection of arithmetic progressions, sequences of the form { b , b + a , b + 2 a , . . . } {\\displaystyle \\{b,b+a,b+2a,...\\}} or { . . . , b − 2 a , b − a , b , b + a , b + 2 a , . . . } . {\\displaystyle \\{...,b-2a,b-a,b,b+a,b+2a,...\\}.} The open sets will then be unions of arithmetic progressions in the collection. Three examples are the Furstenberg topology on Z {\\displaystyle \\mathbb {Z} } , and the Golomb topology and the Kirch topology on Z > 0 {\\displaystyle \\mathbb {Z} _{>0}} . Precise definitions are given below. Hillel Furstenberg introduced the first topology in order to provide a \"topological\" proof of the infinitude of the set of primes. The second topology was studied by Solomon Golomb and provides an example of a countably infinite Hausdorff space that is connected. The third topology, introduced by A.M. Kirch, is an example of a countably infinite Hausdorff space that is both connected and locally connected. These ",
+    "content_hash": "3633f2b4d330d9548e1b706a5b43fb68d83bf7193fe64cbabf230203c925e1af",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "dbb73297ad7c37783fb8efaa7d3da4f1002153ac9898c843db86b2df66e0e10c",
+    "retrieved_at": "2026-09-03T06:14:10.718046+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.f8765598684407d8.json",
+    "source_document_id": "source.mediawiki.f8765598684407d8",
+    "source_quality_flags": [],
+    "source_revision": "1309317919",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Arithmetic_progression_topologies",
+      "categories": [
+        "Category:Arithmetic series",
+        "Category:Topological spaces"
+      ],
+      "pageid": 70210267
+    },
+    "title": "Arithmetic progression topologies",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Geometric series (https://en.wikipedia.org/wiki/Geometric_series)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Geometric_series",
+    "content_excerpt": "In mathematics, a geometric series is a series summing the terms of an infinite geometric sequence, in which the ratio of consecutive terms is constant. For example, the series 1 2 + 1 4 + 1 8 + ⋯ {\\displaystyle {\\tfrac {1}{2}}+{\\tfrac {1}{4}}+{\\tfrac {1}{8}}+\\cdots } is a geometric series with common ratio ⁠ 1 2 {\\displaystyle {\\tfrac {1}{2}}} ⁠, which converges to the sum of ⁠ 1 {\\displaystyle 1} ⁠. Each term in a geometric series is the geometric mean of the term before it and the term after it, in the same way that each term of an arithmetic series is the arithmetic mean of its neighbors. While Greek mathematician Zeno's paradoxes about time and motion (5th century BCE) have been interpreted as involving geometric series, such series were formally studied and applied a century or two later by Greek mathematicians, for example used by Archimedes to calculate the area inside a parabola (3rd century BCE). Today, geometric series are used in mathematical finance, calculating areas of fractals, and various computer science topics. Though geometric series most commonly involve real or complex numbers, there are also important results and applications for matrix-valued geometric serie",
+    "content_hash": "2103b122f33c1955d3386937d9d0f5e229cd408f0b60218a5712c5d3310b2a09",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "699ef7830c3f1aa9a17d7dece7c7fb1c7a4295128379fd4c1d1cac1168d2f577",
+    "retrieved_at": "2026-09-03T06:14:12.882499+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.c352003acc15995b.json",
+    "source_document_id": "source.mediawiki.c352003acc15995b",
+    "source_quality_flags": [],
+    "source_revision": "1369497274",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Geometric_series",
+      "categories": [
+        "Category:Articles containing proofs",
+        "Category:Articles with short description",
+        "Category:Geometric series",
+        "Category:Pages using multiple image with auto scaled images",
+        "Category:Ratios",
+        "Category:Short description matches Wikidata"
+      ],
+      "pageid": 12630
+    },
+    "title": "Geometric series",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Geometric progression (https://en.wikipedia.org/wiki/Geometric_progression)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Geometric_progression",
+    "content_excerpt": "A geometric progression, also known as a geometric sequence, is a mathematical sequence of non-zero numbers where each term after the first is found by multiplying the previous one by a fixed number called the common ratio. For example, the sequence 2, 6, 18, 54, ... is a geometric progression with a common ratio of 3. Similarly 10, 5, 2.5, 1.25, ... is a geometric sequence with a common ratio of 1/2. Examples of a geometric sequence are powers rk of a fixed non-zero number r, such as 2k and 3k. The general form of a geometric sequence is a , a r , a r 2 , a r 3 , a r 4 , … {\\displaystyle a,\\ ar,\\ ar^{2},\\ ar^{3},\\ ar^{4},\\ \\ldots } where r is the common ratio and a is the initial value. The sum of a geometric progression's terms is called a geometric series. Because each two successive numbers in the progression have the same proportion, the terms in a geometric series are also said to be in continued proportion, especially in the context of ancient Greek mathematics, where geometric progressions were described in this way rather than through powers of the common ratio.",
+    "content_hash": "e02b38dab0a8d9090bd3b8d1614b113d12a2bcae88c33928b564a927e6f70037",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "56087484fc39197df5916e6cc0236e91bb564ccec2351c34402af36d9a65b705",
+    "retrieved_at": "2026-09-03T06:14:13.885068+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.173141a58217f6f3.json",
+    "source_document_id": "source.mediawiki.173141a58217f6f3",
+    "source_quality_flags": [],
+    "source_revision": "1357047707",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Geometric_progression",
+      "categories": [
+        "Category:Articles containing proofs",
+        "Category:Articles with short description",
+        "Category:Pages displaying short descriptions of redirect targets via Module:Annotated link",
+        "Category:Sequences and series",
+        "Category:Series (mathematics)",
+        "Category:Short description is different from Wikidata"
+      ],
+      "pageid": 23474670
+    },
+    "title": "Geometric progression",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Fibonacci sequence (https://en.wikipedia.org/wiki/Fibonacci_sequence)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+    "content_excerpt": "In mathematics, the Fibonacci sequence is a sequence in which each element is the sum of the two elements that precede it. Numbers that are part of the Fibonacci sequence are known as Fibonacci numbers, commonly denoted Fn . The initial elements of the sequence are F1 = 1 and F2 = 1, though many authors also include a zeroth element F0 = 0. Starting from F0, the sequence begins 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, ... (sequence A000045 in the OEIS) The Fibonacci numbers were first described in Indian mathematics as early as 200 BC in work by Pingala on enumerating possible patterns of Sanskrit poetry formed from syllables of two lengths. They are named after the Italian mathematician Leonardo of Pisa, also known as Fibonacci, who introduced the sequence to Western European mathematics in his 1202 book Liber Abaci. Fibonacci numbers appear unexpectedly often in mathematics, so much so that there is an entire journal dedicated to their study, the Fibonacci Quarterly. Applications of Fibonacci numbers include computer algorithms such as the Fibonacci search technique and the Fibonacci heap data structure, and graphs called Fibonacci cubes used for interconnecting parallel and",
+    "content_hash": "479238b2483abc23aa3d9525d27421bf67c5ab27a33dfb81e8a015330222b294",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "d5027874183a550ccaf8bfbe4295ea4c691205d738b8e072e699428e920b4f3b",
+    "retrieved_at": "2026-09-03T06:14:16.018854+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.6a25c33c212912ae.json",
+    "source_document_id": "source.mediawiki.6a25c33c212912ae",
+    "source_quality_flags": [],
+    "source_revision": "1371326291",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+      "categories": [
+        "Category:Articles containing Latin-language text",
+        "Category:Articles containing proofs",
+        "Category:Articles with short description",
+        "Category:CS1: long volume value",
+        "Category:CS1 French-language sources (fr)",
+        "Category:CS1 Russian-language sources (ru)",
+        "Category:Fibonacci numbers",
+        "Category:Integer sequences",
+        "Category:Module:Interwiki extra: additional interwiki links",
+        "Category:Short description is different from Wikidata"
+      ],
+      "pageid": 10918
+    },
+    "title": "Fibonacci sequence",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Pick's theorem (https://en.wikipedia.org/wiki/Pick%27s_theorem)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Pick%27s_theorem",
+    "content_excerpt": "In geometry, Pick's theorem provides a formula for the area of a simple polygon with integer vertex coordinates, in terms of the number of integer points within it and on its boundary. The result was first described by Georg Alexander Pick in 1899. It was popularized in English by Hugo Steinhaus in the 1950 edition of his book Mathematical Snapshots. It has multiple proofs, and can be generalized to formulas for certain kinds of non-simple polygons.",
+    "content_hash": "f9fd88bcb9ba0cf010249cafa5e44d7617f5b0c103ed5be415c7d9cd17f2acd1",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "48f7ba37ad154a693f649aeecfe98006c76333ac72260bc6229290a4a7ca2505",
+    "retrieved_at": "2026-09-03T06:14:16.987692+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.ff578a65e488664f.json",
+    "source_document_id": "source.mediawiki.ff578a65e488664f",
+    "source_quality_flags": [],
+    "source_revision": "1357687376",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Pick%27s_theorem",
+      "categories": [
+        "Category:All articles containing potentially dated statements",
+        "Category:Analytic geometry",
+        "Category:Area",
+        "Category:Articles containing potentially dated statements from 2024",
+        "Category:Articles containing proofs",
+        "Category:Articles with short description",
+        "Category:Commons category link from Wikidata",
+        "Category:Digital geometry",
+        "Category:Euclidean plane geometry",
+        "Category:Good articles"
+      ],
+      "pageid": 328252
+    },
+    "title": "Pick's theorem",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Lie algebra (https://en.wikipedia.org/wiki/Lie_algebra)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Lie_algebra",
+    "content_excerpt": "In mathematics, a Lie algebra (pronounced LEE) is a vector space g {\\displaystyle {\\mathfrak {g}}} together with an operation called the Lie bracket, an alternating bilinear map g × g → g {\\displaystyle {\\mathfrak {g}}\\times {\\mathfrak {g}}\\rightarrow {\\mathfrak {g}}} , that satisfies the Jacobi identity. In other words, a Lie algebra is an algebra over a field for which the multiplication operation (called the Lie bracket) is alternating and satisfies the Jacobi identity. The Lie bracket of two vectors x {\\displaystyle x} and y {\\displaystyle y} is denoted [ x , y ] {\\displaystyle [x,y]} . A Lie algebra is typically a non-associative algebra. However, every associative algebra gives rise to a Lie algebra, consisting of the same vector space with the commutator Lie bracket, [ x , y ] = x y − y x {\\displaystyle [x,y]=xy-yx} . Lie algebras are closely related to Lie groups, which are groups that are also smooth manifolds: every Lie group gives rise to a Lie algebra, which is the tangent space at the identity. (In this case, the Lie bracket measures the failure of commutativity for the Lie group.) Conversely, to any finite-dimensional Lie algebra over the real or complex numbers, ther",
+    "content_hash": "5374723df8a3b55c7e1006d3a5a60ccef43b72f8fa3daf62af6029d7331dbe3d",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "804965760d083c9a2cacd2382d9b02af81a8cb5260ba75600a7d27d0614f554f",
+    "retrieved_at": "2026-09-03T06:14:19.160237+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.5b91a76734ccd4c1.json",
+    "source_document_id": "source.mediawiki.5b91a76734ccd4c1",
+    "source_quality_flags": [],
+    "source_revision": "1368916260",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Lie_algebra",
+      "categories": [
+        "Category:All Wikipedia articles needing context",
+        "Category:All articles lacking in-text citations",
+        "Category:All articles needing additional references",
+        "Category:Articles lacking in-text citations from June 2025",
+        "Category:Articles needing additional references from June 2025",
+        "Category:Articles with multiple maintenance issues",
+        "Category:Articles with short description",
+        "Category:Lie algebras",
+        "Category:Lie groups",
+        "Category:Pages that use a deprecated format of the math tags"
+      ],
+      "pageid": 17944
+    },
+    "title": "Lie algebra",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Ring (mathematics) (https://en.wikipedia.org/wiki/Ring_%28mathematics%29)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Ring_%28mathematics%29",
+    "content_excerpt": "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplication of integers. They work similarly to integer addition and multiplication, except that multiplication in a ring does not need to be commutative. Ring elements may be numbers such as integers or complex numbers, but they may also be non-numerical objects such as polynomials, square matrices, functions, and power series. More formally, a ring is a set that is endowed with two binary operations (addition and multiplication) such that the ring is an abelian group with respect to addition. The multiplication is associative, is distributive over the addition operation, and has a multiplicative identity element. Some authors apply the term ring to a further generalization, often called a rng, that omits the requirement for a multiplicative identity, and instead call the structure defined above a ring with identity. A commutative ring is a ring with a commutative multiplication. This property has profound implications on ring properties. Commutative algebra, the theory of commutative rings, is a major branch ",
+    "content_hash": "4cdd0d9fd9a28e96bfd78cfeeeb169bb0e8a58275712cd3a151de4877e17b07a",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "b343d5bc597a714dc7a122d562c8da53bbba56c3ac0c05f589166b59e4b0fc64",
+    "retrieved_at": "2026-09-03T06:14:20.102368+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.e0ce3b0b1ee25fa1.json",
+    "source_document_id": "source.mediawiki.e0ce3b0b1ee25fa1",
+    "source_quality_flags": [],
+    "source_revision": "1371358881",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Ring_(mathematics)",
+      "categories": [
+        "Category:Algebraic structures",
+        "Category:All articles with unsourced statements",
+        "Category:Articles with short description",
+        "Category:Articles with unsourced statements from November 2013",
+        "Category:CS1: long volume value",
+        "Category:CS1 errors: ISBN date",
+        "Category:Ring theory",
+        "Category:Short description is different from Wikidata"
+      ],
+      "pageid": 48404
+    },
+    "title": "Ring (mathematics)",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Combinatorial proof (https://en.wikipedia.org/wiki/Combinatorial_proof)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Combinatorial_proof",
+    "content_excerpt": "In mathematics, the term combinatorial proof is often used to mean either of two types of mathematical proof: A proof by double counting. A combinatorial identity is proven by counting the number of elements of some carefully chosen set in two different ways to obtain the different expressions in the identity. Since those expressions count the same objects, they must be equal to each other and thus the identity is established. A bijective proof. Two sets are shown to have the same number of members by exhibiting a bijection, i.e. a one-to-one correspondence, between them. The term \"combinatorial proof\" may also be used more broadly to refer to any kind of elementary proof in combinatorics. However, as Glass (2003) writes in his review of Benjamin & Quinn (2003) (a book about combinatorial proofs), these two simple techniques are enough to prove many theorems in combinatorics and number theory.",
+    "content_hash": "fa817db4bb8b11ed2f297df33944c2d3a4af2d96066aa62e0a71d4a71b318a3d",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "49629ec25ebd6a461b740e10cdb9137a78bf36760fb48c81d7044b6dc16000c4",
+    "retrieved_at": "2026-09-03T06:14:22.157157+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.5c524a76badb9cb1.json",
+    "source_document_id": "source.mediawiki.5c524a76badb9cb1",
+    "source_quality_flags": [],
+    "source_revision": "1316597788",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Combinatorial_proof",
+      "categories": [
+        "Category:Articles with short description",
+        "Category:Enumerative combinatorics",
+        "Category:Mathematical proofs",
+        "Category:Short description is different from Wikidata"
+      ],
+      "pageid": 741875
+    },
+    "title": "Combinatorial proof",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Macdonald identities (https://en.wikipedia.org/wiki/Macdonald_identities)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Macdonald_identities",
+    "content_excerpt": "In mathematics, the Macdonald identities are some infinite product identities associated to affine root systems, introduced by Ian Macdonald (1972). They include as special cases the Jacobi triple product identity, Watson's quintuple product identity, several identities found by Dyson (1972), and a 10-fold product identity found by Winquist (1969). Kac (1974) and Moody (1975) pointed out that the Macdonald identities are the analogs of the Weyl denominator formula for affine Kac–Moody algebras and superalgebras.",
+    "content_hash": "76067c85e1d338dc70c910439b8d65e6dcd7896a35cbed034b69e42c9766dbeb",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "bbb0b643307a4ba319a16e2887d91974d7894b4ae0650a44e87e593498f05af7",
+    "retrieved_at": "2026-09-03T06:14:23.178067+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.167c15caecd095a9.json",
+    "source_document_id": "source.mediawiki.167c15caecd095a9",
+    "source_quality_flags": [],
+    "source_revision": "1366675216",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Macdonald_identities",
+      "categories": [
+        "Category:Articles with short description",
+        "Category:Infinite products",
+        "Category:Lie algebras",
+        "Category:Mathematical identities",
+        "Category:Short description matches Wikidata"
+      ],
+      "pageid": 5027268
+    },
+    "title": "Macdonald identities",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: 0.999... (https://en.wikipedia.org/wiki/0.999...)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/0.999...",
+    "content_excerpt": "0.999... is a repeating decimal that represents the number 1. The three dots represent an infinite list of \"9\" digits. Following the standard rules for representing real numbers in decimal notation, its value is the smallest number greater than or equal to every number in the sequence 0.9, 0.99, 0.999, and so on. It can be proved that this number is 1; that is, 0.999 … = 1. {\\displaystyle 0.999\\ldots =1.} Despite common misconceptions, 0.999... is not \"almost exactly 1\" or \"very, very nearly but not quite 1\"; rather, \"0.999...\" and \"1\" represent exactly the same number. There are many ways of showing this equality, from intuitive arguments to mathematically rigorous proofs. The intuitive arguments are generally based on properties of finite decimals that are extended without proof to infinite decimals. An elementary but rigorous proof is given below that involves only elementary arithmetic and the Archimedean property: for each real number, there is a natural number that is greater (for example, by rounding up). Other proofs generally involve basic properties of real numbers and methods of calculus, such as series and limits. Why some people reject this equality is a question studi",
+    "content_hash": "a209ea1f89384fcb440a0543e62a82e2ca7b0c1d408094520a24c4652c6ab0aa",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "247ddb25423bd2ce22d6e56343a30200e96691fdd7f106a947772cdd64a6de93",
+    "retrieved_at": "2026-09-03T06:14:25.625236+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.mediawiki.bf47be573bd82fd7.json",
+    "source_document_id": "source.mediawiki.bf47be573bd82fd7",
+    "source_quality_flags": [],
+    "source_revision": "1371640638",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/0.999...",
+      "categories": [
+        "Category:1 (number)",
+        "Category:Articles containing proofs",
+        "Category:Articles with hAudio microformats",
+        "Category:Articles with short description",
+        "Category:Commons category link from Wikidata",
+        "Category:Mathematical paradoxes",
+        "Category:Real analysis",
+        "Category:Real numbers",
+        "Category:Short description matches Wikidata",
+        "Category:Spoken articles"
+      ],
+      "pageid": 1849799
+    },
+    "title": "0.999...",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: elementary mathematical identity proof (https://en.wikipedia.org/wiki/elementary_mathematical_identity_proof)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/elementary_mathematical_identity_proof",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "6f7319b86cb1f77d08dd816519b5ba25c217afa49259c2acbc210785f3a45618",
+    "retrieved_at": "2026-09-03T06:14:26.446059+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.6f7319b86cb1f77d.json",
+    "source_document_id": "source.wikimedia_pageviews.6f7319b86cb1f77d",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "elementary mathematical identity proof",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "elementary mathematical identity proof",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: finite sum identity (https://en.wikipedia.org/wiki/finite_sum_identity)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/finite_sum_identity",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "71d3895339f19584393aaee2ba4d2b157c539a9c4ea0e587d4bcfbea53299f78",
+    "retrieved_at": "2026-09-03T06:14:27.010024+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.71d3895339f19584.json",
+    "source_document_id": "source.wikimedia_pageviews.71d3895339f19584",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "finite sum identity",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "finite sum identity",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: arithmetic progression closed form (https://en.wikipedia.org/wiki/arithmetic_progression_closed_form)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/arithmetic_progression_closed_form",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "14e7933dff37cb76a25fff90c191acecc9c10a39e0164845eae1ab4999393406",
+    "retrieved_at": "2026-09-03T06:14:27.779471+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.14e7933dff37cb76.json",
+    "source_document_id": "source.wikimedia_pageviews.14e7933dff37cb76",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "arithmetic progression closed form",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "arithmetic progression closed form",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: geometric progression finite sum (https://en.wikipedia.org/wiki/geometric_progression_finite_sum)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/geometric_progression_finite_sum",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "0c7ecea01ac610334b2b3ef93d88cdd28e02c1bafd35bef89ecbcdf2758a0f15",
+    "retrieved_at": "2026-09-03T06:14:28.319307+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.0c7ecea01ac61033.json",
+    "source_document_id": "source.wikimedia_pageviews.0c7ecea01ac61033",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "geometric progression finite sum",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "geometric progression finite sum",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: integer sequence formula proof (https://en.wikipedia.org/wiki/integer_sequence_formula_proof)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/integer_sequence_formula_proof",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "bc599d8791120954d2cea2dba532121d95be04c64897b7cf99d1eb9b803214d1",
+    "retrieved_at": "2026-09-03T06:14:29.113334+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.bc599d8791120954.json",
+    "source_document_id": "source.wikimedia_pageviews.bc599d8791120954",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "integer sequence formula proof",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "integer sequence formula proof",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: simple algebraic identity (https://en.wikipedia.org/wiki/simple_algebraic_identity)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/simple_algebraic_identity",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "4c68ba5843b17db8d0f0d67f19cf6db2a0c000c80a9104649033f5d3247aafe5",
+    "retrieved_at": "2026-09-03T06:14:29.660726+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.4c68ba5843b17db8.json",
+    "source_document_id": "source.wikimedia_pageviews.4c68ba5843b17db8",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "simple algebraic identity",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "simple algebraic identity",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: elementary combinatorial identity (https://en.wikipedia.org/wiki/elementary_combinatorial_identity)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/elementary_combinatorial_identity",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "68c22cf3eeb31b22594d6bcf45a54e258c7778cedecab84b5e36957eb45f7a97",
+    "retrieved_at": "2026-09-03T06:14:30.485276+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.68c22cf3eeb31b22.json",
+    "source_document_id": "source.wikimedia_pageviews.68c22cf3eeb31b22",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "elementary combinatorial identity",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "elementary combinatorial identity",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: visual proof finite series (https://en.wikipedia.org/wiki/visual_proof_finite_series)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/visual_proof_finite_series",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "8d3dec7c68b5ad3f90f99d0a20e6caf163e3f0e5fc7c615cb5979c943c5d32f3",
+    "retrieved_at": "2026-09-03T06:14:31.018257+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.8d3dec7c68b5ad3f.json",
+    "source_document_id": "source.wikimedia_pageviews.8d3dec7c68b5ad3f",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "visual proof finite series",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "visual proof finite series",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A new pythagorean proof (https://math.stackexchange.com/questions/5074839/a-new-pythagorean-proof)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/5074839/a-new-pythagorean-proof",
+    "content_excerpt": "A new pythagorean proof",
+    "content_hash": "0056658363efbc9bb13ea7a30eeb2a43dd486c18530322094003ede1acfd79d7",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "abad91dc89c3846c9f73bc8a1b684b177c9c50f3f27344271a322ff816fe39b9",
+    "retrieved_at": "2026-09-03T06:14:31.923640+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.82342550f6d56d91.json",
+    "source_document_id": "source.stackexchange_math.82342550f6d56d91",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 6,
+      "score": 92,
+      "tags": [
+        "solution-verification",
+        "triangles",
+        "pythagorean-triples"
+      ]
+    },
+    "title": "A new pythagorean proof",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Developing intuition for Lie groups and Lie algebras (https://math.stackexchange.com/questions/3368390/developing-intuition-for-lie-groups-and-lie-algebras)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/3368390/developing-intuition-for-lie-groups-and-lie-algebras",
+    "content_excerpt": "Developing intuition for Lie groups and Lie algebras",
+    "content_hash": "96161e02505d82d401556599136c8d48ed999e34573e0606dc55d3adf7c930c8",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "23a410caf6b212cc3f02d71dd41761b4a76b88e7eb657c6d642b0850a9c27cdc",
+    "retrieved_at": "2026-09-03T06:14:31.925213+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.537c837105ce0fa2.json",
+    "source_document_id": "source.stackexchange_math.537c837105ce0fa2",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 0,
+      "score": 22,
+      "tags": [
+        "lie-groups",
+        "lie-algebras",
+        "intuition",
+        "matrix-exponential"
+      ]
+    },
+    "title": "Developing intuition for Lie groups and Lie algebras",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Conjectured formula for the Fabius function (https://math.stackexchange.com/questions/3283519/conjectured-formula-for-the-fabius-function)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/3283519/conjectured-formula-for-the-fabius-function",
+    "content_excerpt": "Conjectured formula for the Fabius function",
+    "content_hash": "20d5e708810bb8b7f5ac66e6692af5173a7437d46f2038cecf8ae792c700c654",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "2cc3441bf7ee318dfbdafb542b7b34c6ed4a83161fc7765d7c42fc65419e3dfc",
+    "retrieved_at": "2026-09-03T06:14:32.554583+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.2f56bf6e5b8f559c.json",
+    "source_document_id": "source.stackexchange_math.2f56bf6e5b8f559c",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 1,
+      "score": 90,
+      "tags": [
+        "real-analysis",
+        "sequences-and-series",
+        "conjectures",
+        "experimental-mathematics",
+        "q-analogs"
+      ]
+    },
+    "title": "Conjectured formula for the Fabius function",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros? (https://math.stackexchange.com/questions/5077598/does-fx-sum-k-1-infty-1k1-sinx-k-have-infinitely-many-real)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/5077598/does-fx-sum-k-1-infty-1k1-sinx-k-have-infinitely-many-real",
+    "content_excerpt": "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?",
+    "content_hash": "a7a03e768692c22af8dcf35e5e7f3cce99264a14ca5ab794212f7070a2b48b9f",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "59e1e3941c6675676293e881a10d9573f8d8f4ffe537e0431b327d6e9de33663",
+    "retrieved_at": "2026-09-03T06:14:32.555575+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.abfbe8a975f970e6.json",
+    "source_document_id": "source.stackexchange_math.abfbe8a975f970e6",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 6,
+      "score": 58,
+      "tags": [
+        "real-analysis",
+        "sequences-and-series",
+        "fourier-analysis",
+        "analytic-number-theory",
+        "entire-functions"
+      ]
+    },
+    "title": "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$ (https://math.stackexchange.com/questions/1907013/crazy-pattern-in-the-simple-continued-fraction-for-sum-k-1-infty-frac1)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/1907013/crazy-pattern-in-the-simple-continued-fraction-for-sum-k-1-infty-frac1",
+    "content_excerpt": "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$",
+    "content_hash": "a84e5caaea1aee4b0f9d22efbc2ab5848951507635d970f2fc44da7fb1196358",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "fe5c2461dfe5ea7faf16e6abeaeec535300ad623c83592604a78b473602806ff",
+    "retrieved_at": "2026-09-03T06:14:33.491793+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.86aed67f23391a6f.json",
+    "source_document_id": "source.stackexchange_math.86aed67f23391a6f",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 3,
+      "score": 68,
+      "tags": [
+        "combinatorics",
+        "number-theory",
+        "continued-fractions"
+      ]
+    },
+    "title": "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: The Infinitely Nested Radicals Problem and Ramanujan's wondrous formula (https://math.stackexchange.com/questions/4049946/the-infinitely-nested-radicals-problem-and-ramanujans-wondrous-formula)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/4049946/the-infinitely-nested-radicals-problem-and-ramanujans-wondrous-formula",
+    "content_excerpt": "The Infinitely Nested Radicals Problem and Ramanujan's wondrous formula",
+    "content_hash": "20bd604bd34586b6741bb87c705b3763d10324cf0b92939b76be0e59fddf6190",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "8441cff1171ee6a8ca787678a1ed0c56754bf21f203d5f4b158a68717e4bf402",
+    "retrieved_at": "2026-09-03T06:14:33.492789+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.9a5b1effc133fdcc.json",
+    "source_document_id": "source.stackexchange_math.9a5b1effc133fdcc",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 3,
+      "score": 21,
+      "tags": [
+        "algebra-precalculus",
+        "math-history",
+        "continued-fractions",
+        "nested-radicals"
+      ]
+    },
+    "title": "The Infinitely Nested Radicals Problem and Ramanujan's wondrous formula",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Finding solutions to equation of the form $1+x+x^{2} + \\cdots + x^{m} = y^{n}$ (https://math.stackexchange.com/questions/152530/finding-solutions-to-equation-of-the-form-1xx2-cdots-xm-yn)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/152530/finding-solutions-to-equation-of-the-form-1xx2-cdots-xm-yn",
+    "content_excerpt": "Finding solutions to equation of the form $1+x+x^{2} + \\cdots + x^{m} = y^{n}$",
+    "content_hash": "d2c33e870667340c27a6872a9d70fb76edfc91f975f5356f85c39ff5524cb2d3",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "c9f2c7e56f6fb6b32f02bc5f1ce6e63a2a9cac61f7258d3e4323c17356e81db2",
+    "retrieved_at": "2026-09-03T06:14:34.147608+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.352f9afdf5171cd1.json",
+    "source_document_id": "source.stackexchange_math.352f9afdf5171cd1",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 1,
+      "score": 20,
+      "tags": [
+        "number-theory",
+        "diophantine-equations"
+      ]
+    },
+    "title": "Finding solutions to equation of the form $1+x+x^{2} + \\cdots + x^{m} = y^{n}$",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: What is the sum of an infinite resistor ladder with geometric progression? (https://math.stackexchange.com/questions/4824174/what-is-the-sum-of-an-infinite-resistor-ladder-with-geometric-progression)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/4824174/what-is-the-sum-of-an-infinite-resistor-ladder-with-geometric-progression",
+    "content_excerpt": "What is the sum of an infinite resistor ladder with geometric progression?",
+    "content_hash": "ba42a8608c4f59414ef4254a645bffbf9a59ddbb08e1ab1b95db4cdfffe247bf",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "b41cc9e325857ab50c5d27ee82d2359e219c60e11a2404e19ca74b429512ce56",
+    "retrieved_at": "2026-09-03T06:14:34.148608+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.962062d86a61a7ba.json",
+    "source_document_id": "source.stackexchange_math.962062d86a61a7ba",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 3,
+      "score": 16,
+      "tags": [
+        "sequences-and-series",
+        "limits",
+        "physics",
+        "recursive-algorithms",
+        "electromagnetism"
+      ]
+    },
+    "title": "What is the sum of an infinite resistor ladder with geometric progression?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: \"The Egg:\" Bizarre behavior of the roots of a family of polynomials. (https://math.stackexchange.com/questions/206890/the-egg-bizarre-behavior-of-the-roots-of-a-family-of-polynomials)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/206890/the-egg-bizarre-behavior-of-the-roots-of-a-family-of-polynomials",
+    "content_excerpt": "\"The Egg:\" Bizarre behavior of the roots of a family of polynomials.",
+    "content_hash": "8f97f8d7e208ff6468f9388cc99982fdad3e4aaca2390e0861499a8913a95f93",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "6714b776f5ac2db3917f52dc7c1ec5b34c5edff216e950a6f01488ab5b8daf22",
+    "retrieved_at": "2026-09-03T06:14:35.030707+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.10a7fa7e707cf74a.json",
+    "source_document_id": "source.stackexchange_math.10a7fa7e707cf74a",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 7,
+      "score": 529,
+      "tags": [
+        "abstract-algebra",
+        "complex-analysis",
+        "algebraic-geometry",
+        "numerical-methods",
+        "recreational-mathematics"
+      ]
+    },
+    "title": "\"The Egg:\" Bizarre behavior of the roots of a family of polynomials.",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: How to prove this recurrence relation for generalized \"rounding up to $\\pi$\"? (https://math.stackexchange.com/questions/4698076/how-to-prove-this-recurrence-relation-for-generalized-rounding-up-to-pi)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/4698076/how-to-prove-this-recurrence-relation-for-generalized-rounding-up-to-pi",
+    "content_excerpt": "How to prove this recurrence relation for generalized \"rounding up to $\\pi$\"?",
+    "content_hash": "7a377f3d9a1ea1d539cfd036f520d071d830808ae1a35bb5fb2f24f093431357",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "59923ff9f68e7aed60f0395b90b236f7be93a7a6cd8713f3aedbdf80a0c0ce15",
+    "retrieved_at": "2026-09-03T06:14:35.031702+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.aca5d028b1959dc2.json",
+    "source_document_id": "source.stackexchange_math.aca5d028b1959dc2",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 1,
+      "score": 71,
+      "tags": [
+        "sequences-and-series",
+        "elementary-number-theory",
+        "recurrence-relations",
+        "gamma-function",
+        "pi"
+      ]
+    },
+    "title": "How to prove this recurrence relation for generalized \"rounding up to $\\pi$\"?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Can you raise a number to an irrational exponent? (https://math.stackexchange.com/questions/55068/can-you-raise-a-number-to-an-irrational-exponent)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/55068/can-you-raise-a-number-to-an-irrational-exponent",
+    "content_excerpt": "Can you raise a number to an irrational exponent?",
+    "content_hash": "dc9ea491ed0ee635cc444d7e7ae698a5da505725f32a480468d6212bfdd4dd80",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "a7cf5ccc72ceb1dc2526823586be59c4d85a53614d6b395c56ce774f8deffe51",
+    "retrieved_at": "2026-09-03T06:14:35.677085+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.e3f70362481d9296.json",
+    "source_document_id": "source.stackexchange_math.e3f70362481d9296",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 5,
+      "score": 167,
+      "tags": [
+        "exponentiation",
+        "irrational-numbers",
+        "fractions"
+      ]
+    },
+    "title": "Can you raise a number to an irrational exponent?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Does the $32$-inator exist? (https://math.stackexchange.com/questions/4498328/does-the-32-inator-exist)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/4498328/does-the-32-inator-exist",
+    "content_excerpt": "Does the $32$-inator exist?",
+    "content_hash": "71dee472fff757318e14ccc5291086fbe4414847147b3e3ffcc2383b9bf4ea7f",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "8597af166641049b33e26fdb9c4ba18c810652fbf6d78bfe9d9a791be3e6e0e9",
+    "retrieved_at": "2026-09-03T06:14:35.678083+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.fc9507fe1265a899.json",
+    "source_document_id": "source.stackexchange_math.fc9507fe1265a899",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 0,
+      "score": 89,
+      "tags": [
+        "abstract-algebra",
+        "recreational-mathematics",
+        "multilinear-algebra",
+        "octonions",
+        "sedenions"
+      ]
+    },
+    "title": "Does the $32$-inator exist?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A binomial identity (https://math.stackexchange.com/questions/174054/a-binomial-identity)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/174054/a-binomial-identity",
+    "content_excerpt": "A binomial identity",
+    "content_hash": "13c10fa6f24d42846a40be1530fd55890addc9d0235d2c7796bcc2206c3609c5",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "0ffe049ae34dd1b5873de5a6c69d251cb2fc9ddbb4e837984dedd3289a0785b4",
+    "retrieved_at": "2026-09-03T06:14:36.647303+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.ca419179e5734d63.json",
+    "source_document_id": "source.stackexchange_math.ca419179e5734d63",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 2,
+      "score": 16,
+      "tags": [
+        "combinatorics",
+        "sequences-and-series",
+        "binomial-coefficients"
+      ]
+    },
+    "title": "A binomial identity",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: The probability that ${x_1}^{1/k_1}+{x_2}^{1/k_2}+\\dotsb+{x_n}^{1/k_n}$ is less than $1$ - combinatorial proof? (https://math.stackexchange.com/questions/4788243/the-probability-that-x-11-k-1x-21-k-2-dotsbx-n1-k-n-is-less)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/4788243/the-probability-that-x-11-k-1x-21-k-2-dotsbx-n1-k-n-is-less",
+    "content_excerpt": "The probability that ${x_1}^{1/k_1}+{x_2}^{1/k_2}+\\dotsb+{x_n}^{1/k_n}$ is less than $1$ - combinatorial proof?",
+    "content_hash": "de63af7f0c7d22bf0a312263ed0506fdaf0892d8733619c83bc1c5e611b81bbf",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "f4e30ecb82a570ebd55ce93e91bdd979246c00d8fb7f8fbf7f80b3b77f253840",
+    "retrieved_at": "2026-09-03T06:14:36.648302+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.d6c0af68988b0ba2.json",
+    "source_document_id": "source.stackexchange_math.d6c0af68988b0ba2",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 1,
+      "score": 16,
+      "tags": [
+        "probability",
+        "multinomial-coefficients"
+      ]
+    },
+    "title": "The probability that ${x_1}^{1/k_1}+{x_2}^{1/k_2}+\\dotsb+{x_n}^{1/k_n}$ is less than $1$ - combinatorial proof?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Rigorously, why do the Laplace and Fourier transforms “reveal” the sinusoidal or exponential decomposition at their peaks? (https://math.stackexchange.com/questions/4229361/rigorously-why-do-the-laplace-and-fourier-transforms-reveal-the-sinusoidal-or)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/4229361/rigorously-why-do-the-laplace-and-fourier-transforms-reveal-the-sinusoidal-or",
+    "content_excerpt": "Rigorously, why do the Laplace and Fourier transforms “reveal” the sinusoidal or exponential decomposition at their peaks?",
+    "content_hash": "bc224aa2e3a036257f09a3500544e92da95c70bdf52231f8700949a6ad069a26",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "26bbf87f05b44fadd56585d10dc9b5be5232af4027198530d153f2803430122d",
+    "retrieved_at": "2026-09-03T06:14:37.274898+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.fd467ae1eb595c9c.json",
+    "source_document_id": "source.stackexchange_math.fd467ae1eb595c9c",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 6,
+      "score": 12,
+      "tags": [
+        "fourier-analysis",
+        "fourier-series",
+        "laplace-transform",
+        "fourier-transform"
+      ]
+    },
+    "title": "Rigorously, why do the Laplace and Fourier transforms “reveal” the sinusoidal or exponential decomposition at their peaks?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: How can we prove that x^n - 1 always be a multiple of x - 1 (https://math.stackexchange.com/questions/2908263/how-can-we-prove-that-xn-1-always-be-a-multiple-of-x-1)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/2908263/how-can-we-prove-that-xn-1-always-be-a-multiple-of-x-1",
+    "content_excerpt": "How can we prove that x^n - 1 always be a multiple of x - 1",
+    "content_hash": "8ea3ff249a24ea7a7464aed9f68d3dbb8e14eb22673ebcc3e5f7ee6eb3b38ab0",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "43b59f743c6337510c29f8276bdfcb5d575cdb1f006c79f167a7069d0a35addf",
+    "retrieved_at": "2026-09-03T06:14:37.274898+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.stackexchange_math.368afccb047f9272.json",
+    "source_document_id": "source.stackexchange_math.368afccb047f9272",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 3,
+      "score": 0,
+      "tags": [
+        "power-series",
+        "integers"
+      ]
+    },
+    "title": "How can we prove that x^n - 1 always be a multiple of x - 1",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: An elementary proof that P =/= NP (http://arxiv.org/abs/math/0603605v2)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Bhupinder Singh Anand"
+    ],
+    "canonical_url": "http://arxiv.org/abs/math/0603605v2",
+    "content_excerpt": "We show that, if PA has no non-standard models, then P=/=NP. We then give an elementary proof that PA has no non-standard models.",
+    "content_hash": "2760c576348c788d9c189036b55e798f4a0183b48cea9b3357d14b9b858e29d9",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "7a019e81e817709fcb5f197e1b0c98c30d3b555297f2f29e1efe9da9c1ade675",
+    "retrieved_at": "2026-09-03T06:14:38.357669+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.0ba45326d627a2e1.json",
+    "source_document_id": "source.arxiv.0ba45326d627a2e1",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Bhupinder Singh Anand"
+      ],
+      "published_at": "2006-03-26T05:02:51Z",
+      "summary": "We show that, if PA has no non-standard models, then P=/=NP. We then give an elementary proof that PA has no non-standard models.",
+      "updated_at": "2007-02-27T00:31:54Z"
+    },
+    "title": "An elementary proof that P =/= NP",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Another Short and Elementary Proof of Strong Subadditivity of Quantum Entropy (http://arxiv.org/abs/quant-ph/0604206v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Mary Beth Ruskai"
+    ],
+    "canonical_url": "http://arxiv.org/abs/quant-ph/0604206v1",
+    "content_excerpt": "A short and elementary proof of the joint convexity of relative entropy is presented, using nothing beyond linear algebra. The key ingredients are an easily verified integral representation and the strategy used to prove the Cauchy-Schwarz inequality in elementary courses. Several consequences are proved in a way which allow an elementary proof of strong subadditivity in a few more lines. Some expository material on Schwarz inequalities for operators and the Holevo bound for partial measurements is also included.",
+    "content_hash": "c77e38a86fde65254572a1bbc576dbe44dd56a8615814742fbba48a66ae9d753",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "664a0eb067a4224b47e0c3f80dd61b68e6cfbf10f498c08fa6fcfdd375895391",
+    "retrieved_at": "2026-09-03T06:14:38.358663+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.917ee21807f9a1f6.json",
+    "source_document_id": "source.arxiv.917ee21807f9a1f6",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Mary Beth Ruskai"
+      ],
+      "published_at": "2006-04-27T18:42:24Z",
+      "summary": "A short and elementary proof of the joint convexity of relative entropy is presented, using nothing beyond linear algebra. The key ingredients are an easily verified integral representation and the strategy used to prove the\n Cauchy-Schwarz inequality in elementary courses. Several consequences are proved in a way which allow an elementary proof of strong subadditivity in a few more lines. Some expository material on Schwarz inequalities for operators and the Holevo bound for partial measurements is also included.",
+      "updated_at": "2006-04-27T18:42:24Z"
+    },
+    "title": "Another Short and Elementary Proof of Strong Subadditivity of Quantum Entropy",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: On Hilbert's sum type inequalities (http://arxiv.org/abs/2002.08190v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Chang-Jian Zhao",
+      "Wing Sum Cheung"
+    ],
+    "canonical_url": "http://arxiv.org/abs/2002.08190v1",
+    "content_excerpt": "The main purpose of the present article is to give some new Hilbert's sum type inequalities, which in special cases yield the classical Hilbert's inequalities. Our results provide some new estimates to these types of inequalities.",
+    "content_hash": "42401de9235505752a8c76790ec5f35c00b42cdc33a94589551bb7745369c8a8",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "d8bf0b2c43ecdf6690be851dea49881c06f80a59d433ddfeebf0e159c3692c69",
+    "retrieved_at": "2026-09-03T06:14:39.184322+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.371f05e1dbf7df6e.json",
+    "source_document_id": "source.arxiv.371f05e1dbf7df6e",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Chang-Jian Zhao",
+        "Wing Sum Cheung"
+      ],
+      "published_at": "2020-02-18T04:08:00Z",
+      "summary": "The main purpose of the present article is to give some new Hilbert's sum type inequalities, which in special cases yield the classical Hilbert's inequalities. Our results provide some new estimates to these types of inequalities.",
+      "updated_at": "2020-02-18T04:08:00Z"
+    },
+    "title": "On Hilbert's sum type inequalities",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A Proof of Symmetry of the Power Sum Polynomials using a Novel Bernoulli Numbers Identity (http://arxiv.org/abs/1801.07293v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Nicholas J. Newsome",
+      "Maria S. Nogin",
+      "Adnan H. Sabuwala"
+    ],
+    "canonical_url": "http://arxiv.org/abs/1801.07293v1",
+    "content_excerpt": "The problem of finding formulas for sums of powers of natural numbers has been of interest to mathematicians for many centuries. Among these is Faulhaber's well-known formula expressing the power sums as polynomials whose coefficients involve Bernoulli numbers. In this paper we give an elementary proof that the sum of $p$-th powers of the first $n$ natural numbers can be expressed as a polynomial in $n$ of degree $p+1$. We also prove a novel identity involving Bernoulli numbers and use it to show symmetry of this polynomial.",
+    "content_hash": "65a940b09edc4de2e8dd6a8899ab56780add9b013f087d031551a78fac85489a",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "d9846aaa4f01d4ae716122d6666ed47eb75e46ebb36cf9bdf1075b42dca0d4fc",
+    "retrieved_at": "2026-09-03T06:14:39.184831+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.a52a8a8f39a7d5c6.json",
+    "source_document_id": "source.arxiv.a52a8a8f39a7d5c6",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Nicholas J. Newsome",
+        "Maria S. Nogin",
+        "Adnan H. Sabuwala"
+      ],
+      "published_at": "2017-12-20T19:15:32Z",
+      "summary": "The problem of finding formulas for sums of powers of natural numbers has been of interest to mathematicians for many centuries. Among these is Faulhaber's well-known formula expressing the power sums as polynomials whose coefficients involve Bernoulli numbers. In this paper we give an elementary proof that the sum of $p$-th powers of the first $n$ natural numbers can be expressed as a polynomial in $n$ of degree $p+1$. We also prove a novel identity involving Bernoulli numbers and use it to show symmetry of this polynomial.",
+      "updated_at": "2017-12-20T19:15:32Z"
+    },
+    "title": "A Proof of Symmetry of the Power Sum Polynomials using a Novel Bernoulli Numbers Identity",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Goldbach Conjecture and the least prime number in an arithmetic progression (http://arxiv.org/abs/0812.4610v7)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Shaohua Zhang"
+    ],
+    "canonical_url": "http://arxiv.org/abs/0812.4610v7",
+    "content_excerpt": "In this Note, we try to study the relations between the Goldbach Conjecture and the least prime number in an arithmetic progression. We give a new weakened form of the Goldbach Conjecture. We prove that this weakened form and a weakened form of the Chowla Hypothesis imply that every sufficiently large even integer may be written as the sum of two distinct primes. Résumé La conjecture de Goldbach et le plus petit nombre premier dans une progression arithmétique Dans ce document, nous essayons d'étudier les relations entre la conjecture de Goldbach et le plus petit nombre premier dans une progression arithmétique. Nous donnons une nouvelle forme faible de la conjecture de Goldbach. Nous prouvons que cette forme affaiblie et une forme affaiblie de l'hypothèse de Chowla impliquent que tout entier pair suffisamment grand peut être écrit comme une somme de deux nombres premiers distincts.",
+    "content_hash": "e97e82264e4c7a9ecb034a50d2a633b8f0e8ed1d82dd39e35c33b2d6a80d8211",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "eb7013254fa357ec19da560c7ffee54126667109f84c1ce7e1071ba8444aba73",
+    "retrieved_at": "2026-09-03T06:14:40.378378+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.d3a8a0c195c61b51.json",
+    "source_document_id": "source.arxiv.d3a8a0c195c61b51",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Shaohua Zhang"
+      ],
+      "published_at": "2008-12-25T15:33:57Z",
+      "summary": "In this Note, we try to study the relations between the Goldbach Conjecture and the least prime number in an arithmetic progression. We give a new weakened form of the Goldbach Conjecture. We prove that this weakened form and a weakened form of the Chowla Hypothesis imply that every sufficiently large even integer may be written as the sum of two distinct primes.\n  Résumé\n  La conjecture de Goldbach et le plus petit nombre premier dans une progression arithmétique\n  Dans ce document, nous essayons d'étudier les relations entre la conjecture de Goldbach et le plus petit nombre premier dans une progression arithmétique. Nous donnons une nouvelle forme faible de la conjecture de Goldbach. Nous prouvons que cette forme affaiblie et une forme affaiblie de l'hypothèse de Chowla impliquent que tout entier pair suffisamment grand peut être écrit comme une somme de deux nombres premiers distincts.",
+      "updated_at": "2010-02-23T14:39:03Z"
+    },
+    "title": "Goldbach Conjecture and the least prime number in an arithmetic progression",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Small Prime $k$th Power Residues and Nonresidues in Arithmetic Progressions (http://arxiv.org/abs/2405.13159v2)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "N. A. Carella"
+    ],
+    "canonical_url": "http://arxiv.org/abs/2405.13159v2",
+    "content_excerpt": "Let $p$ be a large odd prime, let $x=\\log p)(\\log\\log p)^{3+\\varepsilon}$ and let $q\\ll\\log\\log p$ be an integer, where $\\varepsilon>0$ is a small number. This note proves the existence of small prime quadratic residues and small prime quadratic nonresidues in the arithmetic progression $a+qm\\ll x$, with relatively prime $1\\leq a<q$, unconditionally. The same results are generalized to small prime $k$th power residues and nonresidues, where $k\\mid p-1$ and $k\\ll\\log\\log p$.",
+    "content_hash": "57e6fe2690d3667d66747b9765df200e70b640cf22e812ba799964f336fd86ac",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "f9f4ab0949988f4e7fce58e8f143f06e4fc5563a98ea66e221f8a729cff784d9",
+    "retrieved_at": "2026-09-03T06:14:40.379378+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.1fd9507aefa960c4.json",
+    "source_document_id": "source.arxiv.1fd9507aefa960c4",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "N. A. Carella"
+      ],
+      "published_at": "2024-05-21T19:01:57Z",
+      "summary": "Let $p$ be a large odd prime, let $x=\\log p)(\\log\\log p)^{3+\\varepsilon}$ and let $q\\ll\\log\\log p$ be an integer, where $\\varepsilon>0$ is a small number. This note proves the existence of small prime quadratic residues and small prime quadratic nonresidues in the arithmetic progression $a+qm\\ll x$, with relatively prime $1\\leq a<q$, unconditionally. The same results are generalized to small prime $k$th power residues and nonresidues, where $k\\mid p-1$ and $k\\ll\\log\\log p$.",
+      "updated_at": "2025-12-06T19:35:56Z"
+    },
+    "title": "Small Prime $k$th Power Residues and Nonresidues in Arithmetic Progressions",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Some formulas for the smallest number of generators for finite direct sums of matrix algebras (http://arxiv.org/abs/math/0611674v7)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "R. V. Kravchenko",
+      "B. V. Petrenko"
+    ],
+    "canonical_url": "http://arxiv.org/abs/math/0611674v7",
+    "content_excerpt": "We obtain an asymptotic upper bound for the smallest number of generators for a finite direct sum of matrix algebras with entries in a finite field. This produces an upper bound for a similar quantity for integer matrix rings. We also obtain an exact formula for the smallest number of generators for a finite direct sum of 2-by-2 matrix algebras with entries in a finite field and as a consequence obtain a formula for a similar quantity for a finite direct sum of 2-by-2 integer matrix rings. We remark that a generating set the ring $\\bigoplus_{i=1}^k M_{n_i}(\\mathbb{Z})^{n_i}$ may be used as a generating set of any matrix algebra $\\bigoplus_{i=1}^k M_{n_i}(R)^{n_i}$ where $R$ is an associative ring with a two-sided 1.",
+    "content_hash": "1c00bceef4f44f29bacf03d313640da807f76b9548ba7214650108b0f32fb783",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "ab1805feaa4cc09fe7ee1a4b19fd076a075a8a941a42436efc3ef8ce1ca74bd3",
+    "retrieved_at": "2026-09-03T06:14:41.213921+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.548803b9acab084b.json",
+    "source_document_id": "source.arxiv.548803b9acab084b",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "R. V. Kravchenko",
+        "B. V. Petrenko"
+      ],
+      "published_at": "2006-11-22T12:21:31Z",
+      "summary": "We obtain an asymptotic upper bound for the smallest number of generators for a finite direct sum of matrix algebras with entries in a finite field. This produces an upper bound for a similar quantity for integer matrix rings. We also obtain an exact formula for the smallest number of generators for a finite direct sum of 2-by-2 matrix algebras with entries in a finite field and as a consequence obtain a formula for a similar quantity for a finite direct sum of 2-by-2 integer matrix rings. We remark that a generating set the ring $\\bigoplus_{i=1}^k M_{n_i}(\\mathbb{Z})^{n_i}$ may be used as a generating set of any matrix algebra $\\bigoplus_{i=1}^k M_{n_i}(R)^{n_i}$ where $R$ is an associative ring with a two-sided 1.",
+      "updated_at": "2007-10-16T01:32:40Z"
+    },
+    "title": "Some formulas for the smallest number of generators for finite direct sums of matrix algebras",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Integer Sequences from Queueing Theory (http://arxiv.org/abs/1006.0686v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Joseph Abate",
+      "Ward Whitt"
+    ],
+    "canonical_url": "http://arxiv.org/abs/1006.0686v1",
+    "content_excerpt": "Operators on probability distributions can be expressed as operators on the associated moment sequences, and so correspond to operators on integer sequences. Thus, there is an opportunity to apply each theory to the other. Moreover, probability models can be sources of integer sequences, both classical and new, as we show by considering the classical M/G/1 single-server queueing model. We identify moment sequences that are integer sequences. We establish connections between the M/M/1 busy period distribution and the Catalan and Schroeder numbers.",
+    "content_hash": "2cbcb92273dbd5db986058b200dd818cdd804576023b3f803fbc5b5d30d0d195",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "d757330c2ced4706b632b476213683af65d9c7455ccb0ead7871c1b9d236cd73",
+    "retrieved_at": "2026-09-03T06:14:42.304957+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.4bb83fe7db65a139.json",
+    "source_document_id": "source.arxiv.4bb83fe7db65a139",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Joseph Abate",
+        "Ward Whitt"
+      ],
+      "published_at": "2010-06-03T16:09:52Z",
+      "summary": "Operators on probability distributions can be expressed as operators on the associated moment sequences, and so correspond to operators on integer sequences. Thus, there is an opportunity to apply each theory to the other. Moreover, probability models can be sources of integer sequences, both classical and new, as we show by considering the classical M/G/1 single-server queueing model. We identify moment sequences that are integer sequences. We establish connections between the M/M/1 busy period distribution and the Catalan and Schroeder numbers.",
+      "updated_at": "2010-06-03T16:09:52Z"
+    },
+    "title": "Integer Sequences from Queueing Theory",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Sums of powers of integers and the sequence A304330 (http://arxiv.org/abs/2405.05268v3)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "José L. Cereceda"
+    ],
+    "canonical_url": "http://arxiv.org/abs/2405.05268v3",
+    "content_excerpt": "For integer $k \\geq 1$, let $S_k(n)$ denote the sum of the $k$th powers of the first $n$ positive integers. In this paper, we derive a new formula expressing $2^{2k}$ times $S_{2k}(n)$ as a sum of $k$ terms involving the numbers in the $k$th row of the integer sequence A304330, which is closely related to the central factorial numbers with even indices of the second kind. Furthermore, we provide an alternative proof of Knuth's formula for $S_{2k}(n)$ and show that it can equally be expressed in terms of A304330. Moreover, we obtain corresponding formulas for $2^{2k-1}S_{2k-1}(n)$ and determine the Faulhaber form of both $S_{2k}(n)$ and $S_{2k+1}(n)$ in terms of A304330 and the Legendre-Stirling numbers of the first kind.",
+    "content_hash": "b3202064d79cb08b09e7937d4cefd5bd79597d9f0175dc932bbfc842990c5374",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "c79c38aada1b4adfc335bb0510c60bd7458eda8a4d05e00f79e48ce530f46fd7",
+    "retrieved_at": "2026-09-03T06:14:42.305953+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.64687dc720d00130.json",
+    "source_document_id": "source.arxiv.64687dc720d00130",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "José L. Cereceda"
+      ],
+      "published_at": "2024-04-25T15:11:20Z",
+      "summary": "For integer $k \\geq 1$, let $S_k(n)$ denote the sum of the $k$th powers of the first $n$ positive integers. In this paper, we derive a new formula expressing $2^{2k}$ times $S_{2k}(n)$ as a sum of $k$ terms involving the numbers in the $k$th row of the integer sequence A304330, which is closely related to the central factorial numbers with even indices of the second kind. Furthermore, we provide an alternative proof of Knuth's formula for $S_{2k}(n)$ and show that it can equally be expressed in terms of A304330. Moreover, we obtain corresponding formulas for $2^{2k-1}S_{2k-1}(n)$ and determine the Faulhaber form of both $S_{2k}(n)$ and $S_{2k+1}(n)$ in terms of A304330 and the Legendre-Stirling numbers of the first kind.",
+      "updated_at": "2025-01-24T16:31:11Z"
+    },
+    "title": "Sums of powers of integers and the sequence A304330",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Test ideals via algebras of $p^{-e}$-linear maps (http://arxiv.org/abs/0912.2255v3)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Manuel Blickle"
+    ],
+    "canonical_url": "http://arxiv.org/abs/0912.2255v3",
+    "content_excerpt": "Continuing ideas of a recent preprint of Schwede arXiv:0906.4313 we study test ideals by viewing them as minimal objects in a certain class of $F$-pure modules over algebras of p^{-e}-linear operators. This shift in the viewpoint leads to a simplified and generalized treatment, also allowing us to define test ideals in non-reduced settings. In combining this with an observation of Anderson on the contracting property of p^{-e}-linear operators we obtain an elementary approach to test ideals in the case of affine k-algebras, where k is an F-finite field. It also yields a short and completely elementary proof of the discreteness of their jumping numbers extending most cases where the discreteness of jumping numbers was shown in arXiv:0906.4679.",
+    "content_hash": "74624127f5b08db38af87497b8d104d63febc8bfb828f0522817c2dfa431e66b",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "7d5183d37818aea746ce22cef8bc082d222c3243fabd435551692956a6da0baf",
+    "retrieved_at": "2026-09-03T06:14:43.116594+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.591e8961665e35c1.json",
+    "source_document_id": "source.arxiv.591e8961665e35c1",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Manuel Blickle"
+      ],
+      "published_at": "2009-12-11T15:14:53Z",
+      "summary": "Continuing ideas of a recent preprint of Schwede arXiv:0906.4313 we study test ideals by viewing them as minimal objects in a certain class of $F$-pure modules over algebras of p^{-e}-linear operators. This shift in the viewpoint leads to a simplified and generalized treatment, also allowing us to define test ideals in non-reduced settings.\n  In combining this with an observation of Anderson on the contracting property of p^{-e}-linear operators we obtain an elementary approach to test ideals in the case of affine k-algebras, where k is an F-finite field. It also yields a short and completely elementary proof of the discreteness of their jumping numbers extending most cases where the discreteness of jumping numbers was shown in arXiv:0906.4679.",
+      "updated_at": "2011-07-08T13:30:10Z"
+    },
+    "title": "Test ideals via algebras of $p^{-e}$-linear maps",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Geometric Satake correspondence for affine Kac-Moody Lie algebras of type $A$ (http://arxiv.org/abs/1812.11710v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Hiraku Nakajima"
+    ],
+    "canonical_url": "http://arxiv.org/abs/1812.11710v1",
+    "content_excerpt": "This is an informal expository article on geometric Satake correspondence for affine Kac-Moody Lie algebras of type $A$ given in arXiv:1810.04293. We emphasize formal analogies between this result and the author's earlier results on geometric approaches to the representation via quiver varieties.",
+    "content_hash": "b6ed34c1308578a13d03a37274d13358c0489b2824790e51d4495898bf954d03",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "c2d86b354f0fdc287d554beb4826f9c52daa4f4be4530ff3b1fe9e4d255c1e9c",
+    "retrieved_at": "2026-09-03T06:14:43.117587+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.ba63bedab97c2252.json",
+    "source_document_id": "source.arxiv.ba63bedab97c2252",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Hiraku Nakajima"
+      ],
+      "published_at": "2018-12-31T07:10:03Z",
+      "summary": "This is an informal expository article on geometric Satake correspondence for affine Kac-Moody Lie algebras of type $A$ given in arXiv:1810.04293. We emphasize formal analogies between this result and the author's earlier results on geometric approaches to the representation via quiver varieties.",
+      "updated_at": "2018-12-31T07:10:03Z"
+    },
+    "title": "Geometric Satake correspondence for affine Kac-Moody Lie algebras of type $A$",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A combinatorial identity for studying Sato-Tate type problems (http://arxiv.org/abs/1006.0163v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Steven J. Miller",
+      "M. Ram Murty",
+      "Frederick W. Strauch"
+    ],
+    "canonical_url": "http://arxiv.org/abs/1006.0163v1",
+    "content_excerpt": "We derive a combinatorial identity which is useful in studying the distribution of Fourier coefficients of L-functions by allowing us to pass from knowledge of moments of the coefficients to the distribution of the coefficients.",
+    "content_hash": "794cbdb66a46dd52b55896e4be3c9e93df2230a90f806555a6f33ecf7c7474a1",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "a628f236f629a3c88f714507d91631ce08f4194ba14765407581c9fc0074b34c",
+    "retrieved_at": "2026-09-03T06:14:44.107118+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.2a4d73c1cfbc5a8e.json",
+    "source_document_id": "source.arxiv.2a4d73c1cfbc5a8e",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Steven J. Miller",
+        "M. Ram Murty",
+        "Frederick W. Strauch"
+      ],
+      "published_at": "2010-06-01T15:44:07Z",
+      "summary": "We derive a combinatorial identity which is useful in studying the distribution of Fourier coefficients of L-functions by allowing us to pass from knowledge of moments of the coefficients to the distribution of the coefficients.",
+      "updated_at": "2010-06-01T15:44:07Z"
+    },
+    "title": "A combinatorial identity for studying Sato-Tate type problems",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Some Combinatorial Identities some of which involving Harmonic Numbers (http://arxiv.org/abs/1103.1268v3)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "M. J. Kronenburg"
+    ],
+    "canonical_url": "http://arxiv.org/abs/1103.1268v3",
+    "content_excerpt": "A product difference equation is proved and used for derivation by elementary methods of four combinatorial identities, eight combinatorial identities involving generalized harmonic numbers and eight combinatorial identities involving classical harmonic numbers. For the binomial coefficients the definition with gamma functions is used, thus also allowing non-integer arguments in the identities. The generalized harmonic numbers in this case are harmonic numbers with a complex offset, where the classical harmonic numbers are a special case with offset zero.",
+    "content_hash": "ad8ea2c689a5cc1a25769aaa6d643b505d2a4d3f76c499cfa1194883cc1a3026",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "953c16641f69a29257e2623e116171455e99b868a3f877ac70678d0fc2d26be0",
+    "retrieved_at": "2026-09-03T06:14:44.108117+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.83c6801192a857d9.json",
+    "source_document_id": "source.arxiv.83c6801192a857d9",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "M. J. Kronenburg"
+      ],
+      "published_at": "2011-03-07T13:23:28Z",
+      "summary": "A product difference equation is proved and used for derivation by elementary methods of four combinatorial identities, eight combinatorial identities involving generalized harmonic numbers and eight combinatorial identities involving classical harmonic numbers. For the binomial coefficients the definition with gamma functions is used, thus also allowing non-integer arguments in the identities. The generalized harmonic numbers in this case are harmonic numbers with a complex offset, where the classical harmonic numbers are a special case with offset zero.",
+      "updated_at": "2017-01-12T17:43:57Z"
+    },
+    "title": "Some Combinatorial Identities some of which involving Harmonic Numbers",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A proof of the Gregory-Leibniz series and new series for calculating pi (http://arxiv.org/abs/0909.1523v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Frank W. K. Firk"
+    ],
+    "canonical_url": "http://arxiv.org/abs/0909.1523v1",
+    "content_excerpt": "A non-traditional proof of the Gregory-Leibniz series, based on the relationships among the zeta function, Bernoulli coefficients, and the Laurent expansion of the cotangent is given. New series for calculating pi are obtained.",
+    "content_hash": "efdffa58139c5de8a8d5d9b2a957e21336a85aff98de5ba434ab8a4130983087",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "48166029e533d54fc57d6636e0b8d04c44b2165bd9e771b9cd679daebe49f482",
+    "retrieved_at": "2026-09-03T06:14:45.164825+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.880d5832e6d60c16.json",
+    "source_document_id": "source.arxiv.880d5832e6d60c16",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Frank W. K. Firk"
+      ],
+      "published_at": "2009-09-08T18:56:14Z",
+      "summary": "A non-traditional proof of the Gregory-Leibniz series, based on the relationships among the zeta function, Bernoulli coefficients, and the Laurent expansion of the cotangent is given. New series for calculating pi are obtained.",
+      "updated_at": "2009-09-08T18:56:14Z"
+    },
+    "title": "A proof of the Gregory-Leibniz series and new series for calculating pi",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Visual Boosting Techniques for Spatiotemporal Dense Pixel Visualizations (http://arxiv.org/abs/2604.25298v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Julius Rauscher",
+      "Frederik L. Dennig",
+      "Udo Schlegel",
+      "Daniel A. Keim",
+      "Tobias Schreck"
+    ],
+    "canonical_url": "http://arxiv.org/abs/2604.25298v1",
+    "content_excerpt": "The analysis of spatiotemporal data is essential in domains such as epidemiology and environmental monitoring, where understanding the interplay between spatially distributed phenomena and their temporal evolution is critical. Dense pixel visualizations offer a compact, effective overview of spatiotemporal dynamics. However, the necessary linearization of 2D geographic space into a 1D ordering inevitably introduces structural distortions that manifest as visual artifacts. We propose a measure-driven visual analytics approach that captures visual artifacts through neighborhood preservation measures for 1D orderings and renders them using visual boosting techniques such as glyphs, halos, and hatching. We demonstrate our approach through a usage scenario analyzing COVID-19 incidence data across German districts, showing that interactive, measure-driven boosting enables analysts to reliably distinguish genuine spatial patterns from linearization artifacts.",
+    "content_hash": "8ff7e0fd5c076180fa16aa2df38ce38c9ea143b6219fa97cf57e003fb33808db",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "6970357e4b7e26b342c26fa10b49a51a266b59b9da16a80e7be4eca9df37b568",
+    "retrieved_at": "2026-09-03T06:14:45.165819+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.arxiv.c1d2763a690ab49d.json",
+    "source_document_id": "source.arxiv.c1d2763a690ab49d",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Julius Rauscher",
+        "Frederik L. Dennig",
+        "Udo Schlegel",
+        "Daniel A. Keim",
+        "Tobias Schreck"
+      ],
+      "published_at": "2026-04-28T07:08:19Z",
+      "summary": "The analysis of spatiotemporal data is essential in domains such as epidemiology and environmental monitoring, where understanding the interplay between spatially distributed phenomena and their temporal evolution is critical. Dense pixel visualizations offer a compact, effective overview of spatiotemporal dynamics. However, the necessary linearization of 2D geographic space into a 1D ordering inevitably introduces structural distortions that manifest as visual artifacts. We propose a measure-driven visual analytics approach that captures visual artifacts through neighborhood preservation measures for 1D orderings and renders them using visual boosting techniques such as glyphs, halos, and hatching. We demonstrate our approach through a usage scenario analyzing COVID-19 incidence data across German districts, showing that interactive, measure-driven boosting enables analysts to reliably distinguish genuine spatial patterns from linearization artifacts.",
+      "updated_at": "2026-04-28T07:08:19Z"
+    },
+    "title": "Visual Boosting Techniques for Spatiotemporal Dense Pixel Visualizations",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: An Elementary Proof of a Trigonometric Identity (https://doi.org/10.1080/00029890.1979.11994795)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Young"
+    ],
+    "canonical_url": "https://doi.org/10.1080/00029890.1979.11994795",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "7a0087ef3792f5131e9036798c8c0b6b9cbd59404b08c9551d3e9680cbae2379",
+    "retrieved_at": "2026-09-03T06:14:46.282438+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.7a0087ef3792f513.json",
+    "source_document_id": "source.crossref.7a0087ef3792f513",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": "",
+      "authors": [
+        "Young"
+      ]
+    },
+    "title": "An Elementary Proof of a Trigonometric Identity",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: An elementary proof of the Miki-Zagier-Gessel identity (https://doi.org/10.1070/rm2007v062n06abeh004482)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Artamkin"
+    ],
+    "canonical_url": "https://doi.org/10.1070/rm2007v062n06abeh004482",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "6658d2adc2df03cf5016d86a3fd96f70e3e92bad47435d8ad5fc7ed8a5d734bf",
+    "retrieved_at": "2026-09-03T06:14:46.283434+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.6658d2adc2df03cf.json",
+    "source_document_id": "source.crossref.6658d2adc2df03cf",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": "",
+      "authors": [
+        "Artamkin"
+      ]
+    },
+    "title": "An elementary proof of the Miki-Zagier-Gessel identity",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Proof of Finite Sum Identity of Combinatorial Geometric Series (https://doi.org/10.33774/coe-2026-dlr0m)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Annamalai"
+    ],
+    "canonical_url": "https://doi.org/10.33774/coe-2026-dlr0m",
+    "content_excerpt": "This paper provides a rigorous derivation of the identity for the finite sum of a combinatorial geometric series. By decomposing the series into its infinite generating function and a remainder term, it establishes a closed-form expression that relates figurate numbers of order k to a polynomial correction. This result is particularly useful in discrete probability and the analysis of algorithms.",
+    "content_hash": "b09fd8a59853e89238ce136ebc004c440923540f568903f8b13bf8ec0334e59b",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "e39b3a81e025662b587375f0f06f64dbde0ea1f0d09c572e52fd3f59ceebd92e",
+    "retrieved_at": "2026-09-03T06:14:47.109051+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.5ca81704e5409b10.json",
+    "source_document_id": "source.crossref.5ca81704e5409b10",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": " This paper provides a rigorous derivation of the identity for the finite sum of a combinatorial geometric series. By decomposing the series into its infinite generating function and a remainder term, it establishes a closed-form expression that relates figurate numbers of order k to a polynomial correction. This result is particularly useful in discrete probability and the analysis of algorithms. ",
+      "authors": [
+        "Annamalai"
+      ]
+    },
+    "title": "Proof of Finite Sum Identity of Combinatorial Geometric Series",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A Derivation of Finite Sum Identity of Combinatorial Geometric Series (https://doi.org/10.33774/coe-2026-hqpjn)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Annamalai"
+    ],
+    "canonical_url": "https://doi.org/10.33774/coe-2026-hqpjn",
+    "content_excerpt": "This paper establishes a derivation of the identity for the finite sum of a combinatorial geometric series. By decomposing the series into its infinite generating function and a remainder term, it provides a closed-form expression that relates figurate numbers of order k to a polynomial correction. This result is particularly useful in discrete probability and the analysis of algorithms.",
+    "content_hash": "69a858f237a4a02a7fb8b76198c2a48e3807011ab232a2ab31eb5e5185562afe",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "b66057dc87504fe20051f85d130ec09604f9531367eca850319390790ba61ae9",
+    "retrieved_at": "2026-09-03T06:14:47.110048+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.5f93d48bc00f2836.json",
+    "source_document_id": "source.crossref.5f93d48bc00f2836",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": " This paper establishes a derivation of the identity for the finite sum of a combinatorial geometric series. By decomposing the series into its infinite generating function and a remainder term, it provides a closed-form expression that relates figurate numbers of order k to a polynomial correction. This result is particularly useful in discrete probability and the analysis of algorithms. ",
+      "authors": [
+        "Annamalai"
+      ]
+    },
+    "title": "A Derivation of Finite Sum Identity of Combinatorial Geometric Series",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Even Integers Whose Goldbach Products Form an Arithmetic Progression (https://doi.org/10.2139/ssrn.6295560)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Alexander Bilokon"
+    ],
+    "canonical_url": "https://doi.org/10.2139/ssrn.6295560",
+    "content_excerpt": "We study even integers E with at least three Goldbach representations E = p + q such that the corresponding products pq, taken over all representations, form an arithmetic progression. We establish a structural reduction to a rigid Diophantine system and verify by explicit computation that the only such even integers up to 5000 are E = 24 and E = 52. The question of whether further solutions exist remains open: a complete proof requires either an unconditional lower bound on the number of Goldbach representations G(E), or a theoretical argument bounding all solutions to a finite range, neither of which we are able to supply. We present the evidence and structure of the problem, and state the natural conjecture.",
+    "content_hash": "8284995d42f4feff6661076f09965b26c326a38ed3d1fbaa042c3ef2ded2e375",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "37f5b2459f16f8b7db35686ab03ef5f9dea75ad190702f34ea4f6921c6069f62",
+    "retrieved_at": "2026-09-03T06:14:48.217786+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.2c17217b5073b91c.json",
+    "source_document_id": "source.crossref.2c17217b5073b91c",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": " We study even integers E with at least three Goldbach representations E = p + q such that the corresponding products pq, taken over all representations, form an arithmetic progression. We establish a structural reduction to a rigid Diophantine system and verify by explicit computation that the only such even integers up to 5000 are E = 24 and E = 52. The question of whether further solutions exist remains open: a complete proof requires either an unconditional lower bound on the number of Goldbach representations G(E), or a theoretical argument bounding all solutions to a finite range, neither of which we are able to supply. We present the evidence and structure of the problem, and state the natural conjecture. ",
+      "authors": [
+        "Alexander Bilokon"
+      ]
+    },
+    "title": "Even Integers Whose Goldbach Products Form an Arithmetic Progression",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Closed-form evaluation of infinite series of products ofreciprocals along arithmetic progressions (https://doi.org/10.2139/ssrn.7195895)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Martin-Torres"
+    ],
+    "canonical_url": "https://doi.org/10.2139/ssrn.7195895",
+    "content_excerpt": "We study the infinite series formed by the product of the reciprocals of \\(\\mu\\) consecutive terms taken from an arithmetic progression. For positive integers \\(\\alpha\\), \\(\\beta\\) and \\(\\mu\\geq 2\\) with \\(\\alpha\\geq\\beta\\), define\\[S(\\alpha,\\beta,\\mu)=\\sum_{k=0}^\\infty\\prod_{n=0}^{\\mu-1}\\frac{1}{(n+k\\mu)\\alpha+\\beta}.\\]We prove that the series converges and derive the closed-form expression\\[S(\\alpha,\\beta,\\mu)=\\frac{1}{\\mu!\\,\\alpha^\\mu}\\sum_{k=1}^{\\mu\\alpha-1}\\Bigl(2\\sin\\frac{\\theta_k\\alpha}{2}\\Bigr)^{\\mu-1}\\Biggl[\\ln\\Bigl(2\\sin\\frac{\\theta_k}{2}\\Bigr)\\cos\\rho_k-\\frac{\\pi-\\theta_k}{2}\\sin\\rho_k\\Biggr],\\]where \\(\\theta_k=2\\pi k/(\\mu\\alpha)\\) and\\[\\rho_k=\\pi+\\theta_k\\beta+(\\mu-1)\\frac{3\\pi+\\theta_k\\alpha}{2}.\\]The formula recovers a number of classical constants (including \\(\\ln 2\\), \\(\\pi/8\\) and related expressions) as special cases. A numerical section confirms the accuracy of the closed form against direct summation. Although the precise series \\(S(\\alpha,\\beta,\\mu)\\) has not been",
+    "content_hash": "4eb09117ad4f4ba09cf14e59bd09ebe51959af547b7ca0ce055fb32ffbd15f08",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "540d13d39e0ca640f898e6bd349a6fc30a2d35d11b4769725fa93be5c538269a",
+    "retrieved_at": "2026-09-03T06:14:48.218784+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.788337ee346a5843.json",
+    "source_document_id": "source.crossref.788337ee346a5843",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": " We study the infinite series formed by the product of the reciprocals of \\(\\mu\\) consecutive terms taken from an arithmetic progression. For positive integers \\(\\alpha\\), \\(\\beta\\) and \\(\\mu\\geq 2\\) with \\(\\alpha\\geq\\beta\\), define\\[S(\\alpha,\\beta,\\mu)=\\sum_{k=0}^\\infty\\prod_{n=0}^{\\mu-1}\\frac{1}{(n+k\\mu)\\alpha+\\beta}.\\]We prove that the series converges and derive the closed-form expression\\[S(\\alpha,\\beta,\\mu)=\\frac{1}{\\mu!\\,\\alpha^\\mu}\\sum_{k=1}^{\\mu\\alpha-1}\\Bigl(2\\sin\\frac{\\theta_k\\alpha}{2}\\Bigr)^{\\mu-1}\\Biggl[\\ln\\Bigl(2\\sin\\frac{\\theta_k}{2}\\Bigr)\\cos\\rho_k-\\frac{\\pi-\\theta_k}{2}\\sin\\rho_k\\Biggr],\\]where \\(\\theta_k=2\\pi k/(\\mu\\alpha)\\) and\\[\\rho_k=\\pi+\\theta_k\\beta+(\\mu-1)\\frac{3\\pi+\\theta_k\\alpha}{2}.\\]The formula recovers a number of classical constants (including \\(\\ln 2\\), \\(\\pi/8\\) and related expressions) as special cases. A numerical section confirms the accuracy of the closed form against direct summation. Although the precise series \\(S(\\alpha,\\beta,\\mu)\\) has not been",
+      "authors": [
+        "Martin-Torres"
+      ]
+    },
+    "title": "Closed-form evaluation of infinite series of products ofreciprocals along arithmetic progressions",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A Derivation of Finite Sum Identity of Combinatorial Geometric Series (https://doi.org/10.33774/coe-2026-rz5p2)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Annamalai"
+    ],
+    "canonical_url": "https://doi.org/10.33774/coe-2026-rz5p2",
+    "content_excerpt": "This paper establishes a derivation of the identity for the finite sum of a combinatorial geometric series. By decomposing the series into its infinite generating function and a remainder term, it provides a closed-form expression that relates figurate numbers of order k to a polynomial correction. This result is particularly useful in discrete probability and the analysis of algorithms.",
+    "content_hash": "69a858f237a4a02a7fb8b76198c2a48e3807011ab232a2ab31eb5e5185562afe",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "70b40a522ab30c2113623377dbb399302e2918c54aa67415f90051b6948cec0f",
+    "retrieved_at": "2026-09-03T06:14:49.259854+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.69b563348a6ed8ae.json",
+    "source_document_id": "source.crossref.69b563348a6ed8ae",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": " This paper establishes a derivation of the identity for the finite sum of a combinatorial geometric series. By decomposing the series into its infinite generating function and a remainder term, it provides a closed-form expression that relates figurate numbers of order k to a polynomial correction. This result is particularly useful in discrete probability and the analysis of algorithms. ",
+      "authors": [
+        "Annamalai"
+      ]
+    },
+    "title": "A Derivation of Finite Sum Identity of Combinatorial Geometric Series",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Integer topological proof of Dirichlet's theorem (https://doi.org/10.32388/la9etx)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Safronov"
+    ],
+    "canonical_url": "https://doi.org/10.32388/la9etx",
+    "content_excerpt": "Closure of Golomb's topology over the composite numbers provides a substantial condition for the infinitude of prime numbers in relatively prime arithmetic progressions.",
+    "content_hash": "3aa99ad14adb8f1cc79b1ef02c08353ccbdac8eff8c517be3d45e0520f0f0646",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "d0c38805825735d368601874bf4d9e42da35d72fade48f6566f0de7e4085814e",
+    "retrieved_at": "2026-09-03T06:14:50.086308+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.bf7b5c1bb3264f48.json",
+    "source_document_id": "source.crossref.bf7b5c1bb3264f48",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": " Closure of Golomb's topology over the composite numbers provides a substantial condition for the infinitude of prime numbers in relatively prime arithmetic progressions. ",
+      "authors": [
+        "Safronov"
+      ]
+    },
+    "title": "Integer topological proof of Dirichlet's theorem",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Review of: \"Integer topological proof of Dirichlet's theorem\" (https://doi.org/10.32388/shbrbf)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Rosen"
+    ],
+    "canonical_url": "https://doi.org/10.32388/shbrbf",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "9b523194f413dd76502a939cc5ffb5e8daa2f8652b6e8096e785224b551600ce",
+    "retrieved_at": "2026-09-03T06:14:50.087305+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.9b523194f413dd76.json",
+    "source_document_id": "source.crossref.9b523194f413dd76",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": "",
+      "authors": [
+        "Rosen"
+      ]
+    },
+    "title": "Review of: \"Integer topological proof of Dirichlet's theorem\"",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: The Algebraic Galaxy of Simple Macroeconomic Models (https://doi.org/10.5089/9781484300619.001.a001)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Tanner"
+    ],
+    "canonical_url": "https://doi.org/10.5089/9781484300619.001.a001",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "4463cd72077e02132a2f97e63559b1dd70b739848db7b3f74a792343e5d4e44a",
+    "retrieved_at": "2026-09-03T06:14:51.193759+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.4463cd72077e0213.json",
+    "source_document_id": "source.crossref.4463cd72077e0213",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": "",
+      "authors": [
+        "Tanner"
+      ]
+    },
+    "title": "The Algebraic Galaxy of Simple Macroeconomic Models",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: An analytic problem whose solution follows from a simple algebraic identity (https://doi.org/10.2140/pjm.1960.10.731)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Baxter"
+    ],
+    "canonical_url": "https://doi.org/10.2140/pjm.1960.10.731",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "a38fddcebe65edb96ee805dbc87a1bc71dbf058cb90250932718d87d6346c1c2",
+    "retrieved_at": "2026-09-03T06:14:51.194756+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.a38fddcebe65edb9.json",
+    "source_document_id": "source.crossref.a38fddcebe65edb9",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": "",
+      "authors": [
+        "Baxter"
+      ]
+    },
+    "title": "An analytic problem whose solution follows from a simple algebraic identity",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Combinatorial Probability (https://doi.org/10.1017/cbo9780511841521.003)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://doi.org/10.1017/cbo9780511841521.003",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "cc959b68eeddc25ca48fae9d7f0ff86ec5ae36f0319734461243ae87624887cc",
+    "retrieved_at": "2026-09-03T06:14:52.006676+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.cc959b68eeddc25c.json",
+    "source_document_id": "source.crossref.cc959b68eeddc25c",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": "",
+      "authors": []
+    },
+    "title": "Combinatorial Probability",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Elementary Combinatorial Algorithms (https://doi.org/10.1002/9781394235971.ch9)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://doi.org/10.1002/9781394235971.ch9",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "b905db4023eac8264befd9393d930a1197bdb013607abb578fb882da7656e9ab",
+    "retrieved_at": "2026-09-03T06:14:52.007673+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.b905db4023eac826.json",
+    "source_document_id": "source.crossref.b905db4023eac826",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": "",
+      "authors": []
+    },
+    "title": "Elementary Combinatorial Algorithms",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: 93. Proof for a cyclic series of a finite number of states (https://doi.org/10.1525/9780520327474-132)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://doi.org/10.1525/9780520327474-132",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "dc65b8079293f5cfcd0c128ec3168b1f8a21507888ed95dc3d1e592e64780356",
+    "retrieved_at": "2026-09-03T06:14:53.127785+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\formula-claim-harvest-v1-20260903\\sources\\snapshots\\source.crossref.dc65b8079293f5cf.json",
+    "source_document_id": "source.crossref.dc65b8079293f5cf",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": "",
+      "authors": []
+    },
+    "title": "93. Proof for a cyclic series of a finite number of states",
+    "updated_at": null
+  }
+]

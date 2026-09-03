@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "arbitrary_tex_macros": "FORBIDDEN",
+  "eval_exec": "FORBIDDEN",
+  "bounded_formula_length": 512,
+  "max_answers": 2
+}

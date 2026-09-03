@@ -1,0 +1,1 @@
+PASS: provider locator, source document, evidence hash, candidate, and verifier artifacts remain linked.

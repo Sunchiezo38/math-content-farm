@@ -1,0 +1,116 @@
+[
+  {
+    "candidate_id": "formula.fba8fc14eb744d29",
+    "provider": "stackexchange_math",
+    "source_url": "https://math.stackexchange.com/questions/5016814/the-longest-loop-in-a-n-times-n-square-grid",
+    "source_document_id": "source.stackexchange_math.12b1934df6b218a5",
+    "raw_formula": "n \\times n",
+    "nearby_context": "the longest loop in a $n \\times n $ square grid",
+    "formula_relevance_score": 0,
+    "parse_status": "UNSUPPORTED",
+    "parser_blocker": [
+      "unsupported TeX command: \\times"
+    ],
+    "claim_link_status": "not_linked",
+    "verifier_route": "UNKNOWN",
+    "verification_status": "NOT_RUN",
+    "central_claim_relevance": "low",
+    "failure_class": "B. unsupported parser syntax",
+    "recommended_next_action": "fetch official body/answer context and rerun bounded parser"
+  },
+  {
+    "candidate_id": "formula.6c3d9896c1f4184b",
+    "provider": "stackexchange_math",
+    "source_url": "https://math.stackexchange.com/questions/614238/integers-n-such-that-ii1i2-cdots-in-is-real-or-pure-imaginary",
+    "source_document_id": "source.stackexchange_math.44476109ea2afaa5",
+    "raw_formula": "n",
+    "nearby_context": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+    "formula_relevance_score": 0,
+    "parse_status": "NON_CLAIM_FORMULA",
+    "parser_blocker": [
+      "no relation"
+    ],
+    "claim_link_status": "not_linked",
+    "verifier_route": "UNKNOWN",
+    "verification_status": "NOT_RUN",
+    "central_claim_relevance": "low",
+    "failure_class": "A. irrelevant formula",
+    "recommended_next_action": "fetch official body/answer context and rerun bounded parser"
+  },
+  {
+    "candidate_id": "formula.fc0d53a0710105a7",
+    "provider": "stackexchange_math",
+    "source_url": "https://math.stackexchange.com/questions/614238/integers-n-such-that-ii1i2-cdots-in-is-real-or-pure-imaginary",
+    "source_document_id": "source.stackexchange_math.44476109ea2afaa5",
+    "raw_formula": "i(i+1)(i+2) \\cdots (i+n)",
+    "nearby_context": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+    "formula_relevance_score": 0,
+    "parse_status": "NON_CLAIM_FORMULA",
+    "parser_blocker": [
+      "no relation"
+    ],
+    "claim_link_status": "not_linked",
+    "verifier_route": "UNKNOWN",
+    "verification_status": "NOT_RUN",
+    "central_claim_relevance": "low",
+    "failure_class": "A. irrelevant formula",
+    "recommended_next_action": "fetch official body/answer context and rerun bounded parser"
+  },
+  {
+    "candidate_id": "formula.cab3202711359c21",
+    "provider": "stackexchange_math",
+    "source_url": "https://math.stackexchange.com/questions/3973346/what-do-cones-have-to-do-with-quadratics-why-is-2-special",
+    "source_document_id": "source.stackexchange_math.504e72475d54cd13",
+    "raw_formula": "2",
+    "nearby_context": "What do cones have to do with quadratics? Why is $2$ special?",
+    "formula_relevance_score": 0,
+    "parse_status": "NON_CLAIM_FORMULA",
+    "parser_blocker": [
+      "no relation"
+    ],
+    "claim_link_status": "not_linked",
+    "verifier_route": "UNKNOWN",
+    "verification_status": "NOT_RUN",
+    "central_claim_relevance": "low",
+    "failure_class": "A. irrelevant formula",
+    "recommended_next_action": "fetch official body/answer context and rerun bounded parser"
+  },
+  {
+    "candidate_id": "formula.a9d4b308487662f3",
+    "provider": "stackexchange_math",
+    "source_url": "https://math.stackexchange.com/questions/4325195/proof-that-det-ab-det-a-det-b-without-explicit-expression-for-det",
+    "source_document_id": "source.stackexchange_math.fd2aa66f6ea7434b",
+    "raw_formula": "\\det (AB) = \\det (A) \\det (B)",
+    "nearby_context": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "formula_relevance_score": 0,
+    "parse_status": "UNSUPPORTED",
+    "parser_blocker": [
+      "unsupported TeX command: \\det"
+    ],
+    "claim_link_status": "not_linked",
+    "verifier_route": "UNKNOWN",
+    "verification_status": "NOT_RUN",
+    "central_claim_relevance": "low",
+    "failure_class": "B. unsupported parser syntax",
+    "recommended_next_action": "fetch official body/answer context and rerun bounded parser"
+  },
+  {
+    "candidate_id": "formula.3acaa8dada9caca3",
+    "provider": "stackexchange_math",
+    "source_url": "https://math.stackexchange.com/questions/4325195/proof-that-det-ab-det-a-det-b-without-explicit-expression-for-det",
+    "source_document_id": "source.stackexchange_math.fd2aa66f6ea7434b",
+    "raw_formula": "\\det",
+    "nearby_context": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "formula_relevance_score": 0,
+    "parse_status": "UNSUPPORTED",
+    "parser_blocker": [
+      "unsupported TeX command: \\det"
+    ],
+    "claim_link_status": "not_linked",
+    "verifier_route": "UNKNOWN",
+    "verification_status": "NOT_RUN",
+    "central_claim_relevance": "low",
+    "failure_class": "B. unsupported parser syntax",
+    "recommended_next_action": "fetch official body/answer context and rerun bounded parser"
+  }
+]

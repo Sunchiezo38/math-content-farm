@@ -1,0 +1,17 @@
+{
+  "discovery_queries": 8,
+  "candidate_pages": 68,
+  "formula_rich_pages": 12,
+  "source_docs_fetched": 68,
+  "formulas_extracted": 47,
+  "claim_like_formulas": 1,
+  "parser_supported": 0,
+  "safe_parsed": 0,
+  "central_claims_selected": 1,
+  "exact_verified": 0,
+  "known_rediscoveries": 0,
+  "novel_exact_verified": 0,
+  "hooklab_ready": 0,
+  "full_render_ready": 0,
+  "production_pilots": 0
+}

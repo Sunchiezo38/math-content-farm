@@ -1,0 +1,57 @@
+{
+  "arxiv": {
+    "docs_fetched": 15,
+    "formula_bearing_docs": 33,
+    "formulas_per_doc": 33,
+    "claim_like_formulas": 0,
+    "safe_parsed": 0,
+    "exact_verified": 0,
+    "novel_exact_verified": 0,
+    "provider_failures": 0,
+    "average_fetch_latency": "not recorded by V1.5 client"
+  },
+  "crossref": {
+    "docs_fetched": 14,
+    "formula_bearing_docs": 0,
+    "formulas_per_doc": 0,
+    "claim_like_formulas": 0,
+    "safe_parsed": 0,
+    "exact_verified": 0,
+    "novel_exact_verified": 0,
+    "provider_failures": 0,
+    "average_fetch_latency": "not recorded by V1.5 client"
+  },
+  "mediawiki": {
+    "docs_fetched": 15,
+    "formula_bearing_docs": 0,
+    "formulas_per_doc": 0,
+    "claim_like_formulas": 0,
+    "safe_parsed": 0,
+    "exact_verified": 0,
+    "novel_exact_verified": 0,
+    "provider_failures": 0,
+    "average_fetch_latency": "not recorded by V1.5 client"
+  },
+  "stackexchange_math": {
+    "docs_fetched": 16,
+    "formula_bearing_docs": 14,
+    "formulas_per_doc": 14,
+    "claim_like_formulas": 0,
+    "safe_parsed": 0,
+    "exact_verified": 0,
+    "novel_exact_verified": 0,
+    "provider_failures": 0,
+    "average_fetch_latency": "not recorded by V1.5 client"
+  },
+  "wikimedia_pageviews": {
+    "docs_fetched": 8,
+    "formula_bearing_docs": 0,
+    "formulas_per_doc": 0,
+    "claim_like_formulas": 0,
+    "safe_parsed": 0,
+    "exact_verified": 0,
+    "novel_exact_verified": 0,
+    "provider_failures": 0,
+    "average_fetch_latency": "not recorded by V1.5 client"
+  }
+}

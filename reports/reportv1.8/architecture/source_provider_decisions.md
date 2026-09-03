@@ -1,0 +1,1 @@
+MediaWiki: enabled via official API and bounded wikitext revision payload. StackExchange: enabled via official API, question plus max two answers. OEIS: skipped pending a stable policy-compliant endpoint. DLMF: skipped as advanced and unnecessary. arXiv: metadata/abstract only. Crossref: discovery metadata only.

@@ -1,0 +1,2297 @@
+[
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.c90cb8df3785fc75",
+        "statement": "In mathematics, an elementary proof is a mathematical proof that only uses basic techniques",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Elementary proof",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.c90cb8df3785fc75",
+      "source_fact_ids": [
+        "fact.source.mediawiki.b9306689bb921bc8.0"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, an elementary proof is a mathematical proof that only uses basic techniques",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.c90cb8df3785fc75",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.b9306689bb921bc8.0",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.b9306689bb921bc8.0"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, an elementary proof is a mathematical proof that only uses basic techniques"
+    ],
+    "topic_id": "phenomenon.live.c90cb8df3785fc75",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Elementary proof"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.30cf13692027fcff",
+        "statement": "In mathematics, an identity is an equality relating one mathematical expression A to another mathematical expression B, such that A and B (which might contain some variables) produ",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Identity (mathematics)",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.30cf13692027fcff",
+      "source_fact_ids": [
+        "fact.source.mediawiki.164fcc5d83367135.1"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, an identity is an equality relating one mathematical expression A to another mathematical expression B, such that A and B (which might contain some variables) produ",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.30cf13692027fcff",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.164fcc5d83367135.1",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.164fcc5d83367135.1"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, an identity is an equality relating one mathematical expression A to another mathematical expression B, such that A and B (which might contain some variables) produ"
+    ],
+    "topic_id": "phenomenon.live.30cf13692027fcff",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Identity (mathematics)"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.b8ba2b4ae008dbd6",
+        "statement": "In trigonometry, trigonometric identities are equalities that involve trigonometric functions and are true for every value of the occurring variables for which both sides of the eq",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "List of trigonometric identities",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.b8ba2b4ae008dbd6",
+      "source_fact_ids": [
+        "fact.source.mediawiki.6461c3510fac79cc.2"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In trigonometry, trigonometric identities are equalities that involve trigonometric functions and are true for every value of the occurring variables for which both sides of the eq",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.b8ba2b4ae008dbd6",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.6461c3510fac79cc.2",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.6461c3510fac79cc.2"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In trigonometry, trigonometric identities are equalities that involve trigonometric functions and are true for every value of the occurring variables for which both sides of the eq"
+    ],
+    "topic_id": "phenomenon.live.b8ba2b4ae008dbd6",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of List of trigonometric identities"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.6395a323be599de1",
+        "statement": "In mathematics, summation is the addition of a sequence of numbers, called addends or summands; the result is their sum or total",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Summation",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.6395a323be599de1",
+      "source_fact_ids": [
+        "fact.source.mediawiki.6881cc5a55667c0c.3"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, summation is the addition of a sequence of numbers, called addends or summands; the result is their sum or total",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.6395a323be599de1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.6881cc5a55667c0c.3",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.6881cc5a55667c0c.3"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, summation is the addition of a sequence of numbers, called addends or summands; the result is their sum or total"
+    ],
+    "topic_id": "phenomenon.live.6395a323be599de1",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Summation"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.b45988c5ab9f28e3",
+        "statement": "An arithmetic progression, arithmetic sequence or linear sequence is a sequence of numbers such that the difference from any succeeding term to its preceding term remains constant ",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Arithmetic progression",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.b45988c5ab9f28e3",
+      "source_fact_ids": [
+        "fact.source.mediawiki.a8cf992f51eda2d3.4"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "An arithmetic progression, arithmetic sequence or linear sequence is a sequence of numbers such that the difference from any succeeding term to its preceding term remains constant ",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.b45988c5ab9f28e3",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.a8cf992f51eda2d3.4",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.a8cf992f51eda2d3.4"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "An arithmetic progression, arithmetic sequence or linear sequence is a sequence of numbers such that the difference from any succeeding term to its preceding term remains constant "
+    ],
+    "topic_id": "phenomenon.live.b45988c5ab9f28e3",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Arithmetic progression"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.07609a578e3230ac",
+        "statement": "In general topology and number theory, branches of mathematics, one can define various topologies on the set Z {\\displaystyle \\mathbb {Z} } of integers or the set Z > 0 {\\displayst",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Arithmetic progression topologies",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.07609a578e3230ac",
+      "source_fact_ids": [
+        "fact.source.mediawiki.f8765598684407d8.5"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In general topology and number theory, branches of mathematics, one can define various topologies on the set Z {\\displaystyle \\mathbb {Z} } of integers or the set Z > 0 {\\displayst",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.07609a578e3230ac",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.f8765598684407d8.5",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.f8765598684407d8.5"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In general topology and number theory, branches of mathematics, one can define various topologies on the set Z {\\displaystyle \\mathbb {Z} } of integers or the set Z > 0 {\\displayst"
+    ],
+    "topic_id": "phenomenon.live.07609a578e3230ac",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Arithmetic progression topologies"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.5d52c5eaa4af000a",
+        "statement": "In mathematics, a geometric series is a series summing the terms of an infinite geometric sequence, in which the ratio of consecutive terms is constant",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Geometric series",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.5d52c5eaa4af000a",
+      "source_fact_ids": [
+        "fact.source.mediawiki.c352003acc15995b.6"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, a geometric series is a series summing the terms of an infinite geometric sequence, in which the ratio of consecutive terms is constant",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.5d52c5eaa4af000a",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.c352003acc15995b.6",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.c352003acc15995b.6"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, a geometric series is a series summing the terms of an infinite geometric sequence, in which the ratio of consecutive terms is constant"
+    ],
+    "topic_id": "phenomenon.live.5d52c5eaa4af000a",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Geometric series"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.905d8f23dec325f2",
+        "statement": "A geometric progression, also known as a geometric sequence, is a mathematical sequence of non-zero numbers where each term after the first is found by multiplying the previous one",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Geometric progression",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.905d8f23dec325f2",
+      "source_fact_ids": [
+        "fact.source.mediawiki.173141a58217f6f3.7"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "A geometric progression, also known as a geometric sequence, is a mathematical sequence of non-zero numbers where each term after the first is found by multiplying the previous one",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.905d8f23dec325f2",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.173141a58217f6f3.7",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.173141a58217f6f3.7"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "A geometric progression, also known as a geometric sequence, is a mathematical sequence of non-zero numbers where each term after the first is found by multiplying the previous one"
+    ],
+    "topic_id": "phenomenon.live.905d8f23dec325f2",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Geometric progression"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.8c9f35897b84a003",
+        "statement": "In mathematics, the Fibonacci sequence is a sequence in which each element is the sum of the two elements that precede it",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Fibonacci sequence",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.8c9f35897b84a003",
+      "source_fact_ids": [
+        "fact.source.mediawiki.6a25c33c212912ae.8"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, the Fibonacci sequence is a sequence in which each element is the sum of the two elements that precede it",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.8c9f35897b84a003",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.6a25c33c212912ae.8",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.6a25c33c212912ae.8"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, the Fibonacci sequence is a sequence in which each element is the sum of the two elements that precede it"
+    ],
+    "topic_id": "phenomenon.live.8c9f35897b84a003",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Fibonacci sequence"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.3246e8d0befc18bf",
+        "statement": "In geometry, Pick's theorem provides a formula for the area of a simple polygon with integer vertex coordinates, in terms of the number of integer points within it and on its bound",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Pick's theorem",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.3246e8d0befc18bf",
+      "source_fact_ids": [
+        "fact.source.mediawiki.ff578a65e488664f.9"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In geometry, Pick's theorem provides a formula for the area of a simple polygon with integer vertex coordinates, in terms of the number of integer points within it and on its bound",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.3246e8d0befc18bf",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.ff578a65e488664f.9",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.ff578a65e488664f.9"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In geometry, Pick's theorem provides a formula for the area of a simple polygon with integer vertex coordinates, in terms of the number of integer points within it and on its bound"
+    ],
+    "topic_id": "phenomenon.live.3246e8d0befc18bf",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Pick's theorem"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.7a080496fecca6c3",
+        "statement": "In mathematics, a Lie algebra (pronounced LEE) is a vector space g {\\displaystyle {\\mathfrak {g}}} together with an operation called the Lie bracket, an alternating bilinear map g ",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Lie algebra",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.7a080496fecca6c3",
+      "source_fact_ids": [
+        "fact.source.mediawiki.5b91a76734ccd4c1.10"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, a Lie algebra (pronounced LEE) is a vector space g {\\displaystyle {\\mathfrak {g}}} together with an operation called the Lie bracket, an alternating bilinear map g ",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.7a080496fecca6c3",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.5b91a76734ccd4c1.10",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.5b91a76734ccd4c1.10"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, a Lie algebra (pronounced LEE) is a vector space g {\\displaystyle {\\mathfrak {g}}} together with an operation called the Lie bracket, an alternating bilinear map g "
+    ],
+    "topic_id": "phenomenon.live.7a080496fecca6c3",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Lie algebra"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.fcf3b40dff0d306f",
+        "statement": "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplic",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Ring (mathematics)",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.fcf3b40dff0d306f",
+      "source_fact_ids": [
+        "fact.source.mediawiki.e0ce3b0b1ee25fa1.11"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplic",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.fcf3b40dff0d306f",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.e0ce3b0b1ee25fa1.11",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.e0ce3b0b1ee25fa1.11"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplic"
+    ],
+    "topic_id": "phenomenon.live.fcf3b40dff0d306f",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Ring (mathematics)"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.91f56d9c74203e6a",
+        "statement": "In mathematics, the term combinatorial proof is often used to mean either of two types of mathematical proof: A proof by double counting",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Combinatorial proof",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.91f56d9c74203e6a",
+      "source_fact_ids": [
+        "fact.source.mediawiki.5c524a76badb9cb1.12"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, the term combinatorial proof is often used to mean either of two types of mathematical proof: A proof by double counting",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.91f56d9c74203e6a",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.5c524a76badb9cb1.12",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.5c524a76badb9cb1.12"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, the term combinatorial proof is often used to mean either of two types of mathematical proof: A proof by double counting"
+    ],
+    "topic_id": "phenomenon.live.91f56d9c74203e6a",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Combinatorial proof"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.ef1303449ad3b4b4",
+        "statement": "In mathematics, the Macdonald identities are some infinite product identities associated to affine root systems, introduced by Ian Macdonald (1972)",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Macdonald identities",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.ef1303449ad3b4b4",
+      "source_fact_ids": [
+        "fact.source.mediawiki.167c15caecd095a9.13"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, the Macdonald identities are some infinite product identities associated to affine root systems, introduced by Ian Macdonald (1972)",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.ef1303449ad3b4b4",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.167c15caecd095a9.13",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.167c15caecd095a9.13"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, the Macdonald identities are some infinite product identities associated to affine root systems, introduced by Ian Macdonald (1972)"
+    ],
+    "topic_id": "phenomenon.live.ef1303449ad3b4b4",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Macdonald identities"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.5e81680af252a7cb",
+        "statement": "0",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "0.999...",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.5e81680af252a7cb",
+      "source_fact_ids": [
+        "fact.source.mediawiki.bf47be573bd82fd7.14"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "0",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.5e81680af252a7cb",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.bf47be573bd82fd7.14",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.bf47be573bd82fd7.14"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "0"
+    ],
+    "topic_id": "phenomenon.live.5e81680af252a7cb",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of 0.999..."
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.384495ee87d51f6f",
+        "statement": "A new pythagorean proof",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A new pythagorean proof",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.384495ee87d51f6f",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.82342550f6d56d91.23"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "A new pythagorean proof",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.384495ee87d51f6f",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.82342550f6d56d91.23",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.82342550f6d56d91.23"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "A new pythagorean proof"
+    ],
+    "topic_id": "phenomenon.live.384495ee87d51f6f",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A new pythagorean proof"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.02ddcfc8be99f082",
+        "statement": "Developing intuition for Lie groups and Lie algebras",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Developing intuition for Lie groups and Lie algebras",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.02ddcfc8be99f082",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.537c837105ce0fa2.24"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Developing intuition for Lie groups and Lie algebras",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.02ddcfc8be99f082",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.537c837105ce0fa2.24",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.537c837105ce0fa2.24"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Developing intuition for Lie groups and Lie algebras"
+    ],
+    "topic_id": "phenomenon.live.02ddcfc8be99f082",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Developing intuition for Lie groups and Lie algebras"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.9663293960396fb3",
+        "statement": "Conjectured formula for the Fabius function",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Conjectured formula for the Fabius function",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.9663293960396fb3",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.2f56bf6e5b8f559c.25"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Conjectured formula for the Fabius function",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.9663293960396fb3",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.2f56bf6e5b8f559c.25",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.2f56bf6e5b8f559c.25"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Conjectured formula for the Fabius function"
+    ],
+    "topic_id": "phenomenon.live.9663293960396fb3",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Conjectured formula for the Fabius function"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.92dedbb3a0899aae",
+        "statement": "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.92dedbb3a0899aae",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.abfbe8a975f970e6.26"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.92dedbb3a0899aae",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.abfbe8a975f970e6.26",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.abfbe8a975f970e6.26"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?"
+    ],
+    "topic_id": "phenomenon.live.92dedbb3a0899aae",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.b4729c0b3531cdf8",
+        "statement": "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.b4729c0b3531cdf8",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.86aed67f23391a6f.27"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.b4729c0b3531cdf8",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.86aed67f23391a6f.27",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.86aed67f23391a6f.27"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$"
+    ],
+    "topic_id": "phenomenon.live.b4729c0b3531cdf8",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d5588e44bda02377",
+        "statement": "The Infinitely Nested Radicals Problem and Ramanujan's wondrous formula",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "The Infinitely Nested Radicals Problem and Ramanujan's wondrous formula",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d5588e44bda02377",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.9a5b1effc133fdcc.28"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "The Infinitely Nested Radicals Problem and Ramanujan's wondrous formula",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d5588e44bda02377",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.9a5b1effc133fdcc.28",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.9a5b1effc133fdcc.28"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "The Infinitely Nested Radicals Problem and Ramanujan's wondrous formula"
+    ],
+    "topic_id": "phenomenon.live.d5588e44bda02377",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of The Infinitely Nested Radicals Problem and Ramanujan's wondrous formula"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.6c55bd54c97bdd44",
+        "statement": "Finding solutions to equation of the form $1+x+x^{2} + \\cdots + x^{m} = y^{n}$",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Finding solutions to equation of the form $1+x+x^{2} + \\cdots + x^{m} = y^{n}$",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.6c55bd54c97bdd44",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.352f9afdf5171cd1.29"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Finding solutions to equation of the form $1+x+x^{2} + \\cdots + x^{m} = y^{n}$",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.6c55bd54c97bdd44",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.352f9afdf5171cd1.29",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.352f9afdf5171cd1.29"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Finding solutions to equation of the form $1+x+x^{2} + \\cdots + x^{m} = y^{n}$"
+    ],
+    "topic_id": "phenomenon.live.6c55bd54c97bdd44",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Finding solutions to equation of the form $1+x+x^{2} + \\cdots + x^{m} = y^{n}$"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.66cd8557e7bb8e4d",
+        "statement": "What is the sum of an infinite resistor ladder with geometric progression?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "What is the sum of an infinite resistor ladder with geometric progression?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.66cd8557e7bb8e4d",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.962062d86a61a7ba.30"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "What is the sum of an infinite resistor ladder with geometric progression?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.66cd8557e7bb8e4d",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.962062d86a61a7ba.30",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.962062d86a61a7ba.30"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "What is the sum of an infinite resistor ladder with geometric progression?"
+    ],
+    "topic_id": "phenomenon.live.66cd8557e7bb8e4d",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of What is the sum of an infinite resistor ladder with geometric progression?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.642bb78152f34121",
+        "statement": "\"The Egg:\" Bizarre behavior of the roots of a family of polynomials.",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "\"The Egg:\" Bizarre behavior of the roots of a family of polynomials.",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.642bb78152f34121",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.10a7fa7e707cf74a.31"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "\"The Egg:\" Bizarre behavior of the roots of a family of polynomials.",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.642bb78152f34121",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.10a7fa7e707cf74a.31",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.10a7fa7e707cf74a.31"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "\"The Egg:\" Bizarre behavior of the roots of a family of polynomials."
+    ],
+    "topic_id": "phenomenon.live.642bb78152f34121",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of \"The Egg:\" Bizarre behavior of the roots of a family of polynomials."
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.7ec908f9991c1fee",
+        "statement": "How to prove this recurrence relation for generalized \"rounding up to $\\pi$\"?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "How to prove this recurrence relation for generalized \"rounding up to $\\pi$\"?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.7ec908f9991c1fee",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.aca5d028b1959dc2.32"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "How to prove this recurrence relation for generalized \"rounding up to $\\pi$\"?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.7ec908f9991c1fee",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.aca5d028b1959dc2.32",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.aca5d028b1959dc2.32"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "How to prove this recurrence relation for generalized \"rounding up to $\\pi$\"?"
+    ],
+    "topic_id": "phenomenon.live.7ec908f9991c1fee",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of How to prove this recurrence relation for generalized \"rounding up to $\\pi$\"?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.1b72c7a9cebb1ea6",
+        "statement": "Can you raise a number to an irrational exponent?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Can you raise a number to an irrational exponent?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.1b72c7a9cebb1ea6",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.e3f70362481d9296.33"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Can you raise a number to an irrational exponent?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.1b72c7a9cebb1ea6",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.e3f70362481d9296.33",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.e3f70362481d9296.33"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Can you raise a number to an irrational exponent?"
+    ],
+    "topic_id": "phenomenon.live.1b72c7a9cebb1ea6",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Can you raise a number to an irrational exponent?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.53c7548430e7288d",
+        "statement": "Does the $32$-inator exist?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Does the $32$-inator exist?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.53c7548430e7288d",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.fc9507fe1265a899.34"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Does the $32$-inator exist?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.53c7548430e7288d",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.fc9507fe1265a899.34",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.fc9507fe1265a899.34"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Does the $32$-inator exist?"
+    ],
+    "topic_id": "phenomenon.live.53c7548430e7288d",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Does the $32$-inator exist?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.8221038faa725ecd",
+        "statement": "A binomial identity",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A binomial identity",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.8221038faa725ecd",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.ca419179e5734d63.35"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "A binomial identity",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.8221038faa725ecd",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.ca419179e5734d63.35",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.ca419179e5734d63.35"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "A binomial identity"
+    ],
+    "topic_id": "phenomenon.live.8221038faa725ecd",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A binomial identity"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.e33551342c6d7c47",
+        "statement": "The probability that ${x_1}^{1/k_1}+{x_2}^{1/k_2}+\\dotsb+{x_n}^{1/k_n}$ is less than $1$ - combinatorial proof?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "The probability that ${x_1}^{1/k_1}+{x_2}^{1/k_2}+\\dotsb+{x_n}^{1/k_n}$ is less than $1$ - combinatorial proof?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.e33551342c6d7c47",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.d6c0af68988b0ba2.36"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "The probability that ${x_1}^{1/k_1}+{x_2}^{1/k_2}+\\dotsb+{x_n}^{1/k_n}$ is less than $1$ - combinatorial proof?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.e33551342c6d7c47",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.d6c0af68988b0ba2.36",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.d6c0af68988b0ba2.36"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "The probability that ${x_1}^{1/k_1}+{x_2}^{1/k_2}+\\dotsb+{x_n}^{1/k_n}$ is less than $1$ - combinatorial proof?"
+    ],
+    "topic_id": "phenomenon.live.e33551342c6d7c47",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of The probability that ${x_1}^{1/k_1}+{x_2}^{1/k_2}+\\dotsb+{x_n}^{1/k_n}$ is less than $1$ - combinatorial proof?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d083594f986c75c8",
+        "statement": "Rigorously, why do the Laplace and Fourier transforms “reveal” the sinusoidal or exponential decomposition at their peaks?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Rigorously, why do the Laplace and Fourier transforms “reveal” the sinusoidal or exponential decomposition at their peaks?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d083594f986c75c8",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.fd467ae1eb595c9c.37"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Rigorously, why do the Laplace and Fourier transforms “reveal” the sinusoidal or exponential decomposition at their peaks?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d083594f986c75c8",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.fd467ae1eb595c9c.37",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.fd467ae1eb595c9c.37"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Rigorously, why do the Laplace and Fourier transforms “reveal” the sinusoidal or exponential decomposition at their peaks?"
+    ],
+    "topic_id": "phenomenon.live.d083594f986c75c8",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Rigorously, why do the Laplace and Fourier transforms “reveal” the sinusoidal or exponential decomposition at their peaks?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.eac37b351cc6bdc5",
+        "statement": "How can we prove that x^n - 1 always be a multiple of x - 1",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "How can we prove that x^n - 1 always be a multiple of x - 1",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.eac37b351cc6bdc5",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.368afccb047f9272.38"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "How can we prove that x^n - 1 always be a multiple of x - 1",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.eac37b351cc6bdc5",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.368afccb047f9272.38",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.368afccb047f9272.38"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "How can we prove that x^n - 1 always be a multiple of x - 1"
+    ],
+    "topic_id": "phenomenon.live.eac37b351cc6bdc5",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of How can we prove that x^n - 1 always be a multiple of x - 1"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.92cae67c5292bc9f",
+        "statement": "An Elementary Proof of a Trigonometric Identity",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "An Elementary Proof of a Trigonometric Identity",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.92cae67c5292bc9f",
+      "source_fact_ids": [
+        "fact.source.crossref.7a0087ef3792f513.54"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "An Elementary Proof of a Trigonometric Identity",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.92cae67c5292bc9f",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.7a0087ef3792f513.54",
+        "source_type": "live",
+        "title": "fact.source.crossref.7a0087ef3792f513.54"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "An Elementary Proof of a Trigonometric Identity"
+    ],
+    "topic_id": "phenomenon.live.92cae67c5292bc9f",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of An Elementary Proof of a Trigonometric Identity"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.504c695ff6288228",
+        "statement": "An elementary proof of the Miki-Zagier-Gessel identity",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "An elementary proof of the Miki-Zagier-Gessel identity",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.504c695ff6288228",
+      "source_fact_ids": [
+        "fact.source.crossref.6658d2adc2df03cf.55"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "An elementary proof of the Miki-Zagier-Gessel identity",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.504c695ff6288228",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.6658d2adc2df03cf.55",
+        "source_type": "live",
+        "title": "fact.source.crossref.6658d2adc2df03cf.55"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "An elementary proof of the Miki-Zagier-Gessel identity"
+    ],
+    "topic_id": "phenomenon.live.504c695ff6288228",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of An elementary proof of the Miki-Zagier-Gessel identity"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.3105b307c6905bed",
+        "statement": "This paper provides a rigorous derivation of the identity for the finite sum of a combinatorial geometric series",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Proof of Finite Sum Identity of Combinatorial Geometric Series",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.3105b307c6905bed",
+      "source_fact_ids": [
+        "fact.source.crossref.5ca81704e5409b10.56"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "This paper provides a rigorous derivation of the identity for the finite sum of a combinatorial geometric series",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.3105b307c6905bed",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.5ca81704e5409b10.56",
+        "source_type": "live",
+        "title": "fact.source.crossref.5ca81704e5409b10.56"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "This paper provides a rigorous derivation of the identity for the finite sum of a combinatorial geometric series"
+    ],
+    "topic_id": "phenomenon.live.3105b307c6905bed",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Proof of Finite Sum Identity of Combinatorial Geometric Series"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.3c9cd289096c5cb7",
+        "statement": "This paper establishes a derivation of the identity for the finite sum of a combinatorial geometric series",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A Derivation of Finite Sum Identity of Combinatorial Geometric Series",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.3c9cd289096c5cb7",
+      "source_fact_ids": [
+        "fact.source.crossref.5f93d48bc00f2836.57"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "This paper establishes a derivation of the identity for the finite sum of a combinatorial geometric series",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.3c9cd289096c5cb7",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.5f93d48bc00f2836.57",
+        "source_type": "live",
+        "title": "fact.source.crossref.5f93d48bc00f2836.57"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "This paper establishes a derivation of the identity for the finite sum of a combinatorial geometric series"
+    ],
+    "topic_id": "phenomenon.live.3c9cd289096c5cb7",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A Derivation of Finite Sum Identity of Combinatorial Geometric Series"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.0b6ac098a879dcae",
+        "statement": "We study even integers E with at least three Goldbach representations E = p + q such that the corresponding products pq, taken over all representations, form an arithmetic progress",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Even Integers Whose Goldbach Products Form an Arithmetic Progression",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.0b6ac098a879dcae",
+      "source_fact_ids": [
+        "fact.source.crossref.2c17217b5073b91c.58"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "We study even integers E with at least three Goldbach representations E = p + q such that the corresponding products pq, taken over all representations, form an arithmetic progress",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.0b6ac098a879dcae",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.2c17217b5073b91c.58",
+        "source_type": "live",
+        "title": "fact.source.crossref.2c17217b5073b91c.58"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "We study even integers E with at least three Goldbach representations E = p + q such that the corresponding products pq, taken over all representations, form an arithmetic progress"
+    ],
+    "topic_id": "phenomenon.live.0b6ac098a879dcae",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Even Integers Whose Goldbach Products Form an Arithmetic Progression"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d365cbe1cf087ca7",
+        "statement": "We study the infinite series formed by the product of the reciprocals of \\(\\mu\\) consecutive terms taken from an arithmetic progression",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Closed-form evaluation of infinite series of products ofreciprocals along arithmetic progressions",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d365cbe1cf087ca7",
+      "source_fact_ids": [
+        "fact.source.crossref.788337ee346a5843.59"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "We study the infinite series formed by the product of the reciprocals of \\(\\mu\\) consecutive terms taken from an arithmetic progression",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d365cbe1cf087ca7",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.788337ee346a5843.59",
+        "source_type": "live",
+        "title": "fact.source.crossref.788337ee346a5843.59"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "We study the infinite series formed by the product of the reciprocals of \\(\\mu\\) consecutive terms taken from an arithmetic progression"
+    ],
+    "topic_id": "phenomenon.live.d365cbe1cf087ca7",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Closed-form evaluation of infinite series of products ofreciprocals along arithmetic progressions"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.0f6351d31720f4f7",
+        "statement": "This paper establishes a derivation of the identity for the finite sum of a combinatorial geometric series",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A Derivation of Finite Sum Identity of Combinatorial Geometric Series",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.0f6351d31720f4f7",
+      "source_fact_ids": [
+        "fact.source.crossref.69b563348a6ed8ae.60"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "This paper establishes a derivation of the identity for the finite sum of a combinatorial geometric series",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.0f6351d31720f4f7",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.69b563348a6ed8ae.60",
+        "source_type": "live",
+        "title": "fact.source.crossref.69b563348a6ed8ae.60"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "This paper establishes a derivation of the identity for the finite sum of a combinatorial geometric series"
+    ],
+    "topic_id": "phenomenon.live.0f6351d31720f4f7",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A Derivation of Finite Sum Identity of Combinatorial Geometric Series"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.16fbd068ec159698",
+        "statement": "Closure of Golomb's topology over the composite numbers provides a substantial condition for the infinitude of prime numbers in relatively prime arithmetic progressions",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Integer topological proof of Dirichlet's theorem",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.16fbd068ec159698",
+      "source_fact_ids": [
+        "fact.source.crossref.bf7b5c1bb3264f48.61"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Closure of Golomb's topology over the composite numbers provides a substantial condition for the infinitude of prime numbers in relatively prime arithmetic progressions",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.16fbd068ec159698",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.bf7b5c1bb3264f48.61",
+        "source_type": "live",
+        "title": "fact.source.crossref.bf7b5c1bb3264f48.61"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Closure of Golomb's topology over the composite numbers provides a substantial condition for the infinitude of prime numbers in relatively prime arithmetic progressions"
+    ],
+    "topic_id": "phenomenon.live.16fbd068ec159698",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Integer topological proof of Dirichlet's theorem"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.0ce231fcdad39956",
+        "statement": "Review of: \"Integer topological proof of Dirichlet's theorem\"",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Review of: \"Integer topological proof of Dirichlet's theorem\"",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.0ce231fcdad39956",
+      "source_fact_ids": [
+        "fact.source.crossref.9b523194f413dd76.62"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Review of: \"Integer topological proof of Dirichlet's theorem\"",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.0ce231fcdad39956",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.9b523194f413dd76.62",
+        "source_type": "live",
+        "title": "fact.source.crossref.9b523194f413dd76.62"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Review of: \"Integer topological proof of Dirichlet's theorem\""
+    ],
+    "topic_id": "phenomenon.live.0ce231fcdad39956",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Review of: \"Integer topological proof of Dirichlet's theorem\""
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.505fa36c81c7c3d8",
+        "statement": "The Algebraic Galaxy of Simple Macroeconomic Models",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "The Algebraic Galaxy of Simple Macroeconomic Models",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.505fa36c81c7c3d8",
+      "source_fact_ids": [
+        "fact.source.crossref.4463cd72077e0213.63"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "The Algebraic Galaxy of Simple Macroeconomic Models",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.505fa36c81c7c3d8",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.4463cd72077e0213.63",
+        "source_type": "live",
+        "title": "fact.source.crossref.4463cd72077e0213.63"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "The Algebraic Galaxy of Simple Macroeconomic Models"
+    ],
+    "topic_id": "phenomenon.live.505fa36c81c7c3d8",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of The Algebraic Galaxy of Simple Macroeconomic Models"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d010676f97852925",
+        "statement": "An analytic problem whose solution follows from a simple algebraic identity",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "An analytic problem whose solution follows from a simple algebraic identity",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d010676f97852925",
+      "source_fact_ids": [
+        "fact.source.crossref.a38fddcebe65edb9.64"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "An analytic problem whose solution follows from a simple algebraic identity",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d010676f97852925",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.a38fddcebe65edb9.64",
+        "source_type": "live",
+        "title": "fact.source.crossref.a38fddcebe65edb9.64"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "An analytic problem whose solution follows from a simple algebraic identity"
+    ],
+    "topic_id": "phenomenon.live.d010676f97852925",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of An analytic problem whose solution follows from a simple algebraic identity"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d748c9c6fce92b37",
+        "statement": "Combinatorial Probability",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Combinatorial Probability",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d748c9c6fce92b37",
+      "source_fact_ids": [
+        "fact.source.crossref.cc959b68eeddc25c.65"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Combinatorial Probability",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d748c9c6fce92b37",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.cc959b68eeddc25c.65",
+        "source_type": "live",
+        "title": "fact.source.crossref.cc959b68eeddc25c.65"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Combinatorial Probability"
+    ],
+    "topic_id": "phenomenon.live.d748c9c6fce92b37",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Combinatorial Probability"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d351626aa2bd575b",
+        "statement": "Elementary Combinatorial Algorithms",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Elementary Combinatorial Algorithms",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d351626aa2bd575b",
+      "source_fact_ids": [
+        "fact.source.crossref.b905db4023eac826.66"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Elementary Combinatorial Algorithms",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d351626aa2bd575b",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.b905db4023eac826.66",
+        "source_type": "live",
+        "title": "fact.source.crossref.b905db4023eac826.66"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Elementary Combinatorial Algorithms"
+    ],
+    "topic_id": "phenomenon.live.d351626aa2bd575b",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Elementary Combinatorial Algorithms"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.bad4f4be3c36712b",
+        "statement": "93. Proof for a cyclic series of a finite number of states",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "93. Proof for a cyclic series of a finite number of states",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.bad4f4be3c36712b",
+      "source_fact_ids": [
+        "fact.source.crossref.dc65b8079293f5cf.67"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "93. Proof for a cyclic series of a finite number of states",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.bad4f4be3c36712b",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.dc65b8079293f5cf.67",
+        "source_type": "live",
+        "title": "fact.source.crossref.dc65b8079293f5cf.67"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "93. Proof for a cyclic series of a finite number of states"
+    ],
+    "topic_id": "phenomenon.live.bad4f4be3c36712b",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of 93. Proof for a cyclic series of a finite number of states"
+    ]
+  }
+]
