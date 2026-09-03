@@ -1,0 +1,12 @@
+{
+  "https": true,
+  "host": "oeis.org",
+  "q_parameter": true,
+  "fmt_json": true,
+  "requests": {
+    "requests": 18,
+    "cache_hits": 0,
+    "retries": 0,
+    "failures": []
+  }
+}

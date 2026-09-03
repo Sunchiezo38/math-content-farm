@@ -104,14 +104,14 @@ class OEISProvider(StructuredMathProvider):
     def search_records(self, query: str, *, limit: int = 3) -> list[dict[str, Any]]:
         data = self.client.get_json(f"{self.base_url}/search", provider_id=self.provider_id, allowed_domains=self.allowed_domains,
                                     params={"q": query, "fmt": "json", "start": 0})
-        results = data if isinstance(data, list) else data.get("results", [])
+        results = data if isinstance(data, list) else (data or {}).get("results", [])
         return list(results)[:min(limit, 5)]
 
     def fetch_record(self, record_hint: dict[str, Any]) -> MathRecord:
         number = int(record_hint["number"])
         data = self.client.get_json(f"{self.base_url}/search", provider_id=self.provider_id, allowed_domains=self.allowed_domains,
                                     params={"q": f"id:A{number:06d}", "fmt": "json"})
-        results = data if isinstance(data, list) else data.get("results", [])
+        results = data if isinstance(data, list) else (data or {}).get("results", [])
         if not results:
             raise ValueError("OEIS record not found")
         return self.normalize_record(results[0])

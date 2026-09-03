@@ -1,0 +1,142 @@
+[
+  {
+    "query_id": "q0",
+    "query_text": "recurrence",
+    "query_family": "CONTROL",
+    "intent": "broad recall",
+    "expected_recall": "broad",
+    "official_syntax_features": [
+      "official search q"
+    ],
+    "max_results": 10,
+    "pagination_start": 0,
+    "anti_benchmark_check": true,
+    "enabled": true
+  },
+  {
+    "query_id": "q1",
+    "query_text": "formula",
+    "query_family": "CONTROL",
+    "intent": "broad recall",
+    "expected_recall": "broad",
+    "official_syntax_features": [
+      "official search q"
+    ],
+    "max_results": 10,
+    "pagination_start": 0,
+    "anti_benchmark_check": true,
+    "enabled": true
+  },
+  {
+    "query_id": "q2",
+    "query_text": "polynomial",
+    "query_family": "FORMULA",
+    "intent": "broad recall",
+    "expected_recall": "broad",
+    "official_syntax_features": [
+      "official search q"
+    ],
+    "max_results": 10,
+    "pagination_start": 0,
+    "anti_benchmark_check": true,
+    "enabled": true
+  },
+  {
+    "query_id": "q3",
+    "query_text": "alternating",
+    "query_family": "FORMULA",
+    "intent": "broad recall",
+    "expected_recall": "broad",
+    "official_syntax_features": [
+      "official search q"
+    ],
+    "max_results": 10,
+    "pagination_start": 0,
+    "anti_benchmark_check": true,
+    "enabled": true
+  },
+  {
+    "query_id": "q4",
+    "query_text": "recurrence|formula",
+    "query_family": "OR_COMBINATION",
+    "intent": "broad recall",
+    "expected_recall": "broad",
+    "official_syntax_features": [
+      "official search q"
+    ],
+    "max_results": 10,
+    "pagination_start": 0,
+    "anti_benchmark_check": true,
+    "enabled": true
+  },
+  {
+    "query_id": "q5",
+    "query_text": "keyword:nice",
+    "query_family": "KEYWORD",
+    "intent": "broad recall",
+    "expected_recall": "broad",
+    "official_syntax_features": [
+      "official search q"
+    ],
+    "max_results": 10,
+    "pagination_start": 0,
+    "anti_benchmark_check": true,
+    "enabled": true
+  },
+  {
+    "query_id": "q6",
+    "query_text": "keyword:easy",
+    "query_family": "KEYWORD",
+    "intent": "broad recall",
+    "expected_recall": "broad",
+    "official_syntax_features": [
+      "official search q"
+    ],
+    "max_results": 10,
+    "pagination_start": 0,
+    "anti_benchmark_check": true,
+    "enabled": true
+  },
+  {
+    "query_id": "q7",
+    "query_text": "keyword:core",
+    "query_family": "KEYWORD",
+    "intent": "broad recall",
+    "expected_recall": "broad",
+    "official_syntax_features": [
+      "official search q"
+    ],
+    "max_results": 10,
+    "pagination_start": 0,
+    "anti_benchmark_check": true,
+    "enabled": true
+  },
+  {
+    "query_id": "q8",
+    "query_text": "\"linear recurrence\"",
+    "query_family": "FORMULA",
+    "intent": "broad recall",
+    "expected_recall": "broad",
+    "official_syntax_features": [
+      "official search q"
+    ],
+    "max_results": 10,
+    "pagination_start": 0,
+    "anti_benchmark_check": true,
+    "enabled": true
+  },
+  {
+    "query_id": "q9",
+    "query_text": "\"closed form\"",
+    "query_family": "FORMULA",
+    "intent": "broad recall",
+    "expected_recall": "broad",
+    "official_syntax_features": [
+      "official search q"
+    ],
+    "max_results": 10,
+    "pagination_start": 0,
+    "anti_benchmark_check": true,
+    "enabled": true
+  }
+]
