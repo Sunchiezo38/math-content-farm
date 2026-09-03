@@ -1,0 +1,44 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "What compact rule explains this growing pattern",
+  "math_claim": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base ",
+  "novelty": "818d802bea824bc5a538581e933b671982e4972617babd8fee68d90704daca47",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Euler's identity behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Euler's identity",
+    "novelty_signature": "818d802bea824bc5a538581e933b671982e4972617babd8fee68d90704daca47",
+    "phenomenon_id": "phenomenon.live.a9ff9f5da0ba1ad5",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.670f3d12d1c84814.0"
+    ],
+    "surprising_observation": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base ",
+    "visual_mechanism": "Build and compare a 2D representation of Euler's identity"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.670f3d12d1c84814.0"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

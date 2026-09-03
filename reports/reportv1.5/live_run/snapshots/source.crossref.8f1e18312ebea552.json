@@ -1,0 +1,32 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Volume Visualization (https://doi.org/10.1201/b10694-17)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://doi.org/10.1201/b10694-17",
+  "content_excerpt": "",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "8f1e18312ebea55292263c70f8e492a98291ff8bf22e8be8d2ffb50bf4b9ef60",
+  "retrieved_at": "2026-09-03T04:32:48.607616+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.8f1e18312ebea552.json",
+  "source_document_id": "source.crossref.8f1e18312ebea552",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": "",
+    "authors": []
+  },
+  "title": "Volume Visualization",
+  "updated_at": null
+}

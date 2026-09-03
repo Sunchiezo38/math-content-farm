@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "How can Mathematical visualization possibly lead to Mathematical phenomena can be understo",
+  "math_claim": "Mathematical phenomena can be understood and explored via visualization",
+  "novelty": "5a598356322ac5e9f5cc85bef6fc5841da9794f7f0ebe3d96e36199ac03bf91c",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Mathematical visualization behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Mathematical visualization",
+    "novelty_signature": "5a598356322ac5e9f5cc85bef6fc5841da9794f7f0ebe3d96e36199ac03bf91c",
+    "phenomenon_id": "phenomenon.live.97b78ce8fabc24b2",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.3ca73ee7828e0d1f.12"
+    ],
+    "surprising_observation": "Mathematical phenomena can be understood and explored via visualization",
+    "visual_mechanism": "Build and compare a 2D representation of Mathematical visualization"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.3ca73ee7828e0d1f.12"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

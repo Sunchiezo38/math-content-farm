@@ -1,0 +1,37 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Visualizing the 4th dimension. (https://math.stackexchange.com/questions/2286180/visualizing-the-4th-dimension)"
+  },
+  "authority_role": "AUDIENCE_SIGNAL",
+  "authors": [],
+  "canonical_url": "https://math.stackexchange.com/questions/2286180/visualizing-the-4th-dimension",
+  "content_excerpt": "Visualizing the 4th dimension.",
+  "content_hash": "e991a36d644158d6572c42639d91008bdabb774de38f779a89b9c83dad42c170",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://stackoverflow.com/help/licensing"
+  },
+  "provider_id": "stackexchange_math",
+  "published_at": null,
+  "response_hash": "d2646905b1325869c81482962570d9a33895b8232195cafbb5e46e7725623511",
+  "retrieved_at": "2026-09-03T04:32:33.095385+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.stackexchange_math.7fd7633b03b22c0e.json",
+  "source_document_id": "source.stackexchange_math.7fd7633b03b22c0e",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "STACK_EXCHANGE",
+  "structured_metadata": {
+    "answer_count": 7,
+    "score": 61,
+    "tags": [
+      "geometry",
+      "visualization"
+    ]
+  },
+  "title": "Visualizing the 4th dimension.",
+  "updated_at": null
+}

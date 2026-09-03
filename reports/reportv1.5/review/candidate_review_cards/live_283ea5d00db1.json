@@ -1,0 +1,44 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "How close can repeated pieces get to An imaginary number is the product of a real number a",
+  "math_claim": "An imaginary number is the product of a real number and the imaginary unit i, which is defined by its property i2 = −1",
+  "novelty": "fcb6473fdef603a4726ee7909530d27d54b908d233daa59f96975cec2d7993ef",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Imaginary number behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Imaginary number",
+    "novelty_signature": "fcb6473fdef603a4726ee7909530d27d54b908d233daa59f96975cec2d7993ef",
+    "phenomenon_id": "phenomenon.live.8c38283ea5d00db1",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.32cbc995ba76d957.19"
+    ],
+    "surprising_observation": "An imaginary number is the product of a real number and the imaginary unit i, which is defined by its property i2 = −1",
+    "visual_mechanism": "Build and compare a 2D representation of Imaginary number"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.32cbc995ba76d957.19"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

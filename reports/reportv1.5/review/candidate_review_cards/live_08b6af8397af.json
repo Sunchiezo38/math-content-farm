@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Everything moves. What stays unchanged",
+  "math_claim": "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial",
+  "novelty": "de632c70da4aafee8250faf7bcdb2832ba7768fbaf6657679bcd957960122f38",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Binomial theorem behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Binomial theorem",
+    "novelty_signature": "de632c70da4aafee8250faf7bcdb2832ba7768fbaf6657679bcd957960122f38",
+    "phenomenon_id": "phenomenon.live.ed2f08b6af8397af",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.c5eb3b9f6d75c4d6.9"
+    ],
+    "surprising_observation": "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial",
+    "visual_mechanism": "Build and compare a 2D representation of Binomial theorem"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.c5eb3b9f6d75c4d6.9"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

@@ -1,0 +1,38 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: How do we prove that something is unprovable? (https://math.stackexchange.com/questions/2027182/how-do-we-prove-that-something-is-unprovable)"
+  },
+  "authority_role": "AUDIENCE_SIGNAL",
+  "authors": [],
+  "canonical_url": "https://math.stackexchange.com/questions/2027182/how-do-we-prove-that-something-is-unprovable",
+  "content_excerpt": "How do we prove that something is unprovable?",
+  "content_hash": "d32f700cde3d0595f3d0e778291e5177259df0893982c4551c9e6a0f3966540b",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://stackoverflow.com/help/licensing"
+  },
+  "provider_id": "stackexchange_math",
+  "published_at": null,
+  "response_hash": "19f2ea63995e235f681d19b1df1a07d995e123835d6cad87bd9e02fe3ef83826",
+  "retrieved_at": "2026-09-03T04:32:30.495825+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.stackexchange_math.3b077edb8ff3d66c.json",
+  "source_document_id": "source.stackexchange_math.3b077edb8ff3d66c",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "STACK_EXCHANGE",
+  "structured_metadata": {
+    "answer_count": 8,
+    "score": 205,
+    "tags": [
+      "logic",
+      "soft-question",
+      "proof-theory"
+    ]
+  },
+  "title": "How do we prove that something is unprovable?",
+  "updated_at": null
+}

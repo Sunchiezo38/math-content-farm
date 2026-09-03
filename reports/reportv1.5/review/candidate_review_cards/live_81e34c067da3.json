@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "This picture appears to contradict Cayley graph. What is hidden",
+  "math_claim": "In mathematics, a Cayley graph, also known as a Cayley color graph, Cayley diagram, group diagram, or color group, is a graph that encodes the abstract structure of a group",
+  "novelty": "dc2e491be0615d2b47a658d2f233f7f245fa49a7218d9c93ebff933f05059df6",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Cayley graph behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Cayley graph",
+    "novelty_signature": "dc2e491be0615d2b47a658d2f233f7f245fa49a7218d9c93ebff933f05059df6",
+    "phenomenon_id": "phenomenon.live.2b0b81e34c067da3",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.9e1b593da1cf4f96.14"
+    ],
+    "surprising_observation": "In mathematics, a Cayley graph, also known as a Cayley color graph, Cayley diagram, group diagram, or color group, is a graph that encodes the abstract structure of a group",
+    "visual_mechanism": "Build and compare a 2D representation of Cayley graph"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.9e1b593da1cf4f96.14"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

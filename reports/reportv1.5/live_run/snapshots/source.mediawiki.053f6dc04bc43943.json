@@ -1,0 +1,45 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Ouroboros (https://en.wikipedia.org/wiki/Ouroboros)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Ouroboros",
+  "content_excerpt": "The ouroboros () or uroboros () is an ancient symbol depicting a snake or dragon eating its own tail. The ouroboros entered Western tradition via ancient Egyptian iconography and the Greek magical tradition. It was adopted as a symbol in Gnosticism, Hermeticism, and alchemy.",
+  "content_hash": "0aae06a73046f2ecdf0bc434187e25a784414c7160856086c3553751cf75061e",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "a0c7706454c05f5139de97135bc47b25e924256a0d391e0832048c56eb370fa4",
+  "retrieved_at": "2026-09-03T04:32:17.794539+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.053f6dc04bc43943.json",
+  "source_document_id": "source.mediawiki.053f6dc04bc43943",
+  "source_quality_flags": [],
+  "source_revision": "1365723857",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Ouroboros",
+    "categories": [
+      "Category:All Wikipedia articles written in British English",
+      "Category:All articles covered by WikiProject Wikify",
+      "Category:All articles with unsourced statements",
+      "Category:All pages needing cleanup",
+      "Category:Ancient Egyptian symbols",
+      "Category:Articles containing Ancient Greek (to 1453)-language text",
+      "Category:Articles containing Portuguese-language text",
+      "Category:Articles containing Spanish-language text",
+      "Category:Articles covered by WikiProject Wikify from October 2025",
+      "Category:Articles with short description"
+    ],
+    "pageid": 235876
+  },
+  "title": "Ouroboros",
+  "updated_at": null
+}

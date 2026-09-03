@@ -1,0 +1,1938 @@
+[
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Euler's identity behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Euler's identity",
+    "novelty_signature": "818d802bea824bc5a538581e933b671982e4972617babd8fee68d90704daca47",
+    "phenomenon_id": "phenomenon.live.a9ff9f5da0ba1ad5",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.670f3d12d1c84814.0"
+    ],
+    "surprising_observation": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base ",
+    "visual_mechanism": "Build and compare a 2D representation of Euler's identity"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Mathematical beauty behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Mathematical beauty",
+    "novelty_signature": "59b0b59ddc576956cbc5a0a28dfc03e5b5c19e351d7d17d4455c61bbfc25d17d",
+    "phenomenon_id": "phenomenon.live.bc17f99d46cb9f08",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.767c9a08abd3e4ba.1"
+    ],
+    "surprising_observation": "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics",
+    "visual_mechanism": "Build and compare a 2D representation of Mathematical beauty"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Agda (programming language) behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Agda (programming language)",
+    "novelty_signature": "1de4a78691fb6e78c3d9a427a825743b414dcbb82841469ae4c7fb3d306d7196",
+    "phenomenon_id": "phenomenon.live.da8ac2b56664b4a7",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.b634a67c5876bd94.2"
+    ],
+    "surprising_observation": "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis",
+    "visual_mechanism": "Build and compare a 2D representation of Agda (programming language)"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Lean (proof assistant) behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Lean (proof assistant)",
+    "novelty_signature": "f38761df00dba148eaaafdaa7efd5a77b7da6a5372d0f83642273cf1e5cf8c59",
+    "phenomenon_id": "phenomenon.live.4265f23547bcdc40",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.7b345c2b743082f3.3"
+    ],
+    "surprising_observation": "Lean is a proof assistant and a functional programming language",
+    "visual_mechanism": "Build and compare a 2D representation of Lean (proof assistant)"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Mylar balloon (geometry) behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Mylar balloon (geometry)",
+    "novelty_signature": "256e7662349f0709ac63e6f94f7fffa0b12d9ea22adcb5d9f2b04eb7be4fb569",
+    "phenomenon_id": "phenomenon.live.289c655ec3d708ad",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.dbcc1bbdb736c351.4"
+    ],
+    "surprising_observation": "In geometry, a mylar balloon is a surface of revolution",
+    "visual_mechanism": "Build and compare a 2D representation of Mylar balloon (geometry)"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Pathological (mathematics) behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Pathological (mathematics)",
+    "novelty_signature": "bad8af549ffd598b06710adb122484c8217eccc78d1ada044b7391366f5de731",
+    "phenomenon_id": "phenomenon.live.b3e3a5ef9ca6b6d5",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.f1dfe78a35a7f6ae.5"
+    ],
+    "surprising_observation": "In mathematics, when a mathematical phenomenon runs counter to some intuition, then the phenomenon is sometimes called pathological",
+    "visual_mechanism": "Build and compare a 2D representation of Pathological (mathematics)"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does List of paradoxes behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "List of paradoxes",
+    "novelty_signature": "53d4b7dc80115b3c1d2b881eb0beaf0b6050c73fb5a843a69ef0203e15f0d6a8",
+    "phenomenon_id": "phenomenon.live.170edd4761c33a9a",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.1932e0aa7e79c835.6"
+    ],
+    "surprising_observation": "This list includes well known paradoxes, grouped thematically",
+    "visual_mechanism": "Build and compare a 2D representation of List of paradoxes"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Zeno's paradoxes behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Zeno's paradoxes",
+    "novelty_signature": "91901d7124312d98ed6e694190117f0fd059ce8156a6f1924c39e31cd68f1c82",
+    "phenomenon_id": "phenomenon.live.9e6b876ff7ca40bc",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.c2e3fe476af480e5.7"
+    ],
+    "surprising_observation": "Zeno's paradoxes are a series of philosophical arguments presented by the ancient Greek philosopher Zeno of Elea (c",
+    "visual_mechanism": "Build and compare a 2D representation of Zeno's paradoxes"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Gale–Ryser theorem behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Gale–Ryser theorem",
+    "novelty_signature": "fc3b17a645929710dd666ca4951ad645df39cf76f0cbba417893c8f3a40b370b",
+    "phenomenon_id": "phenomenon.live.7a761f49a9bf7a72",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.0a32f15cc2e03a1c.8"
+    ],
+    "surprising_observation": "The Gale–Ryser theorem is a result in graph theory and combinatorial matrix theory, two branches of combinatorics",
+    "visual_mechanism": "Build and compare a 2D representation of Gale–Ryser theorem"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Binomial theorem behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Binomial theorem",
+    "novelty_signature": "de632c70da4aafee8250faf7bcdb2832ba7768fbaf6657679bcd957960122f38",
+    "phenomenon_id": "phenomenon.live.ed2f08b6af8397af",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.c5eb3b9f6d75c4d6.9"
+    ],
+    "surprising_observation": "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial",
+    "visual_mechanism": "Build and compare a 2D representation of Binomial theorem"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Ring (mathematics) behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Ring (mathematics)",
+    "novelty_signature": "53086ac8fbfbe87a608b353025b69f37b71f6be71805fa7c8a379fe8f673015e",
+    "phenomenon_id": "phenomenon.live.ba9a2c72b04fbf3e",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.e0ce3b0b1ee25fa1.10"
+    ],
+    "surprising_observation": "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplic",
+    "visual_mechanism": "Build and compare a 2D representation of Ring (mathematics)"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does F-algebra behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "F-algebra",
+    "novelty_signature": "8b12f744d65b3e4e495e29c9cf541cd20b0d3bc6ca53df0dc6c43d5499a67a0f",
+    "phenomenon_id": "phenomenon.live.50e769ee40d05dcb",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.64b5d1fc22ef595b.11"
+    ],
+    "surprising_observation": "In mathematics, specifically in category theory, F-algebras generalize the notion of algebraic structure",
+    "visual_mechanism": "Build and compare a 2D representation of F-algebra"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Mathematical visualization behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Mathematical visualization",
+    "novelty_signature": "5a598356322ac5e9f5cc85bef6fc5841da9794f7f0ebe3d96e36199ac03bf91c",
+    "phenomenon_id": "phenomenon.live.97b78ce8fabc24b2",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.3ca73ee7828e0d1f.12"
+    ],
+    "surprising_observation": "Mathematical phenomena can be understood and explored via visualization",
+    "visual_mechanism": "Build and compare a 2D representation of Mathematical visualization"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does List of mathematical art software behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "List of mathematical art software",
+    "novelty_signature": "decd475e3202fba5c7450027737da395a9c1e7edc0a6b177fbfda2025ce5f2ee",
+    "phenomenon_id": "phenomenon.live.bc1621bdc5446413",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.52cac2e7441308ea.13"
+    ],
+    "surprising_observation": "List of mathematical art software",
+    "visual_mechanism": "Build and compare a 2D representation of List of mathematical art software"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Cayley graph behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Cayley graph",
+    "novelty_signature": "dc2e491be0615d2b47a658d2f233f7f245fa49a7218d9c93ebff933f05059df6",
+    "phenomenon_id": "phenomenon.live.2b0b81e34c067da3",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.9e1b593da1cf4f96.14"
+    ],
+    "surprising_observation": "In mathematics, a Cayley graph, also known as a Cayley color graph, Cayley diagram, group diagram, or color group, is a graph that encodes the abstract structure of a group",
+    "visual_mechanism": "Build and compare a 2D representation of Cayley graph"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Paley graph behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Paley graph",
+    "novelty_signature": "de2a9012c69c61e12f5269a0fdb75c2a9678b5d713cd6c1e26f90e8640b55790",
+    "phenomenon_id": "phenomenon.live.d65f03c3063a663c",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.8630d72adee5a7cd.15"
+    ],
+    "surprising_observation": "In mathematics, Paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue",
+    "visual_mechanism": "Build and compare a 2D representation of Paley graph"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Proof without words behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Proof without words",
+    "novelty_signature": "9d6fb5db535900e1d97f257349037903e132c991fa17f384f64769b690673cfc",
+    "phenomenon_id": "phenomenon.live.b92addde122af4b6",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.9c9fc1a0f2046b1f.16"
+    ],
+    "surprising_observation": "In mathematics, a proof without words (or visual proof) is an illustration of an identity or mathematical statement which can be demonstrated as self-evident by a diagram without a",
+    "visual_mechanism": "Build and compare a 2D representation of Proof without words"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Ouroboros behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Ouroboros",
+    "novelty_signature": "93dbf6365e4f609a767e1a0d7e9de3b3e31deece8ffd2d282a149dd089ffeb05",
+    "phenomenon_id": "phenomenon.live.1bcce8cf46ff3643",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.053f6dc04bc43943.17"
+    ],
+    "surprising_observation": "The ouroboros () or uroboros () is an ancient symbol depicting a snake or dragon eating its own tail",
+    "visual_mechanism": "Build and compare a 2D representation of Ouroboros"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Complex number behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Complex number",
+    "novelty_signature": "d362deb3f4a227f4a0b5130b2637ad0d16e132b49dc17d10765b30c15266458d",
+    "phenomenon_id": "phenomenon.live.02503c7a161c24b7",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.6d5552af271c57ad.18"
+    ],
+    "surprising_observation": "In mathematics, a complex number is an element of a number system that extends the real numbers with a specific element denoted i, called the imaginary unit and satisfying the equa",
+    "visual_mechanism": "Build and compare a 2D representation of Complex number"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Imaginary number behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Imaginary number",
+    "novelty_signature": "fcb6473fdef603a4726ee7909530d27d54b908d233daa59f96975cec2d7993ef",
+    "phenomenon_id": "phenomenon.live.8c38283ea5d00db1",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.32cbc995ba76d957.19"
+    ],
+    "surprising_observation": "An imaginary number is the product of a real number and the imaginary unit i, which is defined by its property i2 = −1",
+    "visual_mechanism": "Build and compare a 2D representation of Imaginary number"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.504e72475d54cd13.21"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does What do cones have to do with quadratics? Why is $2$ special? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "What do cones have to do with quadratics? Why is $2$ special?",
+    "novelty_signature": "4c1d73f34ef716ce2ac729bc4d3c3a25115e1d4561d5bc5cfcfdd006da18aa3a",
+    "phenomenon_id": "phenomenon.live.9aaef38561d5fc1e",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.504e72475d54cd13.21"
+    ],
+    "surprising_observation": "What do cones have to do with quadratics? Why is $2$ special?",
+    "visual_mechanism": "Build and compare a 2D representation of What do cones have to do with quadratics? Why is $2$ special?"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.93bb6ef5ad619858.22"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Can Euler's identity be extended to quaternions? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Can Euler's identity be extended to quaternions?",
+    "novelty_signature": "3a83e18439271285a86ba8cde20af978c4c1fb1b255b0a33cf0a73b100b7f15a",
+    "phenomenon_id": "phenomenon.live.5ae5dfc126656cad",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.93bb6ef5ad619858.22"
+    ],
+    "surprising_observation": "Can Euler's identity be extended to quaternions?",
+    "visual_mechanism": "Build and compare a 2D representation of Can Euler's identity be extended to quaternions?"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.82342550f6d56d91.23"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does A new pythagorean proof behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "A new pythagorean proof",
+    "novelty_signature": "f99a32a5ecb1bb568927353c930eda9d777121dfb97d5b846201a2fb31080766",
+    "phenomenon_id": "phenomenon.live.384495ee87d51f6f",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.82342550f6d56d91.23"
+    ],
+    "surprising_observation": "A new pythagorean proof",
+    "visual_mechanism": "Build and compare a 2D representation of A new pythagorean proof"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.b536fd731f025f2e.24"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does How many \"prime\" rectangle tilings are there? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "How many \"prime\" rectangle tilings are there?",
+    "novelty_signature": "8a12b4729eefec8e210e603ac966ed41e61c410b33fa737ca4c01ee8cdfb94ac",
+    "phenomenon_id": "phenomenon.live.d82f2d327cebe432",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.b536fd731f025f2e.24"
+    ],
+    "surprising_observation": "How many \"prime\" rectangle tilings are there?",
+    "visual_mechanism": "Build and compare a 2D representation of How many \"prime\" rectangle tilings are there?"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.94177bfd6a7e5dd0.25"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does What's new in higher dimensions? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "What's new in higher dimensions?",
+    "novelty_signature": "0b2b25b596cd094aafe8a3409afb573f8fd7b7619428b5618ba4fb5eaba23a64",
+    "phenomenon_id": "phenomenon.live.a03d93a1793ac0ef",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.94177bfd6a7e5dd0.25"
+    ],
+    "surprising_observation": "What's new in higher dimensions?",
+    "visual_mechanism": "Build and compare a 2D representation of What's new in higher dimensions?"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.b28991a2bf424ec1.26"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Mathematics for the afterlife behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Mathematics for the afterlife",
+    "novelty_signature": "554240a3a932ca2be5294ab3bdebb26526a4f089046ec1e5ae36ead90bf3e9f9",
+    "phenomenon_id": "phenomenon.live.7f06a4c401a4b5f3",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.b28991a2bf424ec1.26"
+    ],
+    "surprising_observation": "Mathematics for the afterlife",
+    "visual_mechanism": "Build and compare a 2D representation of Mathematics for the afterlife"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.fcf77e09011678bd.27"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Which one result in mathematics has surprised you the most? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Which one result in mathematics has surprised you the most?",
+    "novelty_signature": "44f6133cc0b14d0a5044cdef77183375a23e337ecd71d9a26b6ece4aa6d93a5f",
+    "phenomenon_id": "phenomenon.live.ee827ffa2c8942bf",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.fcf77e09011678bd.27"
+    ],
+    "surprising_observation": "Which one result in mathematics has surprised you the most?",
+    "visual_mechanism": "Build and compare a 2D representation of Which one result in mathematics has surprised you the most?"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.3b077edb8ff3d66c.28"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does How do we prove that something is unprovable? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "How do we prove that something is unprovable?",
+    "novelty_signature": "2103ab2750a5a40a7b9fee47ad2d59afede006ccc968c7917ed806579a5ababf",
+    "phenomenon_id": "phenomenon.live.acf4e1596062301e",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.3b077edb8ff3d66c.28"
+    ],
+    "surprising_observation": "How do we prove that something is unprovable?",
+    "visual_mechanism": "Build and compare a 2D representation of How do we prove that something is unprovable?"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29"
+    ],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Stirling numbers and harmonic number identities behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Stirling numbers and harmonic number identities",
+    "novelty_signature": "de89c2fe3b5295dbb1ebd127b942b32b8d41ac33ee6d522b10191c403e6218e8",
+    "phenomenon_id": "phenomenon.live.0b41af1899c138ee",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29"
+    ],
+    "surprising_observation": "Stirling numbers and harmonic number identities",
+    "visual_mechanism": "Build and compare a 2D representation of Stirling numbers and harmonic number identities"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.12b1934df6b218a5.30"
+    ],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does the longest loop in a $n \\times n $ square grid behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "the longest loop in a $n \\times n $ square grid",
+    "novelty_signature": "0745f24cedfdf9658a80caa97bb75fbf135e2ecb0ed9d68db08e0ed3ff45b6a8",
+    "phenomenon_id": "phenomenon.live.580cc7d1da5ee877",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.12b1934df6b218a5.30"
+    ],
+    "surprising_observation": "the longest loop in a $n \\times n $ square grid",
+    "visual_mechanism": "Build and compare a 2D representation of the longest loop in a $n \\times n $ square grid"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.69d0b00b2823da4e.31"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Collection of surprising identities and equations. behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Collection of surprising identities and equations.",
+    "novelty_signature": "608cd59921f8a75943248b12df16bb50c5d6ad25380e70d9f76f6235a76a8f06",
+    "phenomenon_id": "phenomenon.live.d4a0d90d8feb0d66",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.69d0b00b2823da4e.31"
+    ],
+    "surprising_observation": "Collection of surprising identities and equations.",
+    "visual_mechanism": "Build and compare a 2D representation of Collection of surprising identities and equations."
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.fd2aa66f6ea7434b.32"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$ behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "novelty_signature": "a2dbac1d928ecc0bf7fa3cf3b75479363a7bd8bdc37948ee6fa2057ba9ee5e62",
+    "phenomenon_id": "phenomenon.live.63c98f72df0fd08a",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.fd2aa66f6ea7434b.32"
+    ],
+    "surprising_observation": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "visual_mechanism": "Build and compare a 2D representation of Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.7fd7633b03b22c0e.33"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Visualizing the 4th dimension. behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Visualizing the 4th dimension.",
+    "novelty_signature": "a06bfca9d4abbeabc9c58f61ae87da91d99f29c730caa7fa537851a313ffd040",
+    "phenomenon_id": "phenomenon.live.4944cf845f7dca16",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.7fd7633b03b22c0e.33"
+    ],
+    "surprising_observation": "Visualizing the 4th dimension.",
+    "visual_mechanism": "Build and compare a 2D representation of Visualizing the 4th dimension."
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.01f27f3fa0a2f197.34"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Interesting math-facts that are visually attractive behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Interesting math-facts that are visually attractive",
+    "novelty_signature": "962a88a2d4167dbff24a20d5e7f92db27692a179110d714a1b74b8f5634eb7d5",
+    "phenomenon_id": "phenomenon.live.5c533289505d0df7",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.01f27f3fa0a2f197.34"
+    ],
+    "surprising_observation": "Interesting math-facts that are visually attractive",
+    "visual_mechanism": "Build and compare a 2D representation of Interesting math-facts that are visually attractive"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.1601b073cb292a2c.35"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Examples of patterns that eventually fail behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Examples of patterns that eventually fail",
+    "novelty_signature": "21ad6d7c8d4646440d119c3c42733848e66e34b44f24a7ce3dbb5819277a2afd",
+    "phenomenon_id": "phenomenon.live.01b9793b347786fb",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.1601b073cb292a2c.35"
+    ],
+    "surprising_observation": "Examples of patterns that eventually fail",
+    "visual_mechanism": "Build and compare a 2D representation of Examples of patterns that eventually fail"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.0856c568f7d4356e.36"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Fun but serious mathematics books to gift advanced undergraduates. behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Fun but serious mathematics books to gift advanced undergraduates.",
+    "novelty_signature": "be869050af8e1f1f8998fe3b805029dc363c368dc1841276fda2c8d583c0318f",
+    "phenomenon_id": "phenomenon.live.a6b248b49dd97529",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.0856c568f7d4356e.36"
+    ],
+    "surprising_observation": "Fun but serious mathematics books to gift advanced undergraduates.",
+    "visual_mechanism": "Build and compare a 2D representation of Fun but serious mathematics books to gift advanced undergraduates."
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.a00e6fea75812350.37"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does The Best of Dover Books (a.k.a the best cheap mathematical texts) behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+    "novelty_signature": "dcdd8d74ca824a6c6d9a1bbc3137298990a838e82399de1f69cbace12d8f7c51",
+    "phenomenon_id": "phenomenon.live.a4e0480121ee6ef6",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.a00e6fea75812350.37"
+    ],
+    "surprising_observation": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+    "visual_mechanism": "Build and compare a 2D representation of The Best of Dover Books (a.k.a the best cheap mathematical texts)"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.3284e66468ba3d45.38"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Intuition behind convex functions behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Intuition behind convex functions",
+    "novelty_signature": "ffa66590146f678c1ba32a234dcfc6f7d3c97fb9b23750c01a294fbb72402d76",
+    "phenomenon_id": "phenomenon.live.692966039624d749",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.3284e66468ba3d45.38"
+    ],
+    "surprising_observation": "Intuition behind convex functions",
+    "visual_mechanism": "Build and compare a 2D representation of Intuition behind convex functions"
+  },
+  {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.44476109ea2afaa5.39"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+    "novelty_signature": "1ab44a7f35d44c8916183d8a95526845adefa0622221cccc54fb52e106de9147",
+    "phenomenon_id": "phenomenon.live.754ceccae1394c87",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.55,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.44476109ea2afaa5.39"
+    ],
+    "surprising_observation": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+    "visual_mechanism": "Build and compare a 2D representation of Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Ramanujan’s “Most Beautiful Identity” behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Ramanujan’s “Most Beautiful Identity”",
+    "novelty_signature": "9dbb7bc4332a6026f7b95d0cceab10d3702591c13b51304475ef10661171569b",
+    "phenomenon_id": "phenomenon.live.c62756f849cec469",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.3a0b1fa52e04520c.40"
+    ],
+    "surprising_observation": "Ramanujan’s “Most Beautiful Identity”",
+    "visual_mechanism": "Build and compare a 2D representation of Ramanujan’s “Most Beautiful Identity”"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Proofs of the \"Most Beautiful Identity\" behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Proofs of the \"Most Beautiful Identity\"",
+    "novelty_signature": "2d38eefb4000780416ab331f8c4c0eb7b2771e16ce7e9dce114d66944f569866",
+    "phenomenon_id": "phenomenon.live.5764dca4077a3000",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.20a77a9dcdb2b1f6.41"
+    ],
+    "surprising_observation": "Proofs of the \"Most Beautiful Identity\"",
+    "visual_mechanism": "Build and compare a 2D representation of Proofs of the \"Most Beautiful Identity\""
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Before Pattern Becomes Proof: A Forensic Method for Evidence Grading, False Coherence, and Visual Verification in Qur'anic Structure Studies behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Before Pattern Becomes Proof: A Forensic Method for Evidence Grading, False Coherence, and Visual Verification in Qur'anic Structure Studies",
+    "novelty_signature": "8d3a435701bcd8742d4b2843c272cd47c35f4d3e28ae21e6d3d1273d24eb3820",
+    "phenomenon_id": "phenomenon.live.f89856dd02e5b5d8",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.635c9b06f2bfc99c.42"
+    ],
+    "surprising_observation": "This paper develops a forensic method for evaluating Qur'anic structure claims before they are accepted as evidence of coherence",
+    "visual_mechanism": "Build and compare a 2D representation of Before Pattern Becomes Proof: A Forensic Method for Evidence Grading, False Coherence, and Visual Verification in Qur'anic Structure Studies"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does A Pattern in Number Theory: Example→ Generalization→ Proof behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "A Pattern in Number Theory: Example→ Generalization→ Proof",
+    "novelty_signature": "1326981d6a3759d09018c4c1cb3cf84501a0c671775c1ff2c07746e5aa4e28ac",
+    "phenomenon_id": "phenomenon.live.27e11845aad3d60b",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.80b3d4ec7571ae2d.43"
+    ],
+    "surprising_observation": "The study of patterns is an integral part of the study of mathematics",
+    "visual_mechanism": "Build and compare a 2D representation of A Pattern in Number Theory: Example→ Generalization→ Proof"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Counterintuitive mass dependence in a variable-geometry Atwood machine behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Counterintuitive mass dependence in a variable-geometry Atwood machine",
+    "novelty_signature": "cdddbdb4317ff4ce319241205b7919ce241485f32526e34295e46d2a5f23d36e",
+    "phenomenon_id": "phenomenon.live.6a3b5579035a9597",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.524c09bf32ef4bd4.44"
+    ],
+    "surprising_observation": "Abstract We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion",
+    "visual_mechanism": "Build and compare a 2D representation of Counterintuitive mass dependence in a variable-geometry Atwood machine"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Counterintuitive Images and the Mechanical Arts behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Counterintuitive Images and the Mechanical Arts",
+    "novelty_signature": "ca51d17565d38b43067b4be0608ca8b65238caa6baa0846f8801a91e968356e2",
+    "phenomenon_id": "phenomenon.live.fd68f1083e99bf6b",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.ebe2b38911b737bd.45"
+    ],
+    "surprising_observation": "This chapter focuses on counterintuitive images and the mechanical arts",
+    "visual_mechanism": "Build and compare a 2D representation of Counterintuitive Images and the Mechanical Arts"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Infinity, Paradox, and Mathematics behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Infinity, Paradox, and Mathematics",
+    "novelty_signature": "e037de610418de622eff9d56798209e88611727fe4e08d5ece40f343b02a8532",
+    "phenomenon_id": "phenomenon.live.65fbe4375a12d033",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.c28b375fabde9de1.46"
+    ],
+    "surprising_observation": "Thomson’s Lamp gives a simple example of a paradox of infinity",
+    "visual_mechanism": "Build and compare a 2D representation of Infinity, Paradox, and Mathematics"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Ideas, Logic, and Paradox behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Ideas, Logic, and Paradox",
+    "novelty_signature": "d1c8f4055eaa868fee783fc7d2842e367627de4801c1920e9c39d80944bc0136",
+    "phenomenon_id": "phenomenon.live.198c866114c9ba88",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.48df283cd793fd21.47"
+    ],
+    "surprising_observation": "Ideas, Logic, and Paradox",
+    "visual_mechanism": "Build and compare a 2D representation of Ideas, Logic, and Paradox"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does A Simple Proof of the Upper Bound Theorem behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "A Simple Proof of the Upper Bound Theorem",
+    "novelty_signature": "f70f6a95b9e88c9a0cee629fba9514754a2b75126d00fa1db8c54e69bf7db290",
+    "phenomenon_id": "phenomenon.live.cbe93afbe1b6b122",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.16693a7149e4e0d4.48"
+    ],
+    "surprising_observation": "A Simple Proof of the Upper Bound Theorem",
+    "visual_mechanism": "Build and compare a 2D representation of A Simple Proof of the Upper Bound Theorem"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does A New Simple Proof of the Aztec Diamond Theorem behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "A New Simple Proof of the Aztec Diamond Theorem",
+    "novelty_signature": "678b1a57c09d787fd20f01429e88daa757032828072931501071d871096b7e76",
+    "phenomenon_id": "phenomenon.live.0924bb952af528fa",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.880b3fe37c2f2a4e.49"
+    ],
+    "surprising_observation": "A New Simple Proof of the Aztec Diamond Theorem",
+    "visual_mechanism": "Build and compare a 2D representation of A New Simple Proof of the Aztec Diamond Theorem"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does A surprising isomorphism behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "A surprising isomorphism",
+    "novelty_signature": "fda4352367792dfa29e8ebfc126379c74b3c68c89ad4b8ffa1292cd9f20ec983",
+    "phenomenon_id": "phenomenon.live.542b28d469d31bad",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.4d76bcd4b2472394.50"
+    ],
+    "surprising_observation": "A surprising isomorphism",
+    "visual_mechanism": "Build and compare a 2D representation of A surprising isomorphism"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+    "novelty_signature": "2c02373b8d769044c81d6572f0660c7c4ed44123fefd6326ec77d8bc67398b72",
+    "phenomenon_id": "phenomenon.live.d2c47db3c399af46",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.4f48073d95e2dc7c.51"
+    ],
+    "surprising_observation": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+    "visual_mechanism": "Build and compare a 2D representation of The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Volume Visualization behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Volume Visualization",
+    "novelty_signature": "3e71b8cc9883f727d4cc24654c925f94245805d625e4e518f6f71237346f0597",
+    "phenomenon_id": "phenomenon.live.a84726c882d89807",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.8f1e18312ebea552.52"
+    ],
+    "surprising_observation": "Volume Visualization",
+    "visual_mechanism": "Build and compare a 2D representation of Volume Visualization"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Visualization of Complex ODE Solutions behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Visualization of Complex ODE Solutions",
+    "novelty_signature": "11fd5a2bd59a2d01b2a2a0d56e2f6bcdfe55975692f0b18cbc86e08005448c55",
+    "phenomenon_id": "phenomenon.live.3f5b0e51db847775",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.daf89705e46cd886.53"
+    ],
+    "surprising_observation": "Visualization of Complex ODE Solutions",
+    "visual_mechanism": "Build and compare a 2D representation of Visualization of Complex ODE Solutions"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Additional literature for more interesting discussion on graph theory/networks in sediment cascades behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades",
+    "novelty_signature": "6041fa2f975035455d34fabb0e64ee163c35156606b9f5eba3fe8e6f72df1271",
+    "phenomenon_id": "phenomenon.live.81eb3f1cc1f32cb1",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.281b8c0f87866da7.54"
+    ],
+    "surprising_observation": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades",
+    "visual_mechanism": "Build and compare a 2D representation of Additional literature for more interesting discussion on graph theory/networks in sediment cascades"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Three small cubic graphs with interesting hamiltonian properties behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Three small cubic graphs with interesting hamiltonian properties",
+    "novelty_signature": "c7320c8e5ea5821410798d217cff95ce80aaf7bb5a3ace6e098ccd3bab72f9eb",
+    "phenomenon_id": "phenomenon.live.c854a5a23225ba9a",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.d57747d9cdd2df01.55"
+    ],
+    "surprising_observation": "Abstract We present here three graphs, which are the smallest known ones of their kind: a cubic three‐connected planar nontraceable graph, a cubic three‐connected planar graph whic",
+    "visual_mechanism": "Build and compare a 2D representation of Three small cubic graphs with interesting hamiltonian properties"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Intuition and Logic behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Intuition and Logic",
+    "novelty_signature": "d5b0fb063cda1e7fe312364212107d1a093ca12108773f2c007f7f9560ef951f",
+    "phenomenon_id": "phenomenon.live.10bc8a7577849722",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.658fb09f6a35d0ff.56"
+    ],
+    "surprising_observation": "Intuition and Logic",
+    "visual_mechanism": "Build and compare a 2D representation of Intuition and Logic"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Figure 1: PULSCAR algorithm visual intuition. behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Figure 1: PULSCAR algorithm visual intuition.",
+    "novelty_signature": "441eaf364fb11d336ba08be82d9bfbe827c828cd6e547360145654d8b62f14dc",
+    "phenomenon_id": "phenomenon.live.e9ca6f4807459543",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.5576826f8fd2e82c.57"
+    ],
+    "surprising_observation": "Figure 1: PULSCAR algorithm visual intuition.",
+    "visual_mechanism": "Build and compare a 2D representation of Figure 1: PULSCAR algorithm visual intuition."
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Complex Numbers behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Complex Numbers",
+    "novelty_signature": "a5ff3ef3600de34bd52198e16b7d31ab8e4dc5b7436fc491e93425adf3235ec2",
+    "phenomenon_id": "phenomenon.live.d5fab33306d231c8",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.a23e6c6c1444838c.58"
+    ],
+    "surprising_observation": "Complex Numbers",
+    "visual_mechanism": "Build and compare a 2D representation of Complex Numbers"
+  },
+  {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces",
+    "novelty_signature": "cf2397b2323a147166a8b981dc5b7f94f836b329a18cda39a751e8b16ee29634",
+    "phenomenon_id": "phenomenon.live.cab0988010c8799b",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {
+      "capability_fit": 0.7,
+      "grounding": 0.8,
+      "proof_available": 0,
+      "public_interest_signal": 0,
+      "visual_specificity": 0.7
+    },
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.cabfcc6045c8d850.59"
+    ],
+    "surprising_observation": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces",
+    "visual_mechanism": "Build and compare a 2D representation of Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces"
+  }
+]

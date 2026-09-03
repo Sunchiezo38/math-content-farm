@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.0856c568f7d4356e.36"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The finished result is Fun but serious mathematics books to gift advanced undergraduates..",
+  "math_claim": "Fun but serious mathematics books to gift advanced undergraduates.",
+  "novelty": "be869050af8e1f1f8998fe3b805029dc363c368dc1841276fda2c8d583c0318f",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.0856c568f7d4356e.36"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Fun but serious mathematics books to gift advanced undergraduates. behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Fun but serious mathematics books to gift advanced undergraduates.",
+    "novelty_signature": "be869050af8e1f1f8998fe3b805029dc363c368dc1841276fda2c8d583c0318f",
+    "phenomenon_id": "phenomenon.live.a6b248b49dd97529",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.0856c568f7d4356e.36"
+    ],
+    "surprising_observation": "Fun but serious mathematics books to gift advanced undergraduates.",
+    "visual_mechanism": "Build and compare a 2D representation of Fun but serious mathematics books to gift advanced undergraduates."
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.0856c568f7d4356e.36"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

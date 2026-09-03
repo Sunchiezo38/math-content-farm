@@ -1,0 +1,45 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Complex number (https://en.wikipedia.org/wiki/Complex_number)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Complex_number",
+  "content_excerpt": "In mathematics, a complex number is an element of a number system that extends the real numbers with a specific element denoted i, called the imaginary unit and satisfying the equation i 2 = − 1 {\\displaystyle i^{2}=-1} . Since no real number satisfies the above equation, i was called an imaginary number by René Descartes. Every complex number can be expressed in the form a + b i {\\displaystyle a+bi} , where a and b are real numbers, a is called the real part, and b is called the imaginary part. The set of complex numbers is denoted by either of the symbols C {\\displaystyle \\mathbb {C} } or C. Despite the historical nomenclature, \"imaginary\" numbers are not fictitious: they are no less real mathematically than real numbers, and they are essential to the scientific description of the physical world. Complex numbers allow solutions to all polynomial equations, even those that have no solutions in real numbers. More precisely, the fundamental theorem of algebra asserts that every non-constant polynomial equation with real or complex coefficients has a solution which is a complex number. For example, the equation ( x + 1 ) 2 = − 9 {\\displaystyle (x+1)^{2}=-9} has no real solution, beca",
+  "content_hash": "f73209466200b16007e4894229ea089f8fb75704f7ff35a9e1356c8870d69bcd",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "5647532ede55872f5d86786dd4a7d83357538e3c9e28d46b23ca64289b159316",
+  "retrieved_at": "2026-09-03T04:32:19.887937+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.6d5552af271c57ad.json",
+  "source_document_id": "source.mediawiki.6d5552af271c57ad",
+  "source_quality_flags": [],
+  "source_revision": "1371587607",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Complex_number",
+    "categories": [
+      "Category:Articles containing Latin-language text",
+      "Category:Articles with short description",
+      "Category:CS1: unfit URL",
+      "Category:CS1 Danish-language sources (da)",
+      "Category:CS1 French-language sources (fr)",
+      "Category:CS1 German-language sources (de)",
+      "Category:CS1 Latin-language sources (la)",
+      "Category:CS1 errors: ISBN date",
+      "Category:Commons category link is on Wikidata",
+      "Category:Complex numbers"
+    ],
+    "pageid": 5826
+  },
+  "title": "Complex number",
+  "updated_at": null
+}

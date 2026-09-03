@@ -1,0 +1,43 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Cayley graph (https://en.wikipedia.org/wiki/Cayley_graph)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Cayley_graph",
+  "content_excerpt": "In mathematics, a Cayley graph, also known as a Cayley color graph, Cayley diagram, group diagram, or color group, is a graph that encodes the abstract structure of a group. Its definition is suggested by Cayley's theorem (named after Arthur Cayley), and uses a specified set of generators for the group. It is a central tool in combinatorial and geometric group theory. The structure and symmetry of Cayley graphs make them particularly good candidates for constructing expander graphs.",
+  "content_hash": "fb74d570c4854622e100abc9abea3c5e49dae9d68c3007623ac6ce05d8c4dc00",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "40dfc4356ce2928178949311d2a069c153bed8fd12bbe4ca642bb05d4edfef23",
+  "retrieved_at": "2026-09-03T04:32:13.834589+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.9e1b593da1cf4f96.json",
+  "source_document_id": "source.mediawiki.9e1b593da1cf4f96",
+  "source_quality_flags": [],
+  "source_revision": "1363694726",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Cayley_graph",
+    "categories": [
+      "Category:Application-specific graphs",
+      "Category:Articles with short description",
+      "Category:Cayley graphs",
+      "Category:Geometric group theory",
+      "Category:Graph families",
+      "Category:Group theory",
+      "Category:Permutation groups",
+      "Category:Short description is different from Wikidata"
+    ],
+    "pageid": 358277
+  },
+  "title": "Cayley graph",
+  "updated_at": null
+}

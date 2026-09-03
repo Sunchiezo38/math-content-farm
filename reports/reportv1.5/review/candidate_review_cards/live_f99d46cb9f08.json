@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Predict the shape after the next move: Why does Mathematical beauty behave this way",
+  "math_claim": "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics",
+  "novelty": "59b0b59ddc576956cbc5a0a28dfc03e5b5c19e351d7d17d4455c61bbfc25d17d",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Mathematical beauty behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Mathematical beauty",
+    "novelty_signature": "59b0b59ddc576956cbc5a0a28dfc03e5b5c19e351d7d17d4455c61bbfc25d17d",
+    "phenomenon_id": "phenomenon.live.bc17f99d46cb9f08",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.767c9a08abd3e4ba.1"
+    ],
+    "surprising_observation": "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics",
+    "visual_mechanism": "Build and compare a 2D representation of Mathematical beauty"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.767c9a08abd3e4ba.1"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

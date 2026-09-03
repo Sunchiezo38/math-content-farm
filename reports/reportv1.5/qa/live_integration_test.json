@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "run": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final",
+  "max_source_docs": 60,
+  "providers_minimum": 3,
+  "network_mode": "live"
+}

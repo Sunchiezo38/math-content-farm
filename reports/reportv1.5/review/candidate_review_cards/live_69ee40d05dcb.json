@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Which tiny local move forces In mathematics, specifically in category theory, F-algebras g",
+  "math_claim": "In mathematics, specifically in category theory, F-algebras generalize the notion of algebraic structure",
+  "novelty": "8b12f744d65b3e4e495e29c9cf541cd20b0d3bc6ca53df0dc6c43d5499a67a0f",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does F-algebra behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "F-algebra",
+    "novelty_signature": "8b12f744d65b3e4e495e29c9cf541cd20b0d3bc6ca53df0dc6c43d5499a67a0f",
+    "phenomenon_id": "phenomenon.live.50e769ee40d05dcb",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.64b5d1fc22ef595b.11"
+    ],
+    "surprising_observation": "In mathematics, specifically in category theory, F-algebras generalize the notion of algebraic structure",
+    "visual_mechanism": "Build and compare a 2D representation of F-algebra"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.64b5d1fc22ef595b.11"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

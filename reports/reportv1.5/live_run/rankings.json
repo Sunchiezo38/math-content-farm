@@ -1,0 +1,3070 @@
+[
+  {
+    "phenomenon_id": "phenomenon.live.a9ff9f5da0ba1ad5",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_9f5da0ba1ad5.1",
+          "b": "candidate.live_9f5da0ba1ad5.2",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9090909090909091,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_9f5da0ba1ad5.1"
+        },
+        {
+          "a": "candidate.live_9f5da0ba1ad5.1",
+          "b": "candidate.live_9f5da0ba1ad5.3",
+          "reasons": {
+            "hook_strength": 6.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_9f5da0ba1ad5.1"
+        },
+        {
+          "a": "candidate.live_9f5da0ba1ad5.2",
+          "b": "candidate.live_9f5da0ba1ad5.3",
+          "reasons": {
+            "hook_strength": 6.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_9f5da0ba1ad5.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_9f5da0ba1ad5.1": 2,
+        "candidate.live_9f5da0ba1ad5.2": 1,
+        "candidate.live_9f5da0ba1ad5.3": 0
+      }
+    },
+    "winner": "candidate.live_9f5da0ba1ad5.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.bc17f99d46cb9f08",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_f99d46cb9f08.1",
+          "b": "candidate.live_f99d46cb9f08.2",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5294117647058824,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f99d46cb9f08.2"
+        },
+        {
+          "a": "candidate.live_f99d46cb9f08.1",
+          "b": "candidate.live_f99d46cb9f08.3",
+          "reasons": {
+            "hook_strength": 10.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9393939393939394,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f99d46cb9f08.1"
+        },
+        {
+          "a": "candidate.live_f99d46cb9f08.2",
+          "b": "candidate.live_f99d46cb9f08.3",
+          "reasons": {
+            "hook_strength": 10.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9032258064516129,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f99d46cb9f08.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_f99d46cb9f08.1": 1,
+        "candidate.live_f99d46cb9f08.2": 2,
+        "candidate.live_f99d46cb9f08.3": 0
+      }
+    },
+    "winner": "candidate.live_f99d46cb9f08.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.da8ac2b56664b4a7",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_c2b56664b4a7.1",
+          "b": "candidate.live_c2b56664b4a7.2",
+          "reasons": {
+            "hook_strength": 8.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.875,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_c2b56664b4a7.1"
+        },
+        {
+          "a": "candidate.live_c2b56664b4a7.1",
+          "b": "candidate.live_c2b56664b4a7.3",
+          "reasons": {
+            "hook_strength": 9.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9333333333333333,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_c2b56664b4a7.1"
+        },
+        {
+          "a": "candidate.live_c2b56664b4a7.2",
+          "b": "candidate.live_c2b56664b4a7.3",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9090909090909091,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_c2b56664b4a7.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_c2b56664b4a7.1": 2,
+        "candidate.live_c2b56664b4a7.2": 1,
+        "candidate.live_c2b56664b4a7.3": 0
+      }
+    },
+    "winner": "candidate.live_c2b56664b4a7.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.4265f23547bcdc40",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_f23547bcdc40.1",
+          "b": "candidate.live_f23547bcdc40.2",
+          "reasons": {
+            "hook_strength": 0.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f23547bcdc40.1"
+        },
+        {
+          "a": "candidate.live_f23547bcdc40.1",
+          "b": "candidate.live_f23547bcdc40.3",
+          "reasons": {
+            "hook_strength": -1.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5263157894736843,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f23547bcdc40.3"
+        },
+        {
+          "a": "candidate.live_f23547bcdc40.2",
+          "b": "candidate.live_f23547bcdc40.3",
+          "reasons": {
+            "hook_strength": -1.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5714285714285714,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f23547bcdc40.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_f23547bcdc40.1": 1,
+        "candidate.live_f23547bcdc40.2": 0,
+        "candidate.live_f23547bcdc40.3": 2
+      }
+    },
+    "winner": "candidate.live_f23547bcdc40.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.289c655ec3d708ad",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_655ec3d708ad.1",
+          "b": "candidate.live_655ec3d708ad.2",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_655ec3d708ad.2"
+        },
+        {
+          "a": "candidate.live_655ec3d708ad.1",
+          "b": "candidate.live_655ec3d708ad.3",
+          "reasons": {
+            "hook_strength": 7.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8888888888888888,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_655ec3d708ad.1"
+        },
+        {
+          "a": "candidate.live_655ec3d708ad.2",
+          "b": "candidate.live_655ec3d708ad.3",
+          "reasons": {
+            "hook_strength": 8.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.84,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_655ec3d708ad.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_655ec3d708ad.1": 1,
+        "candidate.live_655ec3d708ad.2": 2,
+        "candidate.live_655ec3d708ad.3": 0
+      }
+    },
+    "winner": "candidate.live_655ec3d708ad.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.b3e3a5ef9ca6b6d5",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_a5ef9ca6b6d5.1",
+          "b": "candidate.live_a5ef9ca6b6d5.2",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9090909090909091,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_a5ef9ca6b6d5.1"
+        },
+        {
+          "a": "candidate.live_a5ef9ca6b6d5.1",
+          "b": "candidate.live_a5ef9ca6b6d5.3",
+          "reasons": {
+            "hook_strength": 3.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_a5ef9ca6b6d5.1"
+        },
+        {
+          "a": "candidate.live_a5ef9ca6b6d5.2",
+          "b": "candidate.live_a5ef9ca6b6d5.3",
+          "reasons": {
+            "hook_strength": 3.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_a5ef9ca6b6d5.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_a5ef9ca6b6d5.1": 2,
+        "candidate.live_a5ef9ca6b6d5.2": 1,
+        "candidate.live_a5ef9ca6b6d5.3": 0
+      }
+    },
+    "winner": "candidate.live_a5ef9ca6b6d5.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.170edd4761c33a9a",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_dd4761c33a9a.1",
+          "b": "candidate.live_dd4761c33a9a.2",
+          "reasons": {
+            "hook_strength": -8.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8181818181818181,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_dd4761c33a9a.2"
+        },
+        {
+          "a": "candidate.live_dd4761c33a9a.1",
+          "b": "candidate.live_dd4761c33a9a.3",
+          "reasons": {
+            "hook_strength": 0.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9523809523809523,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_dd4761c33a9a.1"
+        },
+        {
+          "a": "candidate.live_dd4761c33a9a.2",
+          "b": "candidate.live_dd4761c33a9a.3",
+          "reasons": {
+            "hook_strength": 8.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.875,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_dd4761c33a9a.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_dd4761c33a9a.1": 1,
+        "candidate.live_dd4761c33a9a.2": 2,
+        "candidate.live_dd4761c33a9a.3": 0
+      }
+    },
+    "winner": "candidate.live_dd4761c33a9a.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.9e6b876ff7ca40bc",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_876ff7ca40bc.1",
+          "b": "candidate.live_876ff7ca40bc.2",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.34615384615384615,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_876ff7ca40bc.2"
+        },
+        {
+          "a": "candidate.live_876ff7ca40bc.1",
+          "b": "candidate.live_876ff7ca40bc.3",
+          "reasons": {
+            "hook_strength": -10.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8387096774193549,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_876ff7ca40bc.3"
+        },
+        {
+          "a": "candidate.live_876ff7ca40bc.2",
+          "b": "candidate.live_876ff7ca40bc.3",
+          "reasons": {
+            "hook_strength": -9.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8709677419354839,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_876ff7ca40bc.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_876ff7ca40bc.1": 0,
+        "candidate.live_876ff7ca40bc.2": 1,
+        "candidate.live_876ff7ca40bc.3": 2
+      }
+    },
+    "winner": "candidate.live_876ff7ca40bc.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.7a761f49a9bf7a72",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_1f49a9bf7a72.1",
+          "b": "candidate.live_1f49a9bf7a72.2",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.34615384615384615,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_1f49a9bf7a72.2"
+        },
+        {
+          "a": "candidate.live_1f49a9bf7a72.1",
+          "b": "candidate.live_1f49a9bf7a72.3",
+          "reasons": {
+            "hook_strength": -9.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8387096774193549,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_1f49a9bf7a72.3"
+        },
+        {
+          "a": "candidate.live_1f49a9bf7a72.2",
+          "b": "candidate.live_1f49a9bf7a72.3",
+          "reasons": {
+            "hook_strength": -9.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8709677419354839,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_1f49a9bf7a72.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_1f49a9bf7a72.1": 0,
+        "candidate.live_1f49a9bf7a72.2": 1,
+        "candidate.live_1f49a9bf7a72.3": 2
+      }
+    },
+    "winner": "candidate.live_1f49a9bf7a72.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.ed2f08b6af8397af",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_08b6af8397af.1",
+          "b": "candidate.live_08b6af8397af.2",
+          "reasons": {
+            "hook_strength": 3.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_08b6af8397af.1"
+        },
+        {
+          "a": "candidate.live_08b6af8397af.1",
+          "b": "candidate.live_08b6af8397af.3",
+          "reasons": {
+            "hook_strength": 3.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_08b6af8397af.1"
+        },
+        {
+          "a": "candidate.live_08b6af8397af.2",
+          "b": "candidate.live_08b6af8397af.3",
+          "reasons": {
+            "hook_strength": 0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.41666666666666663,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_08b6af8397af.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_08b6af8397af.1": 2,
+        "candidate.live_08b6af8397af.2": 1,
+        "candidate.live_08b6af8397af.3": 0
+      }
+    },
+    "winner": "candidate.live_08b6af8397af.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.ba9a2c72b04fbf3e",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_2c72b04fbf3e.1",
+          "b": "candidate.live_2c72b04fbf3e.2",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.28125,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_2c72b04fbf3e.2"
+        },
+        {
+          "a": "candidate.live_2c72b04fbf3e.1",
+          "b": "candidate.live_2c72b04fbf3e.3",
+          "reasons": {
+            "hook_strength": -13.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9210526315789473,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_2c72b04fbf3e.3"
+        },
+        {
+          "a": "candidate.live_2c72b04fbf3e.2",
+          "b": "candidate.live_2c72b04fbf3e.3",
+          "reasons": {
+            "hook_strength": -13.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9473684210526316,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_2c72b04fbf3e.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_2c72b04fbf3e.1": 0,
+        "candidate.live_2c72b04fbf3e.2": 1,
+        "candidate.live_2c72b04fbf3e.3": 2
+      }
+    },
+    "winner": "candidate.live_2c72b04fbf3e.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.50e769ee40d05dcb",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_69ee40d05dcb.1",
+          "b": "candidate.live_69ee40d05dcb.2",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.40909090909090906,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_69ee40d05dcb.1"
+        },
+        {
+          "a": "candidate.live_69ee40d05dcb.1",
+          "b": "candidate.live_69ee40d05dcb.3",
+          "reasons": {
+            "hook_strength": -8.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8928571428571429,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_69ee40d05dcb.3"
+        },
+        {
+          "a": "candidate.live_69ee40d05dcb.2",
+          "b": "candidate.live_69ee40d05dcb.3",
+          "reasons": {
+            "hook_strength": -8.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9285714285714286,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_69ee40d05dcb.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_69ee40d05dcb.1": 1,
+        "candidate.live_69ee40d05dcb.2": 0,
+        "candidate.live_69ee40d05dcb.3": 2
+      }
+    },
+    "winner": "candidate.live_69ee40d05dcb.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.97b78ce8fabc24b2",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_8ce8fabc24b2.1",
+          "b": "candidate.live_8ce8fabc24b2.2",
+          "reasons": {
+            "hook_strength": 0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_8ce8fabc24b2.1"
+        },
+        {
+          "a": "candidate.live_8ce8fabc24b2.1",
+          "b": "candidate.live_8ce8fabc24b2.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_8ce8fabc24b2.3"
+        },
+        {
+          "a": "candidate.live_8ce8fabc24b2.2",
+          "b": "candidate.live_8ce8fabc24b2.3",
+          "reasons": {
+            "hook_strength": -1.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5909090909090908,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_8ce8fabc24b2.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_8ce8fabc24b2.1": 1,
+        "candidate.live_8ce8fabc24b2.2": 0,
+        "candidate.live_8ce8fabc24b2.3": 2
+      }
+    },
+    "winner": "candidate.live_8ce8fabc24b2.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.bc1621bdc5446413",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_21bdc5446413.1",
+          "b": "candidate.live_21bdc5446413.2",
+          "reasons": {
+            "hook_strength": -5.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.75,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_21bdc5446413.2"
+        },
+        {
+          "a": "candidate.live_21bdc5446413.1",
+          "b": "candidate.live_21bdc5446413.3",
+          "reasons": {
+            "hook_strength": -6.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.736842105263158,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_21bdc5446413.3"
+        },
+        {
+          "a": "candidate.live_21bdc5446413.2",
+          "b": "candidate.live_21bdc5446413.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.44999999999999996,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_21bdc5446413.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_21bdc5446413.1": 0,
+        "candidate.live_21bdc5446413.2": 1,
+        "candidate.live_21bdc5446413.3": 2
+      }
+    },
+    "winner": "candidate.live_21bdc5446413.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.2b0b81e34c067da3",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_81e34c067da3.1",
+          "b": "candidate.live_81e34c067da3.2",
+          "reasons": {
+            "hook_strength": 7.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8666666666666667,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_81e34c067da3.1"
+        },
+        {
+          "a": "candidate.live_81e34c067da3.1",
+          "b": "candidate.live_81e34c067da3.3",
+          "reasons": {
+            "hook_strength": 8.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9285714285714286,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_81e34c067da3.1"
+        },
+        {
+          "a": "candidate.live_81e34c067da3.2",
+          "b": "candidate.live_81e34c067da3.3",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9090909090909091,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_81e34c067da3.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_81e34c067da3.1": 2,
+        "candidate.live_81e34c067da3.2": 1,
+        "candidate.live_81e34c067da3.3": 0
+      }
+    },
+    "winner": "candidate.live_81e34c067da3.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.d65f03c3063a663c",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_03c3063a663c.1",
+          "b": "candidate.live_03c3063a663c.2",
+          "reasons": {
+            "hook_strength": -13.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9473684210526316,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_03c3063a663c.2"
+        },
+        {
+          "a": "candidate.live_03c3063a663c.1",
+          "b": "candidate.live_03c3063a663c.3",
+          "reasons": {
+            "hook_strength": -13.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9459459459459459,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_03c3063a663c.3"
+        },
+        {
+          "a": "candidate.live_03c3063a663c.2",
+          "b": "candidate.live_03c3063a663c.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5294117647058824,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_03c3063a663c.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_03c3063a663c.1": 0,
+        "candidate.live_03c3063a663c.2": 1,
+        "candidate.live_03c3063a663c.3": 2
+      }
+    },
+    "winner": "candidate.live_03c3063a663c.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.b92addde122af4b6",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_ddde122af4b6.1",
+          "b": "candidate.live_ddde122af4b6.2",
+          "reasons": {
+            "hook_strength": 0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.3142857142857143,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_ddde122af4b6.1"
+        },
+        {
+          "a": "candidate.live_ddde122af4b6.1",
+          "b": "candidate.live_ddde122af4b6.3",
+          "reasons": {
+            "hook_strength": 0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.2941176470588235,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_ddde122af4b6.1"
+        },
+        {
+          "a": "candidate.live_ddde122af4b6.2",
+          "b": "candidate.live_ddde122af4b6.3",
+          "reasons": {
+            "hook_strength": 0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.22580645161290325,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_ddde122af4b6.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_ddde122af4b6.1": 2,
+        "candidate.live_ddde122af4b6.2": 1,
+        "candidate.live_ddde122af4b6.3": 0
+      }
+    },
+    "winner": "candidate.live_ddde122af4b6.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.1bcce8cf46ff3643",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_e8cf46ff3643.1",
+          "b": "candidate.live_e8cf46ff3643.2",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.34615384615384615,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_e8cf46ff3643.1"
+        },
+        {
+          "a": "candidate.live_e8cf46ff3643.1",
+          "b": "candidate.live_e8cf46ff3643.3",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.3846153846153846,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_e8cf46ff3643.1"
+        },
+        {
+          "a": "candidate.live_e8cf46ff3643.2",
+          "b": "candidate.live_e8cf46ff3643.3",
+          "reasons": {
+            "hook_strength": -1.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.40740740740740744,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_e8cf46ff3643.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_e8cf46ff3643.1": 2,
+        "candidate.live_e8cf46ff3643.2": 0,
+        "candidate.live_e8cf46ff3643.3": 1
+      }
+    },
+    "winner": "candidate.live_e8cf46ff3643.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.02503c7a161c24b7",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_3c7a161c24b7.1",
+          "b": "candidate.live_3c7a161c24b7.2",
+          "reasons": {
+            "hook_strength": 0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.3055555555555556,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3c7a161c24b7.1"
+        },
+        {
+          "a": "candidate.live_3c7a161c24b7.1",
+          "b": "candidate.live_3c7a161c24b7.3",
+          "reasons": {
+            "hook_strength": 0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.2857142857142857,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3c7a161c24b7.1"
+        },
+        {
+          "a": "candidate.live_3c7a161c24b7.2",
+          "b": "candidate.live_3c7a161c24b7.3",
+          "reasons": {
+            "hook_strength": 0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.2647058823529411,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3c7a161c24b7.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_3c7a161c24b7.1": 2,
+        "candidate.live_3c7a161c24b7.2": 1,
+        "candidate.live_3c7a161c24b7.3": 0
+      }
+    },
+    "winner": "candidate.live_3c7a161c24b7.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.8c38283ea5d00db1",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_283ea5d00db1.1",
+          "b": "candidate.live_283ea5d00db1.2",
+          "reasons": {
+            "hook_strength": -13.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.875,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_283ea5d00db1.2"
+        },
+        {
+          "a": "candidate.live_283ea5d00db1.1",
+          "b": "candidate.live_283ea5d00db1.3",
+          "reasons": {
+            "hook_strength": -6.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_283ea5d00db1.3"
+        },
+        {
+          "a": "candidate.live_283ea5d00db1.2",
+          "b": "candidate.live_283ea5d00db1.3",
+          "reasons": {
+            "hook_strength": 7.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8666666666666667,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_283ea5d00db1.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_283ea5d00db1.1": 0,
+        "candidate.live_283ea5d00db1.2": 2,
+        "candidate.live_283ea5d00db1.3": 1
+      }
+    },
+    "winner": "candidate.live_283ea5d00db1.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.9aaef38561d5fc1e",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_f38561d5fc1e.1",
+          "b": "candidate.live_f38561d5fc1e.2",
+          "reasons": {
+            "hook_strength": -3.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.56,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f38561d5fc1e.2"
+        },
+        {
+          "a": "candidate.live_f38561d5fc1e.1",
+          "b": "candidate.live_f38561d5fc1e.3",
+          "reasons": {
+            "hook_strength": -4.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5217391304347826,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f38561d5fc1e.3"
+        },
+        {
+          "a": "candidate.live_f38561d5fc1e.2",
+          "b": "candidate.live_f38561d5fc1e.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.33333333333333337,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f38561d5fc1e.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_f38561d5fc1e.1": 0,
+        "candidate.live_f38561d5fc1e.2": 1,
+        "candidate.live_f38561d5fc1e.3": 2
+      }
+    },
+    "winner": "candidate.live_f38561d5fc1e.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.5ae5dfc126656cad",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_dfc126656cad.1",
+          "b": "candidate.live_dfc126656cad.2",
+          "reasons": {
+            "hook_strength": -1.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6190476190476191,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_dfc126656cad.2"
+        },
+        {
+          "a": "candidate.live_dfc126656cad.1",
+          "b": "candidate.live_dfc126656cad.3",
+          "reasons": {
+            "hook_strength": -1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5789473684210527,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_dfc126656cad.3"
+        },
+        {
+          "a": "candidate.live_dfc126656cad.2",
+          "b": "candidate.live_dfc126656cad.3",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_dfc126656cad.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_dfc126656cad.1": 0,
+        "candidate.live_dfc126656cad.2": 2,
+        "candidate.live_dfc126656cad.3": 1
+      }
+    },
+    "winner": "candidate.live_dfc126656cad.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.384495ee87d51f6f",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_95ee87d51f6f.1",
+          "b": "candidate.live_95ee87d51f6f.2",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.4736842105263158,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_95ee87d51f6f.2"
+        },
+        {
+          "a": "candidate.live_95ee87d51f6f.1",
+          "b": "candidate.live_95ee87d51f6f.3",
+          "reasons": {
+            "hook_strength": 4.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8181818181818181,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_95ee87d51f6f.1"
+        },
+        {
+          "a": "candidate.live_95ee87d51f6f.2",
+          "b": "candidate.live_95ee87d51f6f.3",
+          "reasons": {
+            "hook_strength": 5.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8095238095238095,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_95ee87d51f6f.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_95ee87d51f6f.1": 1,
+        "candidate.live_95ee87d51f6f.2": 2,
+        "candidate.live_95ee87d51f6f.3": 0
+      }
+    },
+    "winner": "candidate.live_95ee87d51f6f.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.d82f2d327cebe432",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_2d327cebe432.1",
+          "b": "candidate.live_2d327cebe432.2",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_2d327cebe432.1"
+        },
+        {
+          "a": "candidate.live_2d327cebe432.1",
+          "b": "candidate.live_2d327cebe432.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_2d327cebe432.1"
+        },
+        {
+          "a": "candidate.live_2d327cebe432.2",
+          "b": "candidate.live_2d327cebe432.3",
+          "reasons": {
+            "hook_strength": -1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6111111111111112,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_2d327cebe432.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_2d327cebe432.1": 2,
+        "candidate.live_2d327cebe432.2": 0,
+        "candidate.live_2d327cebe432.3": 1
+      }
+    },
+    "winner": "candidate.live_2d327cebe432.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.a03d93a1793ac0ef",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_93a1793ac0ef.1",
+          "b": "candidate.live_93a1793ac0ef.2",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9333333333333333,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_93a1793ac0ef.1"
+        },
+        {
+          "a": "candidate.live_93a1793ac0ef.1",
+          "b": "candidate.live_93a1793ac0ef.3",
+          "reasons": {
+            "hook_strength": -1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9444444444444444,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_93a1793ac0ef.3"
+        },
+        {
+          "a": "candidate.live_93a1793ac0ef.2",
+          "b": "candidate.live_93a1793ac0ef.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6111111111111112,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_93a1793ac0ef.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_93a1793ac0ef.1": 1,
+        "candidate.live_93a1793ac0ef.2": 0,
+        "candidate.live_93a1793ac0ef.3": 2
+      }
+    },
+    "winner": "candidate.live_93a1793ac0ef.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.7f06a4c401a4b5f3",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_a4c401a4b5f3.1",
+          "b": "candidate.live_a4c401a4b5f3.2",
+          "reasons": {
+            "hook_strength": -1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_a4c401a4b5f3.2"
+        },
+        {
+          "a": "candidate.live_a4c401a4b5f3.1",
+          "b": "candidate.live_a4c401a4b5f3.3",
+          "reasons": {
+            "hook_strength": -1.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_a4c401a4b5f3.3"
+        },
+        {
+          "a": "candidate.live_a4c401a4b5f3.2",
+          "b": "candidate.live_a4c401a4b5f3.3",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6666666666666667,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_a4c401a4b5f3.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_a4c401a4b5f3.1": 0,
+        "candidate.live_a4c401a4b5f3.2": 2,
+        "candidate.live_a4c401a4b5f3.3": 1
+      }
+    },
+    "winner": "candidate.live_a4c401a4b5f3.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.ee827ffa2c8942bf",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_7ffa2c8942bf.1",
+          "b": "candidate.live_7ffa2c8942bf.2",
+          "reasons": {
+            "hook_strength": -6.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5416666666666667,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_7ffa2c8942bf.2"
+        },
+        {
+          "a": "candidate.live_7ffa2c8942bf.1",
+          "b": "candidate.live_7ffa2c8942bf.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_7ffa2c8942bf.1"
+        },
+        {
+          "a": "candidate.live_7ffa2c8942bf.2",
+          "b": "candidate.live_7ffa2c8942bf.3",
+          "reasons": {
+            "hook_strength": 5.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9130434782608696,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_7ffa2c8942bf.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_7ffa2c8942bf.1": 1,
+        "candidate.live_7ffa2c8942bf.2": 2,
+        "candidate.live_7ffa2c8942bf.3": 0
+      }
+    },
+    "winner": "candidate.live_7ffa2c8942bf.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.acf4e1596062301e",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_e1596062301e.1",
+          "b": "candidate.live_e1596062301e.2",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.36363636363636365,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_e1596062301e.2"
+        },
+        {
+          "a": "candidate.live_e1596062301e.1",
+          "b": "candidate.live_e1596062301e.3",
+          "reasons": {
+            "hook_strength": 4.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6799999999999999,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_e1596062301e.1"
+        },
+        {
+          "a": "candidate.live_e1596062301e.2",
+          "b": "candidate.live_e1596062301e.3",
+          "reasons": {
+            "hook_strength": 5.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6521739130434783,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_e1596062301e.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_e1596062301e.1": 1,
+        "candidate.live_e1596062301e.2": 2,
+        "candidate.live_e1596062301e.3": 0
+      }
+    },
+    "winner": "candidate.live_e1596062301e.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.0b41af1899c138ee",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_af1899c138ee.1",
+          "b": "candidate.live_af1899c138ee.2",
+          "reasons": {
+            "hook_strength": -4.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.7142857142857143,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_af1899c138ee.2"
+        },
+        {
+          "a": "candidate.live_af1899c138ee.1",
+          "b": "candidate.live_af1899c138ee.3",
+          "reasons": {
+            "hook_strength": -5.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.7,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_af1899c138ee.3"
+        },
+        {
+          "a": "candidate.live_af1899c138ee.2",
+          "b": "candidate.live_af1899c138ee.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.4285714285714286,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_af1899c138ee.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_af1899c138ee.1": 0,
+        "candidate.live_af1899c138ee.2": 1,
+        "candidate.live_af1899c138ee.3": 2
+      }
+    },
+    "winner": "candidate.live_af1899c138ee.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.580cc7d1da5ee877",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_c7d1da5ee877.1",
+          "b": "candidate.live_c7d1da5ee877.2",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9090909090909091,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_c7d1da5ee877.1"
+        },
+        {
+          "a": "candidate.live_c7d1da5ee877.1",
+          "b": "candidate.live_c7d1da5ee877.3",
+          "reasons": {
+            "hook_strength": 4.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_c7d1da5ee877.1"
+        },
+        {
+          "a": "candidate.live_c7d1da5ee877.2",
+          "b": "candidate.live_c7d1da5ee877.3",
+          "reasons": {
+            "hook_strength": 3.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_c7d1da5ee877.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_c7d1da5ee877.1": 2,
+        "candidate.live_c7d1da5ee877.2": 1,
+        "candidate.live_c7d1da5ee877.3": 0
+      }
+    },
+    "winner": "candidate.live_c7d1da5ee877.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.d4a0d90d8feb0d66",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_d90d8feb0d66.1",
+          "b": "candidate.live_d90d8feb0d66.2",
+          "reasons": {
+            "hook_strength": 0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_d90d8feb0d66.1"
+        },
+        {
+          "a": "candidate.live_d90d8feb0d66.1",
+          "b": "candidate.live_d90d8feb0d66.3",
+          "reasons": {
+            "hook_strength": -4.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6666666666666667,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_d90d8feb0d66.3"
+        },
+        {
+          "a": "candidate.live_d90d8feb0d66.2",
+          "b": "candidate.live_d90d8feb0d66.3",
+          "reasons": {
+            "hook_strength": -4.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.7142857142857143,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_d90d8feb0d66.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_d90d8feb0d66.1": 1,
+        "candidate.live_d90d8feb0d66.2": 0,
+        "candidate.live_d90d8feb0d66.3": 2
+      }
+    },
+    "winner": "candidate.live_d90d8feb0d66.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.63c98f72df0fd08a",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_8f72df0fd08a.1",
+          "b": "candidate.live_8f72df0fd08a.2",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.36,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_8f72df0fd08a.2"
+        },
+        {
+          "a": "candidate.live_8f72df0fd08a.1",
+          "b": "candidate.live_8f72df0fd08a.3",
+          "reasons": {
+            "hook_strength": 4.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6428571428571428,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_8f72df0fd08a.1"
+        },
+        {
+          "a": "candidate.live_8f72df0fd08a.2",
+          "b": "candidate.live_8f72df0fd08a.3",
+          "reasons": {
+            "hook_strength": 5.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6296296296296297,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_8f72df0fd08a.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_8f72df0fd08a.1": 1,
+        "candidate.live_8f72df0fd08a.2": 2,
+        "candidate.live_8f72df0fd08a.3": 0
+      }
+    },
+    "winner": "candidate.live_8f72df0fd08a.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.4944cf845f7dca16",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_cf845f7dca16.1",
+          "b": "candidate.live_cf845f7dca16.2",
+          "reasons": {
+            "hook_strength": 0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.75,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_cf845f7dca16.1"
+        },
+        {
+          "a": "candidate.live_cf845f7dca16.1",
+          "b": "candidate.live_cf845f7dca16.3",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.7333333333333334,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_cf845f7dca16.1"
+        },
+        {
+          "a": "candidate.live_cf845f7dca16.2",
+          "b": "candidate.live_cf845f7dca16.3",
+          "reasons": {
+            "hook_strength": 0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6923076923076923,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_cf845f7dca16.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_cf845f7dca16.1": 2,
+        "candidate.live_cf845f7dca16.2": 1,
+        "candidate.live_cf845f7dca16.3": 0
+      }
+    },
+    "winner": "candidate.live_cf845f7dca16.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.5c533289505d0df7",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_3289505d0df7.1",
+          "b": "candidate.live_3289505d0df7.2",
+          "reasons": {
+            "hook_strength": 5.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.7083333333333333,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3289505d0df7.1"
+        },
+        {
+          "a": "candidate.live_3289505d0df7.1",
+          "b": "candidate.live_3289505d0df7.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6086956521739131,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3289505d0df7.3"
+        },
+        {
+          "a": "candidate.live_3289505d0df7.2",
+          "b": "candidate.live_3289505d0df7.3",
+          "reasons": {
+            "hook_strength": -6.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6190476190476191,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3289505d0df7.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_3289505d0df7.1": 1,
+        "candidate.live_3289505d0df7.2": 0,
+        "candidate.live_3289505d0df7.3": 2
+      }
+    },
+    "winner": "candidate.live_3289505d0df7.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.01b9793b347786fb",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_793b347786fb.1",
+          "b": "candidate.live_793b347786fb.2",
+          "reasons": {
+            "hook_strength": 5.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.7391304347826086,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_793b347786fb.1"
+        },
+        {
+          "a": "candidate.live_793b347786fb.1",
+          "b": "candidate.live_793b347786fb.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6363636363636364,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_793b347786fb.3"
+        },
+        {
+          "a": "candidate.live_793b347786fb.2",
+          "b": "candidate.live_793b347786fb.3",
+          "reasons": {
+            "hook_strength": -6.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.65,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_793b347786fb.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_793b347786fb.1": 1,
+        "candidate.live_793b347786fb.2": 0,
+        "candidate.live_793b347786fb.3": 2
+      }
+    },
+    "winner": "candidate.live_793b347786fb.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.a6b248b49dd97529",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_48b49dd97529.1",
+          "b": "candidate.live_48b49dd97529.2",
+          "reasons": {
+            "hook_strength": -1.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5909090909090908,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_48b49dd97529.2"
+        },
+        {
+          "a": "candidate.live_48b49dd97529.1",
+          "b": "candidate.live_48b49dd97529.3",
+          "reasons": {
+            "hook_strength": -1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5714285714285714,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_48b49dd97529.3"
+        },
+        {
+          "a": "candidate.live_48b49dd97529.2",
+          "b": "candidate.live_48b49dd97529.3",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_48b49dd97529.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_48b49dd97529.1": 0,
+        "candidate.live_48b49dd97529.2": 2,
+        "candidate.live_48b49dd97529.3": 1
+      }
+    },
+    "winner": "candidate.live_48b49dd97529.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.a4e0480121ee6ef6",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_480121ee6ef6.1",
+          "b": "candidate.live_480121ee6ef6.2",
+          "reasons": {
+            "hook_strength": -1.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5454545454545454,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_480121ee6ef6.2"
+        },
+        {
+          "a": "candidate.live_480121ee6ef6.1",
+          "b": "candidate.live_480121ee6ef6.3",
+          "reasons": {
+            "hook_strength": -1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5238095238095238,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_480121ee6ef6.3"
+        },
+        {
+          "a": "candidate.live_480121ee6ef6.2",
+          "b": "candidate.live_480121ee6ef6.3",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.4736842105263158,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_480121ee6ef6.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_480121ee6ef6.1": 0,
+        "candidate.live_480121ee6ef6.2": 2,
+        "candidate.live_480121ee6ef6.3": 1
+      }
+    },
+    "winner": "candidate.live_480121ee6ef6.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.692966039624d749",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_66039624d749.1",
+          "b": "candidate.live_66039624d749.2",
+          "reasons": {
+            "hook_strength": -1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_66039624d749.2"
+        },
+        {
+          "a": "candidate.live_66039624d749.1",
+          "b": "candidate.live_66039624d749.3",
+          "reasons": {
+            "hook_strength": -1.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_66039624d749.3"
+        },
+        {
+          "a": "candidate.live_66039624d749.2",
+          "b": "candidate.live_66039624d749.3",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6875,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_66039624d749.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_66039624d749.1": 0,
+        "candidate.live_66039624d749.2": 2,
+        "candidate.live_66039624d749.3": 1
+      }
+    },
+    "winner": "candidate.live_66039624d749.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.754ceccae1394c87",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_eccae1394c87.1",
+          "b": "candidate.live_eccae1394c87.2",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.2962962962962963,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_eccae1394c87.2"
+        },
+        {
+          "a": "candidate.live_eccae1394c87.1",
+          "b": "candidate.live_eccae1394c87.3",
+          "reasons": {
+            "hook_strength": 4.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5806451612903225,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_eccae1394c87.1"
+        },
+        {
+          "a": "candidate.live_eccae1394c87.2",
+          "b": "candidate.live_eccae1394c87.3",
+          "reasons": {
+            "hook_strength": 5.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5517241379310345,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_eccae1394c87.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_eccae1394c87.1": 1,
+        "candidate.live_eccae1394c87.2": 2,
+        "candidate.live_eccae1394c87.3": 0
+      }
+    },
+    "winner": "candidate.live_eccae1394c87.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.c62756f849cec469",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_56f849cec469.1",
+          "b": "candidate.live_56f849cec469.2",
+          "reasons": {
+            "hook_strength": -6.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6842105263157895,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_56f849cec469.2"
+        },
+        {
+          "a": "candidate.live_56f849cec469.1",
+          "b": "candidate.live_56f849cec469.3",
+          "reasons": {
+            "hook_strength": 1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_56f849cec469.1"
+        },
+        {
+          "a": "candidate.live_56f849cec469.2",
+          "b": "candidate.live_56f849cec469.3",
+          "reasons": {
+            "hook_strength": 7.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8888888888888888,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_56f849cec469.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_56f849cec469.1": 1,
+        "candidate.live_56f849cec469.2": 2,
+        "candidate.live_56f849cec469.3": 0
+      }
+    },
+    "winner": "candidate.live_56f849cec469.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.5764dca4077a3000",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_dca4077a3000.1",
+          "b": "candidate.live_dca4077a3000.2",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9090909090909091,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_dca4077a3000.1"
+        },
+        {
+          "a": "candidate.live_dca4077a3000.1",
+          "b": "candidate.live_dca4077a3000.3",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_dca4077a3000.1"
+        },
+        {
+          "a": "candidate.live_dca4077a3000.2",
+          "b": "candidate.live_dca4077a3000.3",
+          "reasons": {
+            "hook_strength": 0.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_dca4077a3000.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_dca4077a3000.1": 2,
+        "candidate.live_dca4077a3000.2": 1,
+        "candidate.live_dca4077a3000.3": 0
+      }
+    },
+    "winner": "candidate.live_dca4077a3000.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.f89856dd02e5b5d8",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_56dd02e5b5d8.1",
+          "b": "candidate.live_56dd02e5b5d8.2",
+          "reasons": {
+            "hook_strength": -1.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.3939393939393939,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_56dd02e5b5d8.2"
+        },
+        {
+          "a": "candidate.live_56dd02e5b5d8.1",
+          "b": "candidate.live_56dd02e5b5d8.3",
+          "reasons": {
+            "hook_strength": -1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.375,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_56dd02e5b5d8.3"
+        },
+        {
+          "a": "candidate.live_56dd02e5b5d8.2",
+          "b": "candidate.live_56dd02e5b5d8.3",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.31034482758620685,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_56dd02e5b5d8.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_56dd02e5b5d8.1": 0,
+        "candidate.live_56dd02e5b5d8.2": 1,
+        "candidate.live_56dd02e5b5d8.3": 2
+      }
+    },
+    "winner": "candidate.live_56dd02e5b5d8.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.27e11845aad3d60b",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_1845aad3d60b.1",
+          "b": "candidate.live_1845aad3d60b.2",
+          "reasons": {
+            "hook_strength": 7.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9375,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_1845aad3d60b.1"
+        },
+        {
+          "a": "candidate.live_1845aad3d60b.1",
+          "b": "candidate.live_1845aad3d60b.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5833333333333333,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_1845aad3d60b.3"
+        },
+        {
+          "a": "candidate.live_1845aad3d60b.2",
+          "b": "candidate.live_1845aad3d60b.3",
+          "reasons": {
+            "hook_strength": -8.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9333333333333333,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_1845aad3d60b.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_1845aad3d60b.1": 1,
+        "candidate.live_1845aad3d60b.2": 0,
+        "candidate.live_1845aad3d60b.3": 2
+      }
+    },
+    "winner": "candidate.live_1845aad3d60b.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.6a3b5579035a9597",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_5579035a9597.1",
+          "b": "candidate.live_5579035a9597.2",
+          "reasons": {
+            "hook_strength": -9.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8055555555555556,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_5579035a9597.2"
+        },
+        {
+          "a": "candidate.live_5579035a9597.1",
+          "b": "candidate.live_5579035a9597.3",
+          "reasons": {
+            "hook_strength": -9.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_5579035a9597.3"
+        },
+        {
+          "a": "candidate.live_5579035a9597.2",
+          "b": "candidate.live_5579035a9597.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.375,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_5579035a9597.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_5579035a9597.1": 0,
+        "candidate.live_5579035a9597.2": 1,
+        "candidate.live_5579035a9597.3": 2
+      }
+    },
+    "winner": "candidate.live_5579035a9597.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.fd68f1083e99bf6b",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_f1083e99bf6b.1",
+          "b": "candidate.live_f1083e99bf6b.2",
+          "reasons": {
+            "hook_strength": -5.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6956521739130435,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f1083e99bf6b.2"
+        },
+        {
+          "a": "candidate.live_f1083e99bf6b.1",
+          "b": "candidate.live_f1083e99bf6b.3",
+          "reasons": {
+            "hook_strength": -6.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6818181818181819,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f1083e99bf6b.3"
+        },
+        {
+          "a": "candidate.live_f1083e99bf6b.2",
+          "b": "candidate.live_f1083e99bf6b.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.44999999999999996,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_f1083e99bf6b.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_f1083e99bf6b.1": 0,
+        "candidate.live_f1083e99bf6b.2": 1,
+        "candidate.live_f1083e99bf6b.3": 2
+      }
+    },
+    "winner": "candidate.live_f1083e99bf6b.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.65fbe4375a12d033",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_e4375a12d033.1",
+          "b": "candidate.live_e4375a12d033.2",
+          "reasons": {
+            "hook_strength": -1.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5652173913043479,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_e4375a12d033.2"
+        },
+        {
+          "a": "candidate.live_e4375a12d033.1",
+          "b": "candidate.live_e4375a12d033.3",
+          "reasons": {
+            "hook_strength": -1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5454545454545454,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_e4375a12d033.3"
+        },
+        {
+          "a": "candidate.live_e4375a12d033.2",
+          "b": "candidate.live_e4375a12d033.3",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.4736842105263158,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_e4375a12d033.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_e4375a12d033.1": 0,
+        "candidate.live_e4375a12d033.2": 2,
+        "candidate.live_e4375a12d033.3": 1
+      }
+    },
+    "winner": "candidate.live_e4375a12d033.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.198c866114c9ba88",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_866114c9ba88.1",
+          "b": "candidate.live_866114c9ba88.2",
+          "reasons": {
+            "hook_strength": -6.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.7894736842105263,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_866114c9ba88.2"
+        },
+        {
+          "a": "candidate.live_866114c9ba88.1",
+          "b": "candidate.live_866114c9ba88.3",
+          "reasons": {
+            "hook_strength": -6.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.7777777777777778,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_866114c9ba88.3"
+        },
+        {
+          "a": "candidate.live_866114c9ba88.2",
+          "b": "candidate.live_866114c9ba88.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.4736842105263158,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_866114c9ba88.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_866114c9ba88.1": 0,
+        "candidate.live_866114c9ba88.2": 1,
+        "candidate.live_866114c9ba88.3": 2
+      }
+    },
+    "winner": "candidate.live_866114c9ba88.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.cbe93afbe1b6b122",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_3afbe1b6b122.1",
+          "b": "candidate.live_3afbe1b6b122.2",
+          "reasons": {
+            "hook_strength": -1.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3afbe1b6b122.2"
+        },
+        {
+          "a": "candidate.live_3afbe1b6b122.1",
+          "b": "candidate.live_3afbe1b6b122.3",
+          "reasons": {
+            "hook_strength": -1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5789473684210527,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3afbe1b6b122.3"
+        },
+        {
+          "a": "candidate.live_3afbe1b6b122.2",
+          "b": "candidate.live_3afbe1b6b122.3",
+          "reasons": {
+            "hook_strength": -0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5294117647058824,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3afbe1b6b122.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_3afbe1b6b122.1": 0,
+        "candidate.live_3afbe1b6b122.2": 2,
+        "candidate.live_3afbe1b6b122.3": 1
+      }
+    },
+    "winner": "candidate.live_3afbe1b6b122.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.0924bb952af528fa",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_bb952af528fa.1",
+          "b": "candidate.live_bb952af528fa.2",
+          "reasons": {
+            "hook_strength": 5.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.64,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_bb952af528fa.1"
+        },
+        {
+          "a": "candidate.live_bb952af528fa.1",
+          "b": "candidate.live_bb952af528fa.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5416666666666667,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_bb952af528fa.3"
+        },
+        {
+          "a": "candidate.live_bb952af528fa.2",
+          "b": "candidate.live_bb952af528fa.3",
+          "reasons": {
+            "hook_strength": -6.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5652173913043479,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_bb952af528fa.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_bb952af528fa.1": 1,
+        "candidate.live_bb952af528fa.2": 0,
+        "candidate.live_bb952af528fa.3": 2
+      }
+    },
+    "winner": "candidate.live_bb952af528fa.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.542b28d469d31bad",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_28d469d31bad.1",
+          "b": "candidate.live_28d469d31bad.2",
+          "reasons": {
+            "hook_strength": -2.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_28d469d31bad.2"
+        },
+        {
+          "a": "candidate.live_28d469d31bad.1",
+          "b": "candidate.live_28d469d31bad.3",
+          "reasons": {
+            "hook_strength": -2.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_28d469d31bad.3"
+        },
+        {
+          "a": "candidate.live_28d469d31bad.2",
+          "b": "candidate.live_28d469d31bad.3",
+          "reasons": {
+            "hook_strength": 0.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.7333333333333334,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_28d469d31bad.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_28d469d31bad.1": 0,
+        "candidate.live_28d469d31bad.2": 2,
+        "candidate.live_28d469d31bad.3": 1
+      }
+    },
+    "winner": "candidate.live_28d469d31bad.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.d2c47db3c399af46",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_7db3c399af46.1",
+          "b": "candidate.live_7db3c399af46.2",
+          "reasons": {
+            "hook_strength": 2.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.896551724137931,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_7db3c399af46.1"
+        },
+        {
+          "a": "candidate.live_7db3c399af46.1",
+          "b": "candidate.live_7db3c399af46.3",
+          "reasons": {
+            "hook_strength": 3.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9655172413793104,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_7db3c399af46.1"
+        },
+        {
+          "a": "candidate.live_7db3c399af46.2",
+          "b": "candidate.live_7db3c399af46.3",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9090909090909091,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_7db3c399af46.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_7db3c399af46.1": 2,
+        "candidate.live_7db3c399af46.2": 1,
+        "candidate.live_7db3c399af46.3": 0
+      }
+    },
+    "winner": "candidate.live_7db3c399af46.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.a84726c882d89807",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_26c882d89807.1",
+          "b": "candidate.live_26c882d89807.2",
+          "reasons": {
+            "hook_strength": -7.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8823529411764706,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_26c882d89807.2"
+        },
+        {
+          "a": "candidate.live_26c882d89807.1",
+          "b": "candidate.live_26c882d89807.3",
+          "reasons": {
+            "hook_strength": -8.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.875,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_26c882d89807.3"
+        },
+        {
+          "a": "candidate.live_26c882d89807.2",
+          "b": "candidate.live_26c882d89807.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5294117647058824,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_26c882d89807.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_26c882d89807.1": 0,
+        "candidate.live_26c882d89807.2": 1,
+        "candidate.live_26c882d89807.3": 2
+      }
+    },
+    "winner": "candidate.live_26c882d89807.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.3f5b0e51db847775",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_0e51db847775.1",
+          "b": "candidate.live_0e51db847775.2",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9090909090909091,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_0e51db847775.1"
+        },
+        {
+          "a": "candidate.live_0e51db847775.1",
+          "b": "candidate.live_0e51db847775.3",
+          "reasons": {
+            "hook_strength": 0.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_0e51db847775.1"
+        },
+        {
+          "a": "candidate.live_0e51db847775.2",
+          "b": "candidate.live_0e51db847775.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_0e51db847775.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_0e51db847775.1": 2,
+        "candidate.live_0e51db847775.2": 1,
+        "candidate.live_0e51db847775.3": 0
+      }
+    },
+    "winner": "candidate.live_0e51db847775.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.81eb3f1cc1f32cb1",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_3f1cc1f32cb1.1",
+          "b": "candidate.live_3f1cc1f32cb1.2",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9090909090909091,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3f1cc1f32cb1.1"
+        },
+        {
+          "a": "candidate.live_3f1cc1f32cb1.1",
+          "b": "candidate.live_3f1cc1f32cb1.3",
+          "reasons": {
+            "hook_strength": 5.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3f1cc1f32cb1.1"
+        },
+        {
+          "a": "candidate.live_3f1cc1f32cb1.2",
+          "b": "candidate.live_3f1cc1f32cb1.3",
+          "reasons": {
+            "hook_strength": 4.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_3f1cc1f32cb1.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_3f1cc1f32cb1.1": 2,
+        "candidate.live_3f1cc1f32cb1.2": 1,
+        "candidate.live_3f1cc1f32cb1.3": 0
+      }
+    },
+    "winner": "candidate.live_3f1cc1f32cb1.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.c854a5a23225ba9a",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_a5a23225ba9a.1",
+          "b": "candidate.live_a5a23225ba9a.2",
+          "reasons": {
+            "hook_strength": -10.875,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9024390243902439,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_a5a23225ba9a.2"
+        },
+        {
+          "a": "candidate.live_a5a23225ba9a.1",
+          "b": "candidate.live_a5a23225ba9a.3",
+          "reasons": {
+            "hook_strength": -11.625,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_a5a23225ba9a.3"
+        },
+        {
+          "a": "candidate.live_a5a23225ba9a.2",
+          "b": "candidate.live_a5a23225ba9a.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.3913043478260869,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_a5a23225ba9a.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_a5a23225ba9a.1": 0,
+        "candidate.live_a5a23225ba9a.2": 1,
+        "candidate.live_a5a23225ba9a.3": 2
+      }
+    },
+    "winner": "candidate.live_a5a23225ba9a.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.10bc8a7577849722",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_8a7577849722.1",
+          "b": "candidate.live_8a7577849722.2",
+          "reasons": {
+            "hook_strength": 0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.9090909090909091,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_8a7577849722.1"
+        },
+        {
+          "a": "candidate.live_8a7577849722.1",
+          "b": "candidate.live_8a7577849722.3",
+          "reasons": {
+            "hook_strength": -1.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_8a7577849722.3"
+        },
+        {
+          "a": "candidate.live_8a7577849722.2",
+          "b": "candidate.live_8a7577849722.3",
+          "reasons": {
+            "hook_strength": -2.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_8a7577849722.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_8a7577849722.1": 1,
+        "candidate.live_8a7577849722.2": 0,
+        "candidate.live_8a7577849722.3": 2
+      }
+    },
+    "winner": "candidate.live_8a7577849722.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.e9ca6f4807459543",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_6f4807459543.1",
+          "b": "candidate.live_6f4807459543.2",
+          "reasons": {
+            "hook_strength": -1.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6842105263157895,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_6f4807459543.2"
+        },
+        {
+          "a": "candidate.live_6f4807459543.1",
+          "b": "candidate.live_6f4807459543.3",
+          "reasons": {
+            "hook_strength": -0.75,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6666666666666667,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_6f4807459543.3"
+        },
+        {
+          "a": "candidate.live_6f4807459543.2",
+          "b": "candidate.live_6f4807459543.3",
+          "reasons": {
+            "hook_strength": 0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.6,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_6f4807459543.2"
+        }
+      ],
+      "wins": {
+        "candidate.live_6f4807459543.1": 0,
+        "candidate.live_6f4807459543.2": 2,
+        "candidate.live_6f4807459543.3": 1
+      }
+    },
+    "winner": "candidate.live_6f4807459543.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.d5fab33306d231c8",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_b33306d231c8.1",
+          "b": "candidate.live_b33306d231c8.2",
+          "reasons": {
+            "hook_strength": 0.375,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8181818181818181,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_b33306d231c8.1"
+        },
+        {
+          "a": "candidate.live_b33306d231c8.1",
+          "b": "candidate.live_b33306d231c8.3",
+          "reasons": {
+            "hook_strength": -7.125,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8235294117647058,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_b33306d231c8.3"
+        },
+        {
+          "a": "candidate.live_b33306d231c8.2",
+          "b": "candidate.live_b33306d231c8.3",
+          "reasons": {
+            "hook_strength": -7.5,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.8823529411764706,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_b33306d231c8.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_b33306d231c8.1": 1,
+        "candidate.live_b33306d231c8.2": 0,
+        "candidate.live_b33306d231c8.3": 2
+      }
+    },
+    "winner": "candidate.live_b33306d231c8.1"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.cab0988010c8799b",
+    "tournament": {
+      "comparisons": [
+        {
+          "a": "candidate.live_988010c8799b.1",
+          "b": "candidate.live_988010c8799b.2",
+          "reasons": {
+            "hook_strength": 2.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_988010c8799b.1"
+        },
+        {
+          "a": "candidate.live_988010c8799b.1",
+          "b": "candidate.live_988010c8799b.3",
+          "reasons": {
+            "hook_strength": 0.0,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 1.0,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_988010c8799b.1"
+        },
+        {
+          "a": "candidate.live_988010c8799b.2",
+          "b": "candidate.live_988010c8799b.3",
+          "reasons": {
+            "hook_strength": -2.25,
+            "math_confidence": 0.0,
+            "production_complexity": 0.0,
+            "proof_simplicity": 0.0,
+            "sibling_novelty": 0.5238095238095238,
+            "visual_clarity": 0.0
+          },
+          "winner": "candidate.live_988010c8799b.3"
+        }
+      ],
+      "wins": {
+        "candidate.live_988010c8799b.1": 2,
+        "candidate.live_988010c8799b.2": 0,
+        "candidate.live_988010c8799b.3": 1
+      }
+    },
+    "winner": "candidate.live_988010c8799b.1"
+  }
+]

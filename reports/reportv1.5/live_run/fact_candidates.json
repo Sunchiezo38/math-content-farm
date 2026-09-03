@@ -1,0 +1,1862 @@
+[
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "d58fc491cb74f27de75fa838407ec6318fea40a604e7d6bb65f4e4812095a3bf",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.670f3d12d1c84814",
+        "support_text": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base of natural logarithms, i {\\displaystyle i} is the imaginary unit, which by definition satisfies i 2 = − 1 {\\displaystyle i^{2}=-1} , and π {\\displaystyle \\pi } is pi, the ratio of the circumference of a circle to its dia"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.670f3d12d1c84814.0",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "in mathematics euler s identity also known as euler s equation is the equality e i π 1 0 displaystyle e i pi 1 0 where e displaystyle e is euler s number the base of natural logarithms i displaystyle i is the imaginary unit which by definition satisfies i 2 1 displaystyle i 2 1 and π displaystyle pi is pi the ratio of the circumference of a circle to its diameter",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.670f3d12d1c84814"
+    ],
+    "statement": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base of natural logarithms, i {\\displaystyle i} is the imaginary unit, which by definition satisfies i 2 = − 1 {\\displaystyle i^{2}=-1} , and π {\\displaystyle \\pi } is pi, the ratio of the circumference of a circle to its diameter",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "3484f4b4accaf20bf6e7bef47b8ca0d7c9f8c203d9eb0322ac59b1db2752dacd",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.767c9a08abd3e4ba",
+        "support_text": "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics. The testimonies of mathematicians indicate that various aspects of mathematics—including results, formulae, proofs and theories—can trigger subjective responses similar to the beauty of art, music, or nature. The pleasure in this experience can serve as a motivation for doing mathematics, an"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.767c9a08abd3e4ba.1",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.767c9a08abd3e4ba"
+    ],
+    "statement": "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "75982db7b568677cd0d74af0f4c102049a96031aebbae5feeba5bbc65de8518e",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.b634a67c5876bd94",
+        "support_text": "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis. The original Agda system was developed at Chalmers by Catarina Coquand in 1999. The current version, originally named Agda 2, is a full rewrite, which should be considered a new language that shares a name and tradition"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.b634a67c5876bd94.2",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "agda is a dependently typed functional programming language originally developed by ulf norell at chalmers university of technology with implementation described in his phd thesis",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.b634a67c5876bd94"
+    ],
+    "statement": "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "2ce1fbd5f7626e270272cd9e41d3e3a3358a6224ee45883b79a38953555f25d4",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.7b345c2b743082f3",
+        "support_text": "Lean is a proof assistant and a functional programming language. It is based on the calculus of constructions with inductive types (specifically, the Calculus of Inductive Constructions), the foundational type theory developed with the Coq theorem prover, which was renamed to Rocq in 2024. It is a free and open-source software project hosted on GitHub. Development is currently supported by the non"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.7b345c2b743082f3.3",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "lean is a proof assistant and a functional programming language",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.7b345c2b743082f3"
+    ],
+    "statement": "Lean is a proof assistant and a functional programming language",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "61c8bc057300da82cc261d4083e079b6e6e7fafbd418b19f70d8ec9023996051",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.dbcc1bbdb736c351",
+        "support_text": "In geometry, a mylar balloon is a surface of revolution. While a sphere is the surface that encloses a maximal volume for a given surface area, the mylar balloon instead maximizes volume for a given generatrix arc length. It resembles a slightly flattened sphere. The shape is approximately realized by inflating a physical balloon made of two circular sheets of flexible, inelastic material - the ep"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.dbcc1bbdb736c351.4",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "in geometry a mylar balloon is a surface of revolution",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.dbcc1bbdb736c351"
+    ],
+    "statement": "In geometry, a mylar balloon is a surface of revolution",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "1b8f3a7bc4a993b85407416221cce4eefb84c7546481d81e30ea75ec0386bfe4",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.f1dfe78a35a7f6ae",
+        "support_text": "In mathematics, when a mathematical phenomenon runs counter to some intuition, then the phenomenon is sometimes called pathological. On the other hand, if a phenomenon does not run counter to intuition, it is sometimes called well-behaved or nice. These terms are sometimes useful in mathematical research and teaching, but there is no strict mathematical definition of pathological or well-behaved."
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.f1dfe78a35a7f6ae.5",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "in mathematics when a mathematical phenomenon runs counter to some intuition then the phenomenon is sometimes called pathological",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.f1dfe78a35a7f6ae"
+    ],
+    "statement": "In mathematics, when a mathematical phenomenon runs counter to some intuition, then the phenomenon is sometimes called pathological",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "abd97c76db635dc62dffa69b10ea9d1ddfb7ce0aad4036286999e0a2a80518bd",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.1932e0aa7e79c835",
+        "support_text": "This list includes well known paradoxes, grouped thematically. The grouping is approximate, as paradoxes may fit into more than one category. These paradoxes may be due to fallacious reasoning (falsidical), or an unintuitive solution (veridical). The term paradox is often used to describe a counter-intuitive result. However, some of these paradoxes qualify to fit into the mainstream viewpoint of a"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.1932e0aa7e79c835.6",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "this list includes well known paradoxes grouped thematically",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.1932e0aa7e79c835"
+    ],
+    "statement": "This list includes well known paradoxes, grouped thematically",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "fdcf83f405c835cfdc650c228faf7f3920ffc2193623816c4c7c1220296b6009",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.c2e3fe476af480e5",
+        "support_text": "Zeno's paradoxes are a series of philosophical arguments presented by the ancient Greek philosopher Zeno of Elea (c. 490–430 BC), primarily known through the works of Plato, Aristotle, and later commentators like Simplicius of Cilicia. Zeno devised these paradoxes to support his teacher Parmenides's philosophy of monism, which posits that despite people's sensory experiences, reality is singular a"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.c2e3fe476af480e5.7",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "zeno s paradoxes are a series of philosophical arguments presented by the ancient greek philosopher zeno of elea c",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.c2e3fe476af480e5"
+    ],
+    "statement": "Zeno's paradoxes are a series of philosophical arguments presented by the ancient Greek philosopher Zeno of Elea (c",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "bee14f80e7b7c5d7de005bd8a80ae7a0e74a63bef93055af01845deaf5962da3",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.0a32f15cc2e03a1c",
+        "support_text": "The Gale–Ryser theorem is a result in graph theory and combinatorial matrix theory, two branches of combinatorics. It provides one of two known approaches to solving the bipartite realization problem, i.e. it gives a necessary and sufficient condition for two finite sequences of natural numbers to be the degree sequence of a labeled simple bipartite graph; a sequence obeying these conditions is ca"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.0a32f15cc2e03a1c.8",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "the gale ryser theorem is a result in graph theory and combinatorial matrix theory two branches of combinatorics",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.0a32f15cc2e03a1c"
+    ],
+    "statement": "The Gale–Ryser theorem is a result in graph theory and combinatorial matrix theory, two branches of combinatorics",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "7ac63d93572793269d46c1f43a78b0dfa58c9564d720fdc5125eef72a2e38420",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.c5eb3b9f6d75c4d6",
+        "support_text": "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial. According to the theorem, the power ⁠ ( x + y ) n {\\displaystyle \\textstyle (x+y)^{n}} ⁠ expands into a polynomial with terms of the form ⁠ a x k y m {\\displaystyle \\textstyle ax^{k}y^{m}} ⁠, where the exponents ⁠ k {\\displaystyle k} ⁠ and ⁠ m {\\displaystyle m} ⁠ are nonne"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.c5eb3b9f6d75c4d6.9",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "in elementary algebra the binomial theorem or binomial expansion describes the algebraic expansion of powers of a binomial",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.c5eb3b9f6d75c4d6"
+    ],
+    "statement": "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "71eba615bf670e4d07a6b2143a5a80dc8acbc581ce2c10a1dd3fc3121bd82b39",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.e0ce3b0b1ee25fa1",
+        "support_text": "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplication of integers. They work similarly to integer addition and multiplication, except that multiplication in a ring does not need to be commutative. Ring elements may be numbers such as integers or complex numbers, but t"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.e0ce3b0b1ee25fa1.10",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "in mathematics a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplication of integers",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.e0ce3b0b1ee25fa1"
+    ],
+    "statement": "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplication of integers",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "a4afefeec5e4577a296037b9b68b38930ca6b2c82bc2c25942428fdf14a0a8c3",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.64b5d1fc22ef595b",
+        "support_text": "In mathematics, specifically in category theory, F-algebras generalize the notion of algebraic structure. Rewriting the algebraic laws in terms of morphisms eliminates all references to quantified elements from the axioms, and these algebraic laws may then be glued together in terms of a single functor F, the signature. F-algebras can also be used to represent data structures used in programming, "
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.64b5d1fc22ef595b.11",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "in mathematics specifically in category theory f algebras generalize the notion of algebraic structure",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.64b5d1fc22ef595b"
+    ],
+    "statement": "In mathematics, specifically in category theory, F-algebras generalize the notion of algebraic structure",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "aa0dc5b509e59fe36dab473c970b56798e454e979163962fd412689213d8f4c3",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.3ca73ee7828e0d1f",
+        "support_text": "Mathematical phenomena can be understood and explored via visualization. Classically, this consisted of two-dimensional drawings or building three-dimensional models (particularly plaster models in the 19th and early 20th century). In contrast, today it most frequently consists of using computers or calculators to make static two- or three-dimensional drawings, animations, or interactive programs."
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.3ca73ee7828e0d1f.12",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "mathematical phenomena can be understood and explored via visualization",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.3ca73ee7828e0d1f"
+    ],
+    "statement": "Mathematical phenomena can be understood and explored via visualization",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "21c7132bcb3fb504e37b54d3d8daded58e0e3ea70b546354535bd3ba80a2e8f9",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.52cac2e7441308ea",
+        "support_text": "List of mathematical art software"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.52cac2e7441308ea.13",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "list of mathematical art software",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.52cac2e7441308ea"
+    ],
+    "statement": "List of mathematical art software",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "531811535f5f1c9173af0ab03a4a4bf4f9a3ba5bbeab6e0dc2cc6141c359d7eb",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.9e1b593da1cf4f96",
+        "support_text": "In mathematics, a Cayley graph, also known as a Cayley color graph, Cayley diagram, group diagram, or color group, is a graph that encodes the abstract structure of a group. Its definition is suggested by Cayley's theorem (named after Arthur Cayley), and uses a specified set of generators for the group. It is a central tool in combinatorial and geometric group theory. The structure and symmetry of"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.9e1b593da1cf4f96.14",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "in mathematics a cayley graph also known as a cayley color graph cayley diagram group diagram or color group is a graph that encodes the abstract structure of a group",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.9e1b593da1cf4f96"
+    ],
+    "statement": "In mathematics, a Cayley graph, also known as a Cayley color graph, Cayley diagram, group diagram, or color group, is a graph that encodes the abstract structure of a group",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "61c611b80e08ddda049807fda014e154264b1497c965b1053642b8e81399aa9b",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.8630d72adee5a7cd",
+        "support_text": "In mathematics, Paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue. The Paley graphs form an infinite family of conference graphs, which yield an infinite family of symmetric conference matrices. Paley graphs allow graph-theoretic tools to be applied to the number theory of quadratic residues"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.8630d72adee5a7cd.15",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "in mathematics paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.8630d72adee5a7cd"
+    ],
+    "statement": "In mathematics, Paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "4c01545da98747bd4ee731cd352a9ca37b0b2cf7730fde4f9324e77c31a03644",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.9c9fc1a0f2046b1f",
+        "support_text": "In mathematics, a proof without words (or visual proof) is an illustration of an identity or mathematical statement which can be demonstrated as self-evident by a diagram without any accompanying explanatory text. Such proofs can be considered more elegant than formal or mathematically rigorous proofs due to their self-evident nature. When the diagram demonstrates a particular case of a general st"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.9c9fc1a0f2046b1f.16",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "in mathematics a proof without words or visual proof is an illustration of an identity or mathematical statement which can be demonstrated as self evident by a diagram without any accompanying explanatory text",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.9c9fc1a0f2046b1f"
+    ],
+    "statement": "In mathematics, a proof without words (or visual proof) is an illustration of an identity or mathematical statement which can be demonstrated as self-evident by a diagram without any accompanying explanatory text",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "0aae06a73046f2ecdf0bc434187e25a784414c7160856086c3553751cf75061e",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.053f6dc04bc43943",
+        "support_text": "The ouroboros () or uroboros () is an ancient symbol depicting a snake or dragon eating its own tail. The ouroboros entered Western tradition via ancient Egyptian iconography and the Greek magical tradition. It was adopted as a symbol in Gnosticism, Hermeticism, and alchemy."
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.053f6dc04bc43943.17",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "the ouroboros or uroboros is an ancient symbol depicting a snake or dragon eating its own tail",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.053f6dc04bc43943"
+    ],
+    "statement": "The ouroboros () or uroboros () is an ancient symbol depicting a snake or dragon eating its own tail",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "8f44e1e947dfd33ac1eef2f4d11982e55f3b0f12aaf9709d3a35241052a32348",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.6d5552af271c57ad",
+        "support_text": "In mathematics, a complex number is an element of a number system that extends the real numbers with a specific element denoted i, called the imaginary unit and satisfying the equation i 2 = − 1 {\\displaystyle i^{2}=-1} . Since no real number satisfies the above equation, i was called an imaginary number by René Descartes. Every complex number can be expressed in the form a + b i {\\displaystyle a+"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.6d5552af271c57ad.18",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "in mathematics a complex number is an element of a number system that extends the real numbers with a specific element denoted i called the imaginary unit and satisfying the equation i 2 1 displaystyle i 2 1",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.6d5552af271c57ad"
+    ],
+    "statement": "In mathematics, a complex number is an element of a number system that extends the real numbers with a specific element denoted i, called the imaginary unit and satisfying the equation i 2 = − 1 {\\displaystyle i^{2}=-1}",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "PRIMARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "c9796086c122c513c78c9c3e3299e34f9866de506f4d739bfed746def8dabb53",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.mediawiki.32cbc995ba76d957",
+        "support_text": "An imaginary number is the product of a real number and the imaginary unit i, which is defined by its property i2 = −1. The square of an imaginary number bi is −b2. For example, 5i is an imaginary number, and its square is −25. The number zero is considered to be both real and imaginary. Originally coined in the 17th century by René Descartes as a derogatory term and regarded as fictitious or usel"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.mediawiki.32cbc995ba76d957.19",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "an imaginary number is the product of a real number and the imaginary unit i which is defined by its property i2 1",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.mediawiki.32cbc995ba76d957"
+    ],
+    "statement": "An imaginary number is the product of a real number and the imaginary unit i, which is defined by its property i2 = −1",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "POPULARITY_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "5a598356322ac5e9f5cc85bef6fc5841da9794f7f0ebe3d96e36199ac03bf91c",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.wikimedia_pageviews.bc87adc71b392af1",
+        "support_text": "mathematical visualization"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.wikimedia_pageviews.bc87adc71b392af1.20",
+    "fact_type": "POPULARITY_SIGNAL",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "public interest signal for mathematical visualization",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.wikimedia_pageviews.bc87adc71b392af1"
+    ],
+    "statement": "Public interest signal for mathematical visualization",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "6d3d134158aa06bc7decf7b19b18fb4c126991e3277c99d3b92845de9c529ee9",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.504e72475d54cd13",
+        "support_text": "What do cones have to do with quadratics? Why is $2$ special?"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.504e72475d54cd13.21",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "what do cones have to do with quadratics why is 2 special",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.504e72475d54cd13"
+    ],
+    "statement": "What do cones have to do with quadratics? Why is $2$ special?",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "bf05378e0f4bf79f88fff7fdc573c6e424d20997e936f8298183dc08b05e158b",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.93bb6ef5ad619858",
+        "support_text": "Can Euler's identity be extended to quaternions?"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.93bb6ef5ad619858.22",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "can euler s identity be extended to quaternions",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.93bb6ef5ad619858"
+    ],
+    "statement": "Can Euler's identity be extended to quaternions?",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "0056658363efbc9bb13ea7a30eeb2a43dd486c18530322094003ede1acfd79d7",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.82342550f6d56d91",
+        "support_text": "A new pythagorean proof"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.82342550f6d56d91.23",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "a new pythagorean proof",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.82342550f6d56d91"
+    ],
+    "statement": "A new pythagorean proof",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "dbb786d34298a05b8e003434b956cb89885fc26189e024783badec60dc6a9ae7",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.b536fd731f025f2e",
+        "support_text": "How many \"prime\" rectangle tilings are there?"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.b536fd731f025f2e.24",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "how many prime rectangle tilings are there",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.b536fd731f025f2e"
+    ],
+    "statement": "How many \"prime\" rectangle tilings are there?",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "5ada24ca87abfdead027c74de84d4e185c01cca5735f326f7b9a300a1fdcb59e",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.94177bfd6a7e5dd0",
+        "support_text": "What's new in higher dimensions?"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.94177bfd6a7e5dd0.25",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "what s new in higher dimensions",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.94177bfd6a7e5dd0"
+    ],
+    "statement": "What's new in higher dimensions?",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "048d77a3afa4521e4dcf51d12b59156a8b0a1e3b71faf95b2a47869f922b6f3d",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.b28991a2bf424ec1",
+        "support_text": "Mathematics for the afterlife"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.b28991a2bf424ec1.26",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "mathematics for the afterlife",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.b28991a2bf424ec1"
+    ],
+    "statement": "Mathematics for the afterlife",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "316ea314fcdf0db6cd57f561f34d77803a7e4eb8e66b667508e022e2a33f027c",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.fcf77e09011678bd",
+        "support_text": "Which one result in mathematics has surprised you the most?"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.fcf77e09011678bd.27",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "which one result in mathematics has surprised you the most",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.fcf77e09011678bd"
+    ],
+    "statement": "Which one result in mathematics has surprised you the most?",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "d32f700cde3d0595f3d0e778291e5177259df0893982c4551c9e6a0f3966540b",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.3b077edb8ff3d66c",
+        "support_text": "How do we prove that something is unprovable?"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.3b077edb8ff3d66c.28",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "how do we prove that something is unprovable",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.3b077edb8ff3d66c"
+    ],
+    "statement": "How do we prove that something is unprovable?",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "cc07d59b51e324c0092826ad9afa1668d82184359f93322c2526830d9c2a4509",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.2d82d43ad8e6b7ea",
+        "support_text": "Stirling numbers and harmonic number identities"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "stirling numbers and harmonic number identities",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.2d82d43ad8e6b7ea"
+    ],
+    "statement": "Stirling numbers and harmonic number identities",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "a9f3b918e93210cc597f281b5096322caadddc8780631723b086a76408ac4986",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.12b1934df6b218a5",
+        "support_text": "the longest loop in a $n \\times n $ square grid"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.12b1934df6b218a5.30",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "the longest loop in a n times n square grid",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.12b1934df6b218a5"
+    ],
+    "statement": "the longest loop in a $n \\times n $ square grid",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "c5fb8e699f6ed0ab1eb910822ba9db5f9f3b75abf1a29edbeeb2a794a4eeb8d5",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.69d0b00b2823da4e",
+        "support_text": "Collection of surprising identities and equations."
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.69d0b00b2823da4e.31",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "collection of surprising identities and equations",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.69d0b00b2823da4e"
+    ],
+    "statement": "Collection of surprising identities and equations.",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "306e1348c1e86fb42431410b8cec1cd162fc4350f30624e5c4ed51fba5da9033",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.fd2aa66f6ea7434b",
+        "support_text": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.fd2aa66f6ea7434b.32",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "proof that det ab det a det b without explicit expression for det",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.fd2aa66f6ea7434b"
+    ],
+    "statement": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "e991a36d644158d6572c42639d91008bdabb774de38f779a89b9c83dad42c170",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.7fd7633b03b22c0e",
+        "support_text": "Visualizing the 4th dimension."
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.7fd7633b03b22c0e.33",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "visualizing the 4th dimension",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.7fd7633b03b22c0e"
+    ],
+    "statement": "Visualizing the 4th dimension.",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "58dcf63e902b091a87ac361e7d139d0a54a7b6ade4a6ed6f5c3f18b0993f4382",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.01f27f3fa0a2f197",
+        "support_text": "Interesting math-facts that are visually attractive"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.01f27f3fa0a2f197.34",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "interesting math facts that are visually attractive",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.01f27f3fa0a2f197"
+    ],
+    "statement": "Interesting math-facts that are visually attractive",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "2c56faf931e4b08b21c4e1fcc3e03396cbbbc1389fa5fc280c632f143f49fd2d",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.1601b073cb292a2c",
+        "support_text": "Examples of patterns that eventually fail"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.1601b073cb292a2c.35",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "examples of patterns that eventually fail",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.1601b073cb292a2c"
+    ],
+    "statement": "Examples of patterns that eventually fail",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "3e6a5563c2f019c56fe85237984dfcae777cf939527e1592657e8d9ceda71670",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.0856c568f7d4356e",
+        "support_text": "Fun but serious mathematics books to gift advanced undergraduates."
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.0856c568f7d4356e.36",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "fun but serious mathematics books to gift advanced undergraduates",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.0856c568f7d4356e"
+    ],
+    "statement": "Fun but serious mathematics books to gift advanced undergraduates.",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "a940c821b998845157629d3d59701115f5db5c3e63f6afb8c312d8927e82f842",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.a00e6fea75812350",
+        "support_text": "The Best of Dover Books (a.k.a the best cheap mathematical texts)"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.a00e6fea75812350.37",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "the best of dover books a k a the best cheap mathematical texts",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.a00e6fea75812350"
+    ],
+    "statement": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "d77f4309829b0426b47751bb9e17dfe4613e0872688a306ddb47bb9bb745e570",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.3284e66468ba3d45",
+        "support_text": "Intuition behind convex functions"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.3284e66468ba3d45.38",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "intuition behind convex functions",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.3284e66468ba3d45"
+    ],
+    "statement": "Intuition behind convex functions",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "AUDIENCE_SIGNAL"
+    ],
+    "confidence": 0.55,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "a174c83f2d4f7a73e0e1a688a8e2bd34dcdd5ce52107730377991636982e6fac",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.stackexchange_math.44476109ea2afaa5",
+        "support_text": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.stackexchange_math.44476109ea2afaa5.39",
+    "fact_type": "AUDIENCE_QUESTION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "integers n such that i i 1 i 2 cdots i n is real or pure imaginary",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.stackexchange_math.44476109ea2afaa5"
+    ],
+    "statement": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+    "verification_status": "UNSUPPORTED"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "f1c514c44423ef3c228993c4e0580aabb065d906588034a5f8b6dea6d8edeb53",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.3a0b1fa52e04520c",
+        "support_text": "Ramanujan’s “Most Beautiful Identity”"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.3a0b1fa52e04520c.40",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "ramanujan s most beautiful identity",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.3a0b1fa52e04520c"
+    ],
+    "statement": "Ramanujan’s “Most Beautiful Identity”",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "c48420c7425a455f0baab07638cbb7275a5932fec0581a5d478cafe54ba11223",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.20a77a9dcdb2b1f6",
+        "support_text": "Proofs of the \"Most Beautiful Identity\""
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.20a77a9dcdb2b1f6.41",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "proofs of the most beautiful identity",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.20a77a9dcdb2b1f6"
+    ],
+    "statement": "Proofs of the \"Most Beautiful Identity\"",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "ed1a3157b3fe0e599059406fdcc8ecd98d15f66e489d31aabe6ad954fe462520",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.635c9b06f2bfc99c",
+        "support_text": "This paper develops a forensic method for evaluating Qur'anic structure claims before they are accepted as evidence of coherence. The study begins from a methodological problem: claims about Qur'anic order, surah pairing, macro-structure, ring composition, transition logic, or thematic recurrence can appear persuasive when presented through beautiful diagrams or compressed summaries, yet those for"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.635c9b06f2bfc99c.42",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "this paper develops a forensic method for evaluating qur anic structure claims before they are accepted as evidence of coherence",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.635c9b06f2bfc99c"
+    ],
+    "statement": "This paper develops a forensic method for evaluating Qur'anic structure claims before they are accepted as evidence of coherence",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "c59cae1394e22d6c063c1f3829f34bf1262db506f2a35e241916015b7c20efe1",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.80b3d4ec7571ae2d",
+        "support_text": "The study of patterns is an integral part of the study of mathematics. As we teach mathematics, we must point out how to search for patterns and how patterns may aid us in problem solving. The following problem is one that combines patterns, ideas from number theory, and mathematical induction: “Prove that it is possible to pay, without requiring change, any whole number of rubles (greater than 7)"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.80b3d4ec7571ae2d.43",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "the study of patterns is an integral part of the study of mathematics",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.80b3d4ec7571ae2d"
+    ],
+    "statement": "The study of patterns is an integral part of the study of mathematics",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "30ce29f6c5bc6c92fd1d94d5d7c5bcbdd987ac841bb181d83b58711f14b167ae",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.524c09bf32ef4bd4",
+        "support_text": "Abstract We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion. Starting from the kinematic constraint and Newton’s second law, we derive an explicit expression for the acceleration of the load and show that it depends not only on the instantaneous geometry, but also on its rate of change. A central result is the exist"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.524c09bf32ef4bd4.44",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "abstract we investigate the dynamics of a variable geometry atwood machine in which the angle of the supporting rope evolves during the motion",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.524c09bf32ef4bd4"
+    ],
+    "statement": "Abstract We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "8dfb00f4aca5ef41a23849497c01de9cfd68a6ea133b43dc0e1082271b958903",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.ebe2b38911b737bd",
+        "support_text": "This chapter focuses on counterintuitive images and the mechanical arts. For much of their early prehistory, the relationship of composite figures, including animals, to humans was largely one of avoidance. They remained generally very rare and special kinds of animals, only occasionally seen, even by those few people who became experts in their patterns of behavior. All of this changed with the e"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.ebe2b38911b737bd.45",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "this chapter focuses on counterintuitive images and the mechanical arts",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.ebe2b38911b737bd"
+    ],
+    "statement": "This chapter focuses on counterintuitive images and the mechanical arts",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "84f4850d3e0270fdfa38524c27d77fbfc01aed1ca2e5854450e59265a24eb8d3",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.c28b375fabde9de1",
+        "support_text": "Thomson’s Lamp gives a simple example of a paradox of infinity. Different ways of resolving a paradox in general are considered, and in particular two resolutions of Thomson’s Lamp are considered. According to finitism, there can only be finitely many things, and according to causal finitism, there can only be finitely many causes impinging on an effect. It is argued that finitism fits poorly with"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.c28b375fabde9de1.46",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "thomson s lamp gives a simple example of a paradox of infinity",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.c28b375fabde9de1"
+    ],
+    "statement": "Thomson’s Lamp gives a simple example of a paradox of infinity",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "2fbac5c9e9c992553d69b8e70a352c6d9b40dac54dee9d33c92236e29d46cb15",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.48df283cd793fd21",
+        "support_text": "Ideas, Logic, and Paradox"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.48df283cd793fd21.47",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "ideas logic and paradox",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.48df283cd793fd21"
+    ],
+    "statement": "Ideas, Logic, and Paradox",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "36d60a36f58b1616076ce4cba982fee6c13b721ddef147079b5c437a30875ee7",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.16693a7149e4e0d4",
+        "support_text": "A Simple Proof of the Upper Bound Theorem"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.16693a7149e4e0d4.48",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "a simple proof of the upper bound theorem",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.16693a7149e4e0d4"
+    ],
+    "statement": "A Simple Proof of the Upper Bound Theorem",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "138bdd2c216424106346177b8e6a18ef6ee8e493fd1033d20c07c3cc5706e754",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.880b3fe37c2f2a4e",
+        "support_text": "A New Simple Proof of the Aztec Diamond Theorem"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.880b3fe37c2f2a4e.49",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "a new simple proof of the aztec diamond theorem",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.880b3fe37c2f2a4e"
+    ],
+    "statement": "A New Simple Proof of the Aztec Diamond Theorem",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "6a28046736552915fda654dc1c487d127089357a79a4e150c897f7242685d07d",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.4d76bcd4b2472394",
+        "support_text": "A surprising isomorphism"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.4d76bcd4b2472394.50",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "a surprising isomorphism",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.4d76bcd4b2472394"
+    ],
+    "statement": "A surprising isomorphism",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "ba716c14007326dfe1d3992ac6e1cde52b37497471d01b23d234e362691cd18f",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.4f48073d95e2dc7c",
+        "support_text": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.4f48073d95e2dc7c.51",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "the not so surprising longevity of identity politics contemporary challenges of the state society compact in central eastern europe",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.4f48073d95e2dc7c"
+    ],
+    "statement": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "23b50e008fbff02233dd82145ded28d132fd5c66cca7e5712d66469c8cc6df21",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.8f1e18312ebea552",
+        "support_text": "Volume Visualization"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.8f1e18312ebea552.52",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "volume visualization",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.8f1e18312ebea552"
+    ],
+    "statement": "Volume Visualization",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "0e68cb08bf423f6b00cb3505519f0ed6978a7014b98d5d19cb45b1698109f31f",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.daf89705e46cd886",
+        "support_text": "Visualization of Complex ODE Solutions"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.daf89705e46cd886.53",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "visualization of complex ode solutions",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.daf89705e46cd886"
+    ],
+    "statement": "Visualization of Complex ODE Solutions",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "84b4133e0d018d7111b3fc53b3c9d8ea5b85502465ef72a6e27df2d94955df06",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.281b8c0f87866da7",
+        "support_text": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.281b8c0f87866da7.54",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "additional literature for more interesting discussion on graph theory networks in sediment cascades",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.281b8c0f87866da7"
+    ],
+    "statement": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "1ba7d3face3392f91e7627b15101caea43532fc36c9fded03b017178d939e04f",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.d57747d9cdd2df01",
+        "support_text": "Abstract We present here three graphs, which are the smallest known ones of their kind: a cubic three‐connected planar nontraceable graph, a cubic three‐connected planar graph which is not homogeneously traceable, and a cubic one‐Hamiltonian graph which is not Hamiltonian connected."
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.d57747d9cdd2df01.55",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "abstract we present here three graphs which are the smallest known ones of their kind a cubic three connected planar nontraceable graph a cubic three connected planar graph which is not homogeneously traceable and a cubic one hamiltonian graph which is not hamiltonian connected",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.d57747d9cdd2df01"
+    ],
+    "statement": "Abstract We present here three graphs, which are the smallest known ones of their kind: a cubic three‐connected planar nontraceable graph, a cubic three‐connected planar graph which is not homogeneously traceable, and a cubic one‐Hamiltonian graph which is not Hamiltonian connected",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "a58d8300d319b16fdc99c52528880795d0d7c340805024b369ff88dad7491e31",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.658fb09f6a35d0ff",
+        "support_text": "Intuition and Logic"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.658fb09f6a35d0ff.56",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "intuition and logic",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.658fb09f6a35d0ff"
+    ],
+    "statement": "Intuition and Logic",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "71fefe028a33fc9f27c5e936494e8ef5d985578c978fb386c1eeefce1fbff453",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.5576826f8fd2e82c",
+        "support_text": "Figure 1: PULSCAR algorithm visual intuition."
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.5576826f8fd2e82c.57",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "figure 1 pulscar algorithm visual intuition",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.5576826f8fd2e82c"
+    ],
+    "statement": "Figure 1: PULSCAR algorithm visual intuition.",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "5f35896a13488777e7b26e24063ba666106e2ee49ecf2730fe9f121437080297",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.a23e6c6c1444838c",
+        "support_text": "Complex Numbers"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.a23e6c6c1444838c.58",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "complex numbers",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.a23e6c6c1444838c"
+    ],
+    "statement": "Complex Numbers",
+    "verification_status": "NEEDS_VERIFIER"
+  },
+  {
+    "authority_roles": [
+      "SECONDARY_REFERENCE"
+    ],
+    "confidence": 0.8,
+    "contradiction_group_id": null,
+    "evidence_spans": [
+      {
+        "evidence_hash": "d59fb84e96a16056101f07278a58d2425f55b607d1d39d8f7dd2e83d69ef732b",
+        "locator": "content_excerpt",
+        "schema_version": "1.0",
+        "source_document_id": "source.crossref.cabfcc6045c8d850",
+        "support_text": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces"
+      }
+    ],
+    "extraction_method": "deterministic_provider_extractor_v1",
+    "fact_id": "fact.source.crossref.cabfcc6045c8d850.59",
+    "fact_type": "DEFINITION",
+    "language": "en",
+    "math_expression_refs": [],
+    "normalized_statement": "rotation numbers of hamiltonian isotopies in complex projective spaces",
+    "notes": [
+      "Web source is not a mathematical verifier"
+    ],
+    "schema_version": "1.0",
+    "source_document_ids": [
+      "source.crossref.cabfcc6045c8d850"
+    ],
+    "statement": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces",
+    "verification_status": "NEEDS_VERIFIER"
+  }
+]

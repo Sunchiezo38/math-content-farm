@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.b28991a2bf424ec1.26"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Everything moves. What stays unchanged",
+  "math_claim": "Mathematics for the afterlife",
+  "novelty": "554240a3a932ca2be5294ab3bdebb26526a4f089046ec1e5ae36ead90bf3e9f9",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.b28991a2bf424ec1.26"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Mathematics for the afterlife behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Mathematics for the afterlife",
+    "novelty_signature": "554240a3a932ca2be5294ab3bdebb26526a4f089046ec1e5ae36ead90bf3e9f9",
+    "phenomenon_id": "phenomenon.live.7f06a4c401a4b5f3",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.b28991a2bf424ec1.26"
+    ],
+    "surprising_observation": "Mathematics for the afterlife",
+    "visual_mechanism": "Build and compare a 2D representation of Mathematics for the afterlife"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.b28991a2bf424ec1.26"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

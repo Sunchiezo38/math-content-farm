@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The finished result is Figure 1: PULSCAR algorithm visual intuition.. How was it built",
+  "math_claim": "Figure 1: PULSCAR algorithm visual intuition.",
+  "novelty": "441eaf364fb11d336ba08be82d9bfbe827c828cd6e547360145654d8b62f14dc",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Figure 1: PULSCAR algorithm visual intuition. behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Figure 1: PULSCAR algorithm visual intuition.",
+    "novelty_signature": "441eaf364fb11d336ba08be82d9bfbe827c828cd6e547360145654d8b62f14dc",
+    "phenomenon_id": "phenomenon.live.e9ca6f4807459543",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.5576826f8fd2e82c.57"
+    ],
+    "surprising_observation": "Figure 1: PULSCAR algorithm visual intuition.",
+    "visual_mechanism": "Build and compare a 2D representation of Figure 1: PULSCAR algorithm visual intuition."
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.5576826f8fd2e82c.57"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

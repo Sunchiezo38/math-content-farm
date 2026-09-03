@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The finished result is Thomson’s Lamp gives a simple example of a paradox of infinity. How",
+  "math_claim": "Thomson’s Lamp gives a simple example of a paradox of infinity",
+  "novelty": "e037de610418de622eff9d56798209e88611727fe4e08d5ece40f343b02a8532",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Infinity, Paradox, and Mathematics behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Infinity, Paradox, and Mathematics",
+    "novelty_signature": "e037de610418de622eff9d56798209e88611727fe4e08d5ece40f343b02a8532",
+    "phenomenon_id": "phenomenon.live.65fbe4375a12d033",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.c28b375fabde9de1.46"
+    ],
+    "surprising_observation": "Thomson’s Lamp gives a simple example of a paradox of infinity",
+    "visual_mechanism": "Build and compare a 2D representation of Infinity, Paradox, and Mathematics"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.c28b375fabde9de1.46"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

@@ -1,0 +1,42 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Proof without words (https://en.wikipedia.org/wiki/Proof_without_words)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Proof_without_words",
+  "content_excerpt": "In mathematics, a proof without words (or visual proof) is an illustration of an identity or mathematical statement which can be demonstrated as self-evident by a diagram without any accompanying explanatory text. Such proofs can be considered more elegant than formal or mathematically rigorous proofs due to their self-evident nature. When the diagram demonstrates a particular case of a general statement, to be a proof, it must be generalisable. A proof without words is not the same as a mathematical proof, because it omits the details of the logical argument it illustrates. However, it can provide valuable intuitions to the viewer that can help them formulate or better understand a true proof.",
+  "content_hash": "4946e16c671cbadf92e48625e5996bbf3f4a4fa40036c2a37558e9adc5bb5420",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "3c64e140aeaa5225e9495eed62b786ed8bd3f6bded054255428669443f449d26",
+  "retrieved_at": "2026-09-03T04:32:16.830115+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.9c9fc1a0f2046b1f.json",
+  "source_document_id": "source.mediawiki.9c9fc1a0f2046b1f",
+  "source_quality_flags": [],
+  "source_revision": "1330717914",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Proof_without_words",
+    "categories": [
+      "Category:Articles containing proofs",
+      "Category:Articles with short description",
+      "Category:Commons category link is on Wikidata",
+      "Category:Mathematical proofs",
+      "Category:Proof without words",
+      "Category:Short description matches Wikidata",
+      "Category:Visual thinking"
+    ],
+    "pageid": 18045517
+  },
+  "title": "Proof without words",
+  "updated_at": null
+}

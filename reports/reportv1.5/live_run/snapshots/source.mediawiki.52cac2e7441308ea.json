@@ -1,0 +1,45 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: List of mathematical art software (https://en.wikipedia.org/wiki/List_of_mathematical_art_software)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/List_of_mathematical_art_software",
+  "content_excerpt": "",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "52cac2e7441308ead3b59d486cd7ea11d825d84c483e4b62679da441986b0bbc",
+  "retrieved_at": "2026-09-03T04:32:11.792279+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.52cac2e7441308ea.json",
+  "source_document_id": "source.mediawiki.52cac2e7441308ea",
+  "source_quality_flags": [],
+  "source_revision": "1367640576",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/List_of_mathematical_art_software",
+    "categories": [
+      "Category:3D graphics art",
+      "Category:Algorithmic art",
+      "Category:Applied mathematics",
+      "Category:Articles with short description",
+      "Category:Computer art",
+      "Category:Digital art",
+      "Category:Fractal software",
+      "Category:Fractals",
+      "Category:Mathematics and art",
+      "Category:Pages using multiple image with auto scaled images"
+    ],
+    "pageid": 79729797
+  },
+  "title": "List of mathematical art software",
+  "updated_at": null
+}

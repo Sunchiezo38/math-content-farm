@@ -1,0 +1,37 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Mathematics for the afterlife (https://math.stackexchange.com/questions/3234012/mathematics-for-the-afterlife)"
+  },
+  "authority_role": "AUDIENCE_SIGNAL",
+  "authors": [],
+  "canonical_url": "https://math.stackexchange.com/questions/3234012/mathematics-for-the-afterlife",
+  "content_excerpt": "Mathematics for the afterlife",
+  "content_hash": "048d77a3afa4521e4dcf51d12b59156a8b0a1e3b71faf95b2a47869f922b6f3d",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://stackoverflow.com/help/licensing"
+  },
+  "provider_id": "stackexchange_math",
+  "published_at": null,
+  "response_hash": "fcadf2d63a6a817f87bee785348f909104b7baecdd824ad8d84b5c14aacd04e7",
+  "retrieved_at": "2026-09-03T04:32:29.826725+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.stackexchange_math.b28991a2bf424ec1.json",
+  "source_document_id": "source.stackexchange_math.b28991a2bf424ec1",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "STACK_EXCHANGE",
+  "structured_metadata": {
+    "answer_count": 1,
+    "score": 52,
+    "tags": [
+      "recreational-mathematics",
+      "big-list"
+    ]
+  },
+  "title": "Mathematics for the afterlife",
+  "updated_at": null
+}

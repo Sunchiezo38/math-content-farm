@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.93bb6ef5ad619858.22"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The finished result is Can Euler's identity be extended to quaternions",
+  "math_claim": "Can Euler's identity be extended to quaternions?",
+  "novelty": "3a83e18439271285a86ba8cde20af978c4c1fb1b255b0a33cf0a73b100b7f15a",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.93bb6ef5ad619858.22"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Can Euler's identity be extended to quaternions? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Can Euler's identity be extended to quaternions?",
+    "novelty_signature": "3a83e18439271285a86ba8cde20af978c4c1fb1b255b0a33cf0a73b100b7f15a",
+    "phenomenon_id": "phenomenon.live.5ae5dfc126656cad",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.93bb6ef5ad619858.22"
+    ],
+    "surprising_observation": "Can Euler's identity be extended to quaternions?",
+    "visual_mechanism": "Build and compare a 2D representation of Can Euler's identity be extended to quaternions?"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.93bb6ef5ad619858.22"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

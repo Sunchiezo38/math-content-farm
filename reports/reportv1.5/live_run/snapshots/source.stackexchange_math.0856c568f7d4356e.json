@@ -1,0 +1,38 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Fun but serious mathematics books to gift advanced undergraduates. (https://math.stackexchange.com/questions/264371/fun-but-serious-mathematics-books-to-gift-advanced-undergraduates)"
+  },
+  "authority_role": "AUDIENCE_SIGNAL",
+  "authors": [],
+  "canonical_url": "https://math.stackexchange.com/questions/264371/fun-but-serious-mathematics-books-to-gift-advanced-undergraduates",
+  "content_excerpt": "Fun but serious mathematics books to gift advanced undergraduates.",
+  "content_hash": "3e6a5563c2f019c56fe85237984dfcae777cf939527e1592657e8d9ceda71670",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://stackoverflow.com/help/licensing"
+  },
+  "provider_id": "stackexchange_math",
+  "published_at": null,
+  "response_hash": "665d6b917d66c7569faf81e4e09ba0da5fbe12e77b16f9024cea5ec3ab6e07ac",
+  "retrieved_at": "2026-09-03T04:32:33.709032+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.stackexchange_math.0856c568f7d4356e.json",
+  "source_document_id": "source.stackexchange_math.0856c568f7d4356e",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "STACK_EXCHANGE",
+  "structured_metadata": {
+    "answer_count": 40,
+    "score": 275,
+    "tags": [
+      "reference-request",
+      "soft-question",
+      "big-list"
+    ]
+  },
+  "title": "Fun but serious mathematics books to gift advanced undergraduates.",
+  "updated_at": null
+}

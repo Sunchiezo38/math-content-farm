@@ -1,0 +1,36 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Complex Numbers (https://doi.org/10.1007/978-0-85729-154-7_2)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [
+    "Vince"
+  ],
+  "canonical_url": "https://doi.org/10.1007/978-0-85729-154-7_2",
+  "content_excerpt": "",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "a23e6c6c1444838c5d22b86681db7af6d080f6650ad72048ada71fc2853b2be9",
+  "retrieved_at": "2026-09-03T04:32:51.454877+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.a23e6c6c1444838c.json",
+  "source_document_id": "source.crossref.a23e6c6c1444838c",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": "",
+    "authors": [
+      "Vince"
+    ]
+  },
+  "title": "Complex Numbers",
+  "updated_at": null
+}

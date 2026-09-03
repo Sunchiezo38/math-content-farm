@@ -1,0 +1,19 @@
+{
+  "accepted_phenomena": 59,
+  "concept_candidates": 177,
+  "contradictions": 0,
+  "deduplicated_documents": 60,
+  "discovery_queries": 10,
+  "fact_candidates": 60,
+  "fetched_documents": 60,
+  "full_render_ready": 0,
+  "grounded_facts": 60,
+  "hook_previews": 0,
+  "hooklab_ready": 0,
+  "mode": "replay",
+  "phenomenon_candidates": 59,
+  "production_pilots": 0,
+  "provider_failures": 19,
+  "research_packets": 59,
+  "search_results": null
+}

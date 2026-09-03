@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.3284e66468ba3d45.38"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Everything moves. What stays unchanged",
+  "math_claim": "Intuition behind convex functions",
+  "novelty": "ffa66590146f678c1ba32a234dcfc6f7d3c97fb9b23750c01a294fbb72402d76",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.3284e66468ba3d45.38"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Intuition behind convex functions behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Intuition behind convex functions",
+    "novelty_signature": "ffa66590146f678c1ba32a234dcfc6f7d3c97fb9b23750c01a294fbb72402d76",
+    "phenomenon_id": "phenomenon.live.692966039624d749",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.3284e66468ba3d45.38"
+    ],
+    "surprising_observation": "Intuition behind convex functions",
+    "visual_mechanism": "Build and compare a 2D representation of Intuition behind convex functions"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.3284e66468ba3d45.38"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

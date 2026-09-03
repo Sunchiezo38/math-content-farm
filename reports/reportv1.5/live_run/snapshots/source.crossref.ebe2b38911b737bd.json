@@ -1,0 +1,36 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Counterintuitive Images and the Mechanical Arts (https://doi.org/10.23943/princeton/9780691159041.003.0006)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [
+    "Wengrow"
+  ],
+  "canonical_url": "https://doi.org/10.23943/princeton/9780691159041.003.0006",
+  "content_excerpt": "This chapter focuses on counterintuitive images and the mechanical arts. For much of their early prehistory, the relationship of composite figures, including animals, to humans was largely one of avoidance. They remained generally very rare and special kinds of animals, only occasionally seen, even by those few people who became experts in their patterns of behavior. All of this changed with the emergence of a new and complex type of ecology, around 6,000 years ago. Urban and state-like societies offered a setting in which composites could, for the first time, thrive and multiply in significant numbers, leaving a clear and striking taphonomic imprint on the archaeological record. The chapter examines the processes through which composites spread among different regions and the frequency with which they moved across cultural frontiers. It also considers the relationship between the limited counterintuitiveness of these images and their cultural catchiness by describing a recent discove",
+  "content_hash": "223a56e60f13fb3dfdf3534237a4604cd5c403d59a09477d179d935f5a35ec8f",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "17a78c5ca74990254ca826e6d381592feecc27ebed41594a7db972d386795195",
+  "retrieved_at": "2026-09-03T04:32:44.448360+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.ebe2b38911b737bd.json",
+  "source_document_id": "source.crossref.ebe2b38911b737bd",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": " This chapter focuses on counterintuitive images and the mechanical arts. For much of their early prehistory, the relationship of composite figures, including animals, to humans was largely one of avoidance. They remained generally very rare and special kinds of animals, only occasionally seen, even by those few people who became experts in their patterns of behavior. All of this changed with the emergence of a new and complex type of ecology, around 6,000 years ago. Urban and state-like societies offered a setting in which composites could, for the first time, thrive and multiply in significant numbers, leaving a clear and striking taphonomic imprint on the archaeological record. The chapter examines the processes through which composites spread among different regions and the frequency with which they moved across cultural frontiers. It also considers the relationship between the limited counterintuitiveness of these images and their cultural catchiness by describing a recent discove",
+    "authors": [
+      "Wengrow"
+    ]
+  },
+  "title": "Counterintuitive Images and the Mechanical Arts",
+  "updated_at": null
+}

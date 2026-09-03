@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.1601b073cb292a2c.35"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The obvious answer is wrong: Why does Examples of patterns that eventually fail behave thi",
+  "math_claim": "Examples of patterns that eventually fail",
+  "novelty": "21ad6d7c8d4646440d119c3c42733848e66e34b44f24a7ce3dbb5819277a2afd",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.1601b073cb292a2c.35"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Examples of patterns that eventually fail behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Examples of patterns that eventually fail",
+    "novelty_signature": "21ad6d7c8d4646440d119c3c42733848e66e34b44f24a7ce3dbb5819277a2afd",
+    "phenomenon_id": "phenomenon.live.01b9793b347786fb",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.1601b073cb292a2c.35"
+    ],
+    "surprising_observation": "Examples of patterns that eventually fail",
+    "visual_mechanism": "Build and compare a 2D representation of Examples of patterns that eventually fail"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.1601b073cb292a2c.35"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

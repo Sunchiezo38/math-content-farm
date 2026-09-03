@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.fd2aa66f6ea7434b.32"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Predict the shape after the next move: Why does Proof that $\\det (AB) = \\det (A) \\det (B)$",
+  "math_claim": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+  "novelty": "a2dbac1d928ecc0bf7fa3cf3b75479363a7bd8bdc37948ee6fa2057ba9ee5e62",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.fd2aa66f6ea7434b.32"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$ behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "novelty_signature": "a2dbac1d928ecc0bf7fa3cf3b75479363a7bd8bdc37948ee6fa2057ba9ee5e62",
+    "phenomenon_id": "phenomenon.live.63c98f72df0fd08a",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.fd2aa66f6ea7434b.32"
+    ],
+    "surprising_observation": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "visual_mechanism": "Build and compare a 2D representation of Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.fd2aa66f6ea7434b.32"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

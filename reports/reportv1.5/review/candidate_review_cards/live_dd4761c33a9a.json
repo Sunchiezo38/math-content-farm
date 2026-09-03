@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "How close can repeated pieces get to This list includes well known paradoxes, grouped them",
+  "math_claim": "This list includes well known paradoxes, grouped thematically",
+  "novelty": "53d4b7dc80115b3c1d2b881eb0beaf0b6050c73fb5a843a69ef0203e15f0d6a8",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does List of paradoxes behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "List of paradoxes",
+    "novelty_signature": "53d4b7dc80115b3c1d2b881eb0beaf0b6050c73fb5a843a69ef0203e15f0d6a8",
+    "phenomenon_id": "phenomenon.live.170edd4761c33a9a",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.1932e0aa7e79c835.6"
+    ],
+    "surprising_observation": "This list includes well known paradoxes, grouped thematically",
+    "visual_mechanism": "Build and compare a 2D representation of List of paradoxes"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.1932e0aa7e79c835.6"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

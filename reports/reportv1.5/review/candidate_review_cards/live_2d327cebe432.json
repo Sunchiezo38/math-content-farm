@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.b536fd731f025f2e.24"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Everything moves. What stays unchanged",
+  "math_claim": "How many \"prime\" rectangle tilings are there?",
+  "novelty": "8a12b4729eefec8e210e603ac966ed41e61c410b33fa737ca4c01ee8cdfb94ac",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.b536fd731f025f2e.24"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does How many \"prime\" rectangle tilings are there? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "How many \"prime\" rectangle tilings are there?",
+    "novelty_signature": "8a12b4729eefec8e210e603ac966ed41e61c410b33fa737ca4c01ee8cdfb94ac",
+    "phenomenon_id": "phenomenon.live.d82f2d327cebe432",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.b536fd731f025f2e.24"
+    ],
+    "surprising_observation": "How many \"prime\" rectangle tilings are there?",
+    "visual_mechanism": "Build and compare a 2D representation of How many \"prime\" rectangle tilings are there?"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.b536fd731f025f2e.24"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Can one rearrangement prove This chapter focuses on counterintuitive images and the mechan",
+  "math_claim": "This chapter focuses on counterintuitive images and the mechanical arts",
+  "novelty": "ca51d17565d38b43067b4be0608ca8b65238caa6baa0846f8801a91e968356e2",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Counterintuitive Images and the Mechanical Arts behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Counterintuitive Images and the Mechanical Arts",
+    "novelty_signature": "ca51d17565d38b43067b4be0608ca8b65238caa6baa0846f8801a91e968356e2",
+    "phenomenon_id": "phenomenon.live.fd68f1083e99bf6b",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.ebe2b38911b737bd.45"
+    ],
+    "surprising_observation": "This chapter focuses on counterintuitive images and the mechanical arts",
+    "visual_mechanism": "Build and compare a 2D representation of Counterintuitive Images and the Mechanical Arts"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.ebe2b38911b737bd.45"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

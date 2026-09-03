@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "This picture appears to contradict Agda (programming language). What is hidden",
+  "math_claim": "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis",
+  "novelty": "1de4a78691fb6e78c3d9a427a825743b414dcbb82841469ae4c7fb3d306d7196",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Agda (programming language) behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Agda (programming language)",
+    "novelty_signature": "1de4a78691fb6e78c3d9a427a825743b414dcbb82841469ae4c7fb3d306d7196",
+    "phenomenon_id": "phenomenon.live.da8ac2b56664b4a7",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.b634a67c5876bd94.2"
+    ],
+    "surprising_observation": "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis",
+    "visual_mechanism": "Build and compare a 2D representation of Agda (programming language)"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.b634a67c5876bd94.2"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

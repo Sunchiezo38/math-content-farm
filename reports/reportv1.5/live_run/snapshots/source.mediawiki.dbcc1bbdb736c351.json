@@ -1,0 +1,45 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Mylar balloon (geometry) (https://en.wikipedia.org/wiki/Mylar_balloon_%28geometry%29)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Mylar_balloon_%28geometry%29",
+  "content_excerpt": "In geometry, a mylar balloon is a surface of revolution. While a sphere is the surface that encloses a maximal volume for a given surface area, the mylar balloon instead maximizes volume for a given generatrix arc length. It resembles a slightly flattened sphere. The shape is approximately realized by inflating a physical balloon made of two circular sheets of flexible, inelastic material - the eponymous example of which is a Mylar balloon. Perhaps counterintuitively, the surface area of the inflated balloon is less than the surface area of the circular sheets. This is due to physical crimping of the surface, which increases near the rim. \"Mylar balloon\" is the name for the figure given by W. Paulson, who first investigated the shape. The term was subsequently adopted by other writers. \"Mylar\" is a trademark of DuPont.",
+  "content_hash": "1031be3d1447bc18259804a8b4028e211557beeab10d437e839e3d1074e23fe7",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "d3cb6e958000d3564db2927196a33e9bc3bbe79ec5f499330a68ebd91b6d8a79",
+  "retrieved_at": "2026-09-03T04:31:58.669022+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.dbcc1bbdb736c351.json",
+  "source_document_id": "source.mediawiki.dbcc1bbdb736c351",
+  "source_quality_flags": [],
+  "source_revision": "1320450634",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Mylar_balloon_(geometry)",
+    "categories": [
+      "Category:All articles covered by WikiProject Wikify",
+      "Category:All articles lacking in-text citations",
+      "Category:All articles needing references cleanup",
+      "Category:Articles covered by WikiProject Wikify from October 2012",
+      "Category:Articles lacking in-text citations from October 2012",
+      "Category:Articles with multiple maintenance issues",
+      "Category:Articles with short description",
+      "Category:Short description matches Wikidata",
+      "Category:Surfaces",
+      "Category:Wikipedia references cleanup from October 2012"
+    ],
+    "pageid": 37294557
+  },
+  "title": "Mylar balloon (geometry)",
+  "updated_at": null
+}

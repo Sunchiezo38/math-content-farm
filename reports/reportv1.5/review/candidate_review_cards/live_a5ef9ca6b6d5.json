@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "What compact rule explains this growing pattern",
+  "math_claim": "In mathematics, when a mathematical phenomenon runs counter to some intuition, then the phenomenon is sometimes called pathological",
+  "novelty": "bad8af549ffd598b06710adb122484c8217eccc78d1ada044b7391366f5de731",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Pathological (mathematics) behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Pathological (mathematics)",
+    "novelty_signature": "bad8af549ffd598b06710adb122484c8217eccc78d1ada044b7391366f5de731",
+    "phenomenon_id": "phenomenon.live.b3e3a5ef9ca6b6d5",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.f1dfe78a35a7f6ae.5"
+    ],
+    "surprising_observation": "In mathematics, when a mathematical phenomenon runs counter to some intuition, then the phenomenon is sometimes called pathological",
+    "visual_mechanism": "Build and compare a 2D representation of Pathological (mathematics)"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.f1dfe78a35a7f6ae.5"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

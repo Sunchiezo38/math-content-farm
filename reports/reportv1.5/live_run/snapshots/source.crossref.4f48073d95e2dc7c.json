@@ -1,0 +1,36 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe (https://doi.org/10.4324/9781003271840-1)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [
+    "Agarin"
+  ],
+  "canonical_url": "https://doi.org/10.4324/9781003271840-1",
+  "content_excerpt": "",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "4f48073d95e2dc7ca6f6a1e6d86d9a8001e936cc2b6a63a671285d21c86e3a9f",
+  "retrieved_at": "2026-09-03T04:32:47.472988+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.4f48073d95e2dc7c.json",
+  "source_document_id": "source.crossref.4f48073d95e2dc7c",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": "",
+    "authors": [
+      "Agarin"
+    ]
+  },
+  "title": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+  "updated_at": null
+}

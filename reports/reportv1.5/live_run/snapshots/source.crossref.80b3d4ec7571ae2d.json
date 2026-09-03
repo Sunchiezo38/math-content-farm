@@ -1,0 +1,38 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: A Pattern in Number Theory: Example→ Generalization→ Proof (https://doi.org/10.5951/mt.64.7.0661)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [
+    "Duncan",
+    "Litwiller"
+  ],
+  "canonical_url": "https://doi.org/10.5951/mt.64.7.0661",
+  "content_excerpt": "The study of patterns is an integral part of the study of mathematics. As we teach mathematics, we must point out how to search for patterns and how patterns may aid us in problem solving. The following problem is one that combines patterns, ideas from number theory, and mathematical induction: “Prove that it is possible to pay, without requiring change, any whole number of rubles (greater than 7) with banknotes of value 3 rubles and 5 rubles” (Sominskii 1964, p. 19).",
+  "content_hash": "5766b6171d86ffca33b33868b4d0ffcd2316e2e3144b1945eb255f6f894c77d8",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "beeb4e20fb798f56b6239c188559990c3b89afe4b28b5ea6bc8502b3e616dab7",
+  "retrieved_at": "2026-09-03T04:32:43.397778+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.80b3d4ec7571ae2d.json",
+  "source_document_id": "source.crossref.80b3d4ec7571ae2d",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": " The study of patterns is an integral part of the study of mathematics. As we teach mathematics, we must point out how to search for patterns and how patterns may aid us in problem solving. The following problem is one that combines patterns, ideas from number theory, and mathematical induction: “Prove that it is possible to pay, without requiring change, any whole number of rubles (greater than 7) with banknotes of value 3 rubles and 5 rubles” (Sominskii 1964, p. 19). ",
+    "authors": [
+      "Duncan",
+      "Litwiller"
+    ]
+  },
+  "title": "A Pattern in Number Theory: Example→ Generalization→ Proof",
+  "updated_at": null
+}

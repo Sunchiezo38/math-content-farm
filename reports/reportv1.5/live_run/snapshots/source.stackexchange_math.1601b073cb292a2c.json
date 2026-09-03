@@ -1,0 +1,37 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Examples of patterns that eventually fail (https://math.stackexchange.com/questions/111440/examples-of-patterns-that-eventually-fail)"
+  },
+  "authority_role": "AUDIENCE_SIGNAL",
+  "authors": [],
+  "canonical_url": "https://math.stackexchange.com/questions/111440/examples-of-patterns-that-eventually-fail",
+  "content_excerpt": "Examples of patterns that eventually fail",
+  "content_hash": "2c56faf931e4b08b21c4e1fcc3e03396cbbbc1389fa5fc280c632f143f49fd2d",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://stackoverflow.com/help/licensing"
+  },
+  "provider_id": "stackexchange_math",
+  "published_at": null,
+  "response_hash": "a1cef661a368b663df894a49cb652d3afc3537287d4610c26f7bff75dd799762",
+  "retrieved_at": "2026-09-03T04:32:33.708030+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.stackexchange_math.1601b073cb292a2c.json",
+  "source_document_id": "source.stackexchange_math.1601b073cb292a2c",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "STACK_EXCHANGE",
+  "structured_metadata": {
+    "answer_count": 46,
+    "score": 645,
+    "tags": [
+      "big-list",
+      "examples-counterexamples"
+    ]
+  },
+  "title": "Examples of patterns that eventually fail",
+  "updated_at": null
+}

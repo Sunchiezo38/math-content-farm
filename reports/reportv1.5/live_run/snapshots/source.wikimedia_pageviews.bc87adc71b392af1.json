@@ -1,0 +1,34 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: mathematical visualization (https://en.wikipedia.org/wiki/mathematical_visualization)"
+  },
+  "authority_role": "POPULARITY_SIGNAL",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/mathematical_visualization",
+  "content_excerpt": "",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": false,
+    "license_name": "API metadata"
+  },
+  "provider_id": "wikimedia_pageviews",
+  "published_at": null,
+  "response_hash": "bc87adc71b392af10632006b594ea75840b69322ce6b227ce3d51c104e197620",
+  "retrieved_at": "2026-09-03T04:32:25.572962+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.wikimedia_pageviews.bc87adc71b392af1.json",
+  "source_document_id": "source.wikimedia_pageviews.bc87adc71b392af1",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "WIKIMEDIA_PAGEVIEWS",
+  "structured_metadata": {
+    "date_window": "2025-01-01/2025-12-31",
+    "page": "mathematical visualization",
+    "signal_name": "public_interest_signal",
+    "views": 74
+  },
+  "title": "mathematical visualization",
+  "updated_at": null
+}

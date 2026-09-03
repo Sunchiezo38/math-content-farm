@@ -1,0 +1,39 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Mathematical visualization (https://en.wikipedia.org/wiki/Mathematical_visualization)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Mathematical_visualization",
+  "content_excerpt": "Mathematical phenomena can be understood and explored via visualization. Classically, this consisted of two-dimensional drawings or building three-dimensional models (particularly plaster models in the 19th and early 20th century). In contrast, today it most frequently consists of using computers or calculators to make static two- or three-dimensional drawings, animations, or interactive programs. Writing software programs to visualize mathematics is an aspect of computational geometry.",
+  "content_hash": "d8be0f2b596b687c5bfc3fb9e5ff420c053cc0048e12cb2fd53c3b9d32a28e5d",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "b49b875e92d13190dabba2527c9662753ab046699435c7e90e3822f925ff62ed",
+  "retrieved_at": "2026-09-03T04:32:10.800077+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.3ca73ee7828e0d1f.json",
+  "source_document_id": "source.mediawiki.3ca73ee7828e0d1f",
+  "source_quality_flags": [],
+  "source_revision": "1355519735",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Mathematical_visualization",
+    "categories": [
+      "Category:All articles to be expanded",
+      "Category:Articles to be expanded from August 2020",
+      "Category:Geometry",
+      "Category:Visualization (graphics)"
+    ],
+    "pageid": 25948250
+  },
+  "title": "Mathematical visualization",
+  "updated_at": null
+}

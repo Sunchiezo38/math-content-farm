@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.69d0b00b2823da4e.31"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Which tiny local move forces Collection of surprising identities and equations.",
+  "math_claim": "Collection of surprising identities and equations.",
+  "novelty": "608cd59921f8a75943248b12df16bb50c5d6ad25380e70d9f76f6235a76a8f06",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.69d0b00b2823da4e.31"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Collection of surprising identities and equations. behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Collection of surprising identities and equations.",
+    "novelty_signature": "608cd59921f8a75943248b12df16bb50c5d6ad25380e70d9f76f6235a76a8f06",
+    "phenomenon_id": "phenomenon.live.d4a0d90d8feb0d66",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.69d0b00b2823da4e.31"
+    ],
+    "surprising_observation": "Collection of surprising identities and equations.",
+    "visual_mechanism": "Build and compare a 2D representation of Collection of surprising identities and equations."
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.69d0b00b2823da4e.31"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

@@ -1,0 +1,44 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The obvious answer is wrong: Why does A Pattern in Number Theory: Example→ Generalization→",
+  "math_claim": "The study of patterns is an integral part of the study of mathematics",
+  "novelty": "1326981d6a3759d09018c4c1cb3cf84501a0c671775c1ff2c07746e5aa4e28ac",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does A Pattern in Number Theory: Example→ Generalization→ Proof behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "A Pattern in Number Theory: Example→ Generalization→ Proof",
+    "novelty_signature": "1326981d6a3759d09018c4c1cb3cf84501a0c671775c1ff2c07746e5aa4e28ac",
+    "phenomenon_id": "phenomenon.live.27e11845aad3d60b",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.80b3d4ec7571ae2d.43"
+    ],
+    "surprising_observation": "The study of patterns is an integral part of the study of mathematics",
+    "visual_mechanism": "Build and compare a 2D representation of A Pattern in Number Theory: Example→ Generalization→ Proof"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.80b3d4ec7571ae2d.43"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

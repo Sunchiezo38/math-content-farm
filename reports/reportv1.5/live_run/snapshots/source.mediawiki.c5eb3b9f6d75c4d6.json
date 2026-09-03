@@ -1,0 +1,43 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Binomial theorem (https://en.wikipedia.org/wiki/Binomial_theorem)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Binomial_theorem",
+  "content_excerpt": "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial. According to the theorem, the power ⁠ ( x + y ) n {\\displaystyle \\textstyle (x+y)^{n}} ⁠ expands into a polynomial with terms of the form ⁠ a x k y m {\\displaystyle \\textstyle ax^{k}y^{m}} ⁠, where the exponents ⁠ k {\\displaystyle k} ⁠ and ⁠ m {\\displaystyle m} ⁠ are nonnegative integers satisfying ⁠ k + m = n {\\displaystyle k+m=n} ⁠ and the coefficient ⁠ a {\\displaystyle a} ⁠ of each term is a specific positive integer depending on ⁠ n {\\displaystyle n} ⁠ and ⁠ k {\\displaystyle k} ⁠. For example, for ⁠ n = 4 {\\displaystyle n=4} ⁠, ( x + y ) 4 = x 4 + 4 x 3 y + 6 x 2 y 2 + 4 x y 3 + y 4 . {\\displaystyle (x+y)^{4}=x^{4}+4x^{3}y+6x^{2}y^{2}+4xy^{3}+y^{4}.} The coefficient ⁠ a {\\displaystyle a} ⁠ in each term ⁠ a x k y m {\\displaystyle \\textstyle ax^{k}y^{m}} ⁠ is known as the binomial coefficient ⁠ ( n k ) {\\displaystyle {\\tbinom {n}{k}}} ⁠ or ⁠ ( n m ) {\\displaystyle {\\tbinom {n}{m}}} ⁠ (the two have the same value). These coefficients for varying ⁠ n {\\displaystyle n} ⁠ and ⁠ k {\\displaystyle k} ⁠ can be arranged to form Pascal's triangle. These numbers als",
+  "content_hash": "bc5237c3a1f3bb76405ea26d8930b0b03feb34a81f1f8a5a0db6599aff5b2734",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "56645220a7d1eb51020817fd6c62ca1bfb7995c8d991f7675eb4c79e548e2c49",
+  "retrieved_at": "2026-09-03T04:32:05.733712+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.c5eb3b9f6d75c4d6.json",
+  "source_document_id": "source.mediawiki.c5eb3b9f6d75c4d6",
+  "source_quality_flags": [],
+  "source_revision": "1371326208",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Binomial_theorem",
+    "categories": [
+      "Category:Articles containing proofs",
+      "Category:Articles with short description",
+      "Category:CS1 French-language sources (fr)",
+      "Category:Factorial and binomial topics",
+      "Category:Short description matches Wikidata",
+      "Category:Theorems about polynomials",
+      "Category:Webarchive template wayback links",
+      "Category:Wikipedia articles incorporating text from PlanetMath"
+    ],
+    "pageid": 4677
+  },
+  "title": "Binomial theorem",
+  "updated_at": null
+}

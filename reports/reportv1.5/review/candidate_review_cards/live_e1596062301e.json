@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.3b077edb8ff3d66c.28"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Predict the shape after the next move: Why does How do we prove that something is unprovab",
+  "math_claim": "How do we prove that something is unprovable?",
+  "novelty": "2103ab2750a5a40a7b9fee47ad2d59afede006ccc968c7917ed806579a5ababf",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.3b077edb8ff3d66c.28"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does How do we prove that something is unprovable? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "How do we prove that something is unprovable?",
+    "novelty_signature": "2103ab2750a5a40a7b9fee47ad2d59afede006ccc968c7917ed806579a5ababf",
+    "phenomenon_id": "phenomenon.live.acf4e1596062301e",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.3b077edb8ff3d66c.28"
+    ],
+    "surprising_observation": "How do we prove that something is unprovable?",
+    "visual_mechanism": "Build and compare a 2D representation of How do we prove that something is unprovable?"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.3b077edb8ff3d66c.28"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

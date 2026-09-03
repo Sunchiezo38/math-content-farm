@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.a00e6fea75812350.37"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The finished result is The Best of Dover Books (a.k.a the best cheap mathematical texts). ",
+  "math_claim": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+  "novelty": "dcdd8d74ca824a6c6d9a1bbc3137298990a838e82399de1f69cbace12d8f7c51",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.a00e6fea75812350.37"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does The Best of Dover Books (a.k.a the best cheap mathematical texts) behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+    "novelty_signature": "dcdd8d74ca824a6c6d9a1bbc3137298990a838e82399de1f69cbace12d8f7c51",
+    "phenomenon_id": "phenomenon.live.a4e0480121ee6ef6",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.a00e6fea75812350.37"
+    ],
+    "surprising_observation": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+    "visual_mechanism": "Build and compare a 2D representation of The Best of Dover Books (a.k.a the best cheap mathematical texts)"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.a00e6fea75812350.37"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

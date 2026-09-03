@@ -1,0 +1,1 @@
+PASS: bounded provider/snapshot pipeline; no secrets or downloaded execution.

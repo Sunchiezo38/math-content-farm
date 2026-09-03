@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Can one rearrangement prove Volume Visualization",
+  "math_claim": "Volume Visualization",
+  "novelty": "3e71b8cc9883f727d4cc24654c925f94245805d625e4e518f6f71237346f0597",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Volume Visualization behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Volume Visualization",
+    "novelty_signature": "3e71b8cc9883f727d4cc24654c925f94245805d625e4e518f6f71237346f0597",
+    "phenomenon_id": "phenomenon.live.a84726c882d89807",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.8f1e18312ebea552.52"
+    ],
+    "surprising_observation": "Volume Visualization",
+    "visual_mechanism": "Build and compare a 2D representation of Volume Visualization"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.8f1e18312ebea552.52"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

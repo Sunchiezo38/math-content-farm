@@ -1,0 +1,36 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Counterintuitive mass dependence in a variable-geometry Atwood machine (https://doi.org/10.1088/1361-6404/ae7b8c)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [
+    "Sakr"
+  ],
+  "canonical_url": "https://doi.org/10.1088/1361-6404/ae7b8c",
+  "content_excerpt": "Abstract We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion. Starting from the kinematic constraint and Newton’s second law, we derive an explicit expression for the acceleration of the load and show that it depends not only on the instantaneous geometry, but also on its rate of change. A central result is the existence of a counterintuitive regime in which increasing the driving mass leads to a reduction in the upward acceleration of the load. By distinguishing between partial and total derivatives with respect to the driving mass, we demonstrate that this effect cannot arise from the explicit mass dependence of the equations of motion. Instead, it originates from the trajectory dependence introduced by the evolving geometry. Numerical simulations reveal a well-defined region where this non-monotonic behavior occurs and allow the different contributions to be identified. The analysi",
+  "content_hash": "b648de78b7180a6c19991b2c36f5db0548626e2adf0d968f78ea1eda3afcf2d7",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "4e00900b574231a739277ebc7ab83ef320aae9f659f2c41b05d43fbe059ab77d",
+  "retrieved_at": "2026-09-03T04:32:44.447358+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.524c09bf32ef4bd4.json",
+  "source_document_id": "source.crossref.524c09bf32ef4bd4",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": " Abstract \n                   We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion. Starting from the kinematic constraint and Newton’s second law, we derive an explicit expression for the acceleration of the load and show that it depends not only on the instantaneous geometry, but also on its rate of change. A central result is the existence of a counterintuitive regime in which increasing the driving mass leads to a reduction in the upward acceleration of the load. By distinguishing between partial and total derivatives with respect to the driving mass, we demonstrate that this effect cannot arise from the explicit mass dependence of the equations of motion. Instead, it originates from the trajectory dependence introduced by the evolving geometry. Numerical simulations reveal a well-defined region where this non-monotonic behavior occurs and allow the different contributions to be identified. The analysi",
+    "authors": [
+      "Sakr"
+    ]
+  },
+  "title": "Counterintuitive mass dependence in a variable-geometry Atwood machine",
+  "updated_at": null
+}

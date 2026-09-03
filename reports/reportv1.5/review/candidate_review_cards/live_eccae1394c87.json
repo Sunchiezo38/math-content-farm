@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.44476109ea2afaa5.39"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Predict the shape after the next move: Why does Integers $n$ such that $i(i+1)(i+2) \\cdots",
+  "math_claim": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+  "novelty": "1ab44a7f35d44c8916183d8a95526845adefa0622221cccc54fb52e106de9147",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.44476109ea2afaa5.39"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+    "novelty_signature": "1ab44a7f35d44c8916183d8a95526845adefa0622221cccc54fb52e106de9147",
+    "phenomenon_id": "phenomenon.live.754ceccae1394c87",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.44476109ea2afaa5.39"
+    ],
+    "surprising_observation": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+    "visual_mechanism": "Build and compare a 2D representation of Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.44476109ea2afaa5.39"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

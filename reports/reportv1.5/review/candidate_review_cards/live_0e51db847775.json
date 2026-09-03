@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "What compact rule explains this growing pattern",
+  "math_claim": "Visualization of Complex ODE Solutions",
+  "novelty": "11fd5a2bd59a2d01b2a2a0d56e2f6bcdfe55975692f0b18cbc86e08005448c55",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Visualization of Complex ODE Solutions behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Visualization of Complex ODE Solutions",
+    "novelty_signature": "11fd5a2bd59a2d01b2a2a0d56e2f6bcdfe55975692f0b18cbc86e08005448c55",
+    "phenomenon_id": "phenomenon.live.3f5b0e51db847775",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.daf89705e46cd886.53"
+    ],
+    "surprising_observation": "Visualization of Complex ODE Solutions",
+    "visual_mechanism": "Build and compare a 2D representation of Visualization of Complex ODE Solutions"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.daf89705e46cd886.53"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

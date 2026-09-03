@@ -1,0 +1,135 @@
+{
+  "authority_roles": {
+    "AUDIENCE_SIGNAL": 19,
+    "POPULARITY_SIGNAL": 1,
+    "PRIMARY_REFERENCE": 20,
+    "SECONDARY_REFERENCE": 20
+  },
+  "provider_failures": [
+    {
+      "code": "PROVIDER_UNAVAILABLE",
+      "message": "HTTP 404",
+      "provider_id": "wikimedia_pageviews",
+      "stage": "fetch"
+    },
+    {
+      "code": "PROVIDER_UNAVAILABLE",
+      "message": "HTTP 404",
+      "provider_id": "wikimedia_pageviews",
+      "stage": "fetch"
+    },
+    {
+      "code": "PROVIDER_UNAVAILABLE",
+      "message": "HTTP 404",
+      "provider_id": "wikimedia_pageviews",
+      "stage": "fetch"
+    },
+    {
+      "code": "PROVIDER_UNAVAILABLE",
+      "message": "HTTP 404",
+      "provider_id": "wikimedia_pageviews",
+      "stage": "fetch"
+    },
+    {
+      "code": "PROVIDER_UNAVAILABLE",
+      "message": "HTTP 404",
+      "provider_id": "wikimedia_pageviews",
+      "stage": "fetch"
+    },
+    {
+      "code": "PROVIDER_UNAVAILABLE",
+      "message": "HTTP 404",
+      "provider_id": "wikimedia_pageviews",
+      "stage": "fetch"
+    },
+    {
+      "code": "PROVIDER_UNAVAILABLE",
+      "message": "HTTP 404",
+      "provider_id": "wikimedia_pageviews",
+      "stage": "fetch"
+    },
+    {
+      "code": "PROVIDER_UNAVAILABLE",
+      "message": "HTTP 404",
+      "provider_id": "wikimedia_pageviews",
+      "stage": "fetch"
+    },
+    {
+      "code": "PROVIDER_UNAVAILABLE",
+      "message": "HTTP 404",
+      "provider_id": "wikimedia_pageviews",
+      "stage": "fetch"
+    },
+    {
+      "code": "INVALID_RESPONSE",
+      "message": "provider did not return JSON",
+      "provider_id": "arxiv",
+      "stage": "search"
+    },
+    {
+      "code": "INVALID_RESPONSE",
+      "message": "provider did not return JSON",
+      "provider_id": "arxiv",
+      "stage": "search"
+    },
+    {
+      "code": "INVALID_RESPONSE",
+      "message": "provider did not return JSON",
+      "provider_id": "arxiv",
+      "stage": "search"
+    },
+    {
+      "code": "INVALID_RESPONSE",
+      "message": "provider did not return JSON",
+      "provider_id": "arxiv",
+      "stage": "search"
+    },
+    {
+      "code": "INVALID_RESPONSE",
+      "message": "provider did not return JSON",
+      "provider_id": "arxiv",
+      "stage": "search"
+    },
+    {
+      "code": "INVALID_RESPONSE",
+      "message": "provider did not return JSON",
+      "provider_id": "arxiv",
+      "stage": "search"
+    },
+    {
+      "code": "INVALID_RESPONSE",
+      "message": "provider did not return JSON",
+      "provider_id": "arxiv",
+      "stage": "search"
+    },
+    {
+      "code": "INVALID_RESPONSE",
+      "message": "provider did not return JSON",
+      "provider_id": "arxiv",
+      "stage": "search"
+    },
+    {
+      "code": "INVALID_RESPONSE",
+      "message": "provider did not return JSON",
+      "provider_id": "arxiv",
+      "stage": "search"
+    },
+    {
+      "code": "INVALID_RESPONSE",
+      "message": "provider did not return JSON",
+      "provider_id": "arxiv",
+      "stage": "search"
+    }
+  ],
+  "providers": {
+    "crossref": 20,
+    "mediawiki": 20,
+    "stackexchange_math": 19,
+    "wikimedia_pageviews": 1
+  },
+  "unique_domains": [
+    "doi.org",
+    "en.wikipedia.org",
+    "math.stackexchange.com"
+  ]
+}

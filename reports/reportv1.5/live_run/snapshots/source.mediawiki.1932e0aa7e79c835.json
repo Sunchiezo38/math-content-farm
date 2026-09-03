@@ -1,0 +1,45 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: List of paradoxes (https://en.wikipedia.org/wiki/List_of_paradoxes)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/List_of_paradoxes",
+  "content_excerpt": "This list includes well known paradoxes, grouped thematically. The grouping is approximate, as paradoxes may fit into more than one category. These paradoxes may be due to fallacious reasoning (falsidical), or an unintuitive solution (veridical). The term paradox is often used to describe a counter-intuitive result. However, some of these paradoxes qualify to fit into the mainstream viewpoint of a paradox, which is a self-contradictory result gained even while properly applying accepted ways of reasoning. These paradoxes, often called antinomy, point out genuine problems in our understanding of the ideas of truth and description.",
+  "content_hash": "aa69facf2da0dbba5fa0fdbf85dd93d4ab15aaa5a35c06a0ea50c361bad39244",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "17ccb7393d44fbfb5d06711284dcb4e37716edede7ecf9351f8a8165f96b25a7",
+  "retrieved_at": "2026-09-03T04:32:01.698145+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.1932e0aa7e79c835.json",
+  "source_document_id": "source.mediawiki.1932e0aa7e79c835",
+  "source_quality_flags": [],
+  "source_revision": "1368953294",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/List_of_paradoxes",
+    "categories": [
+      "Category:All articles containing potentially dated statements",
+      "Category:Articles containing potentially dated statements from 2010",
+      "Category:Articles containing video clips",
+      "Category:Articles with short description",
+      "Category:CS1 maint: url-status",
+      "Category:Dynamic lists",
+      "Category:Lists related to philosophical problems",
+      "Category:Paradoxes",
+      "Category:Short description is different from Wikidata",
+      "Category:Use dmy dates from February 2020"
+    ],
+    "pageid": 3575201
+  },
+  "title": "List of paradoxes",
+  "updated_at": null
+}

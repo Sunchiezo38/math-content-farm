@@ -1,0 +1,42 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Euler's identity (https://en.wikipedia.org/wiki/Euler%27s_identity)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Euler%27s_identity",
+  "content_excerpt": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base of natural logarithms, i {\\displaystyle i} is the imaginary unit, which by definition satisfies i 2 = − 1 {\\displaystyle i^{2}=-1} , and π {\\displaystyle \\pi } is pi, the ratio of the circumference of a circle to its diameter. Euler's identity is named after the Swiss mathematician Leonhard Euler. It is a special case of Euler's formula e i x = cos ⁡ x + i sin ⁡ x {\\displaystyle e^{ix}=\\cos x+i\\sin x} when evaluated for x = π {\\displaystyle x=\\pi } . Euler's identity is considered an exemplar of mathematical beauty, as it shows a profound connection between the most fundamental numbers in mathematics.",
+  "content_hash": "ce0b8ad6cbc800dcac090d817a50adc51deae076bc7fd1bcc990368a026db88f",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "6d9d56167384f601b5ee7e913918fd408698a1d9b99664c13cd8dea51188aa37",
+  "retrieved_at": "2026-09-03T04:31:52.625113+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.670f3d12d1c84814.json",
+  "source_document_id": "source.mediawiki.670f3d12d1c84814",
+  "source_quality_flags": [],
+  "source_revision": "1360768558",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Euler%27s_identity",
+    "categories": [
+      "Category:Articles with short description",
+      "Category:E (mathematical constant)",
+      "Category:Exponentials",
+      "Category:Leonhard Euler",
+      "Category:Mathematical identities",
+      "Category:Short description is different from Wikidata",
+      "Category:Theorems in complex analysis"
+    ],
+    "pageid": 46740
+  },
+  "title": "Euler's identity",
+  "updated_at": null
+}

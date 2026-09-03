@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.82342550f6d56d91.23"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Predict the shape after the next move: Why does A new pythagorean proof behave this way",
+  "math_claim": "A new pythagorean proof",
+  "novelty": "f99a32a5ecb1bb568927353c930eda9d777121dfb97d5b846201a2fb31080766",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.82342550f6d56d91.23"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does A new pythagorean proof behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "A new pythagorean proof",
+    "novelty_signature": "f99a32a5ecb1bb568927353c930eda9d777121dfb97d5b846201a2fb31080766",
+    "phenomenon_id": "phenomenon.live.384495ee87d51f6f",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.82342550f6d56d91.23"
+    ],
+    "surprising_observation": "A new pythagorean proof",
+    "visual_mechanism": "Build and compare a 2D representation of A new pythagorean proof"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.82342550f6d56d91.23"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

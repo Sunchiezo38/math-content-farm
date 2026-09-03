@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.94177bfd6a7e5dd0.25"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Everything moves. What stays unchanged",
+  "math_claim": "What's new in higher dimensions?",
+  "novelty": "0b2b25b596cd094aafe8a3409afb573f8fd7b7619428b5618ba4fb5eaba23a64",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.94177bfd6a7e5dd0.25"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does What's new in higher dimensions? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "What's new in higher dimensions?",
+    "novelty_signature": "0b2b25b596cd094aafe8a3409afb573f8fd7b7619428b5618ba4fb5eaba23a64",
+    "phenomenon_id": "phenomenon.live.a03d93a1793ac0ef",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.94177bfd6a7e5dd0.25"
+    ],
+    "surprising_observation": "What's new in higher dimensions?",
+    "visual_mechanism": "Build and compare a 2D representation of What's new in higher dimensions?"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.94177bfd6a7e5dd0.25"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

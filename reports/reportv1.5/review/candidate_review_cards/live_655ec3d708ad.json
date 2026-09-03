@@ -1,0 +1,44 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Predict the shape after the next move: Why does Mylar balloon (geometry) behave this way",
+  "math_claim": "In geometry, a mylar balloon is a surface of revolution",
+  "novelty": "256e7662349f0709ac63e6f94f7fffa0b12d9ea22adcb5d9f2b04eb7be4fb569",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Mylar balloon (geometry) behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Mylar balloon (geometry)",
+    "novelty_signature": "256e7662349f0709ac63e6f94f7fffa0b12d9ea22adcb5d9f2b04eb7be4fb569",
+    "phenomenon_id": "phenomenon.live.289c655ec3d708ad",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.dbcc1bbdb736c351.4"
+    ],
+    "surprising_observation": "In geometry, a mylar balloon is a surface of revolution",
+    "visual_mechanism": "Build and compare a 2D representation of Mylar balloon (geometry)"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.dbcc1bbdb736c351.4"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

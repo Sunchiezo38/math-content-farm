@@ -1,0 +1,45 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Mathematical beauty (https://en.wikipedia.org/wiki/Mathematical_beauty)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Mathematical_beauty",
+  "content_excerpt": "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics. The testimonies of mathematicians indicate that various aspects of mathematics—including results, formulae, proofs and theories—can trigger subjective responses similar to the beauty of art, music, or nature. The pleasure in this experience can serve as a motivation for doing mathematics, and some mathematicians, such as G.H. Hardy, have characterized mathematics as an art form that seeks beauty. Beauty in mathematics has been subject to examination by mathematicians themselves and by philosophers, psychologists, and neuroscientists. Understanding beauty in general can be difficult because it is a subjective response to sense-experience but is perceived as a property of an external object, and because it may be shaped by cultural influence or personal experience. Mathematical beauty presents additional problems, since the aesthetic response is evoked by abstract ideas which can be communicated symbolically, and which may only be available to a minority of people with mathematical ability and training. The appreciation of mathematics may also be less passive than (for example)",
+  "content_hash": "97eca6dbe16ff8e0e44ee0310849518235c4154aea54173126c6adb2b6abc246",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "b7cf4ea08bd7b51eeb763816becc8c6cfb149257690c6f1c56a233c997f1c6f9",
+  "retrieved_at": "2026-09-03T04:31:53.601931+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.767c9a08abd3e4ba.json",
+  "source_document_id": "source.mediawiki.767c9a08abd3e4ba",
+  "source_quality_flags": [],
+  "source_revision": "1370940363",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Mathematical_beauty",
+    "categories": [
+      "Category:Aesthetic beauty",
+      "Category:All articles needing additional references",
+      "Category:Articles needing additional references from September 2025",
+      "Category:Articles with short description",
+      "Category:CS1 errors: ISBN date",
+      "Category:Elementary mathematics",
+      "Category:Mathematical terminology",
+      "Category:Mathematics and art",
+      "Category:Philosophy of mathematics",
+      "Category:Short description is different from Wikidata"
+    ],
+    "pageid": 18974136
+  },
+  "title": "Mathematical beauty",
+  "updated_at": null
+}

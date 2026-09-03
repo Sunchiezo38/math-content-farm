@@ -1,0 +1,10 @@
+ M reports/reportv1.5/BRANCH_HEAD_SHA.txt
+ D reports/reportv1.5/README_FOR_REVIEW.txt
+ D reports/reportv1.5/REPORT.md
+ D reports/reportv1.5/git/changed_files.txt
+ D reports/reportv1.5/git/diff.patch
+ D reports/reportv1.5/git/diff_stat.txt
+ D reports/reportv1.5/git/log.txt
+ D reports/reportv1.5/git/status.txt
+ M reports/reportv1.5/qa/tests.txt
+ M tools/package_report_v15.py

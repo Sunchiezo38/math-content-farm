@@ -1,0 +1,44 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Everything moves. What stays unchanged",
+  "math_claim": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces",
+  "novelty": "cf2397b2323a147166a8b981dc5b7f94f836b329a18cda39a751e8b16ee29634",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces",
+    "novelty_signature": "cf2397b2323a147166a8b981dc5b7f94f836b329a18cda39a751e8b16ee29634",
+    "phenomenon_id": "phenomenon.live.cab0988010c8799b",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.cabfcc6045c8d850.59"
+    ],
+    "surprising_observation": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces",
+    "visual_mechanism": "Build and compare a 2D representation of Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.cabfcc6045c8d850.59"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

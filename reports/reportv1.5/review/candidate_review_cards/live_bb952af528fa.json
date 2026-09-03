@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The obvious answer is wrong: Why does A New Simple Proof of the Aztec Diamond Theorem beha",
+  "math_claim": "A New Simple Proof of the Aztec Diamond Theorem",
+  "novelty": "678b1a57c09d787fd20f01429e88daa757032828072931501071d871096b7e76",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does A New Simple Proof of the Aztec Diamond Theorem behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "A New Simple Proof of the Aztec Diamond Theorem",
+    "novelty_signature": "678b1a57c09d787fd20f01429e88daa757032828072931501071d871096b7e76",
+    "phenomenon_id": "phenomenon.live.0924bb952af528fa",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.880b3fe37c2f2a4e.49"
+    ],
+    "surprising_observation": "A New Simple Proof of the Aztec Diamond Theorem",
+    "visual_mechanism": "Build and compare a 2D representation of A New Simple Proof of the Aztec Diamond Theorem"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.880b3fe37c2f2a4e.49"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

@@ -1,0 +1,3011 @@
+[
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.a9ff9f5da0ba1ad5",
+        "statement": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base ",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Euler's identity",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.a9ff9f5da0ba1ad5",
+      "source_fact_ids": [
+        "fact.source.mediawiki.670f3d12d1c84814.0"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base ",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.a9ff9f5da0ba1ad5",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.670f3d12d1c84814.0",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.670f3d12d1c84814.0"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base "
+    ],
+    "topic_id": "phenomenon.live.a9ff9f5da0ba1ad5",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Euler's identity"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.bc17f99d46cb9f08",
+        "statement": "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Mathematical beauty",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.bc17f99d46cb9f08",
+      "source_fact_ids": [
+        "fact.source.mediawiki.767c9a08abd3e4ba.1"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.bc17f99d46cb9f08",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.767c9a08abd3e4ba.1",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.767c9a08abd3e4ba.1"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics"
+    ],
+    "topic_id": "phenomenon.live.bc17f99d46cb9f08",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Mathematical beauty"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.da8ac2b56664b4a7",
+        "statement": "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Agda (programming language)",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.da8ac2b56664b4a7",
+      "source_fact_ids": [
+        "fact.source.mediawiki.b634a67c5876bd94.2"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.da8ac2b56664b4a7",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.b634a67c5876bd94.2",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.b634a67c5876bd94.2"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis"
+    ],
+    "topic_id": "phenomenon.live.da8ac2b56664b4a7",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Agda (programming language)"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.4265f23547bcdc40",
+        "statement": "Lean is a proof assistant and a functional programming language",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Lean (proof assistant)",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.4265f23547bcdc40",
+      "source_fact_ids": [
+        "fact.source.mediawiki.7b345c2b743082f3.3"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Lean is a proof assistant and a functional programming language",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.4265f23547bcdc40",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.7b345c2b743082f3.3",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.7b345c2b743082f3.3"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Lean is a proof assistant and a functional programming language"
+    ],
+    "topic_id": "phenomenon.live.4265f23547bcdc40",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Lean (proof assistant)"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.289c655ec3d708ad",
+        "statement": "In geometry, a mylar balloon is a surface of revolution",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Mylar balloon (geometry)",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.289c655ec3d708ad",
+      "source_fact_ids": [
+        "fact.source.mediawiki.dbcc1bbdb736c351.4"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In geometry, a mylar balloon is a surface of revolution",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.289c655ec3d708ad",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.dbcc1bbdb736c351.4",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.dbcc1bbdb736c351.4"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In geometry, a mylar balloon is a surface of revolution"
+    ],
+    "topic_id": "phenomenon.live.289c655ec3d708ad",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Mylar balloon (geometry)"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.b3e3a5ef9ca6b6d5",
+        "statement": "In mathematics, when a mathematical phenomenon runs counter to some intuition, then the phenomenon is sometimes called pathological",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Pathological (mathematics)",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.b3e3a5ef9ca6b6d5",
+      "source_fact_ids": [
+        "fact.source.mediawiki.f1dfe78a35a7f6ae.5"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, when a mathematical phenomenon runs counter to some intuition, then the phenomenon is sometimes called pathological",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.b3e3a5ef9ca6b6d5",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.f1dfe78a35a7f6ae.5",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.f1dfe78a35a7f6ae.5"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, when a mathematical phenomenon runs counter to some intuition, then the phenomenon is sometimes called pathological"
+    ],
+    "topic_id": "phenomenon.live.b3e3a5ef9ca6b6d5",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Pathological (mathematics)"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.170edd4761c33a9a",
+        "statement": "This list includes well known paradoxes, grouped thematically",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "List of paradoxes",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.170edd4761c33a9a",
+      "source_fact_ids": [
+        "fact.source.mediawiki.1932e0aa7e79c835.6"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "This list includes well known paradoxes, grouped thematically",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.170edd4761c33a9a",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.1932e0aa7e79c835.6",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.1932e0aa7e79c835.6"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "This list includes well known paradoxes, grouped thematically"
+    ],
+    "topic_id": "phenomenon.live.170edd4761c33a9a",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of List of paradoxes"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.9e6b876ff7ca40bc",
+        "statement": "Zeno's paradoxes are a series of philosophical arguments presented by the ancient Greek philosopher Zeno of Elea (c",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Zeno's paradoxes",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.9e6b876ff7ca40bc",
+      "source_fact_ids": [
+        "fact.source.mediawiki.c2e3fe476af480e5.7"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Zeno's paradoxes are a series of philosophical arguments presented by the ancient Greek philosopher Zeno of Elea (c",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.9e6b876ff7ca40bc",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.c2e3fe476af480e5.7",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.c2e3fe476af480e5.7"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Zeno's paradoxes are a series of philosophical arguments presented by the ancient Greek philosopher Zeno of Elea (c"
+    ],
+    "topic_id": "phenomenon.live.9e6b876ff7ca40bc",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Zeno's paradoxes"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.7a761f49a9bf7a72",
+        "statement": "The Gale–Ryser theorem is a result in graph theory and combinatorial matrix theory, two branches of combinatorics",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Gale–Ryser theorem",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.7a761f49a9bf7a72",
+      "source_fact_ids": [
+        "fact.source.mediawiki.0a32f15cc2e03a1c.8"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "The Gale–Ryser theorem is a result in graph theory and combinatorial matrix theory, two branches of combinatorics",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.7a761f49a9bf7a72",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.0a32f15cc2e03a1c.8",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.0a32f15cc2e03a1c.8"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "The Gale–Ryser theorem is a result in graph theory and combinatorial matrix theory, two branches of combinatorics"
+    ],
+    "topic_id": "phenomenon.live.7a761f49a9bf7a72",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Gale–Ryser theorem"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.ed2f08b6af8397af",
+        "statement": "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Binomial theorem",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.ed2f08b6af8397af",
+      "source_fact_ids": [
+        "fact.source.mediawiki.c5eb3b9f6d75c4d6.9"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.ed2f08b6af8397af",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.c5eb3b9f6d75c4d6.9",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.c5eb3b9f6d75c4d6.9"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial"
+    ],
+    "topic_id": "phenomenon.live.ed2f08b6af8397af",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Binomial theorem"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.ba9a2c72b04fbf3e",
+        "statement": "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplic",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Ring (mathematics)",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.ba9a2c72b04fbf3e",
+      "source_fact_ids": [
+        "fact.source.mediawiki.e0ce3b0b1ee25fa1.10"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplic",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.ba9a2c72b04fbf3e",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.e0ce3b0b1ee25fa1.10",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.e0ce3b0b1ee25fa1.10"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplic"
+    ],
+    "topic_id": "phenomenon.live.ba9a2c72b04fbf3e",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Ring (mathematics)"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.50e769ee40d05dcb",
+        "statement": "In mathematics, specifically in category theory, F-algebras generalize the notion of algebraic structure",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "F-algebra",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.50e769ee40d05dcb",
+      "source_fact_ids": [
+        "fact.source.mediawiki.64b5d1fc22ef595b.11"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, specifically in category theory, F-algebras generalize the notion of algebraic structure",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.50e769ee40d05dcb",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.64b5d1fc22ef595b.11",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.64b5d1fc22ef595b.11"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, specifically in category theory, F-algebras generalize the notion of algebraic structure"
+    ],
+    "topic_id": "phenomenon.live.50e769ee40d05dcb",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of F-algebra"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.97b78ce8fabc24b2",
+        "statement": "Mathematical phenomena can be understood and explored via visualization",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Mathematical visualization",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.97b78ce8fabc24b2",
+      "source_fact_ids": [
+        "fact.source.mediawiki.3ca73ee7828e0d1f.12"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Mathematical phenomena can be understood and explored via visualization",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.97b78ce8fabc24b2",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.3ca73ee7828e0d1f.12",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.3ca73ee7828e0d1f.12"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Mathematical phenomena can be understood and explored via visualization"
+    ],
+    "topic_id": "phenomenon.live.97b78ce8fabc24b2",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Mathematical visualization"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.bc1621bdc5446413",
+        "statement": "List of mathematical art software",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "List of mathematical art software",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.bc1621bdc5446413",
+      "source_fact_ids": [
+        "fact.source.mediawiki.52cac2e7441308ea.13"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "List of mathematical art software",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.bc1621bdc5446413",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.52cac2e7441308ea.13",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.52cac2e7441308ea.13"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "List of mathematical art software"
+    ],
+    "topic_id": "phenomenon.live.bc1621bdc5446413",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of List of mathematical art software"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.2b0b81e34c067da3",
+        "statement": "In mathematics, a Cayley graph, also known as a Cayley color graph, Cayley diagram, group diagram, or color group, is a graph that encodes the abstract structure of a group",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Cayley graph",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.2b0b81e34c067da3",
+      "source_fact_ids": [
+        "fact.source.mediawiki.9e1b593da1cf4f96.14"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, a Cayley graph, also known as a Cayley color graph, Cayley diagram, group diagram, or color group, is a graph that encodes the abstract structure of a group",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.2b0b81e34c067da3",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.9e1b593da1cf4f96.14",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.9e1b593da1cf4f96.14"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, a Cayley graph, also known as a Cayley color graph, Cayley diagram, group diagram, or color group, is a graph that encodes the abstract structure of a group"
+    ],
+    "topic_id": "phenomenon.live.2b0b81e34c067da3",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Cayley graph"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d65f03c3063a663c",
+        "statement": "In mathematics, Paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Paley graph",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d65f03c3063a663c",
+      "source_fact_ids": [
+        "fact.source.mediawiki.8630d72adee5a7cd.15"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, Paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d65f03c3063a663c",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.8630d72adee5a7cd.15",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.8630d72adee5a7cd.15"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, Paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue"
+    ],
+    "topic_id": "phenomenon.live.d65f03c3063a663c",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Paley graph"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.b92addde122af4b6",
+        "statement": "In mathematics, a proof without words (or visual proof) is an illustration of an identity or mathematical statement which can be demonstrated as self-evident by a diagram without a",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Proof without words",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.b92addde122af4b6",
+      "source_fact_ids": [
+        "fact.source.mediawiki.9c9fc1a0f2046b1f.16"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, a proof without words (or visual proof) is an illustration of an identity or mathematical statement which can be demonstrated as self-evident by a diagram without a",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.b92addde122af4b6",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.9c9fc1a0f2046b1f.16",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.9c9fc1a0f2046b1f.16"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, a proof without words (or visual proof) is an illustration of an identity or mathematical statement which can be demonstrated as self-evident by a diagram without a"
+    ],
+    "topic_id": "phenomenon.live.b92addde122af4b6",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Proof without words"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.1bcce8cf46ff3643",
+        "statement": "The ouroboros () or uroboros () is an ancient symbol depicting a snake or dragon eating its own tail",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Ouroboros",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.1bcce8cf46ff3643",
+      "source_fact_ids": [
+        "fact.source.mediawiki.053f6dc04bc43943.17"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "The ouroboros () or uroboros () is an ancient symbol depicting a snake or dragon eating its own tail",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.1bcce8cf46ff3643",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.053f6dc04bc43943.17",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.053f6dc04bc43943.17"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "The ouroboros () or uroboros () is an ancient symbol depicting a snake or dragon eating its own tail"
+    ],
+    "topic_id": "phenomenon.live.1bcce8cf46ff3643",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Ouroboros"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.02503c7a161c24b7",
+        "statement": "In mathematics, a complex number is an element of a number system that extends the real numbers with a specific element denoted i, called the imaginary unit and satisfying the equa",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Complex number",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.02503c7a161c24b7",
+      "source_fact_ids": [
+        "fact.source.mediawiki.6d5552af271c57ad.18"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, a complex number is an element of a number system that extends the real numbers with a specific element denoted i, called the imaginary unit and satisfying the equa",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.02503c7a161c24b7",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.6d5552af271c57ad.18",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.6d5552af271c57ad.18"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, a complex number is an element of a number system that extends the real numbers with a specific element denoted i, called the imaginary unit and satisfying the equa"
+    ],
+    "topic_id": "phenomenon.live.02503c7a161c24b7",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Complex number"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.8c38283ea5d00db1",
+        "statement": "An imaginary number is the product of a real number and the imaginary unit i, which is defined by its property i2 = −1",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Imaginary number",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.8c38283ea5d00db1",
+      "source_fact_ids": [
+        "fact.source.mediawiki.32cbc995ba76d957.19"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "An imaginary number is the product of a real number and the imaginary unit i, which is defined by its property i2 = −1",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.8c38283ea5d00db1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.32cbc995ba76d957.19",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.32cbc995ba76d957.19"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "An imaginary number is the product of a real number and the imaginary unit i, which is defined by its property i2 = −1"
+    ],
+    "topic_id": "phenomenon.live.8c38283ea5d00db1",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Imaginary number"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.9aaef38561d5fc1e",
+        "statement": "What do cones have to do with quadratics? Why is $2$ special?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "What do cones have to do with quadratics? Why is $2$ special?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.9aaef38561d5fc1e",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.504e72475d54cd13.21"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "What do cones have to do with quadratics? Why is $2$ special?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.9aaef38561d5fc1e",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.504e72475d54cd13.21",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.504e72475d54cd13.21"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "What do cones have to do with quadratics? Why is $2$ special?"
+    ],
+    "topic_id": "phenomenon.live.9aaef38561d5fc1e",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of What do cones have to do with quadratics? Why is $2$ special?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.5ae5dfc126656cad",
+        "statement": "Can Euler's identity be extended to quaternions?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Can Euler's identity be extended to quaternions?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.5ae5dfc126656cad",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.93bb6ef5ad619858.22"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Can Euler's identity be extended to quaternions?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.5ae5dfc126656cad",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.93bb6ef5ad619858.22",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.93bb6ef5ad619858.22"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Can Euler's identity be extended to quaternions?"
+    ],
+    "topic_id": "phenomenon.live.5ae5dfc126656cad",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Can Euler's identity be extended to quaternions?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.384495ee87d51f6f",
+        "statement": "A new pythagorean proof",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A new pythagorean proof",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.384495ee87d51f6f",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.82342550f6d56d91.23"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "A new pythagorean proof",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.384495ee87d51f6f",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.82342550f6d56d91.23",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.82342550f6d56d91.23"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "A new pythagorean proof"
+    ],
+    "topic_id": "phenomenon.live.384495ee87d51f6f",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A new pythagorean proof"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d82f2d327cebe432",
+        "statement": "How many \"prime\" rectangle tilings are there?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "How many \"prime\" rectangle tilings are there?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d82f2d327cebe432",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.b536fd731f025f2e.24"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "How many \"prime\" rectangle tilings are there?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d82f2d327cebe432",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.b536fd731f025f2e.24",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.b536fd731f025f2e.24"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "How many \"prime\" rectangle tilings are there?"
+    ],
+    "topic_id": "phenomenon.live.d82f2d327cebe432",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of How many \"prime\" rectangle tilings are there?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.a03d93a1793ac0ef",
+        "statement": "What's new in higher dimensions?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "What's new in higher dimensions?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.a03d93a1793ac0ef",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.94177bfd6a7e5dd0.25"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "What's new in higher dimensions?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.a03d93a1793ac0ef",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.94177bfd6a7e5dd0.25",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.94177bfd6a7e5dd0.25"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "What's new in higher dimensions?"
+    ],
+    "topic_id": "phenomenon.live.a03d93a1793ac0ef",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of What's new in higher dimensions?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.7f06a4c401a4b5f3",
+        "statement": "Mathematics for the afterlife",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Mathematics for the afterlife",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.7f06a4c401a4b5f3",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.b28991a2bf424ec1.26"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Mathematics for the afterlife",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.7f06a4c401a4b5f3",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.b28991a2bf424ec1.26",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.b28991a2bf424ec1.26"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Mathematics for the afterlife"
+    ],
+    "topic_id": "phenomenon.live.7f06a4c401a4b5f3",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Mathematics for the afterlife"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.ee827ffa2c8942bf",
+        "statement": "Which one result in mathematics has surprised you the most?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Which one result in mathematics has surprised you the most?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.ee827ffa2c8942bf",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.fcf77e09011678bd.27"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Which one result in mathematics has surprised you the most?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.ee827ffa2c8942bf",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.fcf77e09011678bd.27",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.fcf77e09011678bd.27"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Which one result in mathematics has surprised you the most?"
+    ],
+    "topic_id": "phenomenon.live.ee827ffa2c8942bf",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Which one result in mathematics has surprised you the most?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.acf4e1596062301e",
+        "statement": "How do we prove that something is unprovable?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "How do we prove that something is unprovable?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.acf4e1596062301e",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.3b077edb8ff3d66c.28"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "How do we prove that something is unprovable?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.acf4e1596062301e",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.3b077edb8ff3d66c.28",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.3b077edb8ff3d66c.28"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "How do we prove that something is unprovable?"
+    ],
+    "topic_id": "phenomenon.live.acf4e1596062301e",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of How do we prove that something is unprovable?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.0b41af1899c138ee",
+        "statement": "Stirling numbers and harmonic number identities",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Stirling numbers and harmonic number identities",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.0b41af1899c138ee",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Stirling numbers and harmonic number identities",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.0b41af1899c138ee",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Stirling numbers and harmonic number identities"
+    ],
+    "topic_id": "phenomenon.live.0b41af1899c138ee",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Stirling numbers and harmonic number identities"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.580cc7d1da5ee877",
+        "statement": "the longest loop in a $n \\times n $ square grid",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "the longest loop in a $n \\times n $ square grid",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.580cc7d1da5ee877",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.12b1934df6b218a5.30"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "the longest loop in a $n \\times n $ square grid",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.580cc7d1da5ee877",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.12b1934df6b218a5.30",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.12b1934df6b218a5.30"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "the longest loop in a $n \\times n $ square grid"
+    ],
+    "topic_id": "phenomenon.live.580cc7d1da5ee877",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of the longest loop in a $n \\times n $ square grid"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d4a0d90d8feb0d66",
+        "statement": "Collection of surprising identities and equations.",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Collection of surprising identities and equations.",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d4a0d90d8feb0d66",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.69d0b00b2823da4e.31"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Collection of surprising identities and equations.",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d4a0d90d8feb0d66",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.69d0b00b2823da4e.31",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.69d0b00b2823da4e.31"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Collection of surprising identities and equations."
+    ],
+    "topic_id": "phenomenon.live.d4a0d90d8feb0d66",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Collection of surprising identities and equations."
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.63c98f72df0fd08a",
+        "statement": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.63c98f72df0fd08a",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.fd2aa66f6ea7434b.32"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.63c98f72df0fd08a",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.fd2aa66f6ea7434b.32",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.fd2aa66f6ea7434b.32"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$"
+    ],
+    "topic_id": "phenomenon.live.63c98f72df0fd08a",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.4944cf845f7dca16",
+        "statement": "Visualizing the 4th dimension.",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Visualizing the 4th dimension.",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.4944cf845f7dca16",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.7fd7633b03b22c0e.33"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Visualizing the 4th dimension.",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.4944cf845f7dca16",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.7fd7633b03b22c0e.33",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.7fd7633b03b22c0e.33"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Visualizing the 4th dimension."
+    ],
+    "topic_id": "phenomenon.live.4944cf845f7dca16",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Visualizing the 4th dimension."
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.5c533289505d0df7",
+        "statement": "Interesting math-facts that are visually attractive",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Interesting math-facts that are visually attractive",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.5c533289505d0df7",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.01f27f3fa0a2f197.34"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Interesting math-facts that are visually attractive",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.5c533289505d0df7",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.01f27f3fa0a2f197.34",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.01f27f3fa0a2f197.34"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Interesting math-facts that are visually attractive"
+    ],
+    "topic_id": "phenomenon.live.5c533289505d0df7",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Interesting math-facts that are visually attractive"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.01b9793b347786fb",
+        "statement": "Examples of patterns that eventually fail",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Examples of patterns that eventually fail",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.01b9793b347786fb",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.1601b073cb292a2c.35"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Examples of patterns that eventually fail",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.01b9793b347786fb",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.1601b073cb292a2c.35",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.1601b073cb292a2c.35"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Examples of patterns that eventually fail"
+    ],
+    "topic_id": "phenomenon.live.01b9793b347786fb",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Examples of patterns that eventually fail"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.a6b248b49dd97529",
+        "statement": "Fun but serious mathematics books to gift advanced undergraduates.",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Fun but serious mathematics books to gift advanced undergraduates.",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.a6b248b49dd97529",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.0856c568f7d4356e.36"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Fun but serious mathematics books to gift advanced undergraduates.",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.a6b248b49dd97529",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.0856c568f7d4356e.36",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.0856c568f7d4356e.36"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Fun but serious mathematics books to gift advanced undergraduates."
+    ],
+    "topic_id": "phenomenon.live.a6b248b49dd97529",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Fun but serious mathematics books to gift advanced undergraduates."
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.a4e0480121ee6ef6",
+        "statement": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.a4e0480121ee6ef6",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.a00e6fea75812350.37"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.a4e0480121ee6ef6",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.a00e6fea75812350.37",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.a00e6fea75812350.37"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "The Best of Dover Books (a.k.a the best cheap mathematical texts)"
+    ],
+    "topic_id": "phenomenon.live.a4e0480121ee6ef6",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of The Best of Dover Books (a.k.a the best cheap mathematical texts)"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.692966039624d749",
+        "statement": "Intuition behind convex functions",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Intuition behind convex functions",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.692966039624d749",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.3284e66468ba3d45.38"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Intuition behind convex functions",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.692966039624d749",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.3284e66468ba3d45.38",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.3284e66468ba3d45.38"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Intuition behind convex functions"
+    ],
+    "topic_id": "phenomenon.live.692966039624d749",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Intuition behind convex functions"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.754ceccae1394c87",
+        "statement": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.754ceccae1394c87",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.44476109ea2afaa5.39"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.754ceccae1394c87",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.44476109ea2afaa5.39",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.44476109ea2afaa5.39"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary"
+    ],
+    "topic_id": "phenomenon.live.754ceccae1394c87",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.c62756f849cec469",
+        "statement": "Ramanujan’s “Most Beautiful Identity”",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Ramanujan’s “Most Beautiful Identity”",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.c62756f849cec469",
+      "source_fact_ids": [
+        "fact.source.crossref.3a0b1fa52e04520c.40"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Ramanujan’s “Most Beautiful Identity”",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.c62756f849cec469",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.3a0b1fa52e04520c.40",
+        "source_type": "live",
+        "title": "fact.source.crossref.3a0b1fa52e04520c.40"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Ramanujan’s “Most Beautiful Identity”"
+    ],
+    "topic_id": "phenomenon.live.c62756f849cec469",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Ramanujan’s “Most Beautiful Identity”"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.5764dca4077a3000",
+        "statement": "Proofs of the \"Most Beautiful Identity\"",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Proofs of the \"Most Beautiful Identity\"",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.5764dca4077a3000",
+      "source_fact_ids": [
+        "fact.source.crossref.20a77a9dcdb2b1f6.41"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Proofs of the \"Most Beautiful Identity\"",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.5764dca4077a3000",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.20a77a9dcdb2b1f6.41",
+        "source_type": "live",
+        "title": "fact.source.crossref.20a77a9dcdb2b1f6.41"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Proofs of the \"Most Beautiful Identity\""
+    ],
+    "topic_id": "phenomenon.live.5764dca4077a3000",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Proofs of the \"Most Beautiful Identity\""
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.f89856dd02e5b5d8",
+        "statement": "This paper develops a forensic method for evaluating Qur'anic structure claims before they are accepted as evidence of coherence",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Before Pattern Becomes Proof: A Forensic Method for Evidence Grading, False Coherence, and Visual Verification in Qur'anic Structure Studies",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.f89856dd02e5b5d8",
+      "source_fact_ids": [
+        "fact.source.crossref.635c9b06f2bfc99c.42"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "This paper develops a forensic method for evaluating Qur'anic structure claims before they are accepted as evidence of coherence",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.f89856dd02e5b5d8",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.635c9b06f2bfc99c.42",
+        "source_type": "live",
+        "title": "fact.source.crossref.635c9b06f2bfc99c.42"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "This paper develops a forensic method for evaluating Qur'anic structure claims before they are accepted as evidence of coherence"
+    ],
+    "topic_id": "phenomenon.live.f89856dd02e5b5d8",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Before Pattern Becomes Proof: A Forensic Method for Evidence Grading, False Coherence, and Visual Verification in Qur'anic Structure Studies"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.27e11845aad3d60b",
+        "statement": "The study of patterns is an integral part of the study of mathematics",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A Pattern in Number Theory: Example→ Generalization→ Proof",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.27e11845aad3d60b",
+      "source_fact_ids": [
+        "fact.source.crossref.80b3d4ec7571ae2d.43"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "The study of patterns is an integral part of the study of mathematics",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.27e11845aad3d60b",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.80b3d4ec7571ae2d.43",
+        "source_type": "live",
+        "title": "fact.source.crossref.80b3d4ec7571ae2d.43"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "The study of patterns is an integral part of the study of mathematics"
+    ],
+    "topic_id": "phenomenon.live.27e11845aad3d60b",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A Pattern in Number Theory: Example→ Generalization→ Proof"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.6a3b5579035a9597",
+        "statement": "Abstract We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Counterintuitive mass dependence in a variable-geometry Atwood machine",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.6a3b5579035a9597",
+      "source_fact_ids": [
+        "fact.source.crossref.524c09bf32ef4bd4.44"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Abstract We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.6a3b5579035a9597",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.524c09bf32ef4bd4.44",
+        "source_type": "live",
+        "title": "fact.source.crossref.524c09bf32ef4bd4.44"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Abstract We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion"
+    ],
+    "topic_id": "phenomenon.live.6a3b5579035a9597",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Counterintuitive mass dependence in a variable-geometry Atwood machine"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.fd68f1083e99bf6b",
+        "statement": "This chapter focuses on counterintuitive images and the mechanical arts",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Counterintuitive Images and the Mechanical Arts",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.fd68f1083e99bf6b",
+      "source_fact_ids": [
+        "fact.source.crossref.ebe2b38911b737bd.45"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "This chapter focuses on counterintuitive images and the mechanical arts",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.fd68f1083e99bf6b",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.ebe2b38911b737bd.45",
+        "source_type": "live",
+        "title": "fact.source.crossref.ebe2b38911b737bd.45"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "This chapter focuses on counterintuitive images and the mechanical arts"
+    ],
+    "topic_id": "phenomenon.live.fd68f1083e99bf6b",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Counterintuitive Images and the Mechanical Arts"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.65fbe4375a12d033",
+        "statement": "Thomson’s Lamp gives a simple example of a paradox of infinity",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Infinity, Paradox, and Mathematics",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.65fbe4375a12d033",
+      "source_fact_ids": [
+        "fact.source.crossref.c28b375fabde9de1.46"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Thomson’s Lamp gives a simple example of a paradox of infinity",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.65fbe4375a12d033",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.c28b375fabde9de1.46",
+        "source_type": "live",
+        "title": "fact.source.crossref.c28b375fabde9de1.46"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Thomson’s Lamp gives a simple example of a paradox of infinity"
+    ],
+    "topic_id": "phenomenon.live.65fbe4375a12d033",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Infinity, Paradox, and Mathematics"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.198c866114c9ba88",
+        "statement": "Ideas, Logic, and Paradox",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Ideas, Logic, and Paradox",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.198c866114c9ba88",
+      "source_fact_ids": [
+        "fact.source.crossref.48df283cd793fd21.47"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Ideas, Logic, and Paradox",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.198c866114c9ba88",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.48df283cd793fd21.47",
+        "source_type": "live",
+        "title": "fact.source.crossref.48df283cd793fd21.47"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Ideas, Logic, and Paradox"
+    ],
+    "topic_id": "phenomenon.live.198c866114c9ba88",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Ideas, Logic, and Paradox"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.cbe93afbe1b6b122",
+        "statement": "A Simple Proof of the Upper Bound Theorem",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A Simple Proof of the Upper Bound Theorem",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.cbe93afbe1b6b122",
+      "source_fact_ids": [
+        "fact.source.crossref.16693a7149e4e0d4.48"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "A Simple Proof of the Upper Bound Theorem",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.cbe93afbe1b6b122",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.16693a7149e4e0d4.48",
+        "source_type": "live",
+        "title": "fact.source.crossref.16693a7149e4e0d4.48"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "A Simple Proof of the Upper Bound Theorem"
+    ],
+    "topic_id": "phenomenon.live.cbe93afbe1b6b122",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A Simple Proof of the Upper Bound Theorem"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.0924bb952af528fa",
+        "statement": "A New Simple Proof of the Aztec Diamond Theorem",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A New Simple Proof of the Aztec Diamond Theorem",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.0924bb952af528fa",
+      "source_fact_ids": [
+        "fact.source.crossref.880b3fe37c2f2a4e.49"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "A New Simple Proof of the Aztec Diamond Theorem",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.0924bb952af528fa",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.880b3fe37c2f2a4e.49",
+        "source_type": "live",
+        "title": "fact.source.crossref.880b3fe37c2f2a4e.49"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "A New Simple Proof of the Aztec Diamond Theorem"
+    ],
+    "topic_id": "phenomenon.live.0924bb952af528fa",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A New Simple Proof of the Aztec Diamond Theorem"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.542b28d469d31bad",
+        "statement": "A surprising isomorphism",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A surprising isomorphism",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.542b28d469d31bad",
+      "source_fact_ids": [
+        "fact.source.crossref.4d76bcd4b2472394.50"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "A surprising isomorphism",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.542b28d469d31bad",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.4d76bcd4b2472394.50",
+        "source_type": "live",
+        "title": "fact.source.crossref.4d76bcd4b2472394.50"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "A surprising isomorphism"
+    ],
+    "topic_id": "phenomenon.live.542b28d469d31bad",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A surprising isomorphism"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d2c47db3c399af46",
+        "statement": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d2c47db3c399af46",
+      "source_fact_ids": [
+        "fact.source.crossref.4f48073d95e2dc7c.51"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d2c47db3c399af46",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.4f48073d95e2dc7c.51",
+        "source_type": "live",
+        "title": "fact.source.crossref.4f48073d95e2dc7c.51"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe"
+    ],
+    "topic_id": "phenomenon.live.d2c47db3c399af46",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.a84726c882d89807",
+        "statement": "Volume Visualization",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Volume Visualization",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.a84726c882d89807",
+      "source_fact_ids": [
+        "fact.source.crossref.8f1e18312ebea552.52"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Volume Visualization",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.a84726c882d89807",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.8f1e18312ebea552.52",
+        "source_type": "live",
+        "title": "fact.source.crossref.8f1e18312ebea552.52"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Volume Visualization"
+    ],
+    "topic_id": "phenomenon.live.a84726c882d89807",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Volume Visualization"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.3f5b0e51db847775",
+        "statement": "Visualization of Complex ODE Solutions",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Visualization of Complex ODE Solutions",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.3f5b0e51db847775",
+      "source_fact_ids": [
+        "fact.source.crossref.daf89705e46cd886.53"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Visualization of Complex ODE Solutions",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.3f5b0e51db847775",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.daf89705e46cd886.53",
+        "source_type": "live",
+        "title": "fact.source.crossref.daf89705e46cd886.53"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Visualization of Complex ODE Solutions"
+    ],
+    "topic_id": "phenomenon.live.3f5b0e51db847775",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Visualization of Complex ODE Solutions"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.81eb3f1cc1f32cb1",
+        "statement": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.81eb3f1cc1f32cb1",
+      "source_fact_ids": [
+        "fact.source.crossref.281b8c0f87866da7.54"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.81eb3f1cc1f32cb1",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.281b8c0f87866da7.54",
+        "source_type": "live",
+        "title": "fact.source.crossref.281b8c0f87866da7.54"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Additional literature for more interesting discussion on graph theory/networks in sediment cascades"
+    ],
+    "topic_id": "phenomenon.live.81eb3f1cc1f32cb1",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Additional literature for more interesting discussion on graph theory/networks in sediment cascades"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.c854a5a23225ba9a",
+        "statement": "Abstract We present here three graphs, which are the smallest known ones of their kind: a cubic three‐connected planar nontraceable graph, a cubic three‐connected planar graph whic",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Three small cubic graphs with interesting hamiltonian properties",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.c854a5a23225ba9a",
+      "source_fact_ids": [
+        "fact.source.crossref.d57747d9cdd2df01.55"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Abstract We present here three graphs, which are the smallest known ones of their kind: a cubic three‐connected planar nontraceable graph, a cubic three‐connected planar graph whic",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.c854a5a23225ba9a",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.d57747d9cdd2df01.55",
+        "source_type": "live",
+        "title": "fact.source.crossref.d57747d9cdd2df01.55"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Abstract We present here three graphs, which are the smallest known ones of their kind: a cubic three‐connected planar nontraceable graph, a cubic three‐connected planar graph whic"
+    ],
+    "topic_id": "phenomenon.live.c854a5a23225ba9a",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Three small cubic graphs with interesting hamiltonian properties"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.10bc8a7577849722",
+        "statement": "Intuition and Logic",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Intuition and Logic",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.10bc8a7577849722",
+      "source_fact_ids": [
+        "fact.source.crossref.658fb09f6a35d0ff.56"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Intuition and Logic",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.10bc8a7577849722",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.658fb09f6a35d0ff.56",
+        "source_type": "live",
+        "title": "fact.source.crossref.658fb09f6a35d0ff.56"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Intuition and Logic"
+    ],
+    "topic_id": "phenomenon.live.10bc8a7577849722",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Intuition and Logic"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.e9ca6f4807459543",
+        "statement": "Figure 1: PULSCAR algorithm visual intuition.",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Figure 1: PULSCAR algorithm visual intuition.",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.e9ca6f4807459543",
+      "source_fact_ids": [
+        "fact.source.crossref.5576826f8fd2e82c.57"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Figure 1: PULSCAR algorithm visual intuition.",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.e9ca6f4807459543",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.5576826f8fd2e82c.57",
+        "source_type": "live",
+        "title": "fact.source.crossref.5576826f8fd2e82c.57"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Figure 1: PULSCAR algorithm visual intuition."
+    ],
+    "topic_id": "phenomenon.live.e9ca6f4807459543",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Figure 1: PULSCAR algorithm visual intuition."
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d5fab33306d231c8",
+        "statement": "Complex Numbers",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Complex Numbers",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d5fab33306d231c8",
+      "source_fact_ids": [
+        "fact.source.crossref.a23e6c6c1444838c.58"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Complex Numbers",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d5fab33306d231c8",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.a23e6c6c1444838c.58",
+        "source_type": "live",
+        "title": "fact.source.crossref.a23e6c6c1444838c.58"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Complex Numbers"
+    ],
+    "topic_id": "phenomenon.live.d5fab33306d231c8",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Complex Numbers"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.cab0988010c8799b",
+        "statement": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.cab0988010c8799b",
+      "source_fact_ids": [
+        "fact.source.crossref.cabfcc6045c8d850.59"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.cab0988010c8799b",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.cabfcc6045c8d850.59",
+        "source_type": "live",
+        "title": "fact.source.crossref.cabfcc6045c8d850.59"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces"
+    ],
+    "topic_id": "phenomenon.live.cab0988010c8799b",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces"
+    ]
+  }
+]

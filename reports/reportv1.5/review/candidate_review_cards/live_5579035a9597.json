@@ -1,0 +1,44 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Can one rearrangement prove Abstract We investigate the dynamics of a variable-geometry At",
+  "math_claim": "Abstract We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion",
+  "novelty": "cdddbdb4317ff4ce319241205b7919ce241485f32526e34295e46d2a5f23d36e",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Counterintuitive mass dependence in a variable-geometry Atwood machine behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Counterintuitive mass dependence in a variable-geometry Atwood machine",
+    "novelty_signature": "cdddbdb4317ff4ce319241205b7919ce241485f32526e34295e46d2a5f23d36e",
+    "phenomenon_id": "phenomenon.live.6a3b5579035a9597",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.524c09bf32ef4bd4.44"
+    ],
+    "surprising_observation": "Abstract We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion",
+    "visual_mechanism": "Build and compare a 2D representation of Counterintuitive mass dependence in a variable-geometry Atwood machine"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.524c09bf32ef4bd4.44"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

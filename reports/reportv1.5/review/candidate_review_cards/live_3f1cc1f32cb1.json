@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "What compact rule explains this growing pattern",
+  "math_claim": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades",
+  "novelty": "6041fa2f975035455d34fabb0e64ee163c35156606b9f5eba3fe8e6f72df1271",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Additional literature for more interesting discussion on graph theory/networks in sediment cascades behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades",
+    "novelty_signature": "6041fa2f975035455d34fabb0e64ee163c35156606b9f5eba3fe8e6f72df1271",
+    "phenomenon_id": "phenomenon.live.81eb3f1cc1f32cb1",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.281b8c0f87866da7.54"
+    ],
+    "surprising_observation": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades",
+    "visual_mechanism": "Build and compare a 2D representation of Additional literature for more interesting discussion on graph theory/networks in sediment cascades"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.281b8c0f87866da7.54"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

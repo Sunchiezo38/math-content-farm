@@ -1,0 +1,40 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: What do cones have to do with quadratics? Why is $2$ special? (https://math.stackexchange.com/questions/3973346/what-do-cones-have-to-do-with-quadratics-why-is-2-special)"
+  },
+  "authority_role": "AUDIENCE_SIGNAL",
+  "authors": [],
+  "canonical_url": "https://math.stackexchange.com/questions/3973346/what-do-cones-have-to-do-with-quadratics-why-is-2-special",
+  "content_excerpt": "What do cones have to do with quadratics? Why is $2$ special?",
+  "content_hash": "6d3d134158aa06bc7decf7b19b18fb4c126991e3277c99d3b92845de9c529ee9",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://stackoverflow.com/help/licensing"
+  },
+  "provider_id": "stackexchange_math",
+  "published_at": null,
+  "response_hash": "7977249a12f4faf305a3393c7a40d705546623d05b8a93ca880983a5e3abce0d",
+  "retrieved_at": "2026-09-03T04:32:28.345334+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.stackexchange_math.504e72475d54cd13.json",
+  "source_document_id": "source.stackexchange_math.504e72475d54cd13",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "STACK_EXCHANGE",
+  "structured_metadata": {
+    "answer_count": 9,
+    "score": 53,
+    "tags": [
+      "quadratics",
+      "inner-products",
+      "conic-sections",
+      "intuition",
+      "big-picture"
+    ]
+  },
+  "title": "What do cones have to do with quadratics? Why is $2$ special?",
+  "updated_at": null
+}

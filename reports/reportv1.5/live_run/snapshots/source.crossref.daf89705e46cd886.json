@@ -1,0 +1,36 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Visualization of Complex ODE Solutions (https://doi.org/10.1007/978-3-662-03567-2_26)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [
+    "Testard"
+  ],
+  "canonical_url": "https://doi.org/10.1007/978-3-662-03567-2_26",
+  "content_excerpt": "",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "daf89705e46cd886283d990961063bdf7670af7975697c4a4d57b6a3c904400c",
+  "retrieved_at": "2026-09-03T04:32:48.608618+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.daf89705e46cd886.json",
+  "source_document_id": "source.crossref.daf89705e46cd886",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": "",
+    "authors": [
+      "Testard"
+    ]
+  },
+  "title": "Visualization of Complex ODE Solutions",
+  "updated_at": null
+}

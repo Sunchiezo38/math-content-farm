@@ -1,0 +1,32 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Ideas, Logic, and Paradox (https://doi.org/10.2307/j.ctt7s98c.10)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://doi.org/10.2307/j.ctt7s98c.10",
+  "content_excerpt": "",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "48df283cd793fd212982fc71d9c090232f8eeef4f2bbf62e54a875b1a179327e",
+  "retrieved_at": "2026-09-03T04:32:45.521137+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.48df283cd793fd21.json",
+  "source_document_id": "source.crossref.48df283cd793fd21",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": "",
+    "authors": []
+  },
+  "title": "Ideas, Logic, and Paradox",
+  "updated_at": null
+}

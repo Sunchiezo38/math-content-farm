@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Can one rearrangement prove In mathematics, Paley graphs are undirected graphs constructed",
+  "math_claim": "In mathematics, Paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue",
+  "novelty": "de2a9012c69c61e12f5269a0fdb75c2a9678b5d713cd6c1e26f90e8640b55790",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Paley graph behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Paley graph",
+    "novelty_signature": "de2a9012c69c61e12f5269a0fdb75c2a9678b5d713cd6c1e26f90e8640b55790",
+    "phenomenon_id": "phenomenon.live.d65f03c3063a663c",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.8630d72adee5a7cd.15"
+    ],
+    "surprising_observation": "In mathematics, Paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue",
+    "visual_mechanism": "Build and compare a 2D representation of Paley graph"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.8630d72adee5a7cd.15"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

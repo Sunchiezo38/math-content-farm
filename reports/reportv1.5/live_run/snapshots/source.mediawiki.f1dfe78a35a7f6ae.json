@@ -1,0 +1,45 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Pathological (mathematics) (https://en.wikipedia.org/wiki/Pathological_%28mathematics%29)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Pathological_%28mathematics%29",
+  "content_excerpt": "In mathematics, when a mathematical phenomenon runs counter to some intuition, then the phenomenon is sometimes called pathological. On the other hand, if a phenomenon does not run counter to intuition, it is sometimes called well-behaved or nice. These terms are sometimes useful in mathematical research and teaching, but there is no strict mathematical definition of pathological or well-behaved.",
+  "content_hash": "1b8f3a7bc4a993b85407416221cce4eefb84c7546481d81e30ea75ec0386bfe4",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "f09b0d14092d72c17510ba654f9de8be0b41698f41fc3c37c1d3c719f3bfbff7",
+  "retrieved_at": "2026-09-03T04:31:59.650871+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.f1dfe78a35a7f6ae.json",
+  "source_document_id": "source.mediawiki.f1dfe78a35a7f6ae",
+  "source_quality_flags": [],
+  "source_revision": "1361720660",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Pathological_(mathematics)",
+    "categories": [
+      "Category:All articles needing additional references",
+      "Category:All articles that may contain original research",
+      "Category:All articles with unsourced statements",
+      "Category:Articles needing additional references from May 2013",
+      "Category:Articles that may contain original research from August 2019",
+      "Category:Articles with short description",
+      "Category:Articles with unsourced statements from April 2018",
+      "Category:Articles with unsourced statements from November 2019",
+      "Category:CS1 errors: ISBN date",
+      "Category:Mathematical terminology"
+    ],
+    "pageid": 372742
+  },
+  "title": "Pathological (mathematics)",
+  "updated_at": null
+}

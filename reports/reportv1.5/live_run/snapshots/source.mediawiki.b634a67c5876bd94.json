@@ -1,0 +1,45 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Agda (programming language) (https://en.wikipedia.org/wiki/Agda_%28programming_language%29)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Agda_%28programming_language%29",
+  "content_excerpt": "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis. The original Agda system was developed at Chalmers by Catarina Coquand in 1999. The current version, originally named Agda 2, is a full rewrite, which should be considered a new language that shares a name and tradition. Agda is also a proof assistant based on the propositions-as-types paradigm (Curry–Howard correspondence), but unlike Rocq, has no separate tactics language, and proofs are written in a functional programming style. The language has ordinary programming constructs such as data types, pattern matching, records, let expressions and modules, and a Haskell-like syntax. The system has Emacs, Atom, and VS Code interfaces but can also be run in batch processing mode from a command-line interface. Agda is based on Zhaohui Luo's unified theory of dependent types (UTT), a type theory similar to Martin-Löf type theory. Agda is named after the Swedish song \"Hönan Agda\", written by Cornelis Vreeswijk, which is about a hen named Agda. This alludes to the name of the theorem prover Rocq, which was origi",
+  "content_hash": "ad0c10a57452e6204eee1e74de45857923f8a599a3f6eb9686dcd650c15828b4",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "fd01cb6c74efb8e352f0ca49070b9e1b912294904c2734806a85177d3aa8e500",
+  "retrieved_at": "2026-09-03T04:31:55.597052+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.b634a67c5876bd94.json",
+  "source_document_id": "source.mediawiki.b634a67c5876bd94",
+  "source_quality_flags": [],
+  "source_revision": "1359706962",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Agda_(programming_language)",
+    "categories": [
+      "Category:2007 software",
+      "Category:Academic programming languages",
+      "Category:All articles with dead external links",
+      "Category:All articles with unsourced statements",
+      "Category:All articles with vague or ambiguous time",
+      "Category:Articles with dead external links from May 2026",
+      "Category:Articles with example Haskell code",
+      "Category:Articles with short description",
+      "Category:Articles with unsourced statements from March 2026",
+      "Category:Chalmers University of Technology"
+    ],
+    "pageid": 4426773
+  },
+  "title": "Agda (programming language)",
+  "updated_at": null
+}

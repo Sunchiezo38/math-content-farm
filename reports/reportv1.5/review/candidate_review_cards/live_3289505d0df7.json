@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.01f27f3fa0a2f197.34"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The obvious answer is wrong: Why does Interesting math-facts that are visually attractive ",
+  "math_claim": "Interesting math-facts that are visually attractive",
+  "novelty": "962a88a2d4167dbff24a20d5e7f92db27692a179110d714a1b74b8f5634eb7d5",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.01f27f3fa0a2f197.34"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Interesting math-facts that are visually attractive behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Interesting math-facts that are visually attractive",
+    "novelty_signature": "962a88a2d4167dbff24a20d5e7f92db27692a179110d714a1b74b8f5634eb7d5",
+    "phenomenon_id": "phenomenon.live.5c533289505d0df7",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.01f27f3fa0a2f197.34"
+    ],
+    "surprising_observation": "Interesting math-facts that are visually attractive",
+    "visual_mechanism": "Build and compare a 2D representation of Interesting math-facts that are visually attractive"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.01f27f3fa0a2f197.34"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

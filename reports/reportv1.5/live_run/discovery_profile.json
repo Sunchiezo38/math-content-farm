@@ -1,0 +1,31 @@
+{
+  "families": [
+    "visual geometry",
+    "number patterns",
+    "probability paradoxes",
+    "algebraic identities",
+    "calculus intuition",
+    "complex numbers",
+    "linear algebra",
+    "combinatorics",
+    "graph theory",
+    "topology-lite"
+  ],
+  "max_phenomena": 60,
+  "max_source_docs": 60,
+  "profile_id": "math_v1",
+  "queries": [
+    "beautiful mathematical identity",
+    "visual proof number pattern",
+    "counterintuitive geometry",
+    "mathematics paradox",
+    "simple combinatorics theorem",
+    "surprising algebra identity",
+    "mathematical visualization",
+    "interesting graph theory",
+    "calculus intuition visual",
+    "complex numbers rotation"
+  ],
+  "schema_version": "1.0",
+  "seed": 42
+}

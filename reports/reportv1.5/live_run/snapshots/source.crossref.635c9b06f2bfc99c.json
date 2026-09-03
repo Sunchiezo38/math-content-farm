@@ -1,0 +1,36 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Before Pattern Becomes Proof: A Forensic Method for Evidence Grading, False Coherence, and Visual Verification in Qur'anic Structure Studies (https://doi.org/10.2139/ssrn.7358541)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [
+    "Shahzad"
+  ],
+  "canonical_url": "https://doi.org/10.2139/ssrn.7358541",
+  "content_excerpt": "This paper develops a forensic method for evaluating Qur'anic structure claims before they are accepted as evidence of coherence. The study begins from a methodological problem: claims about Qur'anic order, surah pairing, macro-structure, ring composition, transition logic, or thematic recurrence can appear persuasive when presented through beautiful diagrams or compressed summaries, yet those forms of presentation may conceal selection bias, forced patterning, weak boundaries, or the conversion of interpretive preference into structural proof. The paper therefore asks how Qur'anic coherence research can preserve the seriousness of the claim while protecting the reader from the premature elevation of pattern into proof. The proposed method treats a coherence claim as an object requiring verification. It separates the claim from the evidence used to support it, identifies its unit of analysis, tests its textual anchor, grades its boundary strength, examines adjacency and placement, eva",
+  "content_hash": "4dd8b0fcf5be6963a802f4c678ca4c80cb6f88905ef504f802ca49d524228272",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "1ec4419e7ef09a75b837b332bfec2410061c2d69907f5e23034a3a3ca6bbac29",
+  "retrieved_at": "2026-09-03T04:32:43.396775+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.635c9b06f2bfc99c.json",
+  "source_document_id": "source.crossref.635c9b06f2bfc99c",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": " This paper develops a forensic method for evaluating Qur'anic structure claims before they are accepted as evidence of coherence. The study begins from a methodological problem: claims about Qur'anic order, surah pairing, macro-structure, ring composition, transition logic, or thematic recurrence can appear persuasive when presented through beautiful diagrams or compressed summaries, yet those forms of presentation may conceal selection bias, forced patterning, weak boundaries, or the conversion of interpretive preference into structural proof. The paper therefore asks how Qur'anic coherence research can preserve the seriousness of the claim while protecting the reader from the premature elevation of pattern into proof. The proposed method treats a coherence claim as an object requiring verification. It separates the claim from the evidence used to support it, identifies its unit of analysis, tests its textual anchor, grades its boundary strength, examines adjacency and placement, eva",
+    "authors": [
+      "Shahzad"
+    ]
+  },
+  "title": "Before Pattern Becomes Proof: A Forensic Method for Evidence Grading, False Coherence, and Visual Verification in Qur'anic Structure Studies",
+  "updated_at": null
+}

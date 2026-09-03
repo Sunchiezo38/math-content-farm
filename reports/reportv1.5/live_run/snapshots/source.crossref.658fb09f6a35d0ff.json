@@ -1,0 +1,32 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Intuition and Logic (https://doi.org/10.5948/upo9780883859209.011)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://doi.org/10.5948/upo9780883859209.011",
+  "content_excerpt": "",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "658fb09f6a35d0ffa3049b3ae2f5e6653db1d221b05ac793df32b27b866090bb",
+  "retrieved_at": "2026-09-03T04:32:50.547474+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.658fb09f6a35d0ff.json",
+  "source_document_id": "source.crossref.658fb09f6a35d0ff",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": "",
+    "authors": []
+  },
+  "title": "Intuition and Logic",
+  "updated_at": null
+}

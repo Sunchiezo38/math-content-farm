@@ -1,0 +1,41 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: F-algebra (https://en.wikipedia.org/wiki/F-algebra)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/F-algebra",
+  "content_excerpt": "In mathematics, specifically in category theory, F-algebras generalize the notion of algebraic structure. Rewriting the algebraic laws in terms of morphisms eliminates all references to quantified elements from the axioms, and these algebraic laws may then be glued together in terms of a single functor F, the signature. F-algebras can also be used to represent data structures used in programming, such as lists and trees. The main related concepts are initial F-algebras which may serve to encapsulate the induction principle, and the dual construction F-coalgebras.",
+  "content_hash": "f07bbccc4e3b3783c83f44f4ae39f39c7e9dc2b5c18a43944ab7f43dcc7140da",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "bf8b78b8f12feae771d125dff49c3f470acf1239f234c16d55b9d0a2348d4b60",
+  "retrieved_at": "2026-09-03T04:32:08.756024+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.64b5d1fc22ef595b.json",
+  "source_document_id": "source.mediawiki.64b5d1fc22ef595b",
+  "source_quality_flags": [],
+  "source_revision": "1320409556",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/F-algebra",
+    "categories": [
+      "Category:Articles with short description",
+      "Category:Category theory",
+      "Category:Functional programming",
+      "Category:Short description matches Wikidata",
+      "Category:Webarchive template wayback links",
+      "Category:Wikipedia articles needing clarification from July 2025"
+    ],
+    "pageid": 2168700
+  },
+  "title": "F-algebra",
+  "updated_at": null
+}

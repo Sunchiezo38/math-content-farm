@@ -1,0 +1,44 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Which tiny local move forces Complex Numbers",
+  "math_claim": "Complex Numbers",
+  "novelty": "a5ff3ef3600de34bd52198e16b7d31ab8e4dc5b7436fc491e93425adf3235ec2",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Complex Numbers behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Complex Numbers",
+    "novelty_signature": "a5ff3ef3600de34bd52198e16b7d31ab8e4dc5b7436fc491e93425adf3235ec2",
+    "phenomenon_id": "phenomenon.live.d5fab33306d231c8",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.a23e6c6c1444838c.58"
+    ],
+    "surprising_observation": "Complex Numbers",
+    "visual_mechanism": "Build and compare a 2D representation of Complex Numbers"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.a23e6c6c1444838c.58"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

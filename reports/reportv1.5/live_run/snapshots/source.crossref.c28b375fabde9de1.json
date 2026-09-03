@@ -1,0 +1,36 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Infinity, Paradox, and Mathematics (https://doi.org/10.1093/oso/9780198810339.003.0001)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [
+    "Pruss"
+  ],
+  "canonical_url": "https://doi.org/10.1093/oso/9780198810339.003.0001",
+  "content_excerpt": "Thomson’s Lamp gives a simple example of a paradox of infinity. Different ways of resolving a paradox in general are considered, and in particular two resolutions of Thomson’s Lamp are considered. According to finitism, there can only be finitely many things, and according to causal finitism, there can only be finitely many causes impinging on an effect. It is argued that finitism fits poorly with mathematics, requires a controversial theory of time to resolve paradoxes, and although it does resolve some additional paradoxes like Hilbert’s Hotel, it is nonetheless not preferable to causal finitism. The additional paradoxes are ones we should just live with, a part of the strangeness of infinity. Additionally, some technical background is given for the book, and a philosophy of mathematics application is given.",
+  "content_hash": "1bb728d154c74f7d9c2fa9314195e67a86b0b4d7003d5d46eff6c755ac7a7d8e",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "d8b8aee0550b9497f1975d2b0d363899a2badcb0e6ec6c5bfac838fdcfac623b",
+  "retrieved_at": "2026-09-03T04:32:45.520134+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.c28b375fabde9de1.json",
+  "source_document_id": "source.crossref.c28b375fabde9de1",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": " Thomson’s Lamp gives a simple example of a paradox of infinity. Different ways of resolving a paradox in general are considered, and in particular two resolutions of Thomson’s Lamp are considered. According to finitism, there can only be finitely many things, and according to causal finitism, there can only be finitely many causes impinging on an effect. It is argued that finitism fits poorly with mathematics, requires a controversial theory of time to resolve paradoxes, and although it does resolve some additional paradoxes like Hilbert’s Hotel, it is nonetheless not preferable to causal finitism. The additional paradoxes are ones we should just live with, a part of the strangeness of infinity. Additionally, some technical background is given for the book, and a philosophy of mathematics application is given. ",
+    "authors": [
+      "Pruss"
+    ]
+  },
+  "title": "Infinity, Paradox, and Mathematics",
+  "updated_at": null
+}

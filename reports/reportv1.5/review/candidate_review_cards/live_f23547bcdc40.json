@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "How can Lean (proof assistant) possibly lead to Lean is a proof assistant and a functional",
+  "math_claim": "Lean is a proof assistant and a functional programming language",
+  "novelty": "f38761df00dba148eaaafdaa7efd5a77b7da6a5372d0f83642273cf1e5cf8c59",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Lean (proof assistant) behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Lean (proof assistant)",
+    "novelty_signature": "f38761df00dba148eaaafdaa7efd5a77b7da6a5372d0f83642273cf1e5cf8c59",
+    "phenomenon_id": "phenomenon.live.4265f23547bcdc40",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.7b345c2b743082f3.3"
+    ],
+    "surprising_observation": "Lean is a proof assistant and a functional programming language",
+    "visual_mechanism": "Build and compare a 2D representation of Lean (proof assistant)"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.7b345c2b743082f3.3"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

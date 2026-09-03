@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.7fd7633b03b22c0e.33"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The finished result is Visualizing the 4th dimension.. How was it built",
+  "math_claim": "Visualizing the 4th dimension.",
+  "novelty": "a06bfca9d4abbeabc9c58f61ae87da91d99f29c730caa7fa537851a313ffd040",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.7fd7633b03b22c0e.33"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Visualizing the 4th dimension. behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Visualizing the 4th dimension.",
+    "novelty_signature": "a06bfca9d4abbeabc9c58f61ae87da91d99f29c730caa7fa537851a313ffd040",
+    "phenomenon_id": "phenomenon.live.4944cf845f7dca16",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.7fd7633b03b22c0e.33"
+    ],
+    "surprising_observation": "Visualizing the 4th dimension.",
+    "visual_mechanism": "Build and compare a 2D representation of Visualizing the 4th dimension."
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.7fd7633b03b22c0e.33"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

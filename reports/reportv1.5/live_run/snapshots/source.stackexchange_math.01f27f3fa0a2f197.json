@@ -1,0 +1,40 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Interesting math-facts that are visually attractive (https://math.stackexchange.com/questions/490344/interesting-math-facts-that-are-visually-attractive)"
+  },
+  "authority_role": "AUDIENCE_SIGNAL",
+  "authors": [],
+  "canonical_url": "https://math.stackexchange.com/questions/490344/interesting-math-facts-that-are-visually-attractive",
+  "content_excerpt": "Interesting math-facts that are visually attractive",
+  "content_hash": "58dcf63e902b091a87ac361e7d139d0a54a7b6ade4a6ed6f5c3f18b0993f4382",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://stackoverflow.com/help/licensing"
+  },
+  "provider_id": "stackexchange_math",
+  "published_at": null,
+  "response_hash": "716e3e056d5c68f6d33634b5d0102d186ab24283715726c53626f6a6d989332e",
+  "retrieved_at": "2026-09-03T04:32:33.096387+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.stackexchange_math.01f27f3fa0a2f197.json",
+  "source_document_id": "source.stackexchange_math.01f27f3fa0a2f197",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "STACK_EXCHANGE",
+  "structured_metadata": {
+    "answer_count": 15,
+    "score": 58,
+    "tags": [
+      "reference-request",
+      "soft-question",
+      "education",
+      "big-list",
+      "visualization"
+    ]
+  },
+  "title": "Interesting math-facts that are visually attractive",
+  "updated_at": null
+}

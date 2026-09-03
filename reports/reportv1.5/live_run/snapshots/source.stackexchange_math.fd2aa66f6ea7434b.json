@@ -1,0 +1,40 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$ (https://math.stackexchange.com/questions/4325195/proof-that-det-ab-det-a-det-b-without-explicit-expression-for-det)"
+  },
+  "authority_role": "AUDIENCE_SIGNAL",
+  "authors": [],
+  "canonical_url": "https://math.stackexchange.com/questions/4325195/proof-that-det-ab-det-a-det-b-without-explicit-expression-for-det",
+  "content_excerpt": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+  "content_hash": "306e1348c1e86fb42431410b8cec1cd162fc4350f30624e5c4ed51fba5da9033",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://stackoverflow.com/help/licensing"
+  },
+  "provider_id": "stackexchange_math",
+  "published_at": null,
+  "response_hash": "6ff8487d7442fd73900cd24f24769763d57e4b6dbe24d053c5e1ace0ec75841a",
+  "retrieved_at": "2026-09-03T04:32:32.200263+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.stackexchange_math.fd2aa66f6ea7434b.json",
+  "source_document_id": "source.stackexchange_math.fd2aa66f6ea7434b",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "STACK_EXCHANGE",
+  "structured_metadata": {
+    "answer_count": 7,
+    "score": 38,
+    "tags": [
+      "linear-algebra",
+      "matrices",
+      "eigenvalues-eigenvectors",
+      "determinant",
+      "matrix-decomposition"
+    ]
+  },
+  "title": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+  "updated_at": null
+}

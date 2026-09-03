@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The finished result is A Simple Proof of the Upper Bound Theorem. How was it built",
+  "math_claim": "A Simple Proof of the Upper Bound Theorem",
+  "novelty": "f70f6a95b9e88c9a0cee629fba9514754a2b75126d00fa1db8c54e69bf7db290",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does A Simple Proof of the Upper Bound Theorem behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "A Simple Proof of the Upper Bound Theorem",
+    "novelty_signature": "f70f6a95b9e88c9a0cee629fba9514754a2b75126d00fa1db8c54e69bf7db290",
+    "phenomenon_id": "phenomenon.live.cbe93afbe1b6b122",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.16693a7149e4e0d4.48"
+    ],
+    "surprising_observation": "A Simple Proof of the Upper Bound Theorem",
+    "visual_mechanism": "Build and compare a 2D representation of A Simple Proof of the Upper Bound Theorem"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.16693a7149e4e0d4.48"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

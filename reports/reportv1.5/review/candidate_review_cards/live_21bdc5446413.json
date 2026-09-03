@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Can one rearrangement prove List of mathematical art software",
+  "math_claim": "List of mathematical art software",
+  "novelty": "decd475e3202fba5c7450027737da395a9c1e7edc0a6b177fbfda2025ce5f2ee",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does List of mathematical art software behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "List of mathematical art software",
+    "novelty_signature": "decd475e3202fba5c7450027737da395a9c1e7edc0a6b177fbfda2025ce5f2ee",
+    "phenomenon_id": "phenomenon.live.bc1621bdc5446413",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.52cac2e7441308ea.13"
+    ],
+    "surprising_observation": "List of mathematical art software",
+    "visual_mechanism": "Build and compare a 2D representation of List of mathematical art software"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.52cac2e7441308ea.13"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

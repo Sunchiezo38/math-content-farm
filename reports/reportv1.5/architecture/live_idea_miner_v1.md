@@ -1,0 +1,1 @@
+Bounded flow: SourceProvider → SourceDocument snapshot → FactCandidate → GroundingGate → PhenomenonCandidate → ResearchPacket → Content Director → routing → review. Network is isolated to provider adapters.

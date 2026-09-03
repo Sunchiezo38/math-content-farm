@@ -1,0 +1,38 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: A Simple Proof of the Upper Bound Theorem (https://doi.org/10.1016/s0195-6698(85)80029-9)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [
+    "Alon",
+    "Kalai"
+  ],
+  "canonical_url": "https://doi.org/10.1016/s0195-6698(85)80029-9",
+  "content_excerpt": "",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "16693a7149e4e0d457aee624823b0e74788cf005b0b462e9074fd60568ecd174",
+  "retrieved_at": "2026-09-03T04:32:46.616367+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.16693a7149e4e0d4.json",
+  "source_document_id": "source.crossref.16693a7149e4e0d4",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": "",
+    "authors": [
+      "Alon",
+      "Kalai"
+    ]
+  },
+  "title": "A Simple Proof of the Upper Bound Theorem",
+  "updated_at": null
+}

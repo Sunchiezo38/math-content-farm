@@ -1,0 +1,48 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.12b1934df6b218a5.30"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "What compact rule explains this growing pattern",
+  "math_claim": "the longest loop in a $n \\times n $ square grid",
+  "novelty": "0745f24cedfdf9658a80caa97bb75fbf135e2ecb0ed9d68db08e0ed3ff45b6a8",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.12b1934df6b218a5.30"
+    ],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does the longest loop in a $n \\times n $ square grid behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "the longest loop in a $n \\times n $ square grid",
+    "novelty_signature": "0745f24cedfdf9658a80caa97bb75fbf135e2ecb0ed9d68db08e0ed3ff45b6a8",
+    "phenomenon_id": "phenomenon.live.580cc7d1da5ee877",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.12b1934df6b218a5.30"
+    ],
+    "surprising_observation": "the longest loop in a $n \\times n $ square grid",
+    "visual_mechanism": "Build and compare a 2D representation of the longest loop in a $n \\times n $ square grid"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.12b1934df6b218a5.30"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

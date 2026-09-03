@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Which tiny local move forces The Gale–Ryser theorem is a result in graph theory and combin",
+  "math_claim": "The Gale–Ryser theorem is a result in graph theory and combinatorial matrix theory, two branches of combinatorics",
+  "novelty": "fc3b17a645929710dd666ca4951ad645df39cf76f0cbba417893c8f3a40b370b",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Gale–Ryser theorem behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Gale–Ryser theorem",
+    "novelty_signature": "fc3b17a645929710dd666ca4951ad645df39cf76f0cbba417893c8f3a40b370b",
+    "phenomenon_id": "phenomenon.live.7a761f49a9bf7a72",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.0a32f15cc2e03a1c.8"
+    ],
+    "surprising_observation": "The Gale–Ryser theorem is a result in graph theory and combinatorial matrix theory, two branches of combinatorics",
+    "visual_mechanism": "Build and compare a 2D representation of Gale–Ryser theorem"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.0a32f15cc2e03a1c.8"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

@@ -1,0 +1,37 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary (https://math.stackexchange.com/questions/614238/integers-n-such-that-ii1i2-cdots-in-is-real-or-pure-imaginary)"
+  },
+  "authority_role": "AUDIENCE_SIGNAL",
+  "authors": [],
+  "canonical_url": "https://math.stackexchange.com/questions/614238/integers-n-such-that-ii1i2-cdots-in-is-real-or-pure-imaginary",
+  "content_excerpt": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+  "content_hash": "a174c83f2d4f7a73e0e1a688a8e2bd34dcdd5ce52107730377991636982e6fac",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://stackoverflow.com/help/licensing"
+  },
+  "provider_id": "stackexchange_math",
+  "published_at": null,
+  "response_hash": "c56790317fe0b133a42735f4ed54d662b3afb235c0aa091562cd5788101e2975",
+  "retrieved_at": "2026-09-03T04:32:35.191712+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.stackexchange_math.44476109ea2afaa5.json",
+  "source_document_id": "source.stackexchange_math.44476109ea2afaa5",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "STACK_EXCHANGE",
+  "structured_metadata": {
+    "answer_count": 5,
+    "score": 78,
+    "tags": [
+      "number-theory",
+      "complex-numbers"
+    ]
+  },
+  "title": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+  "updated_at": null
+}

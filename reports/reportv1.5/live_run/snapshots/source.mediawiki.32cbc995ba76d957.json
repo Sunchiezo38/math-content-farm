@@ -1,0 +1,42 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Imaginary number (https://en.wikipedia.org/wiki/Imaginary_number)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Imaginary_number",
+  "content_excerpt": "An imaginary number is the product of a real number and the imaginary unit i, which is defined by its property i2 = −1. The square of an imaginary number bi is −b2. For example, 5i is an imaginary number, and its square is −25. The number zero is considered to be both real and imaginary. Originally coined in the 17th century by René Descartes as a derogatory term and regarded as fictitious or useless, the concept gained wide acceptance following the work of Leonhard Euler in the 18th century, and Augustin-Louis Cauchy and Carl Friedrich Gauss in the early 19th century. An imaginary number bi can be added to a real number a to form a complex number of the form a + bi, where the real numbers a and b are called, respectively, the real part and the imaginary part of the complex number. Imaginary numbers are often called purely imaginary to distinguish them from complex numbers more generally; the set of all imaginary numbers is sometimes denoted ⁠ i R {\\displaystyle i\\mathbb {R} } ⁠, where ⁠ R {\\displaystyle \\mathbb {R} } ⁠ denotes the set of real numbers.",
+  "content_hash": "41ed8bcf293e7b73c982ba81f02c30f2dbfd2d78e60374b6a39da8246d120b06",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "6ef1fd9bf262b64662b358c95545077b56631498acb621b5918b488c0d2deffc",
+  "retrieved_at": "2026-09-03T04:32:20.846019+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.32cbc995ba76d957.json",
+  "source_document_id": "source.mediawiki.32cbc995ba76d957",
+  "source_quality_flags": [],
+  "source_revision": "1361893449",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Imaginary_number",
+    "categories": [
+      "Category:Articles with short description",
+      "Category:CS1 maint: url-status",
+      "Category:Complex numbers",
+      "Category:Pages that use a deprecated format of the math tags",
+      "Category:Short description is different from Wikidata",
+      "Category:Webarchive template wayback links",
+      "Category:Wikipedia pending changes protected pages"
+    ],
+    "pageid": 14554
+  },
+  "title": "Imaginary number",
+  "updated_at": null
+}

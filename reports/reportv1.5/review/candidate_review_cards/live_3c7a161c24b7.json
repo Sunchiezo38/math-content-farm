@@ -1,0 +1,44 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The finished result is In mathematics, a complex number is an element of a number system t",
+  "math_claim": "In mathematics, a complex number is an element of a number system that extends the real numbers with a specific element denoted i, called the imaginary unit and satisfying the equa",
+  "novelty": "d362deb3f4a227f4a0b5130b2637ad0d16e132b49dc17d10765b30c15266458d",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Complex number behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Complex number",
+    "novelty_signature": "d362deb3f4a227f4a0b5130b2637ad0d16e132b49dc17d10765b30c15266458d",
+    "phenomenon_id": "phenomenon.live.02503c7a161c24b7",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.6d5552af271c57ad.18"
+    ],
+    "surprising_observation": "In mathematics, a complex number is an element of a number system that extends the real numbers with a specific element denoted i, called the imaginary unit and satisfying the equa",
+    "visual_mechanism": "Build and compare a 2D representation of Complex number"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.6d5552af271c57ad.18"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

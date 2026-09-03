@@ -1,0 +1,39 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: The Best of Dover Books (a.k.a the best cheap mathematical texts) (https://math.stackexchange.com/questions/359784/the-best-of-dover-books-a-k-a-the-best-cheap-mathematical-texts)"
+  },
+  "authority_role": "AUDIENCE_SIGNAL",
+  "authors": [],
+  "canonical_url": "https://math.stackexchange.com/questions/359784/the-best-of-dover-books-a-k-a-the-best-cheap-mathematical-texts",
+  "content_excerpt": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+  "content_hash": "a940c821b998845157629d3d59701115f5db5c3e63f6afb8c312d8927e82f842",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://stackoverflow.com/help/licensing"
+  },
+  "provider_id": "stackexchange_math",
+  "published_at": null,
+  "response_hash": "886309f452d327428c307e1f26d53f84f45861f191d0d261f81949b1f76ac9d5",
+  "retrieved_at": "2026-09-03T04:32:34.585106+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.stackexchange_math.a00e6fea75812350.json",
+  "source_document_id": "source.stackexchange_math.a00e6fea75812350",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "STACK_EXCHANGE",
+  "structured_metadata": {
+    "answer_count": 23,
+    "score": 148,
+    "tags": [
+      "reference-request",
+      "education",
+      "big-list",
+      "book-recommendation"
+    ]
+  },
+  "title": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+  "updated_at": null
+}

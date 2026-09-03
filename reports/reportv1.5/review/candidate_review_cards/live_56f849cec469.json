@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "How close can repeated pieces get to Ramanujan’s “Most Beautiful Identity”",
+  "math_claim": "Ramanujan’s “Most Beautiful Identity”",
+  "novelty": "9dbb7bc4332a6026f7b95d0cceab10d3702591c13b51304475ef10661171569b",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Ramanujan’s “Most Beautiful Identity” behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Ramanujan’s “Most Beautiful Identity”",
+    "novelty_signature": "9dbb7bc4332a6026f7b95d0cceab10d3702591c13b51304475ef10661171569b",
+    "phenomenon_id": "phenomenon.live.c62756f849cec469",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.3a0b1fa52e04520c.40"
+    ],
+    "surprising_observation": "Ramanujan’s “Most Beautiful Identity”",
+    "visual_mechanism": "Build and compare a 2D representation of Ramanujan’s “Most Beautiful Identity”"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.3a0b1fa52e04520c.40"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

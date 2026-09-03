@@ -1,0 +1,48 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Can one rearrangement prove Stirling numbers and harmonic number identities",
+  "math_claim": "Stirling numbers and harmonic number identities",
+  "novelty": "de89c2fe3b5295dbb1ebd127b942b32b8d41ac33ee6d522b10191c403e6218e8",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29"
+    ],
+    "capability_hints": [
+      "GRID_CELLS",
+      "NUMBER_LABELS"
+    ],
+    "central_question": "Why does Stirling numbers and harmonic number identities behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Stirling numbers and harmonic number identities",
+    "novelty_signature": "de89c2fe3b5295dbb1ebd127b942b32b8d41ac33ee6d522b10191c403e6218e8",
+    "phenomenon_id": "phenomenon.live.0b41af1899c138ee",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29"
+    ],
+    "surprising_observation": "Stirling numbers and harmonic number identities",
+    "visual_mechanism": "Build and compare a 2D representation of Stirling numbers and harmonic number identities"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

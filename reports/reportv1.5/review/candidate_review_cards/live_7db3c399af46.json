@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "This picture appears to contradict The (not so) surprising longevity of identity politics:",
+  "math_claim": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+  "novelty": "2c02373b8d769044c81d6572f0660c7c4ed44123fefd6326ec77d8bc67398b72",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+    "novelty_signature": "2c02373b8d769044c81d6572f0660c7c4ed44123fefd6326ec77d8bc67398b72",
+    "phenomenon_id": "phenomenon.live.d2c47db3c399af46",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.4f48073d95e2dc7c.51"
+    ],
+    "surprising_observation": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+    "visual_mechanism": "Build and compare a 2D representation of The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.4f48073d95e2dc7c.51"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

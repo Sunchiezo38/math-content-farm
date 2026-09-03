@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "The finished result is In mathematics, a proof without words (or visual proof) is an illus",
+  "math_claim": "In mathematics, a proof without words (or visual proof) is an illustration of an identity or mathematical statement which can be demonstrated as self-evident by a diagram without a",
+  "novelty": "9d6fb5db535900e1d97f257349037903e132c991fa17f384f64769b690673cfc",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Proof without words behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Proof without words",
+    "novelty_signature": "9d6fb5db535900e1d97f257349037903e132c991fa17f384f64769b690673cfc",
+    "phenomenon_id": "phenomenon.live.b92addde122af4b6",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.mediawiki.9c9fc1a0f2046b1f.16"
+    ],
+    "surprising_observation": "In mathematics, a proof without words (or visual proof) is an illustration of an identity or mathematical statement which can be demonstrated as self-evident by a diagram without a",
+    "visual_mechanism": "Build and compare a 2D representation of Proof without words"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.mediawiki.9c9fc1a0f2046b1f.16"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

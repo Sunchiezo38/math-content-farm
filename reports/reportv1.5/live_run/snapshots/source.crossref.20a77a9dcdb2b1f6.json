@@ -1,0 +1,32 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Proofs of the \"Most Beautiful Identity\" (https://doi.org/10.1142/9789814343855_0016)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://doi.org/10.1142/9789814343855_0016",
+  "content_excerpt": "",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "20a77a9dcdb2b1f658bc714280fe8641b8bc854da0593c8c4dfb9095605fae2d",
+  "retrieved_at": "2026-09-03T04:32:42.481971+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.20a77a9dcdb2b1f6.json",
+  "source_document_id": "source.crossref.20a77a9dcdb2b1f6",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": "",
+    "authors": []
+  },
+  "title": "Proofs of the \"Most Beautiful Identity\"",
+  "updated_at": null
+}

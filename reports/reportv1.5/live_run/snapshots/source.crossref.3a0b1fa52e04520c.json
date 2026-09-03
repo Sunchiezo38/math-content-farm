@@ -1,0 +1,36 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Ramanujan’s “Most Beautiful Identity” (https://doi.org/10.4169/amer.math.monthly.118.09.839)"
+  },
+  "authority_role": "SECONDARY_REFERENCE",
+  "authors": [
+    "Michael D. Hirschhorn"
+  ],
+  "canonical_url": "https://doi.org/10.4169/amer.math.monthly.118.09.839",
+  "content_excerpt": "",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "metadata/API terms"
+  },
+  "provider_id": "crossref",
+  "published_at": null,
+  "response_hash": "3a0b1fa52e04520c881445d4147ab0d8a2cbb94ae295e95e68916986938dd3f6",
+  "retrieved_at": "2026-09-03T04:32:42.480969+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.crossref.3a0b1fa52e04520c.json",
+  "source_document_id": "source.crossref.3a0b1fa52e04520c",
+  "source_quality_flags": [],
+  "source_revision": null,
+  "source_type": "CROSSREF_METADATA",
+  "structured_metadata": {
+    "abstract": "",
+    "authors": [
+      "Michael D. Hirschhorn"
+    ]
+  },
+  "title": "Ramanujan’s “Most Beautiful Identity”",
+  "updated_at": null
+}

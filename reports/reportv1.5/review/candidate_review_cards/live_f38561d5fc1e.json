@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.504e72475d54cd13.21"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Can one rearrangement prove What do cones have to do with quadratics",
+  "math_claim": "What do cones have to do with quadratics? Why is $2$ special?",
+  "novelty": "4c1d73f34ef716ce2ac729bc4d3c3a25115e1d4561d5bc5cfcfdd006da18aa3a",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.504e72475d54cd13.21"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does What do cones have to do with quadratics? Why is $2$ special? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "What do cones have to do with quadratics? Why is $2$ special?",
+    "novelty_signature": "4c1d73f34ef716ce2ac729bc4d3c3a25115e1d4561d5bc5cfcfdd006da18aa3a",
+    "phenomenon_id": "phenomenon.live.9aaef38561d5fc1e",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.504e72475d54cd13.21"
+    ],
+    "surprising_observation": "What do cones have to do with quadratics? Why is $2$ special?",
+    "visual_mechanism": "Build and compare a 2D representation of What do cones have to do with quadratics? Why is $2$ special?"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.504e72475d54cd13.21"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

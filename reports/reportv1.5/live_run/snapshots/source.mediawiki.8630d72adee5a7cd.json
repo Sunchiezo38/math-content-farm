@@ -1,0 +1,41 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Paley graph (https://en.wikipedia.org/wiki/Paley_graph)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Paley_graph",
+  "content_excerpt": "In mathematics, Paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue. The Paley graphs form an infinite family of conference graphs, which yield an infinite family of symmetric conference matrices. Paley graphs allow graph-theoretic tools to be applied to the number theory of quadratic residues, and have interesting properties that make them useful in graph theory more generally. Paley graphs are named after Raymond Paley. They are closely related to the Paley construction for constructing Hadamard matrices from quadratic residues. They were introduced as graphs independently by Sachs (1962) and Erdős & Rényi (1963). Sachs was interested in them for their self-complementarity properties, while Erdős and Rényi studied their symmetries. Paley digraphs are directed analogs of Paley graphs that yield antisymmetric conference matrices. They were introduced by Graham & Spencer (1971) (independently of Sachs, Erdős, and Rényi) as a way of constructing tournaments with a property previously known to be held only by random tournaments: in a Paley digraph, every small subset of vertices i",
+  "content_hash": "1281d7333bbff88fbb6f561c6c66d26ee99fccaf806e4d28b9e3d6571638c25d",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "585ebf1042858c90d18da159a989d7450f5799bbd875b0884c5b04a92266c3f1",
+  "retrieved_at": "2026-09-03T04:32:14.767244+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.8630d72adee5a7cd.json",
+  "source_document_id": "source.mediawiki.8630d72adee5a7cd",
+  "source_quality_flags": [],
+  "source_revision": "1337487988",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Paley_graph",
+    "categories": [
+      "Category:Articles with short description",
+      "Category:Number theory",
+      "Category:Parametric families of graphs",
+      "Category:Regular graphs",
+      "Category:Short description is different from Wikidata",
+      "Category:Strongly regular graphs"
+    ],
+    "pageid": 5719307
+  },
+  "title": "Paley graph",
+  "updated_at": null
+}

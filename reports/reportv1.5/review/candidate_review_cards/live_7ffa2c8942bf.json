@@ -1,0 +1,47 @@
+{
+  "audience_signal": [
+    "fact.source.stackexchange_math.fcf77e09011678bd.27"
+  ],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "How close can repeated pieces get to Which one result in mathematics has surprised you the",
+  "math_claim": "Which one result in mathematics has surprised you the most?",
+  "novelty": "44f6133cc0b14d0a5044cdef77183375a23e337ecd71d9a26b6ece4aa6d93a5f",
+  "phenomenon": {
+    "audience_signal_ids": [
+      "fact.source.stackexchange_math.fcf77e09011678bd.27"
+    ],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Which one result in mathematics has surprised you the most? behave this way?",
+    "confidence": 0.55,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Which one result in mathematics has surprised you the most?",
+    "novelty_signature": "44f6133cc0b14d0a5044cdef77183375a23e337ecd71d9a26b6ece4aa6d93a5f",
+    "phenomenon_id": "phenomenon.live.ee827ffa2c8942bf",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.fcf77e09011678bd.27"
+    ],
+    "surprising_observation": "Which one result in mathematics has surprised you the most?",
+    "visual_mechanism": "Build and compare a 2D representation of Which one result in mathematics has surprised you the most?"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.stackexchange_math.fcf77e09011678bd.27"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}

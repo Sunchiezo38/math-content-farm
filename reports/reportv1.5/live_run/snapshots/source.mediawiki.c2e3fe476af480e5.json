@@ -1,0 +1,45 @@
+{
+  "attribution": {
+    "required": true,
+    "text": "Source: Zeno's paradoxes (https://en.wikipedia.org/wiki/Zeno%27s_paradoxes)"
+  },
+  "authority_role": "PRIMARY_REFERENCE",
+  "authors": [],
+  "canonical_url": "https://en.wikipedia.org/wiki/Zeno%27s_paradoxes",
+  "content_excerpt": "Zeno's paradoxes are a series of philosophical arguments presented by the ancient Greek philosopher Zeno of Elea (c. 490–430 BC), primarily known through the works of Plato, Aristotle, and later commentators like Simplicius of Cilicia. Zeno devised these paradoxes to support his teacher Parmenides's philosophy of monism, which posits that despite people's sensory experiences, reality is singular and unchanging. The paradoxes famously challenge the notions of plurality (the existence of many things), motion, space, and time by suggesting they lead to logical contradictions. Zeno's work, primarily known from second-hand accounts since his original texts are lost, comprises forty \"paradoxes of plurality,\" which argue against the coherence of believing in multiple existences, and several arguments against motion and change. Of these, only a few are definitively known today, including the renowned \"Achilles Paradox\", which illustrates the problematic concept of infinite divisibility in space and time. In this paradox, Zeno argues that a swift runner like Achilles cannot overtake a slower moving tortoise with a head start, because the distance between them can be infinitely subdivided, i",
+  "content_hash": "609ca354bdee953fdbc1e09676dacc798f93b392beb0e1c48e70d238c0aabdda",
+  "language": "en",
+  "license": {
+    "excerpt_storage_allowed": true,
+    "license_name": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "provider_id": "mediawiki",
+  "published_at": null,
+  "response_hash": "9e9a49adb52494f26756d1d18b283f43105d70cea56626aa4b648a8ec0e7266b",
+  "retrieved_at": "2026-09-03T04:32:02.697581+00:00",
+  "schema_version": "1.0",
+  "snapshot_path": "F:\\codex\\manim farm\\jobs\\idea-miner-live-v1-20260903-final\\sources\\snapshots\\source.mediawiki.c2e3fe476af480e5.json",
+  "source_document_id": "source.mediawiki.c2e3fe476af480e5",
+  "source_quality_flags": [],
+  "source_revision": "1372946697",
+  "source_type": "WIKIMEDIA",
+  "structured_metadata": {
+    "canonical_url": "https://en.wikipedia.org/wiki/Zeno%27s_paradoxes",
+    "categories": [
+      "Category:All articles with failed verification",
+      "Category:Articles with failed verification from October 2019",
+      "Category:Articles with short description",
+      "Category:CS1 maint: deprecated archival service",
+      "Category:CS1 maint: periodical has ISBN",
+      "Category:Deprecated archive template links",
+      "Category:Eponymous paradoxes",
+      "Category:Mathematical paradoxes",
+      "Category:Pages using the EasyTimeline extension",
+      "Category:Paradoxes of infinity"
+    ],
+    "pageid": 34535
+  },
+  "title": "Zeno's paradoxes",
+  "updated_at": null
+}

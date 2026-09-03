@@ -1,0 +1,43 @@
+{
+  "audience_signal": [],
+  "evidence_summary": "See facts/fact_candidates.json and source snapshots.",
+  "idea": "Can one rearrangement prove Abstract We present here three graphs, which are the smallest ",
+  "math_claim": "Abstract We present here three graphs, which are the smallest known ones of their kind: a cubic three‐connected planar nontraceable graph, a cubic three‐connected planar graph whic",
+  "novelty": "c7320c8e5ea5821410798d217cff95ce80aaf7bb5a3ace6e098ccd3bab72f9eb",
+  "phenomenon": {
+    "audience_signal_ids": [],
+    "capability_hints": [
+      "POINTS_AND_SEGMENTS"
+    ],
+    "central_question": "Why does Three small cubic graphs with interesting hamiltonian properties behave this way?",
+    "confidence": 0.8,
+    "explanation_mechanism": "Reveal the source-described relationship in small deterministic steps",
+    "familiar_anchor": "Three small cubic graphs with interesting hamiltonian properties",
+    "novelty_signature": "c7320c8e5ea5821410798d217cff95ce80aaf7bb5a3ace6e098ccd3bab72f9eb",
+    "phenomenon_id": "phenomenon.live.c854a5a23225ba9a",
+    "popularity_signal_ids": [],
+    "prerequisite_floor": "introductory",
+    "proof_or_verification_path": "machine verifier required before production",
+    "risk_flags": [
+      "NEEDS_VERIFIER"
+    ],
+    "schema_version": "1.0",
+    "scores": {},
+    "source_diversity": 1,
+    "source_fact_ids": [
+      "fact.source.crossref.d57747d9cdd2df01.55"
+    ],
+    "surprising_observation": "Abstract We present here three graphs, which are the smallest known ones of their kind: a cubic three‐connected planar nontraceable graph, a cubic three‐connected planar graph whic",
+    "visual_mechanism": "Build and compare a 2D representation of Three small cubic graphs with interesting hamiltonian properties"
+  },
+  "popularity_signal": [],
+  "recommended_next_action": "add exact verifier before production",
+  "renderer_status": "PLAN_ONLY",
+  "risks": [
+    "NEEDS_VERIFIER"
+  ],
+  "source_list": [
+    "fact.source.crossref.d57747d9cdd2df01.55"
+  ],
+  "verification_state": "NEEDS_VERIFIER"
+}
