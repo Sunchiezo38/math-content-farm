@@ -1,0 +1,1902 @@
+[
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.929a82777077582e",
+    "math_record_id": "oeis.A000124",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f.: (1 - x + x^2)/(1 - x)^3. - _Simon Plouffe_ in his 1992 dissertation",
+    "raw_context": "Central polygonal numbers (the Lazy Caterer's sequence): n(n+1)/2 + 1; or, maximal number of pieces formed when slicing a pancake with n cuts.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000124",
+      "revision": "739",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.ecf68dd62e327469",
+    "math_record_id": "oeis.A000124",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = A108561(n+3, 2). - _Reinhard Zumkeller_, Jun 10 2005",
+    "raw_context": "Central polygonal numbers (the Lazy Caterer's sequence): n(n+1)/2 + 1; or, maximal number of pieces formed when slicing a pancake with n cuts.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000124",
+      "revision": "739",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.21752182bc710791",
+    "math_record_id": "oeis.A000124",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f.: (1 - x^6)/((1 - x)^2*(1 - x^2)*(1 - x^3)). a(n) = a(-1 - n) for all n in Z. - _Michael Somos_, Sep 04 2006",
+    "raw_context": "Central polygonal numbers (the Lazy Caterer's sequence): n(n+1)/2 + 1; or, maximal number of pieces formed when slicing a pancake with n cuts.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000124",
+      "revision": "739",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.219c6c3cd2354ba6",
+    "math_record_id": "oeis.A000124",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Euler transform of length 6 sequence [ 2, 1, 1, 0, 0, -1]. - _Michael Somos_, Sep 04 2006",
+    "raw_context": "Central polygonal numbers (the Lazy Caterer's sequence): n(n+1)/2 + 1; or, maximal number of pieces formed when slicing a pancake with n cuts.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000124",
+      "revision": "739",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.ba7280ba1120bab0",
+    "math_record_id": "oeis.A000124",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n+3) = 3*a(n+2) - 3*a(n+1) + a(n) and a(0) = 1, a(1) = 2, a(2) = 4. - _Artur Jasinski_, Oct 21 2008",
+    "raw_context": "Central polygonal numbers (the Lazy Caterer's sequence): n(n+1)/2 + 1; or, maximal number of pieces formed when slicing a pancake with n cuts.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000124",
+      "revision": "739",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.c81a8695515cc736",
+    "math_record_id": "oeis.A015083",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n+1) = Sum_{i=0..n} q^i*a(i)*a(n-i) with q=2 and a(0)=1.",
+    "raw_context": "Carlitz-Riordan q-Catalan numbers (recurrence version) for q=2.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A015083",
+      "revision": "86",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.245c022281b91505",
+    "math_record_id": "oeis.A015083",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f. satisfies: A(x) = 1 / (1 - x*A(2*x)) = 1/(1-x/(1-2*x/(1-2^2*x/(1-2^3*x/(1-...))))) (continued fraction). - _Paul D. Hanna_, Jan 24 2005",
+    "raw_context": "Carlitz-Riordan q-Catalan numbers (recurrence version) for q=2.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A015083",
+      "revision": "86",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.dce36d39c2fdd69c",
+    "math_record_id": "oeis.A015083",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f. satisfies: A(x) = Sum_{n>=0} Product_{k=0..n-1} 2^k*x*A(2^k*x). - _Paul D. Hanna_, May 17 2010",
+    "raw_context": "Carlitz-Riordan q-Catalan numbers (recurrence version) for q=2.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A015083",
+      "revision": "86",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.7efdaca91bfa7638",
+    "math_record_id": "oeis.A015083",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = the upper left term in M^(n-1), M = the infinite square production matrix:",
+    "raw_context": "Carlitz-Riordan q-Catalan numbers (recurrence version) for q=2.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A015083",
+      "revision": "86",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.766cdb2b1debf68c",
+    "math_record_id": "oeis.A015083",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "  1,  2,  0,  0,  0, ...",
+    "raw_context": "Carlitz-Riordan q-Catalan numbers (recurrence version) for q=2.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A015083",
+      "revision": "86",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.147e842b76122c51",
+    "math_record_id": "oeis.A213106",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Let T(n,k) denote an element of the triangle then the following recurrence relations appear to hold:",
+    "raw_context": "Triangle T(n,k) of numbers/2 of non-extendable (complete) non-self-adjacent simple paths within a square lattice bounded by rectangles with nodal dimensions n and k, n >= k >= 2.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A213106",
+      "revision": "31",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.45a73046243ef384",
+    "math_record_id": "oeis.A213106",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "T(n, 2) - T(n-1, 2) - 2*A000045(n+1) = 0, n >= 3",
+    "raw_context": "Triangle T(n,k) of numbers/2 of non-extendable (complete) non-self-adjacent simple paths within a square lattice bounded by rectangles with nodal dimensions n and k, n >= k >= 2.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A213106",
+      "revision": "31",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.ad55a94659f9a48c",
+    "math_record_id": "oeis.A213106",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "T(n, 3) - 3*T(n-1, 3) + 2*T(n-2, 3) - T(n-4, 3) + T(n-5, 3) - 8*(n-4) = 0, n >= 9",
+    "raw_context": "Triangle T(n,k) of numbers/2 of non-extendable (complete) non-self-adjacent simple paths within a square lattice bounded by rectangles with nodal dimensions n and k, n >= k >= 2.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A213106",
+      "revision": "31",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.eab24d7746bcc4b1",
+    "math_record_id": "oeis.A213106",
+    "claim_kind": "RECURRENCE",
+    "raw_formula": "Let T(n,k) denote an element of the triangle then the following recurrence relations appear to hold:",
+    "raw_context": "Triangle T(n,k) of numbers/2 of non-extendable (complete) non-self-adjacent simple paths within a square lattice bounded by rectangles with nodal dimensions n and k, n >= k >= 2.",
+    "formula_field_name": "recurrence",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A213106",
+      "revision": "31",
+      "field": "recurrence"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.c79a616d81e48866",
+    "math_record_id": "oeis.A018804",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = Sum_{d|n} d*phi(n/d), where phi(n) is Euler totient function (cf. A000010). - _Vladeta Jovovic_, Apr 04 2001",
+    "raw_context": "Pillai's arithmetical function: Sum_{k=1..n} gcd(k, n).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A018804",
+      "revision": "265",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.b9b7a237191fd801",
+    "math_record_id": "oeis.A018804",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Multiplicative; for prime p, a(p^e) = p^(e-1)*((p-1)e+p).",
+    "raw_context": "Pillai's arithmetical function: Sum_{k=1..n} gcd(k, n).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A018804",
+      "revision": "265",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.f7fa6627595dea94",
+    "math_record_id": "oeis.A018804",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Dirichlet g.f.: zeta(s-1)^2/zeta(s).",
+    "raw_context": "Pillai's arithmetical function: Sum_{k=1..n} gcd(k, n).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A018804",
+      "revision": "265",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.734069d2ceafa156",
+    "math_record_id": "oeis.A018804",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = Sum_{d|n} d*tau(d)*mu(n/d). - _Benoit Cloitre_, Oct 23 2003",
+    "raw_context": "Pillai's arithmetical function: Sum_{k=1..n} gcd(k, n).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A018804",
+      "revision": "265",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.abf77d1cd3d394bb",
+    "math_record_id": "oeis.A018804",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Equals A054523 * [1,2,3,...]. Equals row sums of triangle A010766. - _Gary W. Adamson_, May 20 2007",
+    "raw_context": "Pillai's arithmetical function: Sum_{k=1..n} gcd(k, n).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A018804",
+      "revision": "265",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.4b90d321558d7666",
+    "math_record_id": "oeis.A001037",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "For n >= 1:",
+    "raw_context": "Number of degree-n irreducible polynomials over GF(2); number of n-bead necklaces with beads of 2 colors when turning over is not allowed and with primitive period n; number of binary Lyndon words of length n.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001037",
+      "revision": "279",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.bd9758d53e3bebde",
+    "math_record_id": "oeis.A001037",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = (1/n)*Sum_{d | n} mu(n/d)*2^d.",
+    "raw_context": "Number of degree-n irreducible polynomials over GF(2); number of n-bead necklaces with beads of 2 colors when turning over is not allowed and with primitive period n; number of binary Lyndon words of length n.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001037",
+      "revision": "279",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.fd148356219fcbf1",
+    "math_record_id": "oeis.A001037",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "A000031(n) = Sum_{d | n} a(d).",
+    "raw_context": "Number of degree-n irreducible polynomials over GF(2); number of n-bead necklaces with beads of 2 colors when turning over is not allowed and with primitive period n; number of binary Lyndon words of length n.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001037",
+      "revision": "279",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.b59a96a25dc48424",
+    "math_record_id": "oeis.A001037",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "2^n = Sum_{d | n} d*a(d).",
+    "raw_context": "Number of degree-n irreducible polynomials over GF(2); number of n-bead necklaces with beads of 2 colors when turning over is not allowed and with primitive period n; number of binary Lyndon words of length n.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001037",
+      "revision": "279",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.5f1fb2e55407257d",
+    "math_record_id": "oeis.A001037",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = A027375(n)/n.",
+    "raw_context": "Number of degree-n irreducible polynomials over GF(2); number of n-bead necklaces with beads of 2 colors when turning over is not allowed and with primitive period n; number of binary Lyndon words of length n.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001037",
+      "revision": "279",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.faf0dd822bd634e8",
+    "math_record_id": "oeis.A000142",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Exp(x) = Sum_{m >= 0} x^m/m!. - _Mohammad K. Azarian_, Dec 28 2010",
+    "raw_context": "Factorial numbers: n! = 1*2*3*4*...*n (order of symmetric group S_n, number of permutations of n letters).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000142",
+      "revision": "979",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.4af9e576f5ac77e1",
+    "math_record_id": "oeis.A000142",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Sum_{i=0..n} (-1)^i * i^n * binomial(n, i) = (-1)^n * n!. - Yong Kong (ykong(AT)curagen.com), Dec 26 2000",
+    "raw_context": "Factorial numbers: n! = 1*2*3*4*...*n (order of symmetric group S_n, number of permutations of n letters).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000142",
+      "revision": "979",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.633e801ba72d518e",
+    "math_record_id": "oeis.A000142",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Sum_{i=0..n} (-1)^i * (n-i)^n * binomial(n, i) = n!. - Peter C. Heinig (algorithms(AT)gmx.de), Apr 10 2007",
+    "raw_context": "Factorial numbers: n! = 1*2*3*4*...*n (order of symmetric group S_n, number of permutations of n letters).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000142",
+      "revision": "979",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.3b0c19cbb0102438",
+    "math_record_id": "oeis.A000142",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "The sequence trivially satisfies the recurrence a(n+1) = Sum_{k=0..n} binomial(n,k) * a(k)*a(n-k). - _Robert FERREOL_, Dec 05 2009",
+    "raw_context": "Factorial numbers: n! = 1*2*3*4*...*n (order of symmetric group S_n, number of permutations of n letters).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000142",
+      "revision": "979",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.097fb5803182ccda",
+    "math_record_id": "oeis.A000142",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "D-finite with recurrence: a(n) = n*a(n-1), n >= 1. n! ~ sqrt(2*Pi) * n^(n+1/2) / e^n (Stirling's approximation).",
+    "raw_context": "Factorial numbers: n! = 1*2*3*4*...*n (order of symmetric group S_n, number of permutations of n letters).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000142",
+      "revision": "979",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.0ff3ecbcb60cc793",
+    "math_record_id": "oeis.A000081",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f. A(x) satisfies A(x) = x*exp(A(x)+A(x^2)/2+A(x^3)/3+A(x^4)/4+...) [Polya]",
+    "raw_context": "Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000081",
+      "revision": "385",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.e67e598dba50e0b7",
+    "math_record_id": "oeis.A000081",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Also A(x) = Sum_{n>=1} a(n)*x^n = x / Product_{n>=1} (1-x^n)^a(n).",
+    "raw_context": "Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000081",
+      "revision": "385",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.3d4c5affb65fa77f",
+    "math_record_id": "oeis.A000081",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Recurrence: a(n+1) = (1/n) * Sum_{k=1..n} ( Sum_{d|k} d*a(d) ) * a(n-k+1).",
+    "raw_context": "Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000081",
+      "revision": "385",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.cd766903262e5f7e",
+    "math_record_id": "oeis.A000081",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Asymptotically c * d^n * n^(-3/2), where c = A187770 = 0.439924... and d = A051491 = 2.955765... [Polya; Knuth, section 7.2.1.6].",
+    "raw_context": "Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000081",
+      "revision": "385",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.f3768acb9aabdf0e",
+    "math_record_id": "oeis.A000081",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Euler transform is sequence itself with offset -1. - _Michael Somos_, Dec 16 2001",
+    "raw_context": "Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000081",
+      "revision": "385",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.0079fe20a96a0079",
+    "math_record_id": "oeis.A000700",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f.: Product_{k>=1} (1 + x^(2*k-1)).",
+    "raw_context": "Expansion of Product_{k>=0} (1 + x^(2k+1)); number of partitions of n into distinct odd parts; number of self-conjugate partitions; number of symmetric Ferrers graphs with n nodes.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000700",
+      "revision": "331",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.3a7323a63bc4d5bb",
+    "math_record_id": "oeis.A000700",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f.: Sum_{k>=0} x^(k^2)/Product_{i=1..k} (1-x^(2*i)). - Euler (Hardy and Wright, Theorem 345)",
+    "raw_context": "Expansion of Product_{k>=0} (1 + x^(2k+1)); number of partitions of n into distinct odd parts; number of self-conjugate partitions; number of symmetric Ferrers graphs with n nodes.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000700",
+      "revision": "331",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.e4e0599c157f01ec",
+    "math_record_id": "oeis.A000700",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f.: 1/Product_{i>=1} (1 + (-x)^i). - _Jon Perry_, May 27 2004",
+    "raw_context": "Expansion of Product_{k>=0} (1 + x^(2k+1)); number of partitions of n into distinct odd parts; number of self-conjugate partitions; number of symmetric Ferrers graphs with n nodes.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000700",
+      "revision": "331",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.4642c514d4fe1ce4",
+    "math_record_id": "oeis.A000700",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Expansion of chi(q) = (-q; q^2)_oo = f(q) / f(-q^2) = phi(q) / f(q) = f(-q^2) / psi(-q) = phi(-q^2) / f(-q) = psi(q) / f(-q^4), where phi(), chi(), psi(), f() are Ramanujan theta functions.",
+    "raw_context": "Expansion of Product_{k>=0} (1 + x^(2k+1)); number of partitions of n into distinct odd parts; number of self-conjugate partitions; number of symmetric Ferrers graphs with n nodes.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000700",
+      "revision": "331",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.718f81e318a4cf7f",
+    "math_record_id": "oeis.A000700",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Sum_{k=0..n} A081360(k)*a(n-k) = 0, for n > 0. - _John W. Layman_, Apr 26 2000",
+    "raw_context": "Expansion of Product_{k>=0} (1 + x^(2k+1)); number of partitions of n into distinct odd parts; number of self-conjugate partitions; number of symmetric Ferrers graphs with n nodes.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000700",
+      "revision": "331",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.5c321ec805e893d6",
+    "math_record_id": "oeis.A174249",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) ~ c * d^n, where d =",
+    "raw_context": "Number of tilings of a 5 X n rectangle with n pentominoes of any shape.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A174249",
+      "revision": "41",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.50f5b92974a66afc",
+    "math_record_id": "oeis.A174249",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "7.727036840800092392128639105511391434436212757335030092041375597587338371937..., c =",
+    "raw_context": "Number of tilings of a 5 X n rectangle with n pentominoes of any shape.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A174249",
+      "revision": "41",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.de7c45c5af0da5bc",
+    "math_record_id": "oeis.A174249",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "0.13364973920881772493778581621701653927538155984099992758656160782495174... (1/d is the root of the denominator, see g.f.). - _Vaclav Kotesovec_, May 19 2015",
+    "raw_context": "Number of tilings of a 5 X n rectangle with n pentominoes of any shape.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A174249",
+      "revision": "41",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.682d301d2bf36fd8",
+    "math_record_id": "oeis.A000041",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f.: Product_{k>0} 1/(1-x^k) = Sum_{k>= 0} x^k Product_{i = 1..k} 1/(1-x^i) = 1 + Sum_{k>0} x^(k^2)/(Product_{i = 1..k} (1-x^i))^2.",
+    "raw_context": "a(n) is the number of partitions of n (the partition numbers).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000041",
+      "revision": "1233",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.5f99ae4727b68f17",
+    "math_record_id": "oeis.A000041",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f.: 1 + Sum_{n>=1} x^n/(Product_{k>=n} 1-x^k). - _Joerg Arndt_, Jan 29 2011",
+    "raw_context": "a(n) is the number of partitions of n (the partition numbers).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000041",
+      "revision": "1233",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.504be77b95f2bd74",
+    "math_record_id": "oeis.A000041",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) - a(n-1) - a(n-2) + a(n-5) + a(n-7) - a(n-12) - a(n-15) + ... = 0, where the sum is over n-k and k is a generalized pentagonal number (A001318) <= n and the sign of the k-th term is (-1)^([(k+1)/2]). See A001318 for a good way to remember this!",
+    "raw_context": "a(n) is the number of partitions of n (the partition numbers).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000041",
+      "revision": "1233",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.9ed2d3129d93f362",
+    "math_record_id": "oeis.A000041",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = (1/n) * Sum_{k=0..n-1} sigma(n-k)*a(k), where sigma(k) is the sum of divisors of k (A000203).",
+    "raw_context": "a(n) is the number of partitions of n (the partition numbers).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000041",
+      "revision": "1233",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.0645a3612f280463",
+    "math_record_id": "oeis.A000041",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) ~ 1/(4*n*sqrt(3)) * e^(Pi * sqrt(2n/3)) as n -> infinity (Hardy and Ramanujan). See A050811.",
+    "raw_context": "a(n) is the number of partitions of n (the partition numbers).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000041",
+      "revision": "1233",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.3302e2a14c7deec7",
+    "math_record_id": "oeis.A000203",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Multiplicative with a(p^e) = (p^(e+1)-1)/(p-1). - _David W. Wilson_, Aug 01 2001",
+    "raw_context": "a(n) = sigma(n), the sum of the divisors of n. Also called sigma_1(n).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000203",
+      "revision": "641",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.dbf6d7569372a512",
+    "math_record_id": "oeis.A000203",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "For the following bounds and many others, see Mitrinovic et al. - _N. J. A. Sloane_, Oct 02 2017",
+    "raw_context": "a(n) = sigma(n), the sum of the divisors of n. Also called sigma_1(n).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000203",
+      "revision": "641",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.fa05029914c3be84",
+    "math_record_id": "oeis.A000203",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "If n is composite, a(n) > n + sqrt(n).",
+    "raw_context": "a(n) = sigma(n), the sum of the divisors of n. Also called sigma_1(n).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000203",
+      "revision": "641",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.ed36eaad32f44180",
+    "math_record_id": "oeis.A000203",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) < n*sqrt(n) for all n.",
+    "raw_context": "a(n) = sigma(n), the sum of the divisors of n. Also called sigma_1(n).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000203",
+      "revision": "641",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.15da71ef9d67c182",
+    "math_record_id": "oeis.A000203",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) < (6/Pi^2)*n^(3/2) for n > 12.",
+    "raw_context": "a(n) = sigma(n), the sum of the divisors of n. Also called sigma_1(n).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A000203",
+      "revision": "641",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.ee3508bc274de17d",
+    "math_record_id": "oeis.A001223",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f.: b(x)*(1-x), where b(x) is the g.f. for the primes. - _Franklin T. Adams-Watters_, Jun 15 2006",
+    "raw_context": "Prime gaps: differences between consecutive primes.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001223",
+      "revision": "364",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.c5de30c263fb972b",
+    "math_record_id": "oeis.A001223",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = prime(n+1) - prime(n). - _Franklin T. Adams-Watters_, Mar 31 2010",
+    "raw_context": "Prime gaps: differences between consecutive primes.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001223",
+      "revision": "364",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.166c67de9a574034",
+    "math_record_id": "oeis.A001223",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Conjectures: (i) a(n) = ceiling(prime(n)*log(prime(n+1)/prime(n))). (ii) a(n) = floor(prime(n+1)*log(prime(n+1)/prime(n))). (iii) a(n) = floor((prime(n)+prime(n+1))*log(prime(n+1)/prime(n))/2). - _Thomas Ordowski_, Mar 21 2013",
+    "raw_context": "Prime gaps: differences between consecutive primes.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001223",
+      "revision": "364",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "CONJECTURAL",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.0434c46989a36e5c",
+    "math_record_id": "oeis.A001223",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "A167770(n) == a(n)^2 (mod A000040(n+1)). - _L. Edson Jeffery_, Oct 01 2014",
+    "raw_context": "Prime gaps: differences between consecutive primes.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001223",
+      "revision": "364",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.c92d0073f91e0ba3",
+    "math_record_id": "oeis.A001223",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = Sum_{k=1..2^(n+1)-1} (floor(cos^2(Pi*(n+1)^(1/(n+1))/(1+primepi(k))^(1/(n+1))))). - _Anthony Browne_, May 11 2016",
+    "raw_context": "Prime gaps: differences between consecutive primes.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001223",
+      "revision": "364",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.7b7405d060827c4b",
+    "math_record_id": "oeis.A001333",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = A055642(A125058(n)). - _Reinhard Zumkeller_, Feb 02 2007",
+    "raw_context": "Pell-Lucas numbers: numerators of continued fraction convergents to sqrt(2).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001333",
+      "revision": "643",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.08ec78a2e2ee7e43",
+    "math_record_id": "oeis.A001333",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = 2a(n-1) + a(n-2);",
+    "raw_context": "Pell-Lucas numbers: numerators of continued fraction convergents to sqrt(2).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001333",
+      "revision": "643",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.380404b7c9440e97",
+    "math_record_id": "oeis.A001333",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = ((1-sqrt(2))^n + (1+sqrt(2))^n)/2.",
+    "raw_context": "Pell-Lucas numbers: numerators of continued fraction convergents to sqrt(2).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001333",
+      "revision": "643",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.b9d261c8681bc7b9",
+    "math_record_id": "oeis.A001333",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n)+a(n+1) = 2 A000129(n+1). 2*a(n) = A002203(n).",
+    "raw_context": "Pell-Lucas numbers: numerators of continued fraction convergents to sqrt(2).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001333",
+      "revision": "643",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.f18463cc84db70eb",
+    "math_record_id": "oeis.A001333",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f.: (1 - x) / (1 - 2*x - x^2) = 1 / (1 - x / (1 - 2*x / (1 + x))). - _Simon Plouffe_ in his 1992 dissertation.",
+    "raw_context": "Pell-Lucas numbers: numerators of continued fraction convergents to sqrt(2).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A001333",
+      "revision": "643",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.4afd053072c85b4c",
+    "math_record_id": "oeis.A352680",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "A(n, k) = (n-1)*CatalanNumber(k-1) + CatalanNumber(k) for n >= 0 and k >= 1, A(n, 0) = 1. (Cf. A352682.)",
+    "raw_context": "Array read by ascending antidiagonals. A family of Catalan-like sequences. A(n, k) = [x^k] ((n - 1)*x + 1)*(1 - sqrt(1 - 4*x))/(2*x).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A352680",
+      "revision": "20",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.1e4e77da901a776e",
+    "math_record_id": "oeis.A352680",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "D-finite with recurrence: A(n, k) = A(n, k-1)*((6 - 4*k)*(n - 3 + k*(3 + n)))/((1 + k)*(6 - k*(3 + n))) for k >= 3, otherwise 1, n, n + 1 for k = 0, 1, 2.",
+    "raw_context": "Array read by ascending antidiagonals. A family of Catalan-like sequences. A(n, k) = [x^k] ((n - 1)*x + 1)*(1 - sqrt(1 - 4*x))/(2*x).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A352680",
+      "revision": "20",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.cf8b227c05f27f68",
+    "math_record_id": "oeis.A352680",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "Given a list T let PS(T) denote the list of partial sums of T. Given two list S and T let [S, T] denote the concatenation of the lists. Further let P[end] denote the last element of the list P. Row n of the array A with length k can be computed by the following procedure:",
+    "raw_context": "Array read by ascending antidiagonals. A family of Catalan-like sequences. A(n, k) = [x^k] ((n - 1)*x + 1)*(1 - sqrt(1 - 4*x))/(2*x).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A352680",
+      "revision": "20",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.ca8ef20279d1be19",
+    "math_record_id": "oeis.A352680",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "     A = [n], P = [1], R = [1];",
+    "raw_context": "Array read by ascending antidiagonals. A family of Catalan-like sequences. A(n, k) = [x^k] ((n - 1)*x + 1)*(1 - sqrt(1 - 4*x))/(2*x).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A352680",
+      "revision": "20",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.21d9d3cb0ca40749",
+    "math_record_id": "oeis.A352680",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "     Repeat k times: R = [R, A], P = PS([P, A]), A = [P[end]];",
+    "raw_context": "Array read by ascending antidiagonals. A family of Catalan-like sequences. A(n, k) = [x^k] ((n - 1)*x + 1)*(1 - sqrt(1 - 4*x))/(2*x).",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A352680",
+      "revision": "20",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.6f7533d57f9b8e6e",
+    "math_record_id": "oeis.A110315",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "G.f.: (1-x-4x^2+x^3+x^4)/((1-x)^3*(1+x)^3).",
+    "raw_context": "Diagonal sums of the Fibonacci related number triangle A110314.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A110315",
+      "revision": "9",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.a034e2062e448eb5",
+    "math_record_id": "oeis.A110315",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = 3a(n-2)-3a(n-4)+a(n-6).",
+    "raw_context": "Diagonal sums of the Fibonacci related number triangle A110314.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A110315",
+      "revision": "9",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.b0d80064d12b8d83",
+    "math_record_id": "oeis.A110315",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = (6-n^2)(-1)^n/8-(n^2+4n-2)/8.",
+    "raw_context": "Diagonal sums of the Fibonacci related number triangle A110314.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A110315",
+      "revision": "9",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "SAFE_PARSED",
+    "canonical_claim_id": "2c4836f747f8cb8be7ed573805ebe0ba449a8496573dcfad70b3ac971cc22fee",
+    "verification_status": "NEEDS_NORMALIZATION",
+    "novelty_status": "NOVEL_CANDIDATE"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.38d9c06420ce48c2",
+    "math_record_id": "oeis.A110315",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(2n) = A110331(n). - _R. J. Mathar_, Aug 22 2012",
+    "raw_context": "Diagonal sums of the Fibonacci related number triangle A110314.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A110315",
+      "revision": "9",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.7ee51151c0bce1d3",
+    "math_record_id": "oeis.A002808",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = pi(a(n)) + 1 + n, where pi is the prime counting function.",
+    "raw_context": "The composite numbers: numbers n of the form x*y for x > 1 and y > 1.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A002808",
+      "revision": "351",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.ec0ebfe666a845af",
+    "math_record_id": "oeis.A002808",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "a(n) = A136527(n, n).",
+    "raw_context": "The composite numbers: numbers n of the form x*y for x > 1 and y > 1.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A002808",
+      "revision": "351",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.65e336f04a64852c",
+    "math_record_id": "oeis.A002808",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "A000005(a(n)) > 2. - _Juri-Stepan Gerasimov_, Oct 17 2009",
+    "raw_context": "The composite numbers: numbers n of the form x*y for x > 1 and y > 1.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A002808",
+      "revision": "351",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.bffa898fe3258f63",
+    "math_record_id": "oeis.A002808",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "A001222(a(n)) > 1. - _Juri-Stepan Gerasimov_, Oct 30 2009",
+    "raw_context": "The composite numbers: numbers n of the form x*y for x > 1 and y > 1.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A002808",
+      "revision": "351",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  },
+  {
+    "schema_version": "1.0",
+    "structured_claim_id": "structured.fbcb89623dd691e0",
+    "math_record_id": "oeis.A002808",
+    "claim_kind": "CLOSED_FORM",
+    "raw_formula": "A000203(a(n)) < A007955(a(n)). - _Juri-Stepan Gerasimov_, Mar 17 2011",
+    "raw_context": "The composite numbers: numbers n of the form x*y for x > 1 and y > 1.",
+    "formula_field_name": "formula",
+    "variable_bindings": {
+      "n": "nonnegative integer"
+    },
+    "index_bindings": {},
+    "assumptions": [],
+    "provenance": {
+      "provider": "oeis",
+      "locator": "https://oeis.org/A002808",
+      "revision": "351",
+      "field": "formula"
+    },
+    "parser_profile": "structured-controlled-v1",
+    "parse_status": "UNSUPPORTED",
+    "canonical_claim_id": null,
+    "verification_status": "NOT_RUN",
+    "novelty_status": "NOT_RUN"
+  }
+]

@@ -1,0 +1,1 @@
+PASS: every structured claim refers to a MathRecord and formula field; every normalized claim retains its record id.

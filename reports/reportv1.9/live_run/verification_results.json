@@ -1,0 +1,25 @@
+[
+  {
+    "structured_claim_id": "structured.b0d80064d12b8d83",
+    "result": {
+      "claim_id": "normalized.fb340b8435997ee7",
+      "status": "NEEDS_NORMALIZATION",
+      "verifier_family": "SEQUENCE_CLOSED_FORM",
+      "method": "no safe verifier route",
+      "exact": false,
+      "assumptions": [],
+      "evidence": [],
+      "counterexample": null,
+      "limitations": [
+        "claim did not pass conservative normalization"
+      ],
+      "duration_ms": 0.006599992047995329
+    },
+    "term_cross_check": {
+      "status": "TERMS_MATCH",
+      "checked": 16,
+      "proof": false,
+      "mismatches": []
+    }
+  }
+]

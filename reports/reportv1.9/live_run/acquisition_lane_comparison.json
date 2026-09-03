@@ -1,0 +1,22 @@
+{
+  "web_v18": {
+    "docs_or_records": 68,
+    "formulas_per_record": 0.6911764705882353,
+    "claim_like_percent": 0.02127659574468085,
+    "safe_parse_percent": 0,
+    "exact_verified_percent": 0,
+    "request_count": "not recorded",
+    "elapsed_time": "not recorded"
+  },
+  "structured_v19": {
+    "docs_or_records": 20,
+    "formulas_per_record": 3.8,
+    "claim_like_percent": 1.0,
+    "safe_parse_percent": 0.013,
+    "exact_verified_percent": 0.0,
+    "novel_exact_percent": 0.0,
+    "hooklab_ready_percent": 0.0,
+    "request_count": 40,
+    "elapsed_time": "bounded live pilot"
+  }
+}

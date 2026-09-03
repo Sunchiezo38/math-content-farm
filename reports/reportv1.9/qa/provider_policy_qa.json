@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "hosts": [
+    "oeis.org"
+  ],
+  "https_only": true,
+  "response_bound": 1000000,
+  "rate_limit_seconds": 1.0,
+  "disabled_providers_not_implemented": [
+    "dlmf",
+    "openalex",
+    "crossref"
+  ]
+}

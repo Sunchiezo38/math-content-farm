@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "allowed_closed_form_tokens": "digits,n,+,-,*,/,^,parentheses",
+  "arbitrary_functions": "FORBIDDEN",
+  "eval_exec": "FORBIDDEN"
+}

@@ -1,0 +1,3 @@
+app/math/structured.py            | 217 ++++++++++++++++++++++++++++++++++++++
+ tests/test_structured_math_v19.py |  45 ++++++++
+ 2 files changed, 262 insertions(+)

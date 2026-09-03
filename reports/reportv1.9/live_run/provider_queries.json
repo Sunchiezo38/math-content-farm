@@ -1,0 +1,128 @@
+{
+  "profile": "structured_claim_harvest_v1",
+  "queries": [
+    {
+      "query": "polygonal numbers",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "combinatorial recurrence",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "lattice paths",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "integer partitions",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "arithmetic function",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "finite differences",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "necklaces",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "walks",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "permutations",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "trees",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "graphs",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "tilings",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "partitions",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "divisors",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "prime gaps",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "continued fractions",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "Catalan-like",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "Fibonacci-related",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "compositions",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    },
+    {
+      "query": "magic squares",
+      "provider": "oeis",
+      "limit": 1,
+      "results": 1
+    }
+  ],
+  "failures": [],
+  "request_count": 40,
+  "rate_limit": "1 request/provider/second"
+}
