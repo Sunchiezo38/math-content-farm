@@ -1,0 +1,1889 @@
+[
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.a9ff9f5da0ba1ad5",
+        "statement": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base ",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Euler's identity",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.a9ff9f5da0ba1ad5",
+      "source_fact_ids": [
+        "fact.source.mediawiki.670f3d12d1c84814.0"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base ",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.a9ff9f5da0ba1ad5",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.670f3d12d1c84814.0",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.670f3d12d1c84814.0"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base "
+    ],
+    "topic_id": "phenomenon.live.a9ff9f5da0ba1ad5",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Euler's identity"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.30cf13692027fcff",
+        "statement": "In mathematics, an identity is an equality relating one mathematical expression A to another mathematical expression B, such that A and B (which might contain some variables) produ",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Identity (mathematics)",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.30cf13692027fcff",
+      "source_fact_ids": [
+        "fact.source.mediawiki.164fcc5d83367135.1"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, an identity is an equality relating one mathematical expression A to another mathematical expression B, such that A and B (which might contain some variables) produ",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.30cf13692027fcff",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.164fcc5d83367135.1",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.164fcc5d83367135.1"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, an identity is an equality relating one mathematical expression A to another mathematical expression B, such that A and B (which might contain some variables) produ"
+    ],
+    "topic_id": "phenomenon.live.30cf13692027fcff",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Identity (mathematics)"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.b8ba2b4ae008dbd6",
+        "statement": "In trigonometry, trigonometric identities are equalities that involve trigonometric functions and are true for every value of the occurring variables for which both sides of the eq",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "List of trigonometric identities",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.b8ba2b4ae008dbd6",
+      "source_fact_ids": [
+        "fact.source.mediawiki.6461c3510fac79cc.2"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In trigonometry, trigonometric identities are equalities that involve trigonometric functions and are true for every value of the occurring variables for which both sides of the eq",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.b8ba2b4ae008dbd6",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.6461c3510fac79cc.2",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.6461c3510fac79cc.2"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In trigonometry, trigonometric identities are equalities that involve trigonometric functions and are true for every value of the occurring variables for which both sides of the eq"
+    ],
+    "topic_id": "phenomenon.live.b8ba2b4ae008dbd6",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of List of trigonometric identities"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.38c3750a56e71fae",
+        "statement": "In mathematics, more specifically field theory, the degree of a field extension is a rough measure of the \"size\" of the field extension",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Degree of a field extension",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.38c3750a56e71fae",
+      "source_fact_ids": [
+        "fact.source.mediawiki.8e35e7dd00076dde.3"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, more specifically field theory, the degree of a field extension is a rough measure of the \"size\" of the field extension",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.38c3750a56e71fae",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.8e35e7dd00076dde.3",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.8e35e7dd00076dde.3"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, more specifically field theory, the degree of a field extension is a rough measure of the \"size\" of the field extension"
+    ],
+    "topic_id": "phenomenon.live.38c3750a56e71fae",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Degree of a field extension"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.420505a0feb03bc9",
+        "statement": "In mathematics, the Fibonacci sequence is a sequence in which each element is the sum of the two elements that precede it",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Fibonacci sequence",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.420505a0feb03bc9",
+      "source_fact_ids": [
+        "fact.source.mediawiki.6a25c33c212912ae.4"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, the Fibonacci sequence is a sequence in which each element is the sum of the two elements that precede it",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.420505a0feb03bc9",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.6a25c33c212912ae.4",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.6a25c33c212912ae.4"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, the Fibonacci sequence is a sequence in which each element is the sum of the two elements that precede it"
+    ],
+    "topic_id": "phenomenon.live.420505a0feb03bc9",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Fibonacci sequence"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.1e9d8794b290aa4e",
+        "statement": "1 (one, unit, unity) is a number, numeral, and grapheme",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "1",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.1e9d8794b290aa4e",
+      "source_fact_ids": [
+        "fact.source.mediawiki.a385edd079ecb1c5.5"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "1 (one, unit, unity) is a number, numeral, and grapheme",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.1e9d8794b290aa4e",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.a385edd079ecb1c5.5",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.a385edd079ecb1c5.5"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "1 (one, unit, unity) is a number, numeral, and grapheme"
+    ],
+    "topic_id": "phenomenon.live.1e9d8794b290aa4e",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of 1"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.5d52c5eaa4af000a",
+        "statement": "In mathematics, a geometric series is a series summing the terms of an infinite geometric sequence, in which the ratio of consecutive terms is constant",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Geometric series",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.5d52c5eaa4af000a",
+      "source_fact_ids": [
+        "fact.source.mediawiki.c352003acc15995b.6"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, a geometric series is a series summing the terms of an infinite geometric sequence, in which the ratio of consecutive terms is constant",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.5d52c5eaa4af000a",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.c352003acc15995b.6",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.c352003acc15995b.6"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, a geometric series is a series summing the terms of an infinite geometric sequence, in which the ratio of consecutive terms is constant"
+    ],
+    "topic_id": "phenomenon.live.5d52c5eaa4af000a",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Geometric series"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.dd9ae1471b186132",
+        "statement": "In mathematics, an infinite geometric series of the form ∑ n = 1 ∞ a r n − 1 = a + a r + a r 2 + a r 3 + ⋯ {\\displaystyle \\sum _{n=1}^{\\infty }ar^{n-1}=a+ar+ar^{2}+ar^{3}+\\cdots } ",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Divergent geometric series",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.dd9ae1471b186132",
+      "source_fact_ids": [
+        "fact.source.mediawiki.c5c28b14e9d08628.7"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, an infinite geometric series of the form ∑ n = 1 ∞ a r n − 1 = a + a r + a r 2 + a r 3 + ⋯ {\\displaystyle \\sum _{n=1}^{\\infty }ar^{n-1}=a+ar+ar^{2}+ar^{3}+\\cdots } ",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.dd9ae1471b186132",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.c5c28b14e9d08628.7",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.c5c28b14e9d08628.7"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, an infinite geometric series of the form ∑ n = 1 ∞ a r n − 1 = a + a r + a r 2 + a r 3 + ⋯ {\\displaystyle \\sum _{n=1}^{\\infty }ar^{n-1}=a+ar+ar^{2}+ar^{3}+\\cdots } "
+    ],
+    "topic_id": "phenomenon.live.dd9ae1471b186132",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Divergent geometric series"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.5210c5f1695b4c52",
+        "statement": "99 Variations on a Proof is a mathematics book by Philip Ording, in which he proves the same result in 99 different ways",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "99 Variations on a Proof",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.5210c5f1695b4c52",
+      "source_fact_ids": [
+        "fact.source.mediawiki.1f25f023156961fb.8"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "99 Variations on a Proof is a mathematics book by Philip Ording, in which he proves the same result in 99 different ways",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.5210c5f1695b4c52",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.1f25f023156961fb.8",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.1f25f023156961fb.8"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "99 Variations on a Proof is a mathematics book by Philip Ording, in which he proves the same result in 99 different ways"
+    ],
+    "topic_id": "phenomenon.live.5210c5f1695b4c52",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of 99 Variations on a Proof"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.04aa5aa6f2e1c579",
+        "statement": "In mathematics, the Pythagorean theorem or Pythagoras's theorem is a fundamental relation in Euclidean geometry between the three sides of a right triangle",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Pythagorean theorem",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.04aa5aa6f2e1c579",
+      "source_fact_ids": [
+        "fact.source.mediawiki.537860913657aefa.9"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, the Pythagorean theorem or Pythagoras's theorem is a fundamental relation in Euclidean geometry between the three sides of a right triangle",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.04aa5aa6f2e1c579",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.537860913657aefa.9",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.537860913657aefa.9"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, the Pythagorean theorem or Pythagoras's theorem is a fundamental relation in Euclidean geometry between the three sides of a right triangle"
+    ],
+    "topic_id": "phenomenon.live.04aa5aa6f2e1c579",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Pythagorean theorem"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.b276c5d97d2c5777",
+        "statement": "In mathematics, a Diophantine equation is a polynomial equation with integer coefficients, for which only integer solutions are of interest",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Diophantine equation",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.b276c5d97d2c5777",
+      "source_fact_ids": [
+        "fact.source.mediawiki.25ef649327018f8d.10"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, a Diophantine equation is a polynomial equation with integer coefficients, for which only integer solutions are of interest",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.b276c5d97d2c5777",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.25ef649327018f8d.10",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.25ef649327018f8d.10"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, a Diophantine equation is a polynomial equation with integer coefficients, for which only integer solutions are of interest"
+    ],
+    "topic_id": "phenomenon.live.b276c5d97d2c5777",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Diophantine equation"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.08bc684a2bcfe228",
+        "statement": "In mathematics, Bézout's identity (also called Bézout's lemma), named after Étienne Bézout who proved it for polynomials, is a theorem which relates two arbitrary integers with the",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Bézout's identity",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.08bc684a2bcfe228",
+      "source_fact_ids": [
+        "fact.source.mediawiki.59fb7a3000bd2d3c.11"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, Bézout's identity (also called Bézout's lemma), named after Étienne Bézout who proved it for polynomials, is a theorem which relates two arbitrary integers with the",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.08bc684a2bcfe228",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.59fb7a3000bd2d3c.11",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.59fb7a3000bd2d3c.11"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, Bézout's identity (also called Bézout's lemma), named after Étienne Bézout who proved it for polynomials, is a theorem which relates two arbitrary integers with the"
+    ],
+    "topic_id": "phenomenon.live.08bc684a2bcfe228",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Bézout's identity"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.94eee1f60e12f59c",
+        "statement": "In mathematics, the Weyl character formula in representation theory describes the characters of irreducible representations of compact Lie groups in terms of their highest weights",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Weyl character formula",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.94eee1f60e12f59c",
+      "source_fact_ids": [
+        "fact.source.mediawiki.125485e170da2447.12"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In mathematics, the Weyl character formula in representation theory describes the characters of irreducible representations of compact Lie groups in terms of their highest weights",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.94eee1f60e12f59c",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.125485e170da2447.12",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.125485e170da2447.12"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In mathematics, the Weyl character formula in representation theory describes the characters of irreducible representations of compact Lie groups in terms of their highest weights"
+    ],
+    "topic_id": "phenomenon.live.94eee1f60e12f59c",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Weyl character formula"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.d8ce92729a878fbe",
+        "statement": "Algebra can essentially be considered as doing computations similar to those of arithmetic but with non-numerical mathematical objects",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "History of algebra",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.d8ce92729a878fbe",
+      "source_fact_ids": [
+        "fact.source.mediawiki.596df3a46e98eee2.13"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Algebra can essentially be considered as doing computations similar to those of arithmetic but with non-numerical mathematical objects",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.d8ce92729a878fbe",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.596df3a46e98eee2.13",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.596df3a46e98eee2.13"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Algebra can essentially be considered as doing computations similar to those of arithmetic but with non-numerical mathematical objects"
+    ],
+    "topic_id": "phenomenon.live.d8ce92729a878fbe",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of History of algebra"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.e370007a1fed8467",
+        "statement": "In number theory, zero-sum problems are certain kinds of combinatorial problems about the structure of a finite abelian group",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Zero-sum problem",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.e370007a1fed8467",
+      "source_fact_ids": [
+        "fact.source.mediawiki.0e27b19607110cd8.14"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In number theory, zero-sum problems are certain kinds of combinatorial problems about the structure of a finite abelian group",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.e370007a1fed8467",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.0e27b19607110cd8.14",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.0e27b19607110cd8.14"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In number theory, zero-sum problems are certain kinds of combinatorial problems about the structure of a finite abelian group"
+    ],
+    "topic_id": "phenomenon.live.e370007a1fed8467",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Zero-sum problem"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.50e7aec7f5f7b994",
+        "statement": "In number theory, the sum of two squares theorem relates the prime decomposition of any integer n > 1 to whether it can be written as a sum of two squares, such that n = a2 + b2 fo",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Sum of two squares theorem",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.50e7aec7f5f7b994",
+      "source_fact_ids": [
+        "fact.source.mediawiki.0fb427a67759c994.15"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "In number theory, the sum of two squares theorem relates the prime decomposition of any integer n > 1 to whether it can be written as a sum of two squares, such that n = a2 + b2 fo",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.50e7aec7f5f7b994",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.0fb427a67759c994.15",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.0fb427a67759c994.15"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "In number theory, the sum of two squares theorem relates the prime decomposition of any integer n > 1 to whether it can be written as a sum of two squares, such that n = a2 + b2 fo"
+    ],
+    "topic_id": "phenomenon.live.50e7aec7f5f7b994",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Sum of two squares theorem"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.f069704435790e21",
+        "statement": "Intuition for the definition of the Gamma function?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Intuition for the definition of the Gamma function?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.f069704435790e21",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.04e0fc641e73f688.24"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Intuition for the definition of the Gamma function?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.f069704435790e21",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.04e0fc641e73f688.24",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.04e0fc641e73f688.24"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Intuition for the definition of the Gamma function?"
+    ],
+    "topic_id": "phenomenon.live.f069704435790e21",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Intuition for the definition of the Gamma function?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.9663293960396fb3",
+        "statement": "Conjectured formula for the Fabius function",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Conjectured formula for the Fabius function",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.9663293960396fb3",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.2f56bf6e5b8f559c.25"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Conjectured formula for the Fabius function",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.9663293960396fb3",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.2f56bf6e5b8f559c.25",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.2f56bf6e5b8f559c.25"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Conjectured formula for the Fabius function"
+    ],
+    "topic_id": "phenomenon.live.9663293960396fb3",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Conjectured formula for the Fabius function"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.92dedbb3a0899aae",
+        "statement": "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.92dedbb3a0899aae",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.abfbe8a975f970e6.26"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.92dedbb3a0899aae",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.abfbe8a975f970e6.26",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.abfbe8a975f970e6.26"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?"
+    ],
+    "topic_id": "phenomenon.live.92dedbb3a0899aae",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.a5ddd9a4ea7d3407",
+        "statement": "How to get to the formula for the sum of squares of first n numbers?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "How to get to the formula for the sum of squares of first n numbers?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.a5ddd9a4ea7d3407",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.7dd809bf5cd70299.27"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "How to get to the formula for the sum of squares of first n numbers?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.a5ddd9a4ea7d3407",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.7dd809bf5cd70299.27",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.7dd809bf5cd70299.27"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "How to get to the formula for the sum of squares of first n numbers?"
+    ],
+    "topic_id": "phenomenon.live.a5ddd9a4ea7d3407",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of How to get to the formula for the sum of squares of first n numbers?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.8aa3c4e146f027c5",
+        "statement": "Ordinal tetration: The issue of ${}^{\\epsilon_0}\\omega$",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Ordinal tetration: The issue of ${}^{\\epsilon_0}\\omega$",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.8aa3c4e146f027c5",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.68843fafa66a2af3.28"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Ordinal tetration: The issue of ${}^{\\epsilon_0}\\omega$",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.8aa3c4e146f027c5",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.68843fafa66a2af3.28",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.68843fafa66a2af3.28"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Ordinal tetration: The issue of ${}^{\\epsilon_0}\\omega$"
+    ],
+    "topic_id": "phenomenon.live.8aa3c4e146f027c5",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Ordinal tetration: The issue of ${}^{\\epsilon_0}\\omega$"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.e0b9d5a602652802",
+        "statement": "Multiplication of doubly-infinite decimal numbers",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Multiplication of doubly-infinite decimal numbers",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.e0b9d5a602652802",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.ab8306c9d8441e4e.29"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Multiplication of doubly-infinite decimal numbers",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.e0b9d5a602652802",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.ab8306c9d8441e4e.29",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.ab8306c9d8441e4e.29"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Multiplication of doubly-infinite decimal numbers"
+    ],
+    "topic_id": "phenomenon.live.e0b9d5a602652802",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Multiplication of doubly-infinite decimal numbers"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.c002b4c9dc6ca43d",
+        "statement": "Geometric interpretation of the Riemann-Roch for curves",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Geometric interpretation of the Riemann-Roch for curves",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.c002b4c9dc6ca43d",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.ff967b410734cd68.30"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Geometric interpretation of the Riemann-Roch for curves",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.c002b4c9dc6ca43d",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.ff967b410734cd68.30",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.ff967b410734cd68.30"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Geometric interpretation of the Riemann-Roch for curves"
+    ],
+    "topic_id": "phenomenon.live.c002b4c9dc6ca43d",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Geometric interpretation of the Riemann-Roch for curves"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.41249d1b01854096",
+        "statement": "Why are asymptotically one half of the integer compositions gap-free?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Why are asymptotically one half of the integer compositions gap-free?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.41249d1b01854096",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.db49814eceb60374.31"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Why are asymptotically one half of the integer compositions gap-free?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.41249d1b01854096",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.db49814eceb60374.31",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.db49814eceb60374.31"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Why are asymptotically one half of the integer compositions gap-free?"
+    ],
+    "topic_id": "phenomenon.live.41249d1b01854096",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Why are asymptotically one half of the integer compositions gap-free?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.30c1fdbaf5a0f242",
+        "statement": "A new pythagorean proof",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A new pythagorean proof",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.30c1fdbaf5a0f242",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.82342550f6d56d91.32"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "A new pythagorean proof",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.30c1fdbaf5a0f242",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.82342550f6d56d91.32",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.82342550f6d56d91.32"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "A new pythagorean proof"
+    ],
+    "topic_id": "phenomenon.live.30c1fdbaf5a0f242",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A new pythagorean proof"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.11e61feb4e2f4cad",
+        "statement": "$s_0=2$, $s_{i+1}=2R(1,s_i)$, prove linear asymptote $\\sim \\frac{2\\ln 2 - 1}{1 - \\ln 2}n$",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "$s_0=2$, $s_{i+1}=2R(1,s_i)$, prove linear asymptote $\\sim \\frac{2\\ln 2 - 1}{1 - \\ln 2}n$",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.11e61feb4e2f4cad",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.4c9f500e8bf0f8e9.33"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "$s_0=2$, $s_{i+1}=2R(1,s_i)$, prove linear asymptote $\\sim \\frac{2\\ln 2 - 1}{1 - \\ln 2}n$",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.11e61feb4e2f4cad",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.4c9f500e8bf0f8e9.33",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.4c9f500e8bf0f8e9.33"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "$s_0=2$, $s_{i+1}=2R(1,s_i)$, prove linear asymptote $\\sim \\frac{2\\ln 2 - 1}{1 - \\ln 2}n$"
+    ],
+    "topic_id": "phenomenon.live.11e61feb4e2f4cad",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of $s_0=2$, $s_{i+1}=2R(1,s_i)$, prove linear asymptote $\\sim \\frac{2\\ln 2 - 1}{1 - \\ln 2}n$"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.8c7e633f697003d9",
+        "statement": "Pythagorean triples that \"survive\" Euler's totient function",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Pythagorean triples that \"survive\" Euler's totient function",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.8c7e633f697003d9",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.e18024071e2f4b06.34"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Pythagorean triples that \"survive\" Euler's totient function",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.8c7e633f697003d9",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.e18024071e2f4b06.34",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.e18024071e2f4b06.34"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Pythagorean triples that \"survive\" Euler's totient function"
+    ],
+    "topic_id": "phenomenon.live.8c7e633f697003d9",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Pythagorean triples that \"survive\" Euler's totient function"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.e1324bc32de12855",
+        "statement": "Denesting radicals like $\\sqrt[3]{\\sqrt[3]{2} - 1}$",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Denesting radicals like $\\sqrt[3]{\\sqrt[3]{2} - 1}$",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.e1324bc32de12855",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.dbb82f4052210661.35"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Denesting radicals like $\\sqrt[3]{\\sqrt[3]{2} - 1}$",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.e1324bc32de12855",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.dbb82f4052210661.35",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.dbb82f4052210661.35"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Denesting radicals like $\\sqrt[3]{\\sqrt[3]{2} - 1}$"
+    ],
+    "topic_id": "phenomenon.live.e1324bc32de12855",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Denesting radicals like $\\sqrt[3]{\\sqrt[3]{2} - 1}$"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.e4f78142dfa9e4d7",
+        "statement": "A proof of $\\dim(R[T])=\\dim(R)+1$ without prime ideals?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A proof of $\\dim(R[T])=\\dim(R)+1$ without prime ideals?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.e4f78142dfa9e4d7",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.139b95aa670b66bb.36"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "A proof of $\\dim(R[T])=\\dim(R)+1$ without prime ideals?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.e4f78142dfa9e4d7",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.139b95aa670b66bb.36",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.139b95aa670b66bb.36"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "A proof of $\\dim(R[T])=\\dim(R)+1$ without prime ideals?"
+    ],
+    "topic_id": "phenomenon.live.e4f78142dfa9e4d7",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A proof of $\\dim(R[T])=\\dim(R)+1$ without prime ideals?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.8ce96da62b03aaea",
+        "statement": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.8ce96da62b03aaea",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.fd2aa66f6ea7434b.37"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.8ce96da62b03aaea",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.fd2aa66f6ea7434b.37",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.fd2aa66f6ea7434b.37"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$"
+    ],
+    "topic_id": "phenomenon.live.8ce96da62b03aaea",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.e086de321393483b",
+        "statement": "Is this continuous analogue to the AM–GM inequality true?",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Is this continuous analogue to the AM–GM inequality true?",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.e086de321393483b",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.1b00269460aa7eaf.38"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Is this continuous analogue to the AM–GM inequality true?",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.e086de321393483b",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.1b00269460aa7eaf.38",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.1b00269460aa7eaf.38"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Is this continuous analogue to the AM–GM inequality true?"
+    ],
+    "topic_id": "phenomenon.live.e086de321393483b",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Is this continuous analogue to the AM–GM inequality true?"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.14f9bd672c8dcce6",
+        "statement": "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.14f9bd672c8dcce6",
+      "source_fact_ids": [
+        "fact.source.stackexchange_math.86aed67f23391a6f.39"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.14f9bd672c8dcce6",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.86aed67f23391a6f.39",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.86aed67f23391a6f.39"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$"
+    ],
+    "topic_id": "phenomenon.live.14f9bd672c8dcce6",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.5f48d0e1a0897113",
+        "statement": "Wald’s Identity vs. Tail Sum Formula",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Wald’s Identity vs. Tail Sum Formula",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.5f48d0e1a0897113",
+      "source_fact_ids": [
+        "fact.source.crossref.eea788b17f33a07d.55"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Wald’s Identity vs. Tail Sum Formula",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.5f48d0e1a0897113",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.eea788b17f33a07d.55",
+        "source_type": "live",
+        "title": "fact.source.crossref.eea788b17f33a07d.55"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Wald’s Identity vs. Tail Sum Formula"
+    ],
+    "topic_id": "phenomenon.live.5f48d0e1a0897113",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Wald’s Identity vs. Tail Sum Formula"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.0485629a42b38359",
+        "statement": "Abstract In this paper a determinant identity is established, from which a simple proof of the multivariate Lagrange–Good inversion formula follows directly",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "A Determinant Identity Implying the Lagrange–Good Inversion Formula",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.0485629a42b38359",
+      "source_fact_ids": [
+        "fact.source.crossref.852094256be9c906.56"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Abstract In this paper a determinant identity is established, from which a simple proof of the multivariate Lagrange–Good inversion formula follows directly",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.0485629a42b38359",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.852094256be9c906.56",
+        "source_type": "live",
+        "title": "fact.source.crossref.852094256be9c906.56"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Abstract In this paper a determinant identity is established, from which a simple proof of the multivariate Lagrange–Good inversion formula follows directly"
+    ],
+    "topic_id": "phenomenon.live.0485629a42b38359",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of A Determinant Identity Implying the Lagrange–Good Inversion Formula"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.a30e04f8fed824c6",
+        "statement": "The sum formula is a basic identify of multiple zeta values that expresses a Riemann-zeta value as a homogeneous sum of multiple zeta values of given depth and weight",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Some new proof of the sum formula and restricted sum formula",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.a30e04f8fed824c6",
+      "source_fact_ids": [
+        "fact.source.crossref.c319f3e9a3aca02d.57"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "The sum formula is a basic identify of multiple zeta values that expresses a Riemann-zeta value as a homogeneous sum of multiple zeta values of given depth and weight",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.a30e04f8fed824c6",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.c319f3e9a3aca02d.57",
+        "source_type": "live",
+        "title": "fact.source.crossref.c319f3e9a3aca02d.57"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "The sum formula is a basic identify of multiple zeta values that expresses a Riemann-zeta value as a homogeneous sum of multiple zeta values of given depth and weight"
+    ],
+    "topic_id": "phenomenon.live.a30e04f8fed824c6",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Some new proof of the sum formula and restricted sum formula"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.636f20297c3a2c4d",
+        "statement": "This paper provides a rigorous derivation of the identity for the finite sum of a combinatorial geometric series",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Proof of Finite Sum Identity of Combinatorial Geometric Series",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.636f20297c3a2c4d",
+      "source_fact_ids": [
+        "fact.source.crossref.5ca81704e5409b10.58"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "This paper provides a rigorous derivation of the identity for the finite sum of a combinatorial geometric series",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.636f20297c3a2c4d",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.5ca81704e5409b10.58",
+        "source_type": "live",
+        "title": "fact.source.crossref.5ca81704e5409b10.58"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "This paper provides a rigorous derivation of the identity for the finite sum of a combinatorial geometric series"
+    ],
+    "topic_id": "phenomenon.live.636f20297c3a2c4d",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Proof of Finite Sum Identity of Combinatorial Geometric Series"
+    ]
+  },
+  {
+    "candidate_math_claims": [
+      {
+        "blocking": true,
+        "claim_id": "claim.phenomenon.live.b07085641c762f9f",
+        "statement": "Prime Sequence=Geodesic of an Arithmetic Action\\boxed{ \\textbf{Prime Sequence} = \\text{Geodesic of an Arithmetic Action} }Prime Sequence=Geodesic of an Arithmetic Action​：Prime Dyn",
+        "verifier_id": "needs_verifier"
+      }
+    ],
+    "canonical_name": "Prime Sequence=Geodesic of an Arithmetic Action\\boxed{ \\textbf{Prime Sequence} = \\text{Geodesic of an Arithmetic Action} }Prime Sequence=Geodesic of an Arithmetic Action​：Prime Dynamics に対称性を入れる",
+    "copyright_notes": [
+      "Short excerpts only"
+    ],
+    "definitions": [],
+    "lineage": {
+      "phenomenon_id": "phenomenon.live.b07085641c762f9f",
+      "source_fact_ids": [
+        "fact.source.crossref.5b633bc2a6cc4e4d.59"
+      ]
+    },
+    "misconceptions": [],
+    "plain_language_summary": "Prime Sequence=Geodesic of an Arithmetic Action\\boxed{ \\textbf{Prime Sequence} = \\text{Geodesic of an Arithmetic Action} }Prime Sequence=Geodesic of an Arithmetic Action​：Prime Dyn",
+    "possible_proofs": [
+      "machine verifier required before production"
+    ],
+    "prerequisites": [],
+    "research_id": "research.phenomenon.live.b07085641c762f9f",
+    "schema_version": "1.0",
+    "source_refs": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.5b633bc2a6cc4e4d.59",
+        "source_type": "live",
+        "title": "fact.source.crossref.5b633bc2a6cc4e4d.59"
+      }
+    ],
+    "status": "partial",
+    "surprising_observations": [
+      "Prime Sequence=Geodesic of an Arithmetic Action\\boxed{ \\textbf{Prime Sequence} = \\text{Geodesic of an Arithmetic Action} }Prime Sequence=Geodesic of an Arithmetic Action​：Prime Dyn"
+    ],
+    "topic_id": "phenomenon.live.b07085641c762f9f",
+    "uncertainty_notes": [
+      "NEEDS_VERIFIER"
+    ],
+    "verified_facts": [],
+    "visual_affordances": [
+      "Build and compare a 2D representation of Prime Sequence=Geodesic of an Arithmetic Action\\boxed{ \\textbf{Prime Sequence} = \\text{Geodesic of an Arithmetic Action} }Prime Sequence=Geodesic of an Arithmetic Action​：Prime Dynamics に対称性を入れる"
+    ]
+  }
+]

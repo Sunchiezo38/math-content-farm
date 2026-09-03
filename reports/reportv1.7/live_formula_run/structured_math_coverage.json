@@ -1,0 +1,25 @@
+{
+  "research_packets_audited": 37,
+  "source_documents_enriched": 60,
+  "formula_bearing_docs": 11,
+  "structured_math_evidence": 37,
+  "formula_candidates": 26,
+  "relevant_formula_candidates": 1,
+  "safe_parsed": 0,
+  "exact_verified": 0,
+  "ambiguous": 0,
+  "unsupported": 20,
+  "non_claim_formulas": 6,
+  "context_link_failures": 59,
+  "hooklab_unlocked": 0,
+  "by_provider": {
+    "arxiv": {
+      "evidence": 17,
+      "candidates": 16
+    },
+    "stackexchange_math": {
+      "evidence": 20,
+      "candidates": 10
+    }
+  }
+}

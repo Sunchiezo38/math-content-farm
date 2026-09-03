@@ -1,0 +1,7 @@
+ M app/cli/__init__.py
+ M app/idea_miner/pipeline.py
+ M app/idea_miner/providers.py
+ M tests/test_math_verification_bridge_v1.py
+?? app/math/extraction.py
+?? app/math/structured_run.py
+?? tools/package_report_v17.py

@@ -1,0 +1,1 @@
+PASS: source snapshots, evidence hashes, provider locators, and derived claims preserve lineage.

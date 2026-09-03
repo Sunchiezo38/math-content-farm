@@ -1,0 +1,2368 @@
+[
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Euler's identity (https://en.wikipedia.org/wiki/Euler%27s_identity)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Euler%27s_identity",
+    "content_excerpt": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base of natural logarithms, i {\\displaystyle i} is the imaginary unit, which by definition satisfies i 2 = − 1 {\\displaystyle i^{2}=-1} , and π {\\displaystyle \\pi } is pi, the ratio of the circumference of a circle to its diameter. Euler's identity is named after the Swiss mathematician Leonhard Euler. It is a special case of Euler's formula e i x = cos ⁡ x + i sin ⁡ x {\\displaystyle e^{ix}=\\cos x+i\\sin x} when evaluated for x = π {\\displaystyle x=\\pi } . Euler's identity is considered an exemplar of mathematical beauty, as it shows a profound connection between the most fundamental numbers in mathematics.",
+    "content_hash": "ce0b8ad6cbc800dcac090d817a50adc51deae076bc7fd1bcc990368a026db88f",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "6d9d56167384f601b5ee7e913918fd408698a1d9b99664c13cd8dea51188aa37",
+    "retrieved_at": "2026-09-03T05:53:06.631079+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.670f3d12d1c84814.json",
+    "source_document_id": "source.mediawiki.670f3d12d1c84814",
+    "source_quality_flags": [],
+    "source_revision": "1360768558",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Euler%27s_identity",
+      "categories": [
+        "Category:Articles with short description",
+        "Category:E (mathematical constant)",
+        "Category:Exponentials",
+        "Category:Leonhard Euler",
+        "Category:Mathematical identities",
+        "Category:Short description is different from Wikidata",
+        "Category:Theorems in complex analysis"
+      ],
+      "pageid": 46740
+    },
+    "title": "Euler's identity",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Identity (mathematics) (https://en.wikipedia.org/wiki/Identity_%28mathematics%29)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Identity_%28mathematics%29",
+    "content_excerpt": "In mathematics, an identity is an equality relating one mathematical expression A to another mathematical expression B, such that A and B (which might contain some variables) produce the same value for all values of the variables within a certain domain of discourse. In other words, A = B is an identity if A and B define the same functions, and an identity is an equality between functions that are differently defined. For example, ( a + b ) 2 = a 2 + 2 a b + b 2 {\\displaystyle (a+b)^{2}=a^{2}+2ab+b^{2}} and cos 2 ⁡ θ + sin 2 ⁡ θ = 1 {\\displaystyle \\cos ^{2}\\theta +\\sin ^{2}\\theta =1} are identities. Identities are sometimes indicated by the triple bar symbol ≡ instead of =, the equals sign. Formally, an identity is a universally quantified equality.",
+    "content_hash": "8c0ef03cc29a69249873fde35eba3fe2de980efba2cb9a88166d833f3a1a610d",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "13d3c670a5c807064b3e3ea829effdd5f6de3167acb85c991bd1d204b1d95fcc",
+    "retrieved_at": "2026-09-03T05:53:07.591468+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.164fcc5d83367135.json",
+    "source_document_id": "source.mediawiki.164fcc5d83367135",
+    "source_quality_flags": [],
+    "source_revision": "1366788818",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Identity_(mathematics)",
+      "categories": [
+        "Category:Articles with short description",
+        "Category:CS1 maint: periodical has ISBN",
+        "Category:Elementary algebra",
+        "Category:Equivalence (mathematics)",
+        "Category:Mathematical identities",
+        "Category:Short description matches Wikidata",
+        "Category:Webarchive template wayback links"
+      ],
+      "pageid": 298428
+    },
+    "title": "Identity (mathematics)",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: List of trigonometric identities (https://en.wikipedia.org/wiki/List_of_trigonometric_identities)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/List_of_trigonometric_identities",
+    "content_excerpt": "In trigonometry, trigonometric identities are equalities that involve trigonometric functions and are true for every value of the occurring variables for which both sides of the equality are defined. Geometrically, these are identities involving certain functions of one or more angles. They are distinct from triangle identities, which are identities potentially involving angles but also involving side lengths or other lengths of a triangle. These identities are useful whenever expressions involving trigonometric functions need to be simplified. An important application is the integration of non-trigonometric functions: a common technique involves first using the substitution rule with a trigonometric function, and then simplifying the resulting integral with a trigonometric identity.",
+    "content_hash": "9848a6a46ed4ee863272fbd5e689519ded3a7b74db90d4772d2c40f8d1bed8e3",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "93afbfac2417b13d1fc682b5fe7a840a4d10598040d175883f83b0547d20a2a8",
+    "retrieved_at": "2026-09-03T05:53:09.696479+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.6461c3510fac79cc.json",
+    "source_document_id": "source.mediawiki.6461c3510fac79cc",
+    "source_quality_flags": [],
+    "source_revision": "1370644300",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/List_of_trigonometric_identities",
+      "categories": [
+        "Category:All articles with unsourced statements",
+        "Category:Articles with short description",
+        "Category:Articles with unsourced statements from August 2025",
+        "Category:Articles with unsourced statements from October 2023",
+        "Category:Mathematical identities",
+        "Category:Mathematics-related lists",
+        "Category:Pages with broken reference names",
+        "Category:Pages with reference errors",
+        "Category:Short description is different from Wikidata",
+        "Category:Trigonometry"
+      ],
+      "pageid": 25804104
+    },
+    "title": "List of trigonometric identities",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Degree of a field extension (https://en.wikipedia.org/wiki/Degree_of_a_field_extension)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Degree_of_a_field_extension",
+    "content_excerpt": "In mathematics, more specifically field theory, the degree of a field extension is a rough measure of the \"size\" of the field extension. The concept plays an important role in many parts of mathematics, including algebra and number theory—indeed in any area where fields appear prominently.",
+    "content_hash": "3aa18ee68bda63b14a77abcf03d66a10058434699e8be25b49b397329e75a2fd",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "7d3a0e5c79542999e0a8d3b15b853e3eae8e57ab3d84ab29f42b14bf286f0ea9",
+    "retrieved_at": "2026-09-03T05:53:10.726489+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.8e35e7dd00076dde.json",
+    "source_document_id": "source.mediawiki.8e35e7dd00076dde",
+    "source_quality_flags": [],
+    "source_revision": "1313766862",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Degree_of_a_field_extension",
+      "categories": [
+        "Category:Articles with short description",
+        "Category:Field extensions",
+        "Category:Short description is different from Wikidata"
+      ],
+      "pageid": 4382697
+    },
+    "title": "Degree of a field extension",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Fibonacci sequence (https://en.wikipedia.org/wiki/Fibonacci_sequence)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+    "content_excerpt": "In mathematics, the Fibonacci sequence is a sequence in which each element is the sum of the two elements that precede it. Numbers that are part of the Fibonacci sequence are known as Fibonacci numbers, commonly denoted Fn . The initial elements of the sequence are F1 = 1 and F2 = 1, though many authors also include a zeroth element F0 = 0. Starting from F0, the sequence begins 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, ... (sequence A000045 in the OEIS) The Fibonacci numbers were first described in Indian mathematics as early as 200 BC in work by Pingala on enumerating possible patterns of Sanskrit poetry formed from syllables of two lengths. They are named after the Italian mathematician Leonardo of Pisa, also known as Fibonacci, who introduced the sequence to Western European mathematics in his 1202 book Liber Abaci. Fibonacci numbers appear unexpectedly often in mathematics, so much so that there is an entire journal dedicated to their study, the Fibonacci Quarterly. Applications of Fibonacci numbers include computer algorithms such as the Fibonacci search technique and the Fibonacci heap data structure, and graphs called Fibonacci cubes used for interconnecting parallel and",
+    "content_hash": "479238b2483abc23aa3d9525d27421bf67c5ab27a33dfb81e8a015330222b294",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "d5027874183a550ccaf8bfbe4295ea4c691205d738b8e072e699428e920b4f3b",
+    "retrieved_at": "2026-09-03T05:53:12.722459+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.6a25c33c212912ae.json",
+    "source_document_id": "source.mediawiki.6a25c33c212912ae",
+    "source_quality_flags": [],
+    "source_revision": "1371326291",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+      "categories": [
+        "Category:Articles containing Latin-language text",
+        "Category:Articles containing proofs",
+        "Category:Articles with short description",
+        "Category:CS1: long volume value",
+        "Category:CS1 French-language sources (fr)",
+        "Category:CS1 Russian-language sources (ru)",
+        "Category:Fibonacci numbers",
+        "Category:Integer sequences",
+        "Category:Module:Interwiki extra: additional interwiki links",
+        "Category:Short description is different from Wikidata"
+      ],
+      "pageid": 10918
+    },
+    "title": "Fibonacci sequence",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: 1 (https://en.wikipedia.org/wiki/1)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/1",
+    "content_excerpt": "1 (one, unit, unity) is a number, numeral, and grapheme. It is the first and smallest positive integer of the infinite sequence of natural numbers. This fundamental property has led to its unique uses in other fields, ranging from science to sports, where it commonly denotes the first, leading, or top thing in a group. 1 is the unit of counting or measurement, and represents a single thing. The representation of 1 evolved from ancient Sumerian and Babylonian symbols to the modern Arabic numeral. Linguistically, in English, \"one\" is a determiner for singular nouns and a gender-neutral pronoun. In mathematics, 1 is the multiplicative identity, meaning that any number multiplied by 1 equals the same number. 1 is by convention not considered a prime number. In digital technology, 1 represents the \"on\" state in binary code, the foundation of computing. Philosophically, 1 symbolizes the ultimate reality or source of existence in various traditions.",
+    "content_hash": "ee983617999330f1c4a5e459a443fefd610e9a955ed02c6f074faf6b76d4b5a9",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "ba9d099275503d10426294c4cbcfa2a34080cada0b5e325999230d347bdc0dbc",
+    "retrieved_at": "2026-09-03T05:53:13.677909+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.a385edd079ecb1c5.json",
+    "source_document_id": "source.mediawiki.a385edd079ecb1c5",
+    "source_quality_flags": [],
+    "source_revision": "1372729011",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/1",
+      "categories": [
+        "Category:1 (number)",
+        "Category:Articles containing Chinese-language text",
+        "Category:Articles with short description",
+        "Category:Good articles",
+        "Category:Integers",
+        "Category:Pages using multiple image with auto scaled images",
+        "Category:Short description is different from Wikidata",
+        "Category:Wikipedia indefinitely semi-protected pages"
+      ],
+      "pageid": 77591639
+    },
+    "title": "1",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Geometric series (https://en.wikipedia.org/wiki/Geometric_series)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Geometric_series",
+    "content_excerpt": "In mathematics, a geometric series is a series summing the terms of an infinite geometric sequence, in which the ratio of consecutive terms is constant. For example, the series 1 2 + 1 4 + 1 8 + ⋯ {\\displaystyle {\\tfrac {1}{2}}+{\\tfrac {1}{4}}+{\\tfrac {1}{8}}+\\cdots } is a geometric series with common ratio ⁠ 1 2 {\\displaystyle {\\tfrac {1}{2}}} ⁠, which converges to the sum of ⁠ 1 {\\displaystyle 1} ⁠. Each term in a geometric series is the geometric mean of the term before it and the term after it, in the same way that each term of an arithmetic series is the arithmetic mean of its neighbors. While Greek mathematician Zeno's paradoxes about time and motion (5th century BCE) have been interpreted as involving geometric series, such series were formally studied and applied a century or two later by Greek mathematicians, for example used by Archimedes to calculate the area inside a parabola (3rd century BCE). Today, geometric series are used in mathematical finance, calculating areas of fractals, and various computer science topics. Though geometric series most commonly involve real or complex numbers, there are also important results and applications for matrix-valued geometric serie",
+    "content_hash": "2103b122f33c1955d3386937d9d0f5e229cd408f0b60218a5712c5d3310b2a09",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "699ef7830c3f1aa9a17d7dece7c7fb1c7a4295128379fd4c1d1cac1168d2f577",
+    "retrieved_at": "2026-09-03T05:53:15.911459+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.c352003acc15995b.json",
+    "source_document_id": "source.mediawiki.c352003acc15995b",
+    "source_quality_flags": [],
+    "source_revision": "1369497274",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Geometric_series",
+      "categories": [
+        "Category:Articles containing proofs",
+        "Category:Articles with short description",
+        "Category:Geometric series",
+        "Category:Pages using multiple image with auto scaled images",
+        "Category:Ratios",
+        "Category:Short description matches Wikidata"
+      ],
+      "pageid": 12630
+    },
+    "title": "Geometric series",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Divergent geometric series (https://en.wikipedia.org/wiki/Divergent_geometric_series)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Divergent_geometric_series",
+    "content_excerpt": "In mathematics, an infinite geometric series of the form ∑ n = 1 ∞ a r n − 1 = a + a r + a r 2 + a r 3 + ⋯ {\\displaystyle \\sum _{n=1}^{\\infty }ar^{n-1}=a+ar+ar^{2}+ar^{3}+\\cdots } is divergent if and only if | r | >= 1. {\\displaystyle |r|>=1.} Methods for summation of divergent series are sometimes useful, and usually evaluate divergent geometric series to a sum that agrees with the formula for the convergent case ∑ n = 1 ∞ a r n − 1 = a 1 − r . {\\displaystyle \\sum _{n=1}^{\\infty }ar^{n-1}={\\frac {a}{1-r}}.} This is true of any summation method that possesses the properties of regularity, linearity, and stability.",
+    "content_hash": "878fd5fab253538863339850b1c235af5924c647fd3329006e80b3da25dcec11",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "76636b2f4ef71d4da66a2c3f84552c15201b80d122c46141a80d7fb8afd8e8a1",
+    "retrieved_at": "2026-09-03T05:53:16.905428+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.c5c28b14e9d08628.json",
+    "source_document_id": "source.mediawiki.c5c28b14e9d08628",
+    "source_quality_flags": [],
+    "source_revision": "1328750118",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Divergent_geometric_series",
+      "categories": [
+        "Category:Divergent series",
+        "Category:Geometric series"
+      ],
+      "pageid": 9777020
+    },
+    "title": "Divergent geometric series",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: 99 Variations on a Proof (https://en.wikipedia.org/wiki/99_Variations_on_a_Proof)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/99_Variations_on_a_Proof",
+    "content_excerpt": "99 Variations on a Proof is a mathematics book by Philip Ording, in which he proves the same result in 99 different ways. Ording takes an example of a cubic equation, x 3 − 6 x 2 + 11 x − 6 = 2 x − 2 , {\\displaystyle x^{3}-6x^{2}+11x-6=2x-2,} and shows that its solutions are x = 1 {\\displaystyle x=1} and x = 4 {\\displaystyle x=4} using a different method in each chapter. The structure of the book was inspired by Oulipo co-founder Raymond Queneau's Exercises de style (1947). The book was published in 2019 by Princeton University Press.",
+    "content_hash": "6d4a73b54acb1137a8bfa070f5bd04a100b34f91fb5e24a70fef22de63eb89ce",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "94bc901f923f92182f7345364308bd491d94fd0501dce5077294ebe4ef361119",
+    "retrieved_at": "2026-09-03T05:53:18.976679+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.1f25f023156961fb.json",
+    "source_document_id": "source.mediawiki.1f25f023156961fb",
+    "source_quality_flags": [],
+    "source_revision": "1335597584",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/99_Variations_on_a_Proof",
+      "categories": [
+        "Category:2019 non-fiction books",
+        "Category:Articles with short description",
+        "Category:Books about mathematics",
+        "Category:CS1 maint: untitled periodical",
+        "Category:Mathematics and art",
+        "Category:Short description matches Wikidata"
+      ],
+      "pageid": 75532618
+    },
+    "title": "99 Variations on a Proof",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Pythagorean theorem (https://en.wikipedia.org/wiki/Pythagorean_theorem)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+    "content_excerpt": "In mathematics, the Pythagorean theorem or Pythagoras's theorem is a fundamental relation in Euclidean geometry between the three sides of a right triangle. It states that the area of the square whose side is the hypotenuse (the side opposite the right angle) is equal to the sum of the areas of the squares on the other two sides. The theorem can be written as an equation relating the lengths of the sides a, b and the hypotenuse c, sometimes called the Pythagorean equation: a 2 + b 2 = c 2 . {\\displaystyle a^{2}+b^{2}=c^{2}.} The theorem is named for the Greek philosopher Pythagoras, born around 570 BC. The theorem has been proved numerous times by many different methods – possibly the most for any mathematical theorem. The proofs are diverse, including both geometric proofs and algebraic proofs, with some dating back thousands of years. When Euclidean space is represented by a Cartesian coordinate system in analytic geometry, Euclidean distance satisfies the Pythagorean relation: the squared distance between two points equals the sum of squares of the difference in each coordinate between the points. The theorem can be generalized in various ways: to higher-dimensional spaces, to s",
+    "content_hash": "b8b76577b6af02ba1b3612eb840eae820fe24be1d8937525afb5866668b8d0e7",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "c116cf1cf6f7841c19daaaea1f0c499509b69755e354197bb6e9a5b42d7e3d1a",
+    "retrieved_at": "2026-09-03T05:53:19.973203+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.537860913657aefa.json",
+    "source_document_id": "source.mediawiki.537860913657aefa",
+    "source_quality_flags": [],
+    "source_revision": "1371224846",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+      "categories": [
+        "Category:Ancient Greek mathematics",
+        "Category:Angle",
+        "Category:Area",
+        "Category:Articles containing proofs",
+        "Category:Articles with short description",
+        "Category:CS1: long volume value",
+        "Category:Equations",
+        "Category:Euclidean plane geometry",
+        "Category:Good articles",
+        "Category:History of geometry"
+      ],
+      "pageid": 26513034
+    },
+    "title": "Pythagorean theorem",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Diophantine equation (https://en.wikipedia.org/wiki/Diophantine_equation)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Diophantine_equation",
+    "content_excerpt": "In mathematics, a Diophantine equation is a polynomial equation with integer coefficients, for which only integer solutions are of interest. A linear Diophantine equation equates the sum of two or more unknowns, with coefficients, to a constant. An exponential Diophantine equation is one in which unknowns can appear in exponents. Diophantine problems have fewer equations than unknowns and involve finding integers that solve all equations simultaneously. Because such systems of equations define algebraic curves, algebraic surfaces, or, more generally, algebraic sets, their study is a part of algebraic geometry that is called Diophantine geometry. The word Diophantine refers to the Hellenistic mathematician of the 3rd century, Diophantus of Alexandria, who made a study of such equations and was one of the first mathematicians to introduce symbolism into algebra. The mathematical study of Diophantine problems that Diophantus initiated is now called Diophantine analysis. While individual equations present a kind of puzzle and have been considered throughout history, the formulation of general theories of Diophantine equations, beyond the case of linear and quadratic equations, was an a",
+    "content_hash": "5d99f2164219953e2d16bd43ba789fdf8eac98ebb2b221d6d93fedb24f13360c",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "5d2f68fb657ac3e5e0df4d8b3cdde7a58e43dc30a53448486d762a25750be935",
+    "retrieved_at": "2026-09-03T05:53:21.956946+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.25ef649327018f8d.json",
+    "source_document_id": "source.mediawiki.25ef649327018f8d",
+    "source_quality_flags": [],
+    "source_revision": "1372502138",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Diophantine_equation",
+      "categories": [
+        "Category:Articles with short description",
+        "Category:CS1 French-language sources (fr)",
+        "Category:CS1 Russian-language sources (ru)",
+        "Category:CS1 interwiki-linked names",
+        "Category:Diophantine equations",
+        "Category:Short description is different from Wikidata",
+        "Category:Use dmy dates from October 2020"
+      ],
+      "pageid": 9109
+    },
+    "title": "Diophantine equation",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Bézout's identity (https://en.wikipedia.org/wiki/B%C3%A9zout%27s_identity)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/B%C3%A9zout%27s_identity",
+    "content_excerpt": "In mathematics, Bézout's identity (also called Bézout's lemma), named after Étienne Bézout who proved it for polynomials, is a theorem which relates two arbitrary integers with their greatest common divisor. The theorem's statement is as follows: (The greatest common divisor of 0 and 0 is taken to be 0.) The integers x and y are called Bézout coefficients for (a, b); they are not unique. The extended Euclidean algorithm can be used to compute a minimal pair of Bézout coefficients, meaning they satisfy | x | ≤ | b / d | {\\displaystyle |x|\\leq |b/d|} and | y | < | a / d | {\\displaystyle |y|<|a/d|} ; equality occurs only if one of a and b is a multiple of the other, and otherwise there exist exactly two minimal pairs. As an example, the greatest common divisor of a = 15 {\\displaystyle a=15} and b = 69 {\\displaystyle b=69} is d = 3 {\\displaystyle d=3} , which can be written as the linear combination a x + b y = 15 ( − 9 ) + 69 ( 2 ) = 3 {\\displaystyle ax+by=15(-9)+69(2)=3} with Bézout coefficients ( x , y ) = ( − 9 , 2 ) {\\displaystyle (x,y)=(-9,2)} , which are minimal since 9 < 69 / 3 = 23 {\\displaystyle 9<69/3=23} and 2 < 15 / 3 = 5 {\\displaystyle 2<15/3=5} . The other minimal Bézout",
+    "content_hash": "b71d2debc36ae2e331da65f42a8e3b27ac73a5936139913d3f64ee90b14f8463",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "a646c2b26ae41691d45a002eafac089c2ea2067f8e8f3bb92f3942a182560ffa",
+    "retrieved_at": "2026-09-03T05:53:22.940863+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.59fb7a3000bd2d3c.json",
+    "source_document_id": "source.mediawiki.59fb7a3000bd2d3c",
+    "source_quality_flags": [],
+    "source_revision": "1363371084",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/B%C3%A9zout%27s_identity",
+      "categories": [
+        "Category:Articles containing proofs",
+        "Category:Articles with short description",
+        "Category:Diophantine equations",
+        "Category:Lemmas in number theory",
+        "Category:Short description is different from Wikidata"
+      ],
+      "pageid": 4947
+    },
+    "title": "Bézout's identity",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Weyl character formula (https://en.wikipedia.org/wiki/Weyl_character_formula)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Weyl_character_formula",
+    "content_excerpt": "In mathematics, the Weyl character formula in representation theory describes the characters of irreducible representations of compact Lie groups in terms of their highest weights. It was proved by Hermann Weyl (1925, 1926a, 1926b). There is a closely related formula for the character of an irreducible representation of a semisimple Lie algebra. In Weyl's approach to the representation theory of connected compact Lie groups, the proof of the character formula is a key step in proving that every dominant integral element actually arises as the highest weight of some irreducible representation. Important consequences of the character formula are the Weyl dimension formula and the Kostant multiplicity formula. By definition, the character χ {\\displaystyle \\chi } of a representation π {\\displaystyle \\pi } of G is the trace of π ( g ) {\\displaystyle \\pi (g)} , as a function of a group element g ∈ G {\\displaystyle g\\in G} . The irreducible representations in this case are all finite-dimensional (this is part of the Peter–Weyl theorem); so the notion of trace is the usual one from linear algebra. Knowledge of the character χ {\\displaystyle \\chi } of π {\\displaystyle \\pi } gives a lot of i",
+    "content_hash": "c2479b37e946aa4ef319e974c54deadc95a9e73e0ac0ef47559e87966dfc9d0e",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "0e47a7c2845a8f95b7e36ebd341692da21d3ed7f7501f5f45dd8a63940a70c0c",
+    "retrieved_at": "2026-09-03T05:53:25.011075+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.125485e170da2447.json",
+    "source_document_id": "source.mediawiki.125485e170da2447",
+    "source_quality_flags": [],
+    "source_revision": "1363413194",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Weyl_character_formula",
+      "categories": [
+        "Category:Articles with short description",
+        "Category:CS1 maint: multiple names: authors list",
+        "Category:CS1 maint: numeric names: authors list",
+        "Category:Representation theory of Lie groups",
+        "Category:Short description is different from Wikidata"
+      ],
+      "pageid": 5011916
+    },
+    "title": "Weyl character formula",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: History of algebra (https://en.wikipedia.org/wiki/History_of_algebra)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/History_of_algebra",
+    "content_excerpt": "Algebra can essentially be considered as doing computations similar to those of arithmetic but with non-numerical mathematical objects. However, until the 19th century, algebra consisted essentially of the theory of equations. For example, the fundamental theorem of algebra belongs to the theory of equations and is not considered as belonging to algebra (in fact, every proof must use the completeness of the real numbers, which is not an algebraic property). This article describes the history of the theory of equations, referred to in this article as \"algebra\", from the origins to the emergence of algebra as a separate area of mathematics.",
+    "content_hash": "0c992706cd3fb242ff91825da63d5ee31718f27f13b2dfecb5ce4eed331cbabb",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "6de55afbd506d6ba336d014ad756a3abced2c522aa3b9912aaf29bfb0b3591d4",
+    "retrieved_at": "2026-09-03T05:53:25.971173+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.596df3a46e98eee2.json",
+    "source_document_id": "source.mediawiki.596df3a46e98eee2",
+    "source_quality_flags": [],
+    "source_revision": "1365722297",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/History_of_algebra",
+      "categories": [
+        "Category:Algebra",
+        "Category:All articles with failed verification",
+        "Category:All articles with incomplete citations",
+        "Category:Articles containing Ancient Greek (to 1453)-language text",
+        "Category:Articles containing Arabic-language text",
+        "Category:Articles containing Spanish-language text",
+        "Category:Articles to be expanded from January 2017",
+        "Category:Articles with failed verification from March 2024",
+        "Category:Articles with incomplete citations from November 2024",
+        "Category:Articles with short description"
+      ],
+      "pageid": 9550030
+    },
+    "title": "History of algebra",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Zero-sum problem (https://en.wikipedia.org/wiki/Zero-sum_problem)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Zero-sum_problem",
+    "content_excerpt": "In number theory, zero-sum problems are certain kinds of combinatorial problems about the structure of a finite abelian group. Concretely, given a finite abelian group G and a positive integer n, one asks for the smallest value of k such that every sequence of elements of G of size k contains n terms that sum to 0. The classic result in this area is the 1961 theorem of Paul Erdős, Abraham Ginzburg, and Abraham Ziv. They proved that for the group Z / n Z {\\displaystyle \\mathbb {Z} /n\\mathbb {Z} } of integers modulo n, k = 2 n − 1. {\\displaystyle k=2n-1.} Explicitly this says that any multiset of 2n − 1 integers has a subset of size n the sum of whose elements is a multiple of n, but that the same is not true of multisets of size 2n − 2. (Indeed, the lower bound is easy to see: the multiset containing n − 1 copies of 0 and n − 1 copies of 1 contains no n-subset summing to a multiple of n.) This result is known as the Erdős–Ginzburg–Ziv theorem after its discoverers. It may also be deduced from the Cauchy–Davenport theorem. More general results than this theorem exist, such as Olson's theorem, Kemnitz's conjecture (proved by Christian Reiher in 2003), and the weighted EGZ theorem (pro",
+    "content_hash": "ac511fb1190f965308e967992e6439591e011170e59eb1993b4035b275e71679",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "6311be1f30623793809e07c8ec6001b8e8abe06bcae3dc1fe248037540f0b75c",
+    "retrieved_at": "2026-09-03T05:53:28.052628+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.0e27b19607110cd8.json",
+    "source_document_id": "source.mediawiki.0e27b19607110cd8",
+    "source_quality_flags": [],
+    "source_revision": "1289979349",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Zero-sum_problem",
+      "categories": [
+        "Category:All stub articles",
+        "Category:Articles with short description",
+        "Category:Combinatorics",
+        "Category:Combinatorics stubs",
+        "Category:Mathematical problems",
+        "Category:Paul Erdős",
+        "Category:Ramsey theory",
+        "Category:Short description matches Wikidata"
+      ],
+      "pageid": 2546047
+    },
+    "title": "Zero-sum problem",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Sum of two squares theorem (https://en.wikipedia.org/wiki/Sum_of_two_squares_theorem)"
+    },
+    "authority_role": "PRIMARY_REFERENCE",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/Sum_of_two_squares_theorem",
+    "content_excerpt": "In number theory, the sum of two squares theorem relates the prime decomposition of any integer n > 1 to whether it can be written as a sum of two squares, such that n = a2 + b2 for some integers a, b. An integer greater than one can be written as a sum of two squares if and only if its prime decomposition contains no factor pk, where prime p ≡ 3 ( mod 4 ) {\\displaystyle p\\equiv 3{\\pmod {4}}} and k is odd. In writing a number as a sum of two squares, it is allowed for one of the squares to be zero, or for both of them to be equal to each other, so all squares and all doubles of squares are included in the numbers that can be represented in this way. This theorem supplements Fermat's theorem on sums of two squares which says when a prime number can be written as a sum of two squares, in that it also covers the case for composite numbers. A number may have multiple representations as a sum of two squares, counted by the sum of squares function; for instance, every Pythagorean triple a 2 + b 2 = c 2 {\\displaystyle a^{2}+b^{2}=c^{2}} gives a second representation for c 2 {\\displaystyle c^{2}} beyond the trivial representation c 2 + 0 2 {\\displaystyle c^{2}+0^{2}} .",
+    "content_hash": "ee4523771e8aa4853d5f44b92c2f9ae2f9a02c41aaefb27d2f292bd819b8ca9c",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "provider_id": "mediawiki",
+    "published_at": null,
+    "response_hash": "b2f2f7c3a47f4e4b27d1789fd5098772c80dbcf444b40d65b45e6b175864fb49",
+    "retrieved_at": "2026-09-03T05:53:28.979307+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.mediawiki.0fb427a67759c994.json",
+    "source_document_id": "source.mediawiki.0fb427a67759c994",
+    "source_quality_flags": [],
+    "source_revision": "1319561489",
+    "source_type": "WIKIMEDIA",
+    "structured_metadata": {
+      "canonical_url": "https://en.wikipedia.org/wiki/Sum_of_two_squares_theorem",
+      "categories": [
+        "Category:Additive number theory",
+        "Category:Articles with short description",
+        "Category:Short description is different from Wikidata",
+        "Category:Squares in number theory",
+        "Category:Theorems in number theory"
+      ],
+      "pageid": 46248976
+    },
+    "title": "Sum of two squares theorem",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: mathematical identity formula (https://en.wikipedia.org/wiki/mathematical_identity_formula)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/mathematical_identity_formula",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "75cec3e397c7f1e98b8d477c893732d0af69215387b62a4352221a746d9d0570",
+    "retrieved_at": "2026-09-03T05:53:29.827182+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.75cec3e397c7f1e9.json",
+    "source_document_id": "source.wikimedia_pageviews.75cec3e397c7f1e9",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "mathematical identity formula",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "mathematical identity formula",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: finite sum formula proof (https://en.wikipedia.org/wiki/finite_sum_formula_proof)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/finite_sum_formula_proof",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "1c8f1422b994341b5bd5ef45f5a6ccb5c7561d1700bee0a59e9ecbe508554f32",
+    "retrieved_at": "2026-09-03T05:53:30.377979+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.1c8f1422b994341b.json",
+    "source_document_id": "source.wikimedia_pageviews.1c8f1422b994341b",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "finite sum formula proof",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "finite sum formula proof",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: arithmetic sequence identity (https://en.wikipedia.org/wiki/arithmetic_sequence_identity)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/arithmetic_sequence_identity",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "86361a376618e3c23e8a9f11077d8938ef270f4df71eeb9eeac43929c66ae378",
+    "retrieved_at": "2026-09-03T05:53:31.144987+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.86361a376618e3c2.json",
+    "source_document_id": "source.wikimedia_pageviews.86361a376618e3c2",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "arithmetic sequence identity",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "arithmetic sequence identity",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: geometric series formula (https://en.wikipedia.org/wiki/geometric_series_formula)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/geometric_series_formula",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "1af97fc9585fa367ec0cd6e53db0a6c0d0c94d4fc60a5d8f11ae20c660e161e1",
+    "retrieved_at": "2026-09-03T05:53:31.682784+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.1af97fc9585fa367.json",
+    "source_document_id": "source.wikimedia_pageviews.1af97fc9585fa367",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "geometric series formula",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "geometric series formula",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: visual proof equation (https://en.wikipedia.org/wiki/visual_proof_equation)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/visual_proof_equation",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "414295be5db2784a1ac497939df9f8388857b19e24704b2030c157f0f1ca478c",
+    "retrieved_at": "2026-09-03T05:53:32.494821+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.414295be5db2784a.json",
+    "source_document_id": "source.wikimedia_pageviews.414295be5db2784a",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "visual proof equation",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "visual proof equation",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: integer identity equation (https://en.wikipedia.org/wiki/integer_identity_equation)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/integer_identity_equation",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "620a4129f0555c501ae3eef91c4e2e4c94e37b11fbc4e0607eadaffcbea6bc3f",
+    "retrieved_at": "2026-09-03T05:53:33.046722+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.620a4129f0555c50.json",
+    "source_document_id": "source.wikimedia_pageviews.620a4129f0555c50",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "integer identity equation",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "integer identity equation",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: surprising algebra formula (https://en.wikipedia.org/wiki/surprising_algebra_formula)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/surprising_algebra_formula",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "53a50bd1e03fae74fea08c1db5b86b2a26dbafd620e91e6987de18c19704c89e",
+    "retrieved_at": "2026-09-03T05:53:33.815568+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.53a50bd1e03fae74.json",
+    "source_document_id": "source.wikimedia_pageviews.53a50bd1e03fae74",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "surprising algebra formula",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "surprising algebra formula",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: sequence sum theorem (https://en.wikipedia.org/wiki/sequence_sum_theorem)"
+    },
+    "authority_role": "POPULARITY_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://en.wikipedia.org/wiki/sequence_sum_theorem",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": false,
+      "license_name": "API metadata"
+    },
+    "provider_id": "wikimedia_pageviews",
+    "published_at": null,
+    "response_hash": "ffaf090d1ebbd901e234189653fbfe8aebded7a33b76ae73e51f661036ae84dd",
+    "retrieved_at": "2026-09-03T05:53:34.356374+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.wikimedia_pageviews.ffaf090d1ebbd901.json",
+    "source_document_id": "source.wikimedia_pageviews.ffaf090d1ebbd901",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "WIKIMEDIA_PAGEVIEWS",
+    "structured_metadata": {
+      "data_status": "no_page",
+      "page": "sequence sum theorem",
+      "signal_name": "public_interest_signal"
+    },
+    "title": "sequence sum theorem",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Intuition for the definition of the Gamma function? (https://math.stackexchange.com/questions/3444/intuition-for-the-definition-of-the-gamma-function)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/3444/intuition-for-the-definition-of-the-gamma-function",
+    "content_excerpt": "Intuition for the definition of the Gamma function?",
+    "content_hash": "e39b8915c39f1ce4808bf133fc55558b1ca69987c90d6fda02b262bcb7a19d64",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "029f3ba7d859519e1cae8715fe20be6f6c4b1a62fe28cffd873f67b030f8cf95",
+    "retrieved_at": "2026-09-03T05:53:35.237616+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.04e0fc641e73f688.json",
+    "source_document_id": "source.stackexchange_math.04e0fc641e73f688",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 10,
+      "score": 338,
+      "tags": [
+        "probability-theory",
+        "special-functions",
+        "intuition",
+        "gamma-function"
+      ]
+    },
+    "title": "Intuition for the definition of the Gamma function?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Conjectured formula for the Fabius function (https://math.stackexchange.com/questions/3283519/conjectured-formula-for-the-fabius-function)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/3283519/conjectured-formula-for-the-fabius-function",
+    "content_excerpt": "Conjectured formula for the Fabius function",
+    "content_hash": "20d5e708810bb8b7f5ac66e6692af5173a7437d46f2038cecf8ae792c700c654",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "2cc3441bf7ee318dfbdafb542b7b34c6ed4a83161fc7765d7c42fc65419e3dfc",
+    "retrieved_at": "2026-09-03T05:53:35.238619+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.2f56bf6e5b8f559c.json",
+    "source_document_id": "source.stackexchange_math.2f56bf6e5b8f559c",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 1,
+      "score": 90,
+      "tags": [
+        "real-analysis",
+        "sequences-and-series",
+        "conjectures",
+        "experimental-mathematics",
+        "q-analogs"
+      ]
+    },
+    "title": "Conjectured formula for the Fabius function",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros? (https://math.stackexchange.com/questions/5077598/does-fx-sum-k-1-infty-1k1-sinx-k-have-infinitely-many-real)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/5077598/does-fx-sum-k-1-infty-1k1-sinx-k-have-infinitely-many-real",
+    "content_excerpt": "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?",
+    "content_hash": "a7a03e768692c22af8dcf35e5e7f3cce99264a14ca5ab794212f7070a2b48b9f",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "59e1e3941c6675676293e881a10d9573f8d8f4ffe537e0431b327d6e9de33663",
+    "retrieved_at": "2026-09-03T05:53:35.891416+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.abfbe8a975f970e6.json",
+    "source_document_id": "source.stackexchange_math.abfbe8a975f970e6",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 6,
+      "score": 58,
+      "tags": [
+        "real-analysis",
+        "sequences-and-series",
+        "fourier-analysis",
+        "analytic-number-theory",
+        "entire-functions"
+      ]
+    },
+    "title": "Does $f(x) = \\sum_{k=1}^{\\infty} (-1)^{k+1} \\sin(x/k)$ have infinitely many real zeros?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: How to get to the formula for the sum of squares of first n numbers? (https://math.stackexchange.com/questions/183316/how-to-get-to-the-formula-for-the-sum-of-squares-of-first-n-numbers)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/183316/how-to-get-to-the-formula-for-the-sum-of-squares-of-first-n-numbers",
+    "content_excerpt": "How to get to the formula for the sum of squares of first n numbers?",
+    "content_hash": "a121e554e40a94bfe071b0aef30b414f82d2031e05491a6767efe68f162edc31",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "844000f8608f967e49fadcedf4534f23a8312d64bc23b2f317981e8e0f904898",
+    "retrieved_at": "2026-09-03T05:53:35.892419+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.7dd809bf5cd70299.json",
+    "source_document_id": "source.stackexchange_math.7dd809bf5cd70299",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 2,
+      "score": 54,
+      "tags": [
+        "elementary-number-theory",
+        "summation"
+      ]
+    },
+    "title": "How to get to the formula for the sum of squares of first n numbers?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Ordinal tetration: The issue of ${}^{\\epsilon_0}\\omega$ (https://math.stackexchange.com/questions/2313576/ordinal-tetration-the-issue-of-epsilon-0-omega)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/2313576/ordinal-tetration-the-issue-of-epsilon-0-omega",
+    "content_excerpt": "Ordinal tetration: The issue of ${}^{\\epsilon_0}\\omega$",
+    "content_hash": "005933f65b4392387552da021da8d40eba2f5ba1eb3883985c627065f31f5d01",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "2953d2811cb4835cab8764b1dcee58ecb1c5d933d4097b01917b3223babadad4",
+    "retrieved_at": "2026-09-03T05:53:36.764570+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.68843fafa66a2af3.json",
+    "source_document_id": "source.stackexchange_math.68843fafa66a2af3",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 6,
+      "score": 21,
+      "tags": [
+        "ordinals",
+        "tetration",
+        "hyperoperation"
+      ]
+    },
+    "title": "Ordinal tetration: The issue of ${}^{\\epsilon_0}\\omega$",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Multiplication of doubly-infinite decimal numbers (https://math.stackexchange.com/questions/1437992/multiplication-of-doubly-infinite-decimal-numbers)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/1437992/multiplication-of-doubly-infinite-decimal-numbers",
+    "content_excerpt": "Multiplication of doubly-infinite decimal numbers",
+    "content_hash": "9c01580362fd7f0af6037db49c44a74035228bd25e95fc452e1c015d8e5910e5",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "d33968003448c23a1499f659909a2535788bafc99e972f3d632aa303dcf06f7c",
+    "retrieved_at": "2026-09-03T05:53:36.765572+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.ab8306c9d8441e4e.json",
+    "source_document_id": "source.stackexchange_math.ab8306c9d8441e4e",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 1,
+      "score": 19,
+      "tags": [
+        "number-systems",
+        "decimal-expansion"
+      ]
+    },
+    "title": "Multiplication of doubly-infinite decimal numbers",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Geometric interpretation of the Riemann-Roch for curves (https://math.stackexchange.com/questions/683360/geometric-interpretation-of-the-riemann-roch-for-curves)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/683360/geometric-interpretation-of-the-riemann-roch-for-curves",
+    "content_excerpt": "Geometric interpretation of the Riemann-Roch for curves",
+    "content_hash": "ae28eaa744ddc5314a98e82acd40a7bed040496c0f4312781ec91e587ceccf6c",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "1012cee745ca7a8ee4297a2f320464859049850048d2daed60bc3f39ade8d330",
+    "retrieved_at": "2026-09-03T05:53:37.381575+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.ff967b410734cd68.json",
+    "source_document_id": "source.stackexchange_math.ff967b410734cd68",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 1,
+      "score": 108,
+      "tags": [
+        "algebraic-geometry",
+        "algebraic-curves"
+      ]
+    },
+    "title": "Geometric interpretation of the Riemann-Roch for curves",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Why are asymptotically one half of the integer compositions gap-free? (https://math.stackexchange.com/questions/428237/why-are-asymptotically-one-half-of-the-integer-compositions-gap-free)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/428237/why-are-asymptotically-one-half-of-the-integer-compositions-gap-free",
+    "content_excerpt": "Why are asymptotically one half of the integer compositions gap-free?",
+    "content_hash": "7cfe1e925fe1d3d1c2b1c43638def8f9e68089dcf359b0b0828be7d24a1b9c11",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "2e8b4394428cafbfa5e169625f3a5058b231d15418b40c63cc769453a0a535c4",
+    "retrieved_at": "2026-09-03T05:53:37.382578+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.db49814eceb60374.json",
+    "source_document_id": "source.stackexchange_math.db49814eceb60374",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 1,
+      "score": 65,
+      "tags": [
+        "combinatorics",
+        "discrete-mathematics",
+        "asymptotics",
+        "integer-partitions"
+      ]
+    },
+    "title": "Why are asymptotically one half of the integer compositions gap-free?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A new pythagorean proof (https://math.stackexchange.com/questions/5074839/a-new-pythagorean-proof)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/5074839/a-new-pythagorean-proof",
+    "content_excerpt": "A new pythagorean proof",
+    "content_hash": "0056658363efbc9bb13ea7a30eeb2a43dd486c18530322094003ede1acfd79d7",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "abad91dc89c3846c9f73bc8a1b684b177c9c50f3f27344271a322ff816fe39b9",
+    "retrieved_at": "2026-09-03T05:53:38.260770+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.82342550f6d56d91.json",
+    "source_document_id": "source.stackexchange_math.82342550f6d56d91",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 6,
+      "score": 92,
+      "tags": [
+        "solution-verification",
+        "triangles",
+        "pythagorean-triples"
+      ]
+    },
+    "title": "A new pythagorean proof",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: $s_0=2$, $s_{i+1}=2R(1,s_i)$, prove linear asymptote $\\sim \\frac{2\\ln 2 - 1}{1 - \\ln 2}n$ (https://math.stackexchange.com/questions/5133592/s-0-2-s-i1-2r1-s-i-prove-linear-asymptote-sim-frac2-ln-2-11)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/5133592/s-0-2-s-i1-2r1-s-i-prove-linear-asymptote-sim-frac2-ln-2-11",
+    "content_excerpt": "$s_0=2$, $s_{i+1}=2R(1,s_i)$, prove linear asymptote $\\sim \\frac{2\\ln 2 - 1}{1 - \\ln 2}n$",
+    "content_hash": "a0b08b6094c38cb16e240d8a7b14ee9c3179c307cc7be0b26c4f990d6464210b",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "e85470f4315656730698807dbaa7806127ba043937327c6b0f7051eda009bab3",
+    "retrieved_at": "2026-09-03T05:53:38.261773+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.4c9f500e8bf0f8e9.json",
+    "source_document_id": "source.stackexchange_math.4c9f500e8bf0f8e9",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 2,
+      "score": 19,
+      "tags": [
+        "probability",
+        "stochastic-processes",
+        "asymptotics",
+        "recurrence-relations",
+        "random-walk"
+      ]
+    },
+    "title": "$s_0=2$, $s_{i+1}=2R(1,s_i)$, prove linear asymptote $\\sim \\frac{2\\ln 2 - 1}{1 - \\ln 2}n$",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Pythagorean triples that \"survive\" Euler's totient function (https://math.stackexchange.com/questions/2657457/pythagorean-triples-that-survive-eulers-totient-function)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/2657457/pythagorean-triples-that-survive-eulers-totient-function",
+    "content_excerpt": "Pythagorean triples that \"survive\" Euler's totient function",
+    "content_hash": "ddad8bebb274e9e1c18a9078339e04cea621f8868b106319b011d5e082f5d53f",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "f3976941e6d01cd34f1f01f891d6e6d63949b3f58135243e94e4eca0bba2be4b",
+    "retrieved_at": "2026-09-03T05:53:38.873182+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.e18024071e2f4b06.json",
+    "source_document_id": "source.stackexchange_math.e18024071e2f4b06",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 1,
+      "score": 166,
+      "tags": [
+        "number-theory",
+        "diophantine-equations",
+        "totient-function",
+        "pythagorean-triples"
+      ]
+    },
+    "title": "Pythagorean triples that \"survive\" Euler's totient function",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Denesting radicals like $\\sqrt[3]{\\sqrt[3]{2} - 1}$ (https://math.stackexchange.com/questions/871639/denesting-radicals-like-sqrt3-sqrt32-1)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/871639/denesting-radicals-like-sqrt3-sqrt32-1",
+    "content_excerpt": "Denesting radicals like $\\sqrt[3]{\\sqrt[3]{2} - 1}$",
+    "content_hash": "68a30bc6659301176d538ecb00a49999670a61b892874567a10bb88aba118bfd",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "6c74505949874b4d6d930db396044ebe377b3af7aa369685608a370cb82c89f0",
+    "retrieved_at": "2026-09-03T05:53:38.874185+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.dbb82f4052210661.json",
+    "source_document_id": "source.stackexchange_math.dbb82f4052210661",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 5,
+      "score": 93,
+      "tags": [
+        "algebra-precalculus",
+        "contest-math",
+        "roots",
+        "radicals",
+        "nested-radicals"
+      ]
+    },
+    "title": "Denesting radicals like $\\sqrt[3]{\\sqrt[3]{2} - 1}$",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A proof of $\\dim(R[T])=\\dim(R)+1$ without prime ideals? (https://math.stackexchange.com/questions/358423/a-proof-of-dimrt-dimr1-without-prime-ideals)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/358423/a-proof-of-dimrt-dimr1-without-prime-ideals",
+    "content_excerpt": "A proof of $\\dim(R[T])=\\dim(R)+1$ without prime ideals?",
+    "content_hash": "29f60707405ad8b9b568407c00297abdbf0d2adf5817f3140f3e744a46ed59b9",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "bf9c3be0b154bd78cdf5790f80966eba4259b2280adad2550f2e60a5874f8cfd",
+    "retrieved_at": "2026-09-03T05:53:39.777683+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.139b95aa670b66bb.json",
+    "source_document_id": "source.stackexchange_math.139b95aa670b66bb",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 0,
+      "score": 899,
+      "tags": [
+        "ring-theory",
+        "commutative-algebra",
+        "noetherian",
+        "krull-dimension",
+        "dimension-theory-algebra"
+      ]
+    },
+    "title": "A proof of $\\dim(R[T])=\\dim(R)+1$ without prime ideals?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$ (https://math.stackexchange.com/questions/4325195/proof-that-det-ab-det-a-det-b-without-explicit-expression-for-det)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/4325195/proof-that-det-ab-det-a-det-b-without-explicit-expression-for-det",
+    "content_excerpt": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "content_hash": "306e1348c1e86fb42431410b8cec1cd162fc4350f30624e5c4ed51fba5da9033",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "6ff8487d7442fd73900cd24f24769763d57e4b6dbe24d053c5e1ace0ec75841a",
+    "retrieved_at": "2026-09-03T05:53:39.778678+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.fd2aa66f6ea7434b.json",
+    "source_document_id": "source.stackexchange_math.fd2aa66f6ea7434b",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 7,
+      "score": 38,
+      "tags": [
+        "linear-algebra",
+        "matrices",
+        "eigenvalues-eigenvectors",
+        "determinant",
+        "matrix-decomposition"
+      ]
+    },
+    "title": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Is this continuous analogue to the AM–GM inequality true? (https://math.stackexchange.com/questions/2247940/is-this-continuous-analogue-to-the-am-gm-inequality-true)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/2247940/is-this-continuous-analogue-to-the-am-gm-inequality-true",
+    "content_excerpt": "Is this continuous analogue to the AM–GM inequality true?",
+    "content_hash": "f23a9d3ecb9853d7bc2a6d756325db199b33dbe4ff889493cbd5b3a7484d0e81",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "a2435f2cd035868af2881ff62e5ad9d43e0a6dc67724b5512411c2569d8f4529",
+    "retrieved_at": "2026-09-03T05:53:40.415898+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.1b00269460aa7eaf.json",
+    "source_document_id": "source.stackexchange_math.1b00269460aa7eaf",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 1,
+      "score": 115,
+      "tags": [
+        "integration",
+        "inequality",
+        "integral-inequality",
+        "a.m.-g.m.-inequality"
+      ]
+    },
+    "title": "Is this continuous analogue to the AM–GM inequality true?",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$ (https://math.stackexchange.com/questions/1907013/crazy-pattern-in-the-simple-continued-fraction-for-sum-k-1-infty-frac1)"
+    },
+    "authority_role": "AUDIENCE_SIGNAL",
+    "authors": [],
+    "canonical_url": "https://math.stackexchange.com/questions/1907013/crazy-pattern-in-the-simple-continued-fraction-for-sum-k-1-infty-frac1",
+    "content_excerpt": "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$",
+    "content_hash": "a84e5caaea1aee4b0f9d22efbc2ab5848951507635d970f2fc44da7fb1196358",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "CC BY-SA",
+      "license_url": "https://stackoverflow.com/help/licensing"
+    },
+    "provider_id": "stackexchange_math",
+    "published_at": null,
+    "response_hash": "fe5c2461dfe5ea7faf16e6abeaeec535300ad623c83592604a78b473602806ff",
+    "retrieved_at": "2026-09-03T05:53:40.416900+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.stackexchange_math.86aed67f23391a6f.json",
+    "source_document_id": "source.stackexchange_math.86aed67f23391a6f",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "STACK_EXCHANGE",
+    "structured_metadata": {
+      "answer_count": 3,
+      "score": 68,
+      "tags": [
+        "combinatorics",
+        "number-theory",
+        "continued-fractions"
+      ]
+    },
+    "title": "Crazy pattern in the simple continued fraction for $\\sum_{k=1}^\\infty \\frac{1}{(2^k)!}$",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Developing a 21st Century Global Library for Mathematics Research (http://arxiv.org/abs/1404.1905v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Committee on Planning a Global Library of the Mathematical Sciences"
+    ],
+    "canonical_url": "http://arxiv.org/abs/1404.1905v1",
+    "content_excerpt": "Developing a 21st Century Global Library for Mathematics Research discusses how information about what the mathematical literature contains can be formalized and made easier to express, encode, and explore. Many of the tools necessary to make this information system a reality will require much more than indexing and will instead depend on community input paired with machine learning, where mathematicians' expertise can fill the gaps of automatization. This report proposes the establishment of an organization; the development of a set of platforms, tools, and services; the deployment of an ongoing applied research program to complement the development work; and the mobilization and coordination of the mathematical community to take the first steps toward these capabilities. The report recommends building on the extensive work done by many dedicated individuals under the rubric of the World Digital Mathematical Library, as well as many other community initiatives. Developing a 21st Centu",
+    "content_hash": "3c1d561a22bab31a502b2a7b9bbdf140263a65aef87853f3756e055df5f9b864",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "79a376535e73e75d46d1fde9eefa28deb64cdac2fec426195556c5c69a246d6b",
+    "retrieved_at": "2026-09-03T05:53:41.550592+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.3fb65d4fa1fd6677.json",
+    "source_document_id": "source.arxiv.3fb65d4fa1fd6677",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Committee on Planning a Global Library of the Mathematical Sciences"
+      ],
+      "published_at": "2014-04-04T17:31:17Z",
+      "summary": "Developing a 21st Century Global Library for Mathematics Research discusses how information about what the mathematical literature contains can be formalized and made easier to express, encode, and explore. Many of the tools necessary to make this information system a reality will require much more than indexing and will instead depend on community input paired with machine learning, where mathematicians' expertise can fill the gaps of automatization. This report proposes the establishment of an organization; the development of a set of platforms, tools, and services; the deployment of an ongoing applied research program to complement the development work; and the mobilization and coordination of the mathematical community to take the first steps toward these capabilities. The report recommends building on the extensive work done by many dedicated individuals under the rubric of the World Digital Mathematical Library, as well as many other community initiatives. Developing a 21st Century Global Library for Mathematics envisions a combination of machine learning methods and community-based editorial effort that makes a significantly greater portion of the information and knowledge in the global mathematical corpus available to researchers as linked open data through a central organizational entity-referred to in the report as the Digital Mathematics Library. This report describes how such a library might operate - discussing development and research needs, role in facilitating discover and interaction, and establishing partnerships with publishers.",
+      "updated_at": "2014-04-04T17:31:17Z"
+    },
+    "title": "Developing a 21st Century Global Library for Mathematics Research",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Mathematical Physics : Problems and Solutions of The Students Training Contest Olympiad in Mathematical and Theoretical Physics (May 21st - 24th, 2010) (http://arxiv.org/abs/1110.4864v2)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "G. S. Beloglazov",
+      "A. L. Bobrick",
+      "S. V. Chervon",
+      "B. V. Danilyuk",
+      "M. V. Dolgopolov",
+      "M. G. Ivanov",
+      "O. G. Panina",
+      "E. Yu. Petrova",
+      "I. N. Rodionova",
+      "E. N. Rykova",
+      "M. Y. Shalaginov",
+      "I. S. Tsirova",
+      "I. V. Volovich",
+      "A. P. Zubarev"
+    ],
+    "canonical_url": "http://arxiv.org/abs/1110.4864v2",
+    "content_excerpt": "The present issue of the series <<Modern Problems in Mathematical Physics>> represents the Proceedings of the Students Training Contest Olympiad in Mathematical and Theoretical Physics and includes the statements and the solutions of the problems offered to the participants. The contest Olympiad was held on May 21st-24th, 2010 by Scientific Research Laboratory of Mathematical Physics of Samara State University, Steklov Mathematical Institute of Russia's Academy of Sciences, and Moscow Institute of Physics and Technology (State University) in cooperation. The present Proceedings is intended to be used by the students of physical and mechanical-mathematical departments of the universities, who are interested in acquiring a deeper knowledge of the methods of mathematical and theoretical physics, and could be also useful for the persons involved in teaching mathematical and theoretical physics.",
+    "content_hash": "940a3df13d4d064140da5762206c577f4a194e4a8a2083363867535520771981",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "d6b46b356af10b8b62cd0f0c2e5794a3a6aedc01b50ca0c57b2727af9185a12d",
+    "retrieved_at": "2026-09-03T05:53:41.551594+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.cfe57a1c228dec49.json",
+    "source_document_id": "source.arxiv.cfe57a1c228dec49",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "G. S. Beloglazov",
+        "A. L. Bobrick",
+        "S. V. Chervon",
+        "B. V. Danilyuk",
+        "M. V. Dolgopolov",
+        "M. G. Ivanov",
+        "O. G. Panina",
+        "E. Yu. Petrova",
+        "I. N. Rodionova",
+        "E. N. Rykova",
+        "M. Y. Shalaginov",
+        "I. S. Tsirova",
+        "I. V. Volovich",
+        "A. P. Zubarev"
+      ],
+      "published_at": "2011-10-21T18:46:48Z",
+      "summary": "The present issue of the series <<Modern Problems in Mathematical Physics>> represents the Proceedings of the Students Training Contest Olympiad in Mathematical and Theoretical Physics and includes the statements and the solutions of the problems offered to the participants. The contest Olympiad was held on May 21st-24th, 2010 by Scientific Research Laboratory of Mathematical Physics of Samara State University, Steklov Mathematical Institute of Russia's Academy of Sciences, and Moscow Institute of Physics and Technology (State University) in cooperation.\n  The present Proceedings is intended to be used by the students of physical and mechanical-mathematical departments of the universities, who are interested in acquiring a deeper knowledge of the methods of mathematical and theoretical physics, and could be also useful for the persons involved in teaching mathematical and theoretical physics.",
+      "updated_at": "2011-10-25T05:03:58Z"
+    },
+    "title": "Mathematical Physics : Problems and Solutions of The Students Training Contest Olympiad in Mathematical and Theoretical Physics (May 21st - 24th, 2010)",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Some formulas for the smallest number of generators for finite direct sums of matrix algebras (http://arxiv.org/abs/math/0611674v7)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "R. V. Kravchenko",
+      "B. V. Petrenko"
+    ],
+    "canonical_url": "http://arxiv.org/abs/math/0611674v7",
+    "content_excerpt": "We obtain an asymptotic upper bound for the smallest number of generators for a finite direct sum of matrix algebras with entries in a finite field. This produces an upper bound for a similar quantity for integer matrix rings. We also obtain an exact formula for the smallest number of generators for a finite direct sum of 2-by-2 matrix algebras with entries in a finite field and as a consequence obtain a formula for a similar quantity for a finite direct sum of 2-by-2 integer matrix rings. We remark that a generating set the ring $\\bigoplus_{i=1}^k M_{n_i}(\\mathbb{Z})^{n_i}$ may be used as a generating set of any matrix algebra $\\bigoplus_{i=1}^k M_{n_i}(R)^{n_i}$ where $R$ is an associative ring with a two-sided 1.",
+    "content_hash": "1c00bceef4f44f29bacf03d313640da807f76b9548ba7214650108b0f32fb783",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "ab1805feaa4cc09fe7ee1a4b19fd076a075a8a941a42436efc3ef8ce1ca74bd3",
+    "retrieved_at": "2026-09-03T05:53:42.358953+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.548803b9acab084b.json",
+    "source_document_id": "source.arxiv.548803b9acab084b",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "R. V. Kravchenko",
+        "B. V. Petrenko"
+      ],
+      "published_at": "2006-11-22T12:21:31Z",
+      "summary": "We obtain an asymptotic upper bound for the smallest number of generators for a finite direct sum of matrix algebras with entries in a finite field. This produces an upper bound for a similar quantity for integer matrix rings. We also obtain an exact formula for the smallest number of generators for a finite direct sum of 2-by-2 matrix algebras with entries in a finite field and as a consequence obtain a formula for a similar quantity for a finite direct sum of 2-by-2 integer matrix rings. We remark that a generating set the ring $\\bigoplus_{i=1}^k M_{n_i}(\\mathbb{Z})^{n_i}$ may be used as a generating set of any matrix algebra $\\bigoplus_{i=1}^k M_{n_i}(R)^{n_i}$ where $R$ is an associative ring with a two-sided 1.",
+      "updated_at": "2007-10-16T01:32:40Z"
+    },
+    "title": "Some formulas for the smallest number of generators for finite direct sums of matrix algebras",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: On Hilbert's sum type inequalities (http://arxiv.org/abs/2002.08190v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Chang-Jian Zhao",
+      "Wing Sum Cheung"
+    ],
+    "canonical_url": "http://arxiv.org/abs/2002.08190v1",
+    "content_excerpt": "The main purpose of the present article is to give some new Hilbert's sum type inequalities, which in special cases yield the classical Hilbert's inequalities. Our results provide some new estimates to these types of inequalities.",
+    "content_hash": "42401de9235505752a8c76790ec5f35c00b42cdc33a94589551bb7745369c8a8",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "d8bf0b2c43ecdf6690be851dea49881c06f80a59d433ddfeebf0e159c3692c69",
+    "retrieved_at": "2026-09-03T05:53:42.359954+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.371f05e1dbf7df6e.json",
+    "source_document_id": "source.arxiv.371f05e1dbf7df6e",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Chang-Jian Zhao",
+        "Wing Sum Cheung"
+      ],
+      "published_at": "2020-02-18T04:08:00Z",
+      "summary": "The main purpose of the present article is to give some new Hilbert's sum type inequalities, which in special cases yield the classical Hilbert's inequalities. Our results provide some new estimates to these types of inequalities.",
+      "updated_at": "2020-02-18T04:08:00Z"
+    },
+    "title": "On Hilbert's sum type inequalities",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Arithmetic lattices and weak spectral geometry (http://arxiv.org/abs/0706.3841v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "D. B. McReynolds"
+    ],
+    "canonical_url": "http://arxiv.org/abs/0706.3841v1",
+    "content_excerpt": "This note is an expansion of three lectures given at the workshop \"Topology, Complex Analysis and Arithmetic of Hyperbolic Spaces\" held at Kyoto University in December of 2006 and will appear in the proceedings for this workshop.",
+    "content_hash": "1c61b717ce742ba721e69ac934ff834cadf154002bbf9398a3183eb60386c268",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "8324dc6882d133e4d85457a20b7a66a0ebdd69f4c2afdcbacf6a0ac0ad67a4c5",
+    "retrieved_at": "2026-09-03T05:53:43.410581+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.ea885544b5eb3179.json",
+    "source_document_id": "source.arxiv.ea885544b5eb3179",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "D. B. McReynolds"
+      ],
+      "published_at": "2007-06-26T19:16:13Z",
+      "summary": "This note is an expansion of three lectures given at the workshop \"Topology, Complex Analysis and Arithmetic of Hyperbolic Spaces\" held at Kyoto University in December of 2006 and will appear in the proceedings for this workshop.",
+      "updated_at": "2007-06-26T19:16:13Z"
+    },
+    "title": "Arithmetic lattices and weak spectral geometry",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Cusp types of arithmetic hyperbolic manifolds (http://arxiv.org/abs/2410.10707v3)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Duncan McCoy",
+      "Connor Sell"
+    ],
+    "canonical_url": "http://arxiv.org/abs/2410.10707v3",
+    "content_excerpt": "We establish necessary and sufficient conditions for determining when a flat manifold can occur as a cusp cross-section within a given commensurability class of cusped arithmetic hyperbolic manifolds. This reduces the problem of identifying which commensurability classes of arithmetic hyperbolic manifolds can contain a specific flat manifold as a cusp cross-section to a question involving rational representations of the flat manifold's holonomy group. More generally we show that the holonomy representation provides an obstruction on the quasi-arithmetic manifolds containing a given flat manifold as a cusp cross-section. As applications, we prove that a flat manifold $M$ with a holonomy group of odd order appears as a cusp cross-section in every commensurability class of arithmetic hyperbolic manifolds if and only if $b_1(M)\\geq 3$. We also provide examples of flat manifolds that arise as cusp cross-sections in a unique commensurability class of arithmetic hyperbolic manifolds and exhib",
+    "content_hash": "d36cbdaa35f006e1fe7963c8f3cbd4172a41e9eb8b0107545ad21d985a45e51d",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "95cfddd8edeb6d048d8509b77498da2598c77be693bc26c8ed7dce6faf038446",
+    "retrieved_at": "2026-09-03T05:53:43.411583+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.960bf592128ee3ee.json",
+    "source_document_id": "source.arxiv.960bf592128ee3ee",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Duncan McCoy",
+        "Connor Sell"
+      ],
+      "published_at": "2024-10-14T16:45:25Z",
+      "summary": "We establish necessary and sufficient conditions for determining when a flat manifold can occur as a cusp cross-section within a given commensurability class of cusped arithmetic hyperbolic manifolds. This reduces the problem of identifying which commensurability classes of arithmetic hyperbolic manifolds can contain a specific flat manifold as a cusp cross-section to a question involving rational representations of the flat manifold's holonomy group. More generally we show that the holonomy representation provides an obstruction on the quasi-arithmetic manifolds containing a given flat manifold as a cusp cross-section. As applications, we prove that a flat manifold $M$ with a holonomy group of odd order appears as a cusp cross-section in every commensurability class of arithmetic hyperbolic manifolds if and only if $b_1(M)\\geq 3$. We also provide examples of flat manifolds that arise as cusp cross-sections in a unique commensurability class of arithmetic hyperbolic manifolds and exhibit examples of pairs of flat manifolds that can never appear as cusp cross-sections in the same quasi-arithmetic hyperbolic manifold.",
+      "updated_at": "2025-09-15T20:42:03Z"
+    },
+    "title": "Cusp types of arithmetic hyperbolic manifolds",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A pointwise ergodic theorem for Fuchsian groups (http://arxiv.org/abs/1010.3362v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Alexander I. Bufetov",
+      "Caroline Series"
+    ],
+    "canonical_url": "http://arxiv.org/abs/1010.3362v1",
+    "content_excerpt": "We use Series' Markovian coding for words in Fuchsian groups and the Bowen-Series coding of limit sets to prove an ergodic theorem for Cesaro averages of spherical averages in a Fuchsian group.",
+    "content_hash": "9b3d6ad39755adedadaf6320a76a05d79701085ab04b0f830d79b3539a62df57",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "87c7d0f22c4dc2b314e97afd4667aa3f0d57f09e685f8c4c5e78dfe0902f58c2",
+    "retrieved_at": "2026-09-03T05:53:44.187387+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.796153dec395da53.json",
+    "source_document_id": "source.arxiv.796153dec395da53",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Alexander I. Bufetov",
+        "Caroline Series"
+      ],
+      "published_at": "2010-10-16T15:31:07Z",
+      "summary": "We use Series' Markovian coding for words in Fuchsian groups and the Bowen-Series coding of limit sets to prove an ergodic theorem for Cesaro averages of spherical averages in a Fuchsian group.",
+      "updated_at": "2010-10-16T15:31:07Z"
+    },
+    "title": "A pointwise ergodic theorem for Fuchsian groups",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: The diagonal slice of Schottky space (http://arxiv.org/abs/1409.6863v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Caroline Series",
+      "Ser Peow Tan",
+      "Yasushi Yamashita"
+    ],
+    "canonical_url": "http://arxiv.org/abs/1409.6863v1",
+    "content_excerpt": "An irreducible representation of the free group on two generators X,Y into SL(2,C) is determined up to conjugation by the traces of X,Y and XY. We study the diagonal slice of representations for which X,Y and XY have equal trace. Using the three-fold symmetry and Keen-Series pleating rays we locate those groups which are free and discrete, in which case the resulting hyperbolic manifold is a genus-2 handlebody. We also compute the Bowditch set, consisting of those representations for which no primitive elements in the group generated by X,Y are parabolic or elliptic, and at most finitely many have trace with absolute value at most 2. In contrast to the quasifuchsian punctured torus groups originally studied by Bowditch, computer graphics show that this set is significantly different from the discreteness locus.",
+    "content_hash": "2eaca50fb59166b024ae5f73fd0b886e59a0cd12f421b7f41ed207338c61c27d",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "d5f8a46fb806759007bd46e68df73ccfbed49091b6dadb570759115347f5a94f",
+    "retrieved_at": "2026-09-03T05:53:44.188389+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.b8366d1fd29b9651.json",
+    "source_document_id": "source.arxiv.b8366d1fd29b9651",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Caroline Series",
+        "Ser Peow Tan",
+        "Yasushi Yamashita"
+      ],
+      "published_at": "2014-09-24T09:06:21Z",
+      "summary": "An irreducible representation of the free group on two generators X,Y into SL(2,C) is determined up to conjugation by the traces of X,Y and XY. We study the diagonal slice of representations for which X,Y and XY have equal trace. Using the three-fold symmetry and Keen-Series pleating rays we locate those groups which are free and discrete, in which case the resulting hyperbolic manifold is a genus-2 handlebody.\n  We also compute the Bowditch set, consisting of those representations for which no primitive elements in the group generated by X,Y are parabolic or elliptic, and at most finitely many have trace with absolute value at most 2. In contrast to the quasifuchsian punctured torus groups originally studied by Bowditch, computer graphics show that this set is significantly different from the discreteness locus.",
+      "updated_at": "2014-09-24T09:06:21Z"
+    },
+    "title": "The diagonal slice of Schottky space",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Visual Boosting Techniques for Spatiotemporal Dense Pixel Visualizations (http://arxiv.org/abs/2604.25298v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Julius Rauscher",
+      "Frederik L. Dennig",
+      "Udo Schlegel",
+      "Daniel A. Keim",
+      "Tobias Schreck"
+    ],
+    "canonical_url": "http://arxiv.org/abs/2604.25298v1",
+    "content_excerpt": "The analysis of spatiotemporal data is essential in domains such as epidemiology and environmental monitoring, where understanding the interplay between spatially distributed phenomena and their temporal evolution is critical. Dense pixel visualizations offer a compact, effective overview of spatiotemporal dynamics. However, the necessary linearization of 2D geographic space into a 1D ordering inevitably introduces structural distortions that manifest as visual artifacts. We propose a measure-driven visual analytics approach that captures visual artifacts through neighborhood preservation measures for 1D orderings and renders them using visual boosting techniques such as glyphs, halos, and hatching. We demonstrate our approach through a usage scenario analyzing COVID-19 incidence data across German districts, showing that interactive, measure-driven boosting enables analysts to reliably distinguish genuine spatial patterns from linearization artifacts.",
+    "content_hash": "8ff7e0fd5c076180fa16aa2df38ce38c9ea143b6219fa97cf57e003fb33808db",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "6970357e4b7e26b342c26fa10b49a51a266b59b9da16a80e7be4eca9df37b568",
+    "retrieved_at": "2026-09-03T05:53:45.262090+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.c1d2763a690ab49d.json",
+    "source_document_id": "source.arxiv.c1d2763a690ab49d",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Julius Rauscher",
+        "Frederik L. Dennig",
+        "Udo Schlegel",
+        "Daniel A. Keim",
+        "Tobias Schreck"
+      ],
+      "published_at": "2026-04-28T07:08:19Z",
+      "summary": "The analysis of spatiotemporal data is essential in domains such as epidemiology and environmental monitoring, where understanding the interplay between spatially distributed phenomena and their temporal evolution is critical. Dense pixel visualizations offer a compact, effective overview of spatiotemporal dynamics. However, the necessary linearization of 2D geographic space into a 1D ordering inevitably introduces structural distortions that manifest as visual artifacts. We propose a measure-driven visual analytics approach that captures visual artifacts through neighborhood preservation measures for 1D orderings and renders them using visual boosting techniques such as glyphs, halos, and hatching. We demonstrate our approach through a usage scenario analyzing COVID-19 incidence data across German districts, showing that interactive, measure-driven boosting enables analysts to reliably distinguish genuine spatial patterns from linearization artifacts.",
+      "updated_at": "2026-04-28T07:08:19Z"
+    },
+    "title": "Visual Boosting Techniques for Spatiotemporal Dense Pixel Visualizations",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: VIANA: Visual Interactive Annotation of Argumentation (http://arxiv.org/abs/1907.12413v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Fabian Sperrle",
+      "Rita Sevastjanova",
+      "Rebecca Kehlbeck",
+      "Mennatallah El-Assady"
+    ],
+    "canonical_url": "http://arxiv.org/abs/1907.12413v1",
+    "content_excerpt": "Argumentation Mining addresses the challenging tasks of identifying boundaries of argumentative text fragments and extracting their relationships. Fully automated solutions do not reach satisfactory accuracy due to their insufficient incorporation of semantics and domain knowledge. Therefore, experts currently rely on time-consuming manual annotations. In this paper, we present a visual analytics system that augments the manual annotation process by automatically suggesting which text fragments to annotate next. The accuracy of those suggestions is improved over time by incorporating linguistic knowledge and language modeling to learn a measure of argument similarity from user interactions. Based on a long-term collaboration with domain experts, we identify and model five high-level analysis tasks. We enable close reading and note-taking, annotation of arguments, argument reconstruction, extraction of argument relations, and exploration of argument graphs. To avoid context switches, we",
+    "content_hash": "3737c87643e02c5d07445c0d1c555278f141a8a1b9bfe2fc8f937393d525acc7",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "be658d0d4eb0fbb1efdd6f5bbb389f1132ca18da8ed101e3ab9d4e9aebd5a12e",
+    "retrieved_at": "2026-09-03T05:53:45.263093+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.5f6d94d2139daea0.json",
+    "source_document_id": "source.arxiv.5f6d94d2139daea0",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Fabian Sperrle",
+        "Rita Sevastjanova",
+        "Rebecca Kehlbeck",
+        "Mennatallah El-Assady"
+      ],
+      "published_at": "2019-07-29T13:26:03Z",
+      "summary": "Argumentation Mining addresses the challenging tasks of identifying boundaries of argumentative text fragments and extracting their relationships. Fully automated solutions do not reach satisfactory accuracy due to their insufficient incorporation of semantics and domain knowledge. Therefore, experts currently rely on time-consuming manual annotations. In this paper, we present a visual analytics system that augments the manual annotation process by automatically suggesting which text fragments to annotate next. The accuracy of those suggestions is improved over time by incorporating linguistic knowledge and language modeling to learn a measure of argument similarity from user interactions. Based on a long-term collaboration with domain experts, we identify and model five high-level analysis tasks. We enable close reading and note-taking, annotation of arguments, argument reconstruction, extraction of argument relations, and exploration of argument graphs. To avoid context switches, we transition between all views through seamless morphing, visually anchoring all text- and graph-based layers. We evaluate our system with a two-stage expert user study based on a corpus of presidential debates. The results show that experts prefer our system over existing solutions due to the speedup provided by the automatic suggestions and the tight integration between text and graph views.",
+      "updated_at": "2019-07-29T13:26:03Z"
+    },
+    "title": "VIANA: Visual Interactive Annotation of Argumentation",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Integer Sequences from Queueing Theory (http://arxiv.org/abs/1006.0686v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Joseph Abate",
+      "Ward Whitt"
+    ],
+    "canonical_url": "http://arxiv.org/abs/1006.0686v1",
+    "content_excerpt": "Operators on probability distributions can be expressed as operators on the associated moment sequences, and so correspond to operators on integer sequences. Thus, there is an opportunity to apply each theory to the other. Moreover, probability models can be sources of integer sequences, both classical and new, as we show by considering the classical M/G/1 single-server queueing model. We identify moment sequences that are integer sequences. We establish connections between the M/M/1 busy period distribution and the Catalan and Schroeder numbers.",
+    "content_hash": "2cbcb92273dbd5db986058b200dd818cdd804576023b3f803fbc5b5d30d0d195",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "d757330c2ced4706b632b476213683af65d9c7455ccb0ead7871c1b9d236cd73",
+    "retrieved_at": "2026-09-03T05:53:46.076665+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.4bb83fe7db65a139.json",
+    "source_document_id": "source.arxiv.4bb83fe7db65a139",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Joseph Abate",
+        "Ward Whitt"
+      ],
+      "published_at": "2010-06-03T16:09:52Z",
+      "summary": "Operators on probability distributions can be expressed as operators on the associated moment sequences, and so correspond to operators on integer sequences. Thus, there is an opportunity to apply each theory to the other. Moreover, probability models can be sources of integer sequences, both classical and new, as we show by considering the classical M/G/1 single-server queueing model. We identify moment sequences that are integer sequences. We establish connections between the M/M/1 busy period distribution and the Catalan and Schroeder numbers.",
+      "updated_at": "2010-06-03T16:09:52Z"
+    },
+    "title": "Integer Sequences from Queueing Theory",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: On the Solution of the Equation $n = ak + bp_k$ by Means of an Iterative Method (http://arxiv.org/abs/2111.14234v1)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Juan Luis Varona"
+    ],
+    "canonical_url": "http://arxiv.org/abs/2111.14234v1",
+    "content_excerpt": "For fixed positive integers $n$, we study the solution of the equation $n = k + p_k$, where $p_k$ denotes the $k$th prime number, by means of the iterative method \\[ k_{j+1} = π(n-k_j), \\qquad k_0 = π(n), \\] which converges to the solution of the equation, if it exists. We also analyze the equation $n = ak + bp_k$ for fixed integer values $a \\ne 0$ and $b>0$, and its solution by means of a corresponding iterative method. The case $a>0$ is somewhat similar to the case $a=b=1$, while for $a<0$ the convergence and usefulness of the method are less satisfactory. The paper also includes a study of the dynamics of the iterative methods.",
+    "content_hash": "d0f34966457f5bffed28e70170d58f0a7e416495b246ba905f4aec3bda5e075b",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "891eb3caf41eb085bc61b42220ae6025bbe144e7d6bdda0e06f66f843eb1d13d",
+    "retrieved_at": "2026-09-03T05:53:46.077668+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.36a52296cd3e0a21.json",
+    "source_document_id": "source.arxiv.36a52296cd3e0a21",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Juan Luis Varona"
+      ],
+      "published_at": "2021-11-28T20:32:55Z",
+      "summary": "For fixed positive integers $n$, we study the solution of the equation $n = k + p_k$, where $p_k$ denotes the $k$th prime number, by means of the iterative method \\[ k_{j+1} = π(n-k_j), \\qquad k_0 = π(n), \\] which converges to the solution of the equation, if it exists. We also analyze the equation $n = ak + bp_k$ for fixed integer values $a \\ne 0$ and $b>0$, and its solution by means of a corresponding iterative method. The case $a>0$ is somewhat similar to the case $a=b=1$, while for $a<0$ the convergence and usefulness of the method are less satisfactory. The paper also includes a study of the dynamics of the iterative methods.",
+      "updated_at": "2021-11-28T20:32:55Z"
+    },
+    "title": "On the Solution of the Equation $n = ak + bp_k$ by Means of an Iterative Method",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Invariant theory and coefficient algebras of Lie algebras (http://arxiv.org/abs/2411.11095v3)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Yin Chen",
+      "Runxuan Zhang"
+    ],
+    "canonical_url": "http://arxiv.org/abs/2411.11095v3",
+    "content_excerpt": "The coefficient algebra of a finite-dimensional Lie algebra on a finite-dimensional representation is defined as the subalgebra generated by all coefficients of the corresponding characteristic polynomial. We explore connections between classical invariant theory and the coefficient algebras of finite-dimensional complex Lie algebras on some representations. Specifically, we prove that with respect to any symmetric power of the standard representation: (a) the coefficient algebra of the upper triangular solvable complex Lie algebra is isomorphic to the ring of symmetric polynomials; (b) the coefficient algebra of the general linear complex Lie algebra is isomorphic to the invariant ring of the general linear group with the conjugacy action on the full space of matrices; and (c) the coefficient algebra of the special linear complex Lie algebra can be generated by classical trace functions. As an application, we determine the characteristic polynomial of the special linear complex Lie al",
+    "content_hash": "0441cbbc2a5835029d82dc514b015d33884852cfb0becaa9b65fdfa86e02767c",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "51646af88b03fbcffcebbaca6b3aec6c8c14a2878fd74a60d640cdbc97e13683",
+    "retrieved_at": "2026-09-03T05:53:47.069784+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.24f3a2aabe5b38b9.json",
+    "source_document_id": "source.arxiv.24f3a2aabe5b38b9",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Yin Chen",
+        "Runxuan Zhang"
+      ],
+      "published_at": "2024-11-17T14:52:27Z",
+      "summary": "The coefficient algebra of a finite-dimensional Lie algebra on a finite-dimensional representation is defined as the subalgebra generated by all coefficients of the corresponding characteristic polynomial. We explore connections between classical invariant theory and the coefficient algebras of finite-dimensional complex Lie algebras on some representations. Specifically, we prove that with respect to any symmetric power of the standard representation: (a) the coefficient algebra of the upper triangular solvable complex Lie algebra is isomorphic to the ring of symmetric polynomials; (b) the coefficient algebra of the general linear complex Lie algebra is isomorphic to the invariant ring of the general linear group with the conjugacy action on the full space of matrices; and (c) the coefficient algebra of the special linear complex Lie algebra can be generated by classical trace functions. As an application, we determine the characteristic polynomial of the special linear complex Lie algebra on its standard representation.",
+      "updated_at": "2025-11-01T15:46:03Z"
+    },
+    "title": "Invariant theory and coefficient algebras of Lie algebras",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Categorical Constructions for Hopf Algebras (http://arxiv.org/abs/0905.2613v3)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "A. L. Agore"
+    ],
+    "canonical_url": "http://arxiv.org/abs/0905.2613v3",
+    "content_excerpt": "We prove that both, the embedding of the category of Hopf algebras into that of bialgebras and the forgetful functor from the category of Hopf algebras to the category of algebras, have right adjoints; in other words: every bialgebra has a Hopf coreflection and on every algebra there exists a cofree Hopf algebra. In this way we give an affirmative answer to a forty years old problem posed by Sweedler. On the route the coequalizers and the coproducts in the category of Hopf algebras are explicitly described.",
+    "content_hash": "da9082c128f4051dbfb2bb5f7ee0224c6f090b70aac80670f824eaef6f0eb56d",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "ac0e264ea3ed37b6f0ec00e9d60b7794a0b5ed147e2e1a44032f5a1a2807c324",
+    "retrieved_at": "2026-09-03T05:53:47.070779+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.851543e98f4783c3.json",
+    "source_document_id": "source.arxiv.851543e98f4783c3",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "A. L. Agore"
+      ],
+      "published_at": "2009-05-16T17:42:40Z",
+      "summary": "We prove that both, the embedding of the category of Hopf algebras into that of bialgebras and the forgetful functor from the category of Hopf algebras to the category of algebras, have right adjoints; in other words: every bialgebra has a Hopf coreflection and on every algebra there exists a cofree Hopf algebra. In this way we give an affirmative answer to a forty years old problem posed by Sweedler. On the route the coequalizers and the coproducts in the category of Hopf algebras are explicitly described.",
+      "updated_at": "2010-02-09T13:15:46Z"
+    },
+    "title": "Categorical Constructions for Hopf Algebras",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A Toda bracket convergence theorem for multiplicative spectral sequences (http://arxiv.org/abs/2112.08689v2)"
+    },
+    "authority_role": "DISCOVERY_ONLY",
+    "authors": [
+      "Eva Belmont",
+      "Hana Jia Kong"
+    ],
+    "canonical_url": "http://arxiv.org/abs/2112.08689v2",
+    "content_excerpt": "Moss' theorem, which relates Massey products in the $E_r$-page of the classical Adams spectral sequence to Toda brackets of homotopy groups, is one of the main tools for calculating Adams differentials. Working in an arbitrary symmetric monoidal stable topological model category, we prove a general version of Moss' theorem which applies to spectral sequences that arise from filtrations compatible with the monoidal structure. The theorem has broad applications, e.g. to the computation of the motivic slice and motivic Adams spectral sequences.",
+    "content_hash": "913f9f5c09ae9692acf4297325382d152bae1bfc9e3fd154374edd140b78bb72",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "arxiv",
+    "published_at": null,
+    "response_hash": "92ce8c3e3f6ac04162a925f0934e6eea849f0bf60b0052de0897294056b95417",
+    "retrieved_at": "2026-09-03T05:53:47.846884+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.arxiv.ebe49acf7a70ddaa.json",
+    "source_document_id": "source.arxiv.ebe49acf7a70ddaa",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "ARXIV_METADATA",
+    "structured_metadata": {
+      "authors": [
+        "Eva Belmont",
+        "Hana Jia Kong"
+      ],
+      "published_at": "2021-12-16T08:21:02Z",
+      "summary": "Moss' theorem, which relates Massey products in the $E_r$-page of the classical Adams spectral sequence to Toda brackets of homotopy groups, is one of the main tools for calculating Adams differentials. Working in an arbitrary symmetric monoidal stable topological model category, we prove a general version of Moss' theorem which applies to spectral sequences that arise from filtrations compatible with the monoidal structure. The theorem has broad applications, e.g. to the computation of the motivic slice and motivic Adams spectral sequences.",
+      "updated_at": "2024-08-16T05:26:55Z"
+    },
+    "title": "A Toda bracket convergence theorem for multiplicative spectral sequences",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Wald’s Identity vs. Tail Sum Formula (https://doi.org/10.1080/00029890.2023.2184165)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Farhadian",
+      "Ponomarenko"
+    ],
+    "canonical_url": "https://doi.org/10.1080/00029890.2023.2184165",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "eea788b17f33a07dde89c9fcbb8e97326bb077ec92c5bae5e5d6314c5f3dc36b",
+    "retrieved_at": "2026-09-03T05:53:48.950732+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.crossref.eea788b17f33a07d.json",
+    "source_document_id": "source.crossref.eea788b17f33a07d",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": "",
+      "authors": [
+        "Farhadian",
+        "Ponomarenko"
+      ]
+    },
+    "title": "Wald’s Identity vs. Tail Sum Formula",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: A Determinant Identity Implying the Lagrange–Good Inversion Formula (https://doi.org/10.1017/s0013091516000031)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Huang",
+      "Ma"
+    ],
+    "canonical_url": "https://doi.org/10.1017/s0013091516000031",
+    "content_excerpt": "Abstract In this paper a determinant identity is established, from which a simple proof of the multivariate Lagrange–Good inversion formula follows directly. Further discussion on a discrete analogue of the Lagrange–Good inversion formula is also presented.",
+    "content_hash": "056af0a5ae93ed2af4503f6d00bcabdd78cec118e4270b27ebdb90fe30c07085",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "1d20f64a2d0ddf6d45770524c7730ce25a4831a039cd84fc56c460a93bce151d",
+    "retrieved_at": "2026-09-03T05:53:48.951734+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.crossref.852094256be9c906.json",
+    "source_document_id": "source.crossref.852094256be9c906",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": " Abstract  In this paper a determinant identity is established, from which a simple proof of the multivariate Lagrange–Good inversion formula follows directly. Further discussion on a discrete analogue of the Lagrange–Good inversion formula is also presented. ",
+      "authors": [
+        "Huang",
+        "Ma"
+      ]
+    },
+    "title": "A Determinant Identity Implying the Lagrange–Good Inversion Formula",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Some new proof of the sum formula and restricted sum formula (https://doi.org/10.5556/j.tkjm.44.2013.1128)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Chang"
+    ],
+    "canonical_url": "https://doi.org/10.5556/j.tkjm.44.2013.1128",
+    "content_excerpt": "The sum formula is a basic identify of multiple zeta values that expresses a Riemann-zeta value as a homogeneous sum of multiple zeta values of given depth and weight. This formula was already known to Euler in the depth two case. Conjectured in the early 1990s, for higher depth and then proved by Granville and Zagier independently. Restricted sum formula was given in Eie \\cite{2}. In this paper, we present some new proofs of those formulas.",
+    "content_hash": "6d674c0c47cecf2089e28b4fd8b16f8d9352837f14e9d2e9b009da4382bb437a",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "653717b48132f12c200eb11cae58eb5c9b7c19504633959af99f2269826af3ee",
+    "retrieved_at": "2026-09-03T05:53:49.780791+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.crossref.c319f3e9a3aca02d.json",
+    "source_document_id": "source.crossref.c319f3e9a3aca02d",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": " The sum formula is a basic identify of multiple zeta values that expresses a Riemann-zeta value as a homogeneous sum of multiple zeta values of given depth and weight. This formula was already known to Euler in the depth two case. Conjectured in the early 1990s, for higher depth and then proved by Granville and Zagier independently. Restricted sum formula was given in Eie \\cite{2}. In this paper, we present some new proofs of those formulas. ",
+      "authors": [
+        "Chang"
+      ]
+    },
+    "title": "Some new proof of the sum formula and restricted sum formula",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Proof of Finite Sum Identity of Combinatorial Geometric Series (https://doi.org/10.33774/coe-2026-dlr0m)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Annamalai"
+    ],
+    "canonical_url": "https://doi.org/10.33774/coe-2026-dlr0m",
+    "content_excerpt": "This paper provides a rigorous derivation of the identity for the finite sum of a combinatorial geometric series. By decomposing the series into its infinite generating function and a remainder term, it establishes a closed-form expression that relates figurate numbers of order k to a polynomial correction. This result is particularly useful in discrete probability and the analysis of algorithms.",
+    "content_hash": "b09fd8a59853e89238ce136ebc004c440923540f568903f8b13bf8ec0334e59b",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "e39b3a81e025662b587375f0f06f64dbde0ea1f0d09c572e52fd3f59ceebd92e",
+    "retrieved_at": "2026-09-03T05:53:49.781793+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.crossref.5ca81704e5409b10.json",
+    "source_document_id": "source.crossref.5ca81704e5409b10",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": " This paper provides a rigorous derivation of the identity for the finite sum of a combinatorial geometric series. By decomposing the series into its infinite generating function and a remainder term, it establishes a closed-form expression that relates figurate numbers of order k to a polynomial correction. This result is particularly useful in discrete probability and the analysis of algorithms. ",
+      "authors": [
+        "Annamalai"
+      ]
+    },
+    "title": "Proof of Finite Sum Identity of Combinatorial Geometric Series",
+    "updated_at": null
+  },
+  {
+    "attribution": {
+      "required": true,
+      "text": "Source: Prime Sequence=Geodesic of an Arithmetic Action\\boxed{ \\textbf{Prime Sequence} = \\text{Geodesic of an Arithmetic Action} }Prime Sequence=Geodesic of an Arithmetic Action​：Prime Dynamics に対称性を入れる (https://doi.org/10.55277/researchhub.ap8upcrg)"
+    },
+    "authority_role": "SECONDARY_REFERENCE",
+    "authors": [
+      "Tomita"
+    ],
+    "canonical_url": "https://doi.org/10.55277/researchhub.ap8upcrg",
+    "content_excerpt": "",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language": "en",
+    "license": {
+      "excerpt_storage_allowed": true,
+      "license_name": "metadata/API terms"
+    },
+    "provider_id": "crossref",
+    "published_at": null,
+    "response_hash": "5b633bc2a6cc4e4d8c596792edd00797377272566e219f5be3e6a1c8cf50b786",
+    "retrieved_at": "2026-09-03T05:53:50.636156+00:00",
+    "schema_version": "1.0",
+    "snapshot_path": "F:\\codex\\manim farm\\jobs\\structured-math-live-formula-v1-20260903\\sources\\snapshots\\source.crossref.5b633bc2a6cc4e4d.json",
+    "source_document_id": "source.crossref.5b633bc2a6cc4e4d",
+    "source_quality_flags": [],
+    "source_revision": null,
+    "source_type": "CROSSREF_METADATA",
+    "structured_metadata": {
+      "abstract": "",
+      "authors": [
+        "Tomita"
+      ]
+    },
+    "title": "Prime Sequence=Geodesic of an Arithmetic Action\\boxed{ \\textbf{Prime Sequence} = \\text{Geodesic of an Arithmetic Action} }Prime Sequence=Geodesic of an Arithmetic Action​：Prime Dynamics に対称性を入れる",
+    "updated_at": null
+  }
+]

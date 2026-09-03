@@ -1,0 +1,497 @@
+[
+  {
+    "candidate": {
+      "formula_candidate_id": "formula.582f202da985d69e",
+      "structured_evidence_ids": [
+        "evidence.8359a322522b0369"
+      ],
+      "raw_formula": "n = k + p_k",
+      "normalized_formula_text": "n=k+p_k",
+      "relation_type": "=",
+      "symbols": [
+        "k",
+        "n",
+        "p_k"
+      ],
+      "candidate_claim_type": "IDENTITY",
+      "parser_profile": "controlled-latex-v2",
+      "parse_confidence": 0.9,
+      "ambiguity_flags": [
+        "controlled bridge grammar did not match"
+      ],
+      "status": "UNSUPPORTED"
+    },
+    "claim": {
+      "schema_version": "1.0",
+      "normalized_claim_id": "normalized.36ef6dc3e1e4bb80",
+      "source_fact_ids": [],
+      "raw_statement": "n=k+p_k",
+      "claim_type": "IDENTITY",
+      "lhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "variable_domains": {},
+      "assumptions": [],
+      "quantifiers": "",
+      "verifier_family": "UNSUPPORTED",
+      "normalization_method": "no safe grammar match",
+      "normalization_confidence": 0.0,
+      "ambiguity_flags": [
+        "unsupported or ambiguous notation"
+      ],
+      "status": "UNSUPPORTED_SYNTAX"
+    },
+    "result": {
+      "claim_id": "normalized.36ef6dc3e1e4bb80",
+      "status": "NEEDS_NORMALIZATION",
+      "verifier_family": "UNSUPPORTED",
+      "method": "no safe verifier route",
+      "exact": false,
+      "assumptions": [],
+      "evidence": [],
+      "counterexample": null,
+      "limitations": [
+        "claim did not pass conservative normalization"
+      ],
+      "duration_ms": 0.002200016751885414
+    }
+  },
+  {
+    "candidate": {
+      "formula_candidate_id": "formula.0d6278be45ea5a08",
+      "structured_evidence_ids": [
+        "evidence.373178b4677dc1a3"
+      ],
+      "raw_formula": "n = ak + bp_k",
+      "normalized_formula_text": "n=ak+bp_k",
+      "relation_type": "=",
+      "symbols": [
+        "ak",
+        "bp_k",
+        "n"
+      ],
+      "candidate_claim_type": "IDENTITY",
+      "parser_profile": "controlled-latex-v2",
+      "parse_confidence": 0.9,
+      "ambiguity_flags": [
+        "controlled bridge grammar did not match"
+      ],
+      "status": "UNSUPPORTED"
+    },
+    "claim": {
+      "schema_version": "1.0",
+      "normalized_claim_id": "normalized.26b9260fe6e7e14b",
+      "source_fact_ids": [],
+      "raw_statement": "n=ak+bp_k",
+      "claim_type": "IDENTITY",
+      "lhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "variable_domains": {},
+      "assumptions": [],
+      "quantifiers": "",
+      "verifier_family": "UNSUPPORTED",
+      "normalization_method": "no safe grammar match",
+      "normalization_confidence": 0.0,
+      "ambiguity_flags": [
+        "unsupported or ambiguous notation"
+      ],
+      "status": "UNSUPPORTED_SYNTAX"
+    },
+    "result": {
+      "claim_id": "normalized.26b9260fe6e7e14b",
+      "status": "NEEDS_NORMALIZATION",
+      "verifier_family": "UNSUPPORTED",
+      "method": "no safe verifier route",
+      "exact": false,
+      "assumptions": [],
+      "evidence": [],
+      "counterexample": null,
+      "limitations": [
+        "claim did not pass conservative normalization"
+      ],
+      "duration_ms": 0.001200009137392044
+    }
+  },
+  {
+    "candidate": {
+      "formula_candidate_id": "formula.f69e2154a7ccf77e",
+      "structured_evidence_ids": [
+        "evidence.94c9a10ad31fa5d6"
+      ],
+      "raw_formula": "b>0",
+      "normalized_formula_text": "b>0",
+      "relation_type": ">",
+      "symbols": [
+        "b"
+      ],
+      "candidate_claim_type": "IDENTITY",
+      "parser_profile": "controlled-latex-v2",
+      "parse_confidence": 0.9,
+      "ambiguity_flags": [
+        "controlled bridge grammar did not match"
+      ],
+      "status": "UNSUPPORTED"
+    },
+    "claim": {
+      "schema_version": "1.0",
+      "normalized_claim_id": "normalized.2748bdd256917db8",
+      "source_fact_ids": [],
+      "raw_statement": "b>0",
+      "claim_type": "IDENTITY",
+      "lhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "variable_domains": {},
+      "assumptions": [],
+      "quantifiers": "",
+      "verifier_family": "UNSUPPORTED",
+      "normalization_method": "no safe grammar match",
+      "normalization_confidence": 0.0,
+      "ambiguity_flags": [
+        "unsupported or ambiguous notation"
+      ],
+      "status": "UNSUPPORTED_SYNTAX"
+    },
+    "result": {
+      "claim_id": "normalized.2748bdd256917db8",
+      "status": "NEEDS_NORMALIZATION",
+      "verifier_family": "UNSUPPORTED",
+      "method": "no safe verifier route",
+      "exact": false,
+      "assumptions": [],
+      "evidence": [],
+      "counterexample": null,
+      "limitations": [
+        "claim did not pass conservative normalization"
+      ],
+      "duration_ms": 0.000700005330145359
+    }
+  },
+  {
+    "candidate": {
+      "formula_candidate_id": "formula.5109aaf94f41c0bb",
+      "structured_evidence_ids": [
+        "evidence.9ec29647c3371b2b"
+      ],
+      "raw_formula": "a>0",
+      "normalized_formula_text": "a>0",
+      "relation_type": ">",
+      "symbols": [
+        "a"
+      ],
+      "candidate_claim_type": "IDENTITY",
+      "parser_profile": "controlled-latex-v2",
+      "parse_confidence": 0.9,
+      "ambiguity_flags": [
+        "controlled bridge grammar did not match"
+      ],
+      "status": "UNSUPPORTED"
+    },
+    "claim": {
+      "schema_version": "1.0",
+      "normalized_claim_id": "normalized.b115af0d0023af60",
+      "source_fact_ids": [],
+      "raw_statement": "a>0",
+      "claim_type": "IDENTITY",
+      "lhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "variable_domains": {},
+      "assumptions": [],
+      "quantifiers": "",
+      "verifier_family": "UNSUPPORTED",
+      "normalization_method": "no safe grammar match",
+      "normalization_confidence": 0.0,
+      "ambiguity_flags": [
+        "unsupported or ambiguous notation"
+      ],
+      "status": "UNSUPPORTED_SYNTAX"
+    },
+    "result": {
+      "claim_id": "normalized.b115af0d0023af60",
+      "status": "NEEDS_NORMALIZATION",
+      "verifier_family": "UNSUPPORTED",
+      "method": "no safe verifier route",
+      "exact": false,
+      "assumptions": [],
+      "evidence": [],
+      "counterexample": null,
+      "limitations": [
+        "claim did not pass conservative normalization"
+      ],
+      "duration_ms": 0.000500003807246685
+    }
+  },
+  {
+    "candidate": {
+      "formula_candidate_id": "formula.aea222ffd2dd4291",
+      "structured_evidence_ids": [
+        "evidence.605f384f7ae1f846"
+      ],
+      "raw_formula": "a=b=1",
+      "normalized_formula_text": "a=b=1",
+      "relation_type": "=",
+      "symbols": [
+        "a",
+        "b"
+      ],
+      "candidate_claim_type": "IDENTITY",
+      "parser_profile": "controlled-latex-v2",
+      "parse_confidence": 0.9,
+      "ambiguity_flags": [
+        "controlled bridge grammar did not match"
+      ],
+      "status": "UNSUPPORTED"
+    },
+    "claim": {
+      "schema_version": "1.0",
+      "normalized_claim_id": "normalized.543252d4f3c3c8f9",
+      "source_fact_ids": [],
+      "raw_statement": "a=b=1",
+      "claim_type": "IDENTITY",
+      "lhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "variable_domains": {},
+      "assumptions": [],
+      "quantifiers": "",
+      "verifier_family": "UNSUPPORTED",
+      "normalization_method": "no safe grammar match",
+      "normalization_confidence": 0.0,
+      "ambiguity_flags": [
+        "unsupported or ambiguous notation"
+      ],
+      "status": "UNSUPPORTED_SYNTAX"
+    },
+    "result": {
+      "claim_id": "normalized.543252d4f3c3c8f9",
+      "status": "NEEDS_NORMALIZATION",
+      "verifier_family": "UNSUPPORTED",
+      "method": "no safe verifier route",
+      "exact": false,
+      "assumptions": [],
+      "evidence": [],
+      "counterexample": null,
+      "limitations": [
+        "claim did not pass conservative normalization"
+      ],
+      "duration_ms": 0.000400003045797348
+    }
+  },
+  {
+    "candidate": {
+      "formula_candidate_id": "formula.e3bf5458effbca70",
+      "structured_evidence_ids": [
+        "evidence.fa57289bd30dbb58"
+      ],
+      "raw_formula": "a<0",
+      "normalized_formula_text": "a<0",
+      "relation_type": "<",
+      "symbols": [
+        "a"
+      ],
+      "candidate_claim_type": "IDENTITY",
+      "parser_profile": "controlled-latex-v2",
+      "parse_confidence": 0.9,
+      "ambiguity_flags": [
+        "controlled bridge grammar did not match"
+      ],
+      "status": "UNSUPPORTED"
+    },
+    "claim": {
+      "schema_version": "1.0",
+      "normalized_claim_id": "normalized.99e8e9725a3d5cec",
+      "source_fact_ids": [],
+      "raw_statement": "a<0",
+      "claim_type": "IDENTITY",
+      "lhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "variable_domains": {},
+      "assumptions": [],
+      "quantifiers": "",
+      "verifier_family": "UNSUPPORTED",
+      "normalization_method": "no safe grammar match",
+      "normalization_confidence": 0.0,
+      "ambiguity_flags": [
+        "unsupported or ambiguous notation"
+      ],
+      "status": "UNSUPPORTED_SYNTAX"
+    },
+    "result": {
+      "claim_id": "normalized.99e8e9725a3d5cec",
+      "status": "NEEDS_NORMALIZATION",
+      "verifier_family": "UNSUPPORTED",
+      "method": "no safe verifier route",
+      "exact": false,
+      "assumptions": [],
+      "evidence": [],
+      "counterexample": null,
+      "limitations": [
+        "claim did not pass conservative normalization"
+      ],
+      "duration_ms": 0.000400003045797348
+    }
+  },
+  {
+    "candidate": {
+      "formula_candidate_id": "formula.bb646c776874280c",
+      "structured_evidence_ids": [
+        "evidence.7b70a50122a57b82"
+      ],
+      "raw_formula": "s_0=2",
+      "normalized_formula_text": "s_0=2",
+      "relation_type": "=",
+      "symbols": [
+        "s_0"
+      ],
+      "candidate_claim_type": "IDENTITY",
+      "parser_profile": "controlled-latex-v2",
+      "parse_confidence": 0.9,
+      "ambiguity_flags": [
+        "controlled bridge grammar did not match"
+      ],
+      "status": "UNSUPPORTED"
+    },
+    "claim": {
+      "schema_version": "1.0",
+      "normalized_claim_id": "normalized.912c57e2b4a20724",
+      "source_fact_ids": [],
+      "raw_statement": "s_0=2",
+      "claim_type": "IDENTITY",
+      "lhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "variable_domains": {},
+      "assumptions": [],
+      "quantifiers": "",
+      "verifier_family": "UNSUPPORTED",
+      "normalization_method": "no safe grammar match",
+      "normalization_confidence": 0.0,
+      "ambiguity_flags": [
+        "unsupported or ambiguous notation"
+      ],
+      "status": "UNSUPPORTED_SYNTAX"
+    },
+    "result": {
+      "claim_id": "normalized.912c57e2b4a20724",
+      "status": "NEEDS_NORMALIZATION",
+      "verifier_family": "UNSUPPORTED",
+      "method": "no safe verifier route",
+      "exact": false,
+      "assumptions": [],
+      "evidence": [],
+      "counterexample": null,
+      "limitations": [
+        "claim did not pass conservative normalization"
+      ],
+      "duration_ms": 0.000500003807246685
+    }
+  },
+  {
+    "candidate": {
+      "formula_candidate_id": "formula.84a27d892400c055",
+      "structured_evidence_ids": [
+        "evidence.854c54a4df0bdb5b"
+      ],
+      "raw_formula": "s_{i+1}=2R(1,s_i)",
+      "normalized_formula_text": "s_(i+1)=2R(1,s_i)",
+      "relation_type": "=",
+      "symbols": [
+        "i",
+        "s_",
+        "s_i"
+      ],
+      "candidate_claim_type": "IDENTITY",
+      "parser_profile": "controlled-latex-v2",
+      "parse_confidence": 0.9,
+      "ambiguity_flags": [
+        "controlled bridge grammar did not match"
+      ],
+      "status": "UNSUPPORTED"
+    },
+    "claim": {
+      "schema_version": "1.0",
+      "normalized_claim_id": "normalized.8484a1a586ce680a",
+      "source_fact_ids": [],
+      "raw_statement": "s_(i+1)=2R(1,s_i)",
+      "claim_type": "IDENTITY",
+      "lhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs_ast": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "variable_domains": {},
+      "assumptions": [],
+      "quantifiers": "",
+      "verifier_family": "UNSUPPORTED",
+      "normalization_method": "no safe grammar match",
+      "normalization_confidence": 0.0,
+      "ambiguity_flags": [
+        "unsupported or ambiguous notation"
+      ],
+      "status": "UNSUPPORTED_SYNTAX"
+    },
+    "result": {
+      "claim_id": "normalized.8484a1a586ce680a",
+      "status": "NEEDS_NORMALIZATION",
+      "verifier_family": "UNSUPPORTED",
+      "method": "no safe verifier route",
+      "exact": false,
+      "assumptions": [],
+      "evidence": [],
+      "counterexample": null,
+      "limitations": [
+        "claim did not pass conservative normalization"
+      ],
+      "duration_ms": 0.000500003807246685
+    }
+  }
+]

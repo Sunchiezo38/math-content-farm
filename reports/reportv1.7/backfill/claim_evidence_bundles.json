@@ -1,0 +1,814 @@
+[
+  {
+    "fact_candidate_id": "fact.source.crossref.16693a7149e4e0d4.48",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.20a77a9dcdb2b1f6.41",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.281b8c0f87866da7.54",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.3a0b1fa52e04520c.40",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.48df283cd793fd21.47",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.4d76bcd4b2472394.50",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.4f48073d95e2dc7c.51",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.524c09bf32ef4bd4.44",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.5576826f8fd2e82c.57",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.635c9b06f2bfc99c.42",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.658fb09f6a35d0ff.56",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.80b3d4ec7571ae2d.43",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.880b3fe37c2f2a4e.49",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.8f1e18312ebea552.52",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.a23e6c6c1444838c.58",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.c28b375fabde9de1.46",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.cabfcc6045c8d850.59",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.d57747d9cdd2df01.55",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.daf89705e46cd886.53",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.crossref.ebe2b38911b737bd.45",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.053f6dc04bc43943.17",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.0a32f15cc2e03a1c.8",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.1932e0aa7e79c835.6",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.32cbc995ba76d957.19",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.3ca73ee7828e0d1f.12",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.52cac2e7441308ea.13",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.64b5d1fc22ef595b.11",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.670f3d12d1c84814.0",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.6d5552af271c57ad.18",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.767c9a08abd3e4ba.1",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.7b345c2b743082f3.3",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.8630d72adee5a7cd.15",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.9c9fc1a0f2046b1f.16",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.9e1b593da1cf4f96.14",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.b634a67c5876bd94.2",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.c2e3fe476af480e5.7",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.c5eb3b9f6d75c4d6.9",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.dbcc1bbdb736c351.4",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.e0ce3b0b1ee25fa1.10",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.mediawiki.f1dfe78a35a7f6ae.5",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.01f27f3fa0a2f197.34",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.0856c568f7d4356e.36",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.12b1934df6b218a5.30",
+    "structured_math_evidence_ids": [
+      "evidence.cacc7d576f4f38da",
+      "evidence.c7582ade17fab71c"
+    ],
+    "formula_candidate_ids": [
+      "formula.fba8fc14eb744d29",
+      "formula.fba8fc14eb744d29"
+    ],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 1.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.1601b073cb292a2c.35",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.3284e66468ba3d45.38",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.3b077edb8ff3d66c.28",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.44476109ea2afaa5.39",
+    "structured_math_evidence_ids": [
+      "evidence.96d8adf42bb57d0d",
+      "evidence.7ebcd4bad1026ee6",
+      "evidence.b3b55892e090b1dc",
+      "evidence.e937c3e31b122144"
+    ],
+    "formula_candidate_ids": [
+      "formula.6c3d9896c1f4184b",
+      "formula.fc0d53a0710105a7",
+      "formula.6c3d9896c1f4184b",
+      "formula.fc0d53a0710105a7"
+    ],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 1.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.504e72475d54cd13.21",
+    "structured_math_evidence_ids": [
+      "evidence.a2eeb1a8d5b377c7",
+      "evidence.23e828dca21c7b0d"
+    ],
+    "formula_candidate_ids": [
+      "formula.cab3202711359c21",
+      "formula.cab3202711359c21"
+    ],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 1.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.69d0b00b2823da4e.31",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.7fd7633b03b22c0e.33",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.82342550f6d56d91.23",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.93bb6ef5ad619858.22",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.94177bfd6a7e5dd0.25",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.a00e6fea75812350.37",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.b28991a2bf424ec1.26",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.b536fd731f025f2e.24",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.fcf77e09011678bd.27",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.stackexchange_math.fd2aa66f6ea7434b.32",
+    "structured_math_evidence_ids": [
+      "evidence.b2fac52c7e1dc261",
+      "evidence.b2afb7ce1e0cca7f",
+      "evidence.f93700a807d30e0a",
+      "evidence.734126da9af8de93"
+    ],
+    "formula_candidate_ids": [
+      "formula.a9d4b308487662f3",
+      "formula.3acaa8dada9caca3",
+      "formula.a9d4b308487662f3",
+      "formula.3acaa8dada9caca3"
+    ],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 1.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  },
+  {
+    "fact_candidate_id": "fact.source.wikimedia_pageviews.bc87adc71b392af1.20",
+    "structured_math_evidence_ids": [],
+    "formula_candidate_ids": [],
+    "selected_formula_candidate_id": null,
+    "linkage_score": 0.0,
+    "linkage_reasons": [
+      "no formula/context linkage passed"
+    ],
+    "ambiguity_flags": [
+      "FORMULA_DISCOVERY_ONLY"
+    ]
+  }
+]

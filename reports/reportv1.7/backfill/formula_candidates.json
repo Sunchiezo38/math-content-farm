@@ -1,0 +1,104 @@
+[
+  {
+    "formula_candidate_id": "formula.fba8fc14eb744d29",
+    "structured_evidence_ids": [
+      "evidence.cacc7d576f4f38da"
+    ],
+    "raw_formula": "n \\times n",
+    "normalized_formula_text": "n \\times n",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\times"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.6c3d9896c1f4184b",
+    "structured_evidence_ids": [
+      "evidence.96d8adf42bb57d0d"
+    ],
+    "raw_formula": "n",
+    "normalized_formula_text": "n",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.fc0d53a0710105a7",
+    "structured_evidence_ids": [
+      "evidence.7ebcd4bad1026ee6"
+    ],
+    "raw_formula": "i(i+1)(i+2) \\cdots (i+n)",
+    "normalized_formula_text": "i(i+1)(i+2)...(i+n)",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.cab3202711359c21",
+    "structured_evidence_ids": [
+      "evidence.a2eeb1a8d5b377c7"
+    ],
+    "raw_formula": "2",
+    "normalized_formula_text": "2",
+    "relation_type": "none",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.4,
+    "ambiguity_flags": [
+      "no relation"
+    ],
+    "status": "NON_CLAIM_FORMULA"
+  },
+  {
+    "formula_candidate_id": "formula.a9d4b308487662f3",
+    "structured_evidence_ids": [
+      "evidence.b2fac52c7e1dc261"
+    ],
+    "raw_formula": "\\det (AB) = \\det (A) \\det (B)",
+    "normalized_formula_text": "\\det (AB) = \\det (A) \\det (B)",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\det"
+    ],
+    "status": "UNSUPPORTED"
+  },
+  {
+    "formula_candidate_id": "formula.3acaa8dada9caca3",
+    "structured_evidence_ids": [
+      "evidence.b2afb7ce1e0cca7f"
+    ],
+    "raw_formula": "\\det",
+    "normalized_formula_text": "\\det",
+    "relation_type": "unknown",
+    "symbols": [],
+    "candidate_claim_type": "UNKNOWN",
+    "parser_profile": "controlled-latex-v2",
+    "parse_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported TeX command: \\det"
+    ],
+    "status": "UNSUPPORTED"
+  }
+]

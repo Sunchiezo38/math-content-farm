@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "bounds": [
+    "512-char formula",
+    "16 evidence spans",
+    "typed AST bounds",
+    "unknown TeX command rejection"
+  ],
+  "forbidden": [
+    "eval",
+    "exec",
+    "macro expansion",
+    "external file access"
+  ]
+}

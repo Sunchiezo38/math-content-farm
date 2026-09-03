@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "fixtures": [
+    "equation number",
+    "unit expression",
+    "isolated variable",
+    "malformed TeX",
+    "unknown macro",
+    "unsupported function",
+    "ambiguous sequence"
+  ],
+  "promotion_count": 0
+}
