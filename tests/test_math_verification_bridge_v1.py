@@ -5,6 +5,7 @@ from app.idea_miner.http import ProviderError
 from app.idea_miner.providers import ArxivProvider, WikimediaPageviewsProvider
 from app.idea_miner.schemas import SourceSearchResult
 from app.math.extraction import StructuredMathEvidence, extract_formula_evidence, parse_formula_candidate, verify_formula_candidate
+from app.math.harvest import BENCHMARK_CONCEPTS, FormulaSourceCandidate, benchmark_status, claim_likeness, claim_signature, score_source_candidate
 
 
 def test_ast_round_trip_and_canonical_hash():
@@ -98,3 +99,24 @@ def test_unsafe_or_nonclaim_formula_not_promoted(formula):
     evidence = extract_formula_evidence(source, {"body_markdown": formula})
     candidate = parse_formula_candidate(evidence[0])
     assert candidate.status in {"UNSUPPORTED", "NON_CLAIM_FORMULA"}
+
+
+def test_formula_source_candidate_scoring_and_profile_shape():
+    source = {"source_document_id":"source.x", "provider_id":"mediawiki", "canonical_url":"https://en.wikipedia.org/wiki/X", "title":"Finite sum identity proof", "source_type":"WIKIMEDIA", "authority_role":"PRIMARY_REFERENCE", "content_excerpt":"formula"}
+    candidate = score_source_candidate(source, query="finite sum")
+    assert FormulaSourceCandidate.model_validate(candidate.model_dump()) == candidate
+    assert candidate.priority_score > 0 and candidate.formula_richness_hint == 0
+
+
+def test_claim_likeness_and_benchmark_exclusion():
+    source = {"source_document_id":"source.x", "provider_id":"mediawiki", "canonical_url":"u", "content_excerpt":"identity formula equals"}
+    evidence = extract_formula_evidence(source, {"body":"$1+2+\\cdots+n=\\frac{n(n+1)}{2}$"})
+    candidate = parse_formula_candidate(evidence[0]); score, reasons = claim_likeness(candidate, evidence)
+    assert score > 0 and reasons
+    assert benchmark_status("odd_squares") == "KNOWN_CONCEPT_REDISCOVERY" and "odd_squares" in BENCHMARK_CONCEPTS
+
+
+def test_alpha_normalized_claim_signature_deduplicates_variable_names():
+    first = normalize_statement("1 + 2 + ... + n = n(n+1)/2", ["a"])
+    second = first.model_copy(update={"source_fact_ids":["b"], "raw_statement":"1 + 2 + ... + m = m(m+1)/2"})
+    assert claim_signature(first) == claim_signature(second)

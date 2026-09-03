@@ -77,6 +77,12 @@ class StackExchangeProvider(SourceProvider):
         post_id = result.result_id
         return self.client.get_json(f"https://{self.base_domain}/2.3/questions/{post_id}", provider_id=self.provider_id, allowed_domains={self.base_domain}, params={"site":"math","filter":"withbody"})
 
+    def fetch_answer_payload(self, question_id: str, *, accepted_answer_id: str | None = None):
+        """Fetch at most two scored answers through the official API."""
+        endpoint = f"https://{self.base_domain}/2.3/answers/{accepted_answer_id}" if accepted_answer_id else f"https://{self.base_domain}/2.3/questions/{question_id}/answers"
+        params = {"site":"math", "filter":"withbody", "pagesize": 1 if accepted_answer_id else 2, "order":"desc", "sort":"votes"}
+        return self.client.get_json(endpoint, provider_id=self.provider_id, allowed_domains={self.base_domain}, params=params)
+
 
 class ArxivProvider(SourceProvider):
     provider_id, source_type, base_domain, authority_role = "arxiv", "ARXIV_METADATA", "export.arxiv.org", "DISCOVERY_ONLY"

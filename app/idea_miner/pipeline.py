@@ -26,6 +26,7 @@ PROFILE = {
     "queries": ["beautiful mathematical identity", "visual proof number pattern", "counterintuitive geometry", "mathematics paradox", "simple combinatorics theorem", "surprising algebra identity", "mathematical visualization", "interesting graph theory", "calculus intuition visual", "complex numbers rotation"],
 }
 FORMULA_PROFILE = {**PROFILE, "profile_id": "math_formula_v1", "queries": ["mathematical identity formula", "finite sum formula proof", "arithmetic sequence identity", "geometric series formula", "visual proof equation", "integer identity equation", "surprising algebra formula", "sequence sum theorem"]}
+HARVEST_PROFILE = {**FORMULA_PROFILE, "profile_id": "math_claim_harvest_v1", "queries": ["elementary mathematical identity proof", "finite sum identity", "arithmetic progression closed form", "geometric progression finite sum", "integer sequence formula proof", "simple algebraic identity", "elementary combinatorial identity", "visual proof finite series"]}
 
 
 def _write(path: Path, value) -> None:
@@ -73,7 +74,7 @@ def run_idea_miner(*, mode: str, output: Path, seed: int = 42, max_source_docs: 
     if mode not in {"live", "replay"}: raise ValueError("mode must be live or replay")
     output.mkdir(parents=True, exist_ok=True)
     source_dir = output / "sources"; snapshot_dir = source_dir / "snapshots"; snapshot_dir.mkdir(parents=True, exist_ok=True)
-    selected_profile = FORMULA_PROFILE if profile == "math_formula_v1" else PROFILE
+    selected_profile = HARVEST_PROFILE if profile == "math_claim_harvest_v1" else FORMULA_PROFILE if profile == "math_formula_v1" else PROFILE
     queries = selected_profile["queries"]
     _write(output / "input/discovery_profile.json", {**selected_profile, "seed": seed, "max_source_docs": max_source_docs, "max_phenomena": max_phenomena})
     _write(output / "input/queries.json", queries)
