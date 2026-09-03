@@ -14,6 +14,7 @@ def main(argv=None):
     hooklab=sub.add_parser("hooklab");hooklab.add_argument("--concept",required=True);hooklab.add_argument("--seed",type=int,default=42);hooklab.add_argument("--output",type=Path)
     buildp=sub.add_parser("build");buildp.add_argument("--concept",required=True);buildp.add_argument("--hook");buildp.add_argument("--seed",type=int,default=42);buildp.add_argument("--quality",choices=["preview","production"],default="preview");buildp.add_argument("--tts-provider",choices=["kokoro","chatterbox","qwen","mock"],default="kokoro");buildp.add_argument("--run-id");buildp.add_argument("--dry-run",action="store_true")
     topiclab=sub.add_parser("topiclab");topiclab.add_argument("--benchmark",choices=["content_director_v1"],required=True);topiclab.add_argument("--seed",type=int,default=42);topiclab.add_argument("--run-id",default="content-director-v1")
+    miner=sub.add_parser("ideaminer");miner.add_argument("--mode",choices=["live","replay"],required=True);miner.add_argument("--profile",default="math_v1");miner.add_argument("--seed",type=int,default=42);miner.add_argument("--max-source-docs",type=int,default=120);miner.add_argument("--max-phenomena",type=int,default=60);miner.add_argument("--run-id")
     args=parser.parse_args(argv)
     if args.command=="concept":
         value=get_concept(args.concept);print(f"VALID {value.concept_id} {value.canonical_hash()}");return 0
@@ -22,5 +23,10 @@ def main(argv=None):
     if args.command=="topiclab":
         from app.director.topic_lab import run_topic_lab
         result=run_topic_lab(ROOT/"jobs"/f"topiclab-{args.run_id}",args.seed);print(json.dumps({**result,"output":str(result["output"])},ensure_ascii=False,indent=2));return 0
+    if args.command=="ideaminer":
+        from app.idea_miner.pipeline import run_idea_miner
+        out = ROOT/"jobs"/(args.run_id or f"idea-miner-{args.mode}-v1-{args.seed}")
+        result = run_idea_miner(mode=args.mode, output=out, seed=args.seed, max_source_docs=args.max_source_docs, max_phenomena=args.max_phenomena)
+        print(json.dumps({**result,"output":str(result["output"])},ensure_ascii=False,indent=2)); return 0
     result=build(concept_slug=args.concept,hook_id=args.hook,seed=args.seed,quality=args.quality,tts_provider=args.tts_provider,run_id=args.run_id,dry_run=args.dry_run)
     print(f"STATUS: {result['status']}\nFINAL: {result.get('final','not rendered')}\nRUN MANIFEST: {result.get('manifest','not rendered')}\nQA: {result.get('qa','not run')}");return 0
