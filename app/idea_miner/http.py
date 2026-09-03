@@ -22,7 +22,7 @@ class SafeHttpClient:
         self._last = defaultdict(float)
         self.metrics = {"requests": 0, "cache_hits": 0, "retries": 0, "failures": []}
 
-    def get_json(self, url: str, *, provider_id: str, params=None, allowed_domains: set[str] | None = None):
+    def get_json(self, url: str, *, provider_id: str, params=None, allowed_domains: set[str] | None = None, allow_content_types: set[str] | None = None, raw_text: bool = False):
         parsed = urlparse(url)
         if parsed.scheme != "https" or (allowed_domains and parsed.hostname not in allowed_domains):
             raise ProviderError("INVALID_RESPONSE", "only allowlisted HTTPS provider URLs are permitted")
@@ -44,13 +44,16 @@ class SafeHttpClient:
                     raise requests.RequestException(f"HTTP {response.status_code}")
                 if response.status_code >= 400:
                     raise ProviderError("PROVIDER_UNAVAILABLE", f"HTTP {response.status_code}")
-                if "json" not in response.headers.get("content-type", "").lower():
+                content_type = response.headers.get("content-type", "").split(";", 1)[0].lower()
+                if "json" not in content_type and content_type not in (allow_content_types or set()):
                     raise ProviderError("INVALID_RESPONSE", "provider did not return JSON")
                 body = bytearray()
                 for chunk in response.iter_content(65536):
                     body.extend(chunk)
                     if len(body) > self.max_bytes:
                         raise ProviderError("INVALID_RESPONSE", "response exceeds configured size")
+                if raw_text:
+                    return bytes(body).decode("utf-8", errors="replace")
                 try:
                     return json.loads(bytes(body))
                 except (UnicodeDecodeError, json.JSONDecodeError) as exc:
