@@ -4,6 +4,7 @@ from app.math.bridge import Add, Divide, FiniteSum, Integer, Power, Rational, Sy
 from app.idea_miner.http import ProviderError
 from app.idea_miner.providers import ArxivProvider, WikimediaPageviewsProvider
 from app.idea_miner.schemas import SourceSearchResult
+from app.math.extraction import StructuredMathEvidence, extract_formula_evidence, parse_formula_candidate, verify_formula_candidate
 
 
 def test_ast_round_trip_and_canonical_hash():
@@ -73,3 +74,27 @@ def test_pageviews_404_is_a_no_page_signal():
     result = SourceSearchResult(result_id="x", provider_id="wikimedia_pageviews", source_type="WIKIMEDIA_PAGEVIEWS", title="Missing", locator="https://en.wikipedia.org/wiki/Missing")
     document = WikimediaPageviewsProvider(_NotFoundClient()).fetch(result)
     assert document.structured_metadata["data_status"] == "no_page"
+
+
+def test_structured_evidence_extracts_bounded_math_tag_and_hash():
+    source = {"source_document_id":"source.mediawiki.x", "provider_id":"mediawiki", "canonical_url":"https://en.wikipedia.org/wiki/X", "content_excerpt":"A fact <math>n^2-(n-1)^2=2n-1</math>", "license":{"license_name":"CC BY-SA"}}
+    evidence = extract_formula_evidence(source)
+    assert len(evidence) == 1 and evidence[0].evidence_hash and evidence[0].nearby_context
+    assert StructuredMathEvidence.model_validate(evidence[0].model_dump()) == evidence[0]
+
+
+def test_controlled_latex_fraction_and_ellipsis_verify():
+    source = {"source_document_id":"source.stack.x", "provider_id":"stackexchange_math", "canonical_url":"https://math.stackexchange.com/q/1", "content_excerpt":"proof", "license":{}}
+    evidence = extract_formula_evidence(source, {"body_markdown":r"$1 + 2 + \cdots + n = \frac{n(n+1)}{2}$"})
+    candidate = parse_formula_candidate(evidence[0])
+    candidate, claim, result = verify_formula_candidate(candidate, ["fact.x"])
+    assert candidate.status == "READY_FOR_SAFE_PARSE"
+    assert claim is not None and result.status == "VERIFIED_EXACT"
+
+
+@pytest.mark.parametrize("formula", [r"$\sin(x)=x$", r"$\foo{x}=1$", "$1+2+3$", "$1,2,4,...$", "$\\input{bad}$"])
+def test_unsafe_or_nonclaim_formula_not_promoted(formula):
+    source = {"source_document_id":"source.x", "provider_id":"stackexchange_math", "canonical_url":"https://example.test/x", "content_excerpt":"context", "license":{}}
+    evidence = extract_formula_evidence(source, {"body_markdown": formula})
+    candidate = parse_formula_candidate(evidence[0])
+    assert candidate.status in {"UNSUPPORTED", "NON_CLAIM_FORMULA"}

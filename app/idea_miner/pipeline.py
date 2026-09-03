@@ -25,6 +25,7 @@ PROFILE = {
     "families": ["visual geometry", "number patterns", "probability paradoxes", "algebraic identities", "calculus intuition", "complex numbers", "linear algebra", "combinatorics", "graph theory", "topology-lite"],
     "queries": ["beautiful mathematical identity", "visual proof number pattern", "counterintuitive geometry", "mathematics paradox", "simple combinatorics theorem", "surprising algebra identity", "mathematical visualization", "interesting graph theory", "calculus intuition visual", "complex numbers rotation"],
 }
+FORMULA_PROFILE = {**PROFILE, "profile_id": "math_formula_v1", "queries": ["mathematical identity formula", "finite sum formula proof", "arithmetic sequence identity", "geometric series formula", "visual proof equation", "integer identity equation", "surprising algebra formula", "sequence sum theorem"]}
 
 
 def _write(path: Path, value) -> None:
@@ -68,12 +69,13 @@ def _card(candidate, ph, entry):
     return ConceptCard(concept_id=f"concept.{candidate.candidate_id}.live", slug=entry["slug"], language="en", title=candidate.working_title, one_sentence_idea=ph.surprising_observation, audience="curious general audience", difficulty="introductory", target_duration_seconds=candidate.target_duration_seconds, topic_tags=["live", "source-grounded"], visual_affordances=[ph.visual_mechanism], hook_archetypes_allowed=["QUESTION", "CONTRADICTION", "HIDDEN_MECHANISM", "PATTERN_PAYOFF"], canonical_claim_ids=candidate.math_claim_ids, math_verifier_ids=["needs_verifier"], preferred_primitive_tags=["HeroGeometry", "MathLabel"], recipe_id="declarative_v1", loop_strategy="visual callback", narration_style="concise documentary", source_notes=f"live:{ph.phenomenon_id};facts:{','.join(ph.source_fact_ids)}", status="draft", seed=candidate.seed, hook_material=HookMaterial(familiar_object=ph.familiar_anchor, surprising_claim=ph.surprising_observation, central_question=candidate.hook_promise, mechanism_hint=ph.explanation_mechanism, visual_payoff=ph.visual_mechanism, pattern_sequence=candidate.proof_goal, forbidden_phrases=[]))
 
 
-def run_idea_miner(*, mode: str, output: Path, seed: int = 42, max_source_docs: int = 120, max_phenomena: int = 60, providers: list[SourceProvider] | None = None) -> dict:
+def run_idea_miner(*, mode: str, output: Path, seed: int = 42, max_source_docs: int = 120, max_phenomena: int = 60, providers: list[SourceProvider] | None = None, profile: str = "math_v1") -> dict:
     if mode not in {"live", "replay"}: raise ValueError("mode must be live or replay")
     output.mkdir(parents=True, exist_ok=True)
     source_dir = output / "sources"; snapshot_dir = source_dir / "snapshots"; snapshot_dir.mkdir(parents=True, exist_ok=True)
-    queries = PROFILE["queries"]
-    _write(output / "input/discovery_profile.json", {**PROFILE, "seed": seed, "max_source_docs": max_source_docs, "max_phenomena": max_phenomena})
+    selected_profile = FORMULA_PROFILE if profile == "math_formula_v1" else PROFILE
+    queries = selected_profile["queries"]
+    _write(output / "input/discovery_profile.json", {**selected_profile, "seed": seed, "max_source_docs": max_source_docs, "max_phenomena": max_phenomena})
     _write(output / "input/queries.json", queries)
     docs: list[SourceDocument] = []; failures = []
     replay_live_metrics = None

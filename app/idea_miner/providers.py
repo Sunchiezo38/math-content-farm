@@ -45,6 +45,10 @@ class MediaWikiProvider(SourceProvider):
         page=next(iter(data.get("query",{}).get("pages",{}).values())); rev=(page.get("revisions") or [{}])[0].get("revid")
         return self._document(result,excerpt=page.get("extract",""),metadata={"pageid":page.get("pageid"),"categories":[x["title"] for x in page.get("categories",[])],"canonical_url":page.get("fullurl")},revision=str(rev) if rev else None,license={"license_name":"CC BY-SA","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","excerpt_storage_allowed":True})
 
+    def fetch_formula_payload(self, result):
+        """Fetch only the bounded official revision payload needed for math extraction."""
+        return self.client.get_json(f"https://{self.base_domain}/w/api.php", provider_id=self.provider_id, allowed_domains={self.base_domain}, params={"action":"query","pageids":result.result_id,"prop":"revisions","rvprop":"ids|content","rvslots":"main","format":"json"})
+
 
 class WikimediaPageviewsProvider(SourceProvider):
     provider_id, source_type, base_domain, authority_role = "wikimedia_pageviews", "WIKIMEDIA_PAGEVIEWS", "wikimedia.org", "POPULARITY_SIGNAL"
@@ -67,6 +71,11 @@ class StackExchangeProvider(SourceProvider):
         data=self.client.get_json(f"https://{self.base_domain}/2.3/search/advanced",provider_id=self.provider_id,allowed_domains={self.base_domain},params={"site":"math","q":query,"pagesize":min(limit,10),"order":"desc","sort":"votes","filter":"default"})
         return [SourceSearchResult(result_id=str(x["question_id"]),provider_id=self.provider_id,source_type=self.source_type,title=unescape(x["title"]),locator=x["link"],structured_metadata={"score":x.get("score",0),"answer_count":x.get("answer_count",0),"tags":x.get("tags",[])}) for x in data.get("items",[])]
     def fetch(self,result): return self._document(result,excerpt=result.title,metadata=result.structured_metadata,license={"license_name":"CC BY-SA","license_url":"https://stackoverflow.com/help/licensing","excerpt_storage_allowed":True})
+
+    def fetch_formula_payload(self, result):
+        """Use the official API's bounded body filter; callers retain attribution separately."""
+        post_id = result.result_id
+        return self.client.get_json(f"https://{self.base_domain}/2.3/questions/{post_id}", provider_id=self.provider_id, allowed_domains={self.base_domain}, params={"site":"math","filter":"withbody"})
 
 
 class ArxivProvider(SourceProvider):

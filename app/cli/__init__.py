@@ -16,6 +16,7 @@ def main(argv=None):
     topiclab=sub.add_parser("topiclab");topiclab.add_argument("--benchmark",choices=["content_director_v1"],required=True);topiclab.add_argument("--seed",type=int,default=42);topiclab.add_argument("--run-id",default="content-director-v1")
     miner=sub.add_parser("ideaminer");miner.add_argument("--mode",choices=["live","replay"],required=True);miner.add_argument("--profile",default="math_v1");miner.add_argument("--seed",type=int,default=42);miner.add_argument("--max-source-docs",type=int,default=120);miner.add_argument("--max-phenomena",type=int,default=60);miner.add_argument("--run-id")
     bridge=sub.add_parser("mathbridge");bridge.add_argument("--input",type=Path,required=True);bridge.add_argument("--output",type=Path,required=True)
+    structured=sub.add_parser("structuredmath");structured.add_argument("--input",type=Path,required=True);structured.add_argument("--output",type=Path,required=True)
     args=parser.parse_args(argv)
     if args.command=="concept":
         value=get_concept(args.concept);print(f"VALID {value.concept_id} {value.canonical_hash()}");return 0
@@ -28,11 +29,15 @@ def main(argv=None):
         from app.idea_miner.pipeline import run_idea_miner
         requested = Path(args.run_id) if args.run_id else Path(f"idea-miner-{args.mode}-v1-{args.seed}")
         out = requested if requested.is_absolute() else (ROOT / requested if str(requested).startswith("jobs") else ROOT / "jobs" / requested)
-        result = run_idea_miner(mode=args.mode, output=out, seed=args.seed, max_source_docs=args.max_source_docs, max_phenomena=args.max_phenomena)
+        result = run_idea_miner(mode=args.mode, output=out, seed=args.seed, max_source_docs=args.max_source_docs, max_phenomena=args.max_phenomena, profile=args.profile)
         print(json.dumps({**result,"output":str(result["output"])},ensure_ascii=False,indent=2)); return 0
     if args.command=="mathbridge":
         from app.math.backfill import backfill
         result = backfill(args.input if args.input.is_absolute() else ROOT / args.input, args.output if args.output.is_absolute() else ROOT / args.output)
+        print(json.dumps(result, ensure_ascii=False, indent=2)); return 0
+    if args.command=="structuredmath":
+        from app.math.structured_run import run_structured_extraction
+        result = run_structured_extraction(args.input if args.input.is_absolute() else ROOT / args.input, args.output if args.output.is_absolute() else ROOT / args.output)
         print(json.dumps(result, ensure_ascii=False, indent=2)); return 0
     result=build(concept_slug=args.concept,hook_id=args.hook,seed=args.seed,quality=args.quality,tts_provider=args.tts_provider,run_id=args.run_id,dry_run=args.dry_run)
     print(f"STATUS: {result['status']}\nFINAL: {result.get('final','not rendered')}\nRUN MANIFEST: {result.get('manifest','not rendered')}\nQA: {result.get('qa','not run')}");return 0
