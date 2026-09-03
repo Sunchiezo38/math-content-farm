@@ -2,7 +2,7 @@ from app.math.bridge import SequenceRef,node_from_dict,Symbol
 from app.math.structured import OEISProvider
 from app.math.sequence_proofs import bundles,prove,recurrence_spec
 
-def payload(): return {'number':110315,'name':'generic polynomial sequence','data':'0,1,4,9,16,25','keyword':'nonn,core,easy,nice','formula':['a(n) = 2*a(n-1) - a(n-2)','a(n) = n^2']}
+def payload(): return {'number':110315,'name':'generic polynomial sequence','data':'0,1,2,3,4,5','keyword':'nonn,core,easy,nice','formula':['a(n) = 2*a(n-1) - a(n-2)','a(n) = n']}
 def test_sequence_ref_round_trip_and_tag_normalization():
     ref=SequenceRef(sequence_name='a',index_ast=Symbol(name='n')); assert node_from_dict(ref.model_dump())==ref
     assert OEISProvider().normalize_record(payload()).subject_tags==['nonn','core','easy','nice']
