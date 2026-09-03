@@ -40,6 +40,11 @@ class SourceDocument(Contract):
     source_quality_flags: list[str] = Field(default_factory=list)
 
 
+class SourceSnapshot(SourceDocument):
+    """Immutable normalized snapshot persisted for replay."""
+    snapshot_schema_version: str = "1.0"
+
+
 class EvidenceSpan(Contract):
     source_document_id: str
     locator: str

@@ -25,7 +25,8 @@ def main(argv=None):
         result=run_topic_lab(ROOT/"jobs"/f"topiclab-{args.run_id}",args.seed);print(json.dumps({**result,"output":str(result["output"])},ensure_ascii=False,indent=2));return 0
     if args.command=="ideaminer":
         from app.idea_miner.pipeline import run_idea_miner
-        out = ROOT/"jobs"/(args.run_id or f"idea-miner-{args.mode}-v1-{args.seed}")
+        requested = Path(args.run_id) if args.run_id else Path(f"idea-miner-{args.mode}-v1-{args.seed}")
+        out = requested if requested.is_absolute() else (ROOT / requested if str(requested).startswith("jobs") else ROOT / "jobs" / requested)
         result = run_idea_miner(mode=args.mode, output=out, seed=args.seed, max_source_docs=args.max_source_docs, max_phenomena=args.max_phenomena)
         print(json.dumps({**result,"output":str(result["output"])},ensure_ascii=False,indent=2)); return 0
     result=build(concept_slug=args.concept,hook_id=args.hook,seed=args.seed,quality=args.quality,tts_provider=args.tts_provider,run_id=args.run_id,dry_run=args.dry_run)

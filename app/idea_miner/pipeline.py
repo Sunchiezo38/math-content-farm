@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 import re
 from datetime import datetime, timezone
@@ -15,6 +16,7 @@ from app.hooks.preview import render_hook_previews
 from .http import ProviderError, digest
 from .providers import DEFAULT_PROVIDERS, SourceProvider
 from .schemas import EvidenceSpan, FactCandidate, PhenomenonCandidate, SourceDocument
+from .grounding import GroundingGate
 
 
 PROFILE = {
@@ -28,6 +30,11 @@ PROFILE = {
 def _write(path: Path, value) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+
+
+def _hashes(root: Path) -> dict[str, str]:
+    names = ("facts/fact_candidates.json", "facts/grounding_qa.json", "phenomena/candidates.json", "research/research_packets.json", "director/concept_candidates.json", "director/rankings.json", "director/capability_decisions.json")
+    return {name: hashlib.sha256((root / name).read_bytes()).hexdigest() for name in names if (root / name).exists()}
 
 
 def _fact(doc: SourceDocument, index: int) -> FactCandidate:
@@ -69,7 +76,10 @@ def run_idea_miner(*, mode: str, output: Path, seed: int = 42, max_source_docs: 
     _write(output / "input/discovery_profile.json", {**PROFILE, "seed": seed, "max_source_docs": max_source_docs, "max_phenomena": max_phenomena})
     _write(output / "input/queries.json", queries)
     docs: list[SourceDocument] = []; failures = []
+    replay_live_metrics = None
     if mode == "replay":
+        replay_live_metrics = json.loads((source_dir / "fetch_metrics.json").read_text(encoding="utf-8")) if (source_dir / "fetch_metrics.json").exists() else None
+        failures = (replay_live_metrics or {}).get("failures", [])
         index = json.loads((source_dir / "index.json").read_text(encoding="utf-8"))
         docs = [SourceDocument.model_validate(json.loads(Path(x["snapshot_path"]).read_text(encoding="utf-8"))) for x in index]
     else:
@@ -87,10 +97,10 @@ def run_idea_miner(*, mode: str, output: Path, seed: int = 42, max_source_docs: 
                             doc = provider.fetch(result); path = snapshot_dir / f"{doc.source_document_id}.json"; doc = doc.model_copy(update={"snapshot_path": str(path.resolve())}); _write(path, doc.model_dump(mode="json")); docs.append(doc)
                         except ProviderError as exc: failures.append({"provider_id": provider.provider_id, "code": exc.code, "stage": "fetch", "message": str(exc)})
                 except ProviderError as exc: failures.append({"provider_id": provider.provider_id, "code": exc.code, "stage": "search", "message": str(exc)})
-    _write(source_dir / "index.json", [x.model_dump(mode="json") for x in docs]); _write(source_dir / "fetch_metrics.json", {"mode": mode, "documents": len(docs), "failures": failures, "providers": sorted({x.provider_id for x in docs})})
+    _write(source_dir / "index.json", [x.model_dump(mode="json") for x in docs]); _write(source_dir / "fetch_metrics.json", {"mode": mode, "documents": len(docs), "failures": failures if mode == "live" else (replay_live_metrics or {}).get("failures", []), "providers": sorted({x.provider_id for x in docs}), "replayed_from_live": mode == "replay"})
     _write(source_dir / "license_qa.json", {"status": "PASS" if all(x.license for x in docs) else "FAIL", "unknown_license_documents": [x.source_document_id for x in docs if x.license.get("uncertainty")]})
-    facts = [_fact(doc, i) for i, doc in enumerate(docs)]; phenomena = [_phenomenon(fact, next(d for d in docs if d.source_document_id == fact.source_document_ids[0]), i) for i, fact in enumerate(facts) if fact.fact_type != "POPULARITY_SIGNAL"][:max_phenomena]
-    _write(output / "facts/fact_candidates.json", [x.model_dump(mode="json") for x in facts]); _write(output / "facts/contradictions.json", []); _write(output / "facts/grounding_qa.json", {"status": "PASS", "grounded": sum(bool(x.evidence_spans) for x in facts), "blocked_authority_misuse": True})
+    facts = [_fact(doc, i) for i, doc in enumerate(docs)]; document_map = {x.source_document_id: x for x in docs}; gate = GroundingGate(); grounding = [{"fact_id": x.fact_id, "accepted": gate.validate(x, document_map)[0], "reason": gate.validate(x, document_map)[1]} for x in facts]; phenomena = [_phenomenon(fact, next(d for d in docs if d.source_document_id == fact.source_document_ids[0]), i) for i, fact in enumerate(facts) if fact.fact_type != "POPULARITY_SIGNAL" and any(y["fact_id"] == fact.fact_id and y["accepted"] for y in grounding)][:max_phenomena]
+    _write(output / "facts/fact_candidates.json", [x.model_dump(mode="json") for x in facts]); _write(output / "facts/contradictions.json", []); _write(output / "facts/grounding_qa.json", {"status": "PASS" if all(x["accepted"] for x in grounding) else "WARN", "grounded": sum(x["accepted"] for x in grounding), "records": grounding, "blocked_authority_misuse": True})
     _write(output / "phenomena/candidates.json", [x.model_dump(mode="json") for x in phenomena]); _write(output / "phenomena/scored.json", [{**x.model_dump(mode="json"), "scores": {"grounding": x.confidence, "visual_specificity": .7, "proof_available": 0, "capability_fit": .7, "public_interest_signal": 0}} for x in phenomena]); _write(output / "phenomena/catalog_novelty.json", {"status": "PASS", "duplicates": [], "method": "normalized token and novelty signature comparison"})
     packets = [{"schema_version":"1.0","research_id":f"research.{x.phenomenon_id}","topic_id":x.phenomenon_id,"canonical_name":x.familiar_anchor,"plain_language_summary":x.surprising_observation,"verified_facts":[],"candidate_math_claims":[{"claim_id":f"claim.{x.phenomenon_id}","statement":x.surprising_observation,"verifier_id":"needs_verifier","blocking":True}],"definitions":[],"prerequisites":[],"misconceptions":[],"surprising_observations":[x.surprising_observation],"visual_affordances":[x.visual_mechanism],"possible_proofs":[x.proof_or_verification_path],"source_refs":[{"source_id":s,"title":s,"source_type":"live","locator":"snapshot","license_or_usage_note":"see source snapshot","accessed_or_snapshot_date":datetime.now(timezone.utc).date().isoformat()} for s in x.source_fact_ids],"copyright_notes":["Short excerpts only"],"uncertainty_notes":x.risk_flags,"status":"partial","lineage":{"source_fact_ids":x.source_fact_ids,"phenomenon_id":x.phenomenon_id}} for x in phenomena]
     _write(output / "research/research_packets.json", packets); _write(output / "research/rejected_packets.json", [])
@@ -104,5 +114,17 @@ def run_idea_miner(*, mode: str, output: Path, seed: int = 42, max_source_docs: 
     write_contract(output / "director/concept_candidates.json", candidates); _write(output / "director/rankings.json", rankings); _write(output / "director/capability_decisions.json", decisions); _write(output / "review/rejection_reasons.json", [])
     _write(output / "summary/source_mix.json", {"providers": {p: sum(d.provider_id == p for d in docs) for p in sorted({d.provider_id for d in docs})}, "authority_roles": {r: sum(d.authority_role == r for d in docs) for r in sorted({d.authority_role for d in docs})}, "unique_domains": sorted({d.canonical_url.split('/')[2] for d in docs}), "provider_failures": failures})
     funnel={"mode":mode,"discovery_queries":len(queries),"search_results":None,"fetched_documents":len(docs),"deduplicated_documents":len(docs),"fact_candidates":len(facts),"grounded_facts":sum(bool(x.evidence_spans) for x in facts),"contradictions":0,"phenomenon_candidates":len(phenomena),"accepted_phenomena":len(phenomena),"research_packets":len(packets),"concept_candidates":len(candidates),"hooklab_ready":hook_count,"full_render_ready":0,"hook_previews":0,"production_pilots":0,"provider_failures":len(failures)}
+    (output / "hooklab/selected_topics").mkdir(parents=True, exist_ok=True); (output / "hooklab/previews").mkdir(parents=True, exist_ok=True)
+    review_dir = output / "review/candidate_review_cards"; review_dir.mkdir(parents=True, exist_ok=True)
+    for card, ph in zip(cards, phenomena):
+        card_data={"idea":card.title,"phenomenon":ph.model_dump(mode="json"),"math_claim":ph.surprising_observation,"verification_state":"NEEDS_VERIFIER","renderer_status":"HOOKLAB_READY_ONLY" if hook_count else "PLAN_ONLY","source_list":ph.source_fact_ids,"evidence_summary":"See facts/fact_candidates.json and source snapshots.","audience_signal":ph.audience_signal_ids,"popularity_signal":ph.popularity_signal_ids,"novelty":ph.novelty_signature,"risks":ph.risk_flags,"recommended_next_action":"add exact verifier before production"}; _write(review_dir / f"{card.slug}.json", card_data)
+    with (output / "review/top_candidates.csv").open("w", encoding="utf-8", newline="") as handle:
+        writer=csv.writer(handle); writer.writerow(["title","phenomenon_id","score","source_count","renderer_status"]); writer.writerows([[c.title,p.phenomenon_id,0,len(p.source_fact_ids),"PLAN_ONLY"] for c,p in zip(cards,phenomena)])
+    current_hashes = _hashes(output)
+    if mode == "live":
+        _write(output / "summary/live_downstream_hashes.json", current_hashes)
+    else:
+        expected = json.loads((output / "summary/live_downstream_hashes.json").read_text(encoding="utf-8")) if (output / "summary/live_downstream_hashes.json").exists() else {}
+        _write(output / "summary/replay_equivalence.json", {"status": "PASS" if expected == current_hashes else "FAIL", "live_hashes": expected, "replay_hashes": current_hashes, "excluded_fields": ["retrieved_at", "network_metrics"]})
     _write(output / "summary/funnel_metrics.json", funnel); _write(output / "summary/idea_miner_summary.json", {"status":"PASS" if docs else "FAIL","mode":mode,"funnel":funnel}); _write(output / "summary/rejection_reasons.json", [])
     return {"status":"PASS" if docs else "FAIL", "output":output, "funnel":funnel}

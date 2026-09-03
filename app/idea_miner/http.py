@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import random
 import time
 from collections import defaultdict
@@ -50,7 +51,10 @@ class SafeHttpClient:
                     body.extend(chunk)
                     if len(body) > self.max_bytes:
                         raise ProviderError("INVALID_RESPONSE", "response exceeds configured size")
-                return response.json()
+                try:
+                    return json.loads(bytes(body))
+                except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                    raise ProviderError("INVALID_RESPONSE", "provider returned invalid JSON") from exc
             except ProviderError:
                 raise
             except (requests.Timeout, requests.ConnectionError) as exc:
