@@ -1,7 +1,7 @@
 STATUS: REVIEW READY
-BASELINE_SHA: cb9c46193912f62b5b904182382247ffe9630055
+BASELINE_SHA: ee9278e5d931c983d4eb61b3675a7465706d3ff3
 BRANCH: feat/content-farm-v1
-HEAD_SHA: 661bae6f7c55181946e2c8e411508066ca359dfd
+HEAD_SHA: 37e3cd6381a067bdd17366000fa487393ff7a1f8
 TESTS: 122 passed
 
 V14_PREFLIGHT: PASS
@@ -39,9 +39,9 @@ SECURITY_QA: PASS
 SECRET_SCAN: PASS
 LINEAGE_HEAD_MATCH: PASS for LIVE→REPLAY artifacts
 
-HOOK_REVIEW_SHEET: not produced because no live candidate passed the math/capability gate
+HOOK_REVIEW_SHEET: media/LIVE_IDEA_MINER_HOOKS.jpg (intentionally empty because no live candidate passed the math/capability gate)
 REPORT_ZIP: reports/reportv1.5.zip
-GIT_PUSH: pending
+GIT_PUSH: PASS
 MAIN_MERGED: NO
 
 This V1.5 stage unlocks conservative live research behind the V1.4 gate. Source authority, evidence spans, licensing, provider failures, and replay hashes remain explicit. The first live batch is useful discovery material but not production-ready: no mined claim had an exact verifier, so zero Hook Lab previews and production pilots were created. That is an intentional honest gate, not a manufactured quota.

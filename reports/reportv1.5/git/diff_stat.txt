@@ -6,118 +6,7 @@
  app/idea_miner/providers.py                        |    85 +
  app/idea_miner/schemas.py                          |    89 +
  app/idea_miner/signals.py                          |    12 +
- reports/reportv1.4.zip                             |   Bin 9362890 -> 11277128 bytes
- reports/reportv1.4/BRANCH_HEAD_SHA.txt             |     2 +-
- reports/reportv1.4/README_FOR_REVIEW.txt           |     9 +
- reports/reportv1.4/REPORT.md                       |    48 +
- reports/reportv1.4/git/changed_files.txt           |   113 +-
- reports/reportv1.4/git/diff.patch                  | 17025 ++++++++++++++
- reports/reportv1.4/git/diff_stat.txt               |   123 +-
- reports/reportv1.4/git/log.txt                     |     2 +-
- reports/reportv1.4/git/status.txt                  |   105 -
- reports/reportv1.4/qa/README.txt                   |     1 +
- reports/reportv1.4/qa/genericity_checks.txt        |     1 +
- reports/reportv1.4/qa/lineage_check.txt            |     1 +
- reports/reportv1.4/qa/secret_scan.txt              |     1 +
- reports/reportv1.4/qa/security_checks.txt          |     1 +
- reports/reportv1.4/qa/tests.txt                    |     9 +
- reports/reportv1.4/source_snapshot/app/__init__.py |     2 +
- .../reportv1.4/source_snapshot/app/audio/base.py   |    15 +
- .../source_snapshot/app/audio/chatterbox.py        |    15 +
- .../reportv1.4/source_snapshot/app/audio/kokoro.py |    28 +
- .../source_snapshot/app/audio/mastering.py         |    21 +
- .../reportv1.4/source_snapshot/app/audio/mock.py   |    17 +
- .../reportv1.4/source_snapshot/app/audio/qwen.py   |    14 +
- .../source_snapshot/app/captions/__init__.py       |     1 +
- .../source_snapshot/app/captions/generator.py      |    39 +
- .../reportv1.4/source_snapshot/app/cli/__init__.py |    26 +
- .../reportv1.4/source_snapshot/app/cli/__main__.py |     2 +
- .../source_snapshot/app/compositor/ffmpeg.py       |    19 +
- .../source_snapshot/app/content/__init__.py        |     1 +
- .../source_snapshot/app/content/benchmark.py       |    12 +
- .../source_snapshot/app/content/catalog.py         |    92 +
- .../source_snapshot/app/content/reuleaux.py        |    32 +
- .../source_snapshot/app/content/sample_content.py  |    46 +
- .../source_snapshot/app/content/schemas.py         |   211 +
- .../source_snapshot/app/creative/__init__.py       |     2 +
- .../source_snapshot/app/creative/director.py       |    31 +
- .../source_snapshot/app/creative/schemas.py        |    29 +
- .../source_snapshot/app/director/__init__.py       |     1 +
- .../source_snapshot/app/director/capabilities.py   |    27 +
- .../source_snapshot/app/director/contracts.py      |    27 +
- .../source_snapshot/app/director/engine.py         |    69 +
- .../source_snapshot/app/director/scene_specs.py    |    12 +
- .../source_snapshot/app/director/topic_lab.py      |    42 +
- .../source_snapshot/app/editing/__init__.py        |     1 +
- .../source_snapshot/app/editing/ffmpeg.py          |    41 +
- .../source_snapshot/app/hooks/archetypes.py        |     8 +
- .../source_snapshot/app/hooks/generator.py         |    40 +
- .../source_snapshot/app/hooks/preview.py           |    29 +
- .../source_snapshot/app/hooks/scoring.py           |     4 +
- reports/reportv1.4/source_snapshot/app/main.py     |    30 +
- .../source_snapshot/app/manim_engine/__init__.py   |     1 +
- .../source_snapshot/app/manim_engine/components.py |    14 +
- .../app/manim_engine/primitives/__init__.py        |    69 +
- .../app/manim_engine/recipes/__init__.py           |     6 +
- .../app/manim_engine/recipes/base.py               |    36 +
- .../app/manim_engine/recipes/creative_plans.py     |    26 +
- .../app/manim_engine/recipes/declarative.py        |    38 +
- .../manim_engine/recipes/geometric_series_half.py  |    74 +
- .../app/manim_engine/recipes/odd_squares.py        |    66 +
- .../app/manim_engine/recipes/registry.py           |     9 +
- .../source_snapshot/app/manim_engine/renderer.py   |    29 +
- .../app/manim_engine/reuleaux_geometry.py          |    83 +
- .../app/manim_engine/scenes/__init__.py            |     1 +
- .../app/manim_engine/scenes/generic_math_scene.py  |    72 +
- .../manim_engine/scenes/geometric_series_half.py   |    44 +
- .../scenes/geometric_series_half_hook.py           |    22 +
- .../app/manim_engine/scenes/hook_preview.py        |    28 +
- .../app/manim_engine/scenes/odd_squares_short.py   |    49 +
- .../app/manim_engine/scenes/reuleaux_short.py      |   103 +
- .../app/manim_engine/short_scene.py                |   150 +
- .../source_snapshot/app/math/registry.py           |    75 +
- .../source_snapshot/app/metrics/models.py          |     2 +
- .../source_snapshot/app/models/__init__.py         |     2 +
- .../source_snapshot/app/models/domain.py           |   108 +
- .../source_snapshot/app/pipeline/__init__.py       |     1 +
- .../source_snapshot/app/pipeline/build.py          |    58 +
- .../source_snapshot/app/pipeline/manifests.py      |    15 +
- .../source_snapshot/app/pipeline/pipeline.py       |    63 +
- .../reportv1.4/source_snapshot/app/qa/audio_qa.py  |     5 +
- .../source_snapshot/app/qa/creative_qa.py          |    33 +
- .../source_snapshot/app/qa/lineage_qa.py           |     3 +
- .../reportv1.4/source_snapshot/app/qa/math_qa.py   |     2 +
- .../source_snapshot/app/qa/odd_squares_qa.py       |     4 +
- .../source_snapshot/app/qa/rendered_visual_qa.py   |    77 +
- .../source_snapshot/app/qa/storyboard_qa.py        |     7 +
- .../source_snapshot/app/qa/template_similarity.py  |    11 +
- .../reportv1.4/source_snapshot/app/qa/video_qa.py  |     6 +
- .../source_snapshot/app/scripting/planner.py       |    14 +
- .../source_snapshot/app/storyboard/__init__.py     |     1 +
- .../source_snapshot/app/storyboard/builder.py      |    44 +
- .../source_snapshot/app/storyboard/compiler.py     |    18 +
- .../source_snapshot/app/storyboard/models.py       |     3 +
- .../source_snapshot/app/storyboard/reuleaux.py     |    12 +
- .../source_snapshot/app/storyboard/timing.py       |    21 +
- .../source_snapshot/app/utils/__init__.py          |     1 +
- .../reportv1.4/source_snapshot/app/utils/paths.py  |    33 +
- .../source_snapshot/app/utils/reuleaux_qa.py       |    87 +
- .../source_snapshot/app/voice/__init__.py          |     1 +
- .../source_snapshot/app/voice/elevenlabs_client.py |    62 +
- .../tests/test_content_director_v1.py              |   141 +
- .../source_snapshot/tests/test_content_farm_v1.py  |    52 +
- .../tests/test_creative_director_v1.py             |    52 +
- .../source_snapshot/tests/test_genericity_v11.py   |    24 +
- .../tests/test_geometric_series_half_v11.py        |    64 +
- .../source_snapshot/tests/test_hooklab_v11.py      |    40 +
- .../source_snapshot/tests/test_models.py           |    17 +
- .../source_snapshot/tests/test_pipeline_helpers.py |    45 +
- .../source_snapshot/tests/test_primitives_v11.py   |    21 +
- .../source_snapshot/tests/test_recipe_registry.py  |    15 +
- .../tests/test_rendered_visual_qa_v11.py           |    21 +
- .../tests/test_reuleaux_production.py              |   123 +
- .../source_snapshot/tests/test_v14_hardening.py    |    83 +
- reports/reportv1.5.zip                             |   Bin 0 -> 561765 bytes
+ reports/reportv1.5.zip                             |   Bin 0 -> 992488 bytes
  reports/reportv1.5/BASELINE_SHA.txt                |     1 +
  reports/reportv1.5/BRANCH_HEAD_SHA.txt             |     1 +
  reports/reportv1.5/README_FOR_REVIEW.txt           |     7 +
@@ -130,32 +19,32 @@
  .../architecture/source_provider_interface.md      |     1 +
  .../architecture/source_snapshot_schema.md         |     1 +
  .../reportv1.5/architecture/trend_signal_policy.md |     1 +
- .../reportv1.5/director/concept_candidates.json    |  9236 ++++++++
+ .../reportv1.5/director/concept_candidates.json    |  9236 ++
  reports/reportv1.5/git/branch.txt                  |     1 +
- reports/reportv1.5/git/changed_files.txt           |   124 +
- reports/reportv1.5/git/diff.patch                  | 22384 +++++++++++++++++++
- reports/reportv1.5/git/diff_stat.txt               |   125 +
+ reports/reportv1.5/git/changed_files.txt           |   395 +
+ reports/reportv1.5/git/diff.patch                  | 89012 +++++++++++++++++++
+ reports/reportv1.5/git/diff_stat.txt               |   396 +
  reports/reportv1.5/git/log.txt                     |    20 +
- reports/reportv1.5/git/status.txt                  |     2 +
+ reports/reportv1.5/git/status.txt                  |    10 +
  .../reportv1.5/live_run/capability_decisions.json  |   415 +
  reports/reportv1.5/live_run/catalog_novelty.json   |     5 +
- .../reportv1.5/live_run/concept_candidates.json    |  9236 ++++++++
+ .../reportv1.5/live_run/concept_candidates.json    |  9236 ++
  reports/reportv1.5/live_run/contradictions.json    |     1 +
  reports/reportv1.5/live_run/discovery_profile.json |    31 +
- reports/reportv1.5/live_run/fact_candidates.json   |  1862 ++
+ reports/reportv1.5/live_run/fact_candidates.json   |  1862 +
  reports/reportv1.5/live_run/fetch_metrics.json     |   127 +
  reports/reportv1.5/live_run/funnel_metrics.json    |    19 +
  reports/reportv1.5/live_run/grounding_qa.json      |   307 +
  .../reportv1.5/live_run/idea_miner_summary.json    |    23 +
  reports/reportv1.5/live_run/license_qa.json        |     4 +
- reports/reportv1.5/live_run/phenomena.json         |  1584 ++
- reports/reportv1.5/live_run/phenomena_scored.json  |  1938 ++
+ reports/reportv1.5/live_run/phenomena.json         |  1584 +
+ reports/reportv1.5/live_run/phenomena_scored.json  |  1938 +
  reports/reportv1.5/live_run/queries.json           |    12 +
- reports/reportv1.5/live_run/rankings.json          |  3070 +++
+ reports/reportv1.5/live_run/rankings.json          |  3070 +
  reports/reportv1.5/live_run/rejected_packets.json  |     1 +
  reports/reportv1.5/live_run/rejection_reasons.json |     1 +
  .../reportv1.5/live_run/replay_equivalence.json    |    25 +
- reports/reportv1.5/live_run/research_packets.json  |  3011 +++
+ reports/reportv1.5/live_run/research_packets.json  |  3011 +
  .../source.crossref.16693a7149e4e0d4.json          |    38 +
  .../source.crossref.20a77a9dcdb2b1f6.json          |    32 +
  .../source.crossref.281b8c0f87866da7.json          |    32 +
@@ -216,8 +105,9 @@
  ...source.stackexchange_math.fcf77e09011678bd.json |    36 +
  ...source.stackexchange_math.fd2aa66f6ea7434b.json |    40 +
  ...ource.wikimedia_pageviews.bc87adc71b392af1.json |    34 +
- reports/reportv1.5/live_run/source_index.json      |  2327 ++
+ reports/reportv1.5/live_run/source_index.json      |  2327 +
  reports/reportv1.5/live_run/source_mix.json        |   135 +
+ reports/reportv1.5/media/LIVE_IDEA_MINER_HOOKS.jpg |   Bin 0 -> 15140 bytes
  reports/reportv1.5/preflight/V14_PREFLIGHT.md      |    35 +
  reports/reportv1.5/qa/lineage_check.txt            |     1 +
  reports/reportv1.5/qa/live_integration_test.json   |     7 +
@@ -390,7 +280,6 @@
  .../tests/test_reuleaux_production.py              |   123 +
  .../source_snapshot/tests/test_v14_hardening.py    |    83 +
  tests/test_idea_miner_v1.py                        |    62 +
- tools/package_report_v14.py                        |    11 +-
- tools/package_report_v15.py                        |    80 +
+ tools/package_report_v15.py                        |    87 +
  tools/run_v14_preflight.py                         |    56 +
- 395 files changed, 86160 insertions(+), 327 deletions(-)
+ 284 files changed, 132847 insertions(+)

@@ -1,4 +1,4 @@
-661bae6 docs: add live idea miner V1.5 review package
+37e3cd6 docs: add live idea miner V1.5 review package
 b492266 feat: add grounded live idea miner pipeline
 277fdbd feat: add live idea miner provider framework
 ee9278e docs: package V1.4 hardening review evidence
