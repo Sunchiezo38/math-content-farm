@@ -1,0 +1,236 @@
+[
+  {
+    "bundle": {
+      "math_record_id": "oeis.A110315",
+      "recurrence_claim_id": "structured.a034e2062e448eb5",
+      "closed_form_claim_id": "structured.b0d80064d12b8d83",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.4becafdedf917a19",
+        "source_claim_ids": [
+          "structured.a034e2062e448eb5"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "3",
+            "delay": 2
+          },
+          {
+            "coefficient": "-3",
+            "delay": 4
+          },
+          {
+            "coefficient": "1",
+            "delay": 6
+          }
+        ],
+        "inhomogeneous_term": "0",
+        "domain_start": 6,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 1,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 1,
+            "value": -1,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 2,
+            "value": -1,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 3,
+            "value": -2,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 4,
+            "value": -5,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 5,
+            "value": -3,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 6,
+        "max_delay": 6,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.fb340b8435997ee7",
+        "source_fact_ids": [
+          "oeis.A110315"
+        ],
+        "raw_statement": "a(n) = (6-n^2)(-1)^n/8-(n^2+4n-2)/8.",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Subtract",
+          "lhs": {
+            "type": "Divide",
+            "numerator": {
+              "type": "Multiply",
+              "factors": [
+                {
+                  "type": "Subtract",
+                  "lhs": {
+                    "type": "Integer",
+                    "value": 6
+                  },
+                  "rhs": {
+                    "type": "Power",
+                    "base": {
+                      "type": "Symbol",
+                      "name": "n"
+                    },
+                    "exponent": {
+                      "type": "Integer",
+                      "value": 2
+                    }
+                  }
+                },
+                {
+                  "type": "Power",
+                  "base": {
+                    "type": "Subtract",
+                    "lhs": {
+                      "type": "Integer",
+                      "value": 0
+                    },
+                    "rhs": {
+                      "type": "Integer",
+                      "value": 1
+                    }
+                  },
+                  "exponent": {
+                    "type": "Symbol",
+                    "name": "n"
+                  }
+                }
+              ]
+            },
+            "denominator": {
+              "type": "Integer",
+              "value": 8
+            }
+          },
+          "rhs": {
+            "type": "Divide",
+            "numerator": {
+              "type": "Subtract",
+              "lhs": {
+                "type": "Add",
+                "terms": [
+                  {
+                    "type": "Power",
+                    "base": {
+                      "type": "Symbol",
+                      "name": "n"
+                    },
+                    "exponent": {
+                      "type": "Integer",
+                      "value": 2
+                    }
+                  },
+                  {
+                    "type": "Multiply",
+                    "factors": [
+                      {
+                        "type": "Integer",
+                        "value": 4
+                      },
+                      {
+                        "type": "Symbol",
+                        "name": "n"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "rhs": {
+                "type": "Integer",
+                "value": 2
+              }
+            },
+            "denominator": {
+              "type": "Integer",
+              "value": 8
+            }
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 1,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 1,
+          "value": -1,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 2,
+          "value": -1,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 3,
+          "value": -2,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 4,
+          "value": -5,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 5,
+          "value": -3,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "Diagonal sums of the Fibonacci related number triangle A110314.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; parity-aware polynomial residual identity theorem",
+      "initial_conditions": 6,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": "0"
+    }
+  }
+]

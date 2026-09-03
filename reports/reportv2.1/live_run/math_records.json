@@ -1,0 +1,2431 @@
+[
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A060548",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A060548",
+    "title": "a(n) is the number of D3-symmetric patterns that may be formed with a top-down equilateral triangular arrangement of closely packed black and white cells satisfying the local matching rule of Pascal's triangle modulo 2, where n is the number of cells in each edge of the arrangement. The matching rule is such that any elementary top-down triangle of three neighboring cells in the arrangement contains either one or three white cells.",
+    "description": "",
+    "subject_tags": [
+      "easy",
+      "nice",
+      "nonn"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "a(n) = 2^A008615(n+1) = 2^floor(A008611(n+2)/2) for n >= 1."
+      },
+      {
+        "name": "formula[1]",
+        "value": "a(n) = 2^(floor((n+3)/6) + d(n)), where d(n)=1 if n mod 6=1, else d(n)=0."
+      },
+      {
+        "name": "formula[2]",
+        "value": "a(n) = a(n-2)*a(n-3)/a(n-5), n>5."
+      },
+      {
+        "name": "formula[3]",
+        "value": "From _Colin Barker_, Aug 29 2013: (Start)"
+      },
+      {
+        "name": "formula[4]",
+        "value": "a(n) = 2*a(n-6) for n>1."
+      },
+      {
+        "name": "formula[5]",
+        "value": "G.f.: -x*(2*x^5+2*x^4+2*x^3+2*x^2+x+2) / (2*x^6-1). (End)"
+      },
+      {
+        "name": "formula[6]",
+        "value": "Sum_{n>=1} 1/a(n) = 7. - _Amiram Eldar_, Dec 10 2022"
+      }
+    ],
+    "sequence_terms": [
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      4,
+      2,
+      4,
+      4,
+      4,
+      4,
+      8,
+      4,
+      8,
+      8,
+      8,
+      8,
+      16,
+      8,
+      16,
+      16,
+      16,
+      16,
+      32,
+      16,
+      32,
+      32,
+      32,
+      32,
+      64,
+      32,
+      64,
+      64,
+      64,
+      64,
+      128,
+      64,
+      128,
+      128,
+      128,
+      128,
+      256,
+      128,
+      256,
+      256,
+      256,
+      256,
+      512,
+      256,
+      512,
+      512,
+      512,
+      512,
+      1024,
+      512,
+      1024,
+      1024,
+      1024,
+      1024,
+      2048,
+      1024,
+      2048
+    ],
+    "recurrence_fields": [
+      {
+        "name": "formula[2]",
+        "value": "a(n) = a(n-2)*a(n-3)/a(n-5), n>5."
+      },
+      {
+        "name": "formula[4]",
+        "value": "a(n) = 2*a(n-6) for n>1."
+      }
+    ],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A060548",
+        "label": "A060548"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A060548"
+    },
+    "retrieved_at": "2026-09-03T08:19:50.302954+00:00",
+    "source_revision": "37",
+    "content_hash": "28c186a5e3165f2b28391176bb8c23f88f9fb7a1aec3705abb0e34786f98ee6a",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A010892",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A010892",
+    "title": "Inverse of 6th cyclotomic polynomial. A period 6 sequence.",
+    "description": "Any sequence b(n) satisfying the recurrence b(n) = b(n-1) - b(n-2) can be written as b(n) = b(0)*a(n) + (b(1)-b(0))*a(n-1).",
+    "subject_tags": [
+      "sign",
+      "easy"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "G.f.: 1 / (1 - x + x^2)."
+      },
+      {
+        "name": "formula[1]",
+        "value": "a(n) = a(n-1) - a(n-2), a(0)=1, a(1)=1."
+      },
+      {
+        "name": "formula[2]",
+        "value": "a(n) = ((-1)^floor(n/3) + (-1)^floor((n+1)/3))/2."
+      },
+      {
+        "name": "formula[3]",
+        "value": "a(n) = 0 if n mod 6 = 2 or 5, a(n) = +1 if n mod 6 = 0 or 1, a(n) = -1 otherwise. a(n) = S(n, 1) = U(n, 1/2) (Chebyshev U(n, x) polynomials)."
+      },
+      {
+        "name": "formula[4]",
+        "value": "a(n) = sqrt(4/3)*Im((1/2 + i*sqrt(3/4))^(n+1)). - _Henry Bottomley_, Apr 12 2000"
+      },
+      {
+        "name": "formula[5]",
+        "value": "Binomial transform of A057078. a(n) = Sum_{k=0..n} C(k, n-k)*(-1)^(n-k). - _Paul Barry_, Sep 13 2003"
+      },
+      {
+        "name": "formula[6]",
+        "value": "a(n) = 2*sin(Pi*n/3 + Pi/3)/sqrt(3). - _Paul Barry_, Jan 28 2004"
+      },
+      {
+        "name": "formula[7]",
+        "value": "a(n) = Sum_{k=0..floor(n/2)} C(n-k, k)*(-1)^k. - _Paul Barry_, Jul 28 2004"
+      },
+      {
+        "name": "formula[8]",
+        "value": "Euler transform of length 6 sequence [1, -1, -1, 0, 0, 1]. - _Michael Somos_, Sep 23 2005"
+      },
+      {
+        "name": "formula[9]",
+        "value": "a(n) = a(1 - n) = -a(-2 - n) for all n in Z. - _Michael Somos_, Feb 14 2006"
+      },
+      {
+        "name": "formula[10]",
+        "value": "a(n) = Sum_{k=0..n} (-2)^(n-k) * A085838(n,k). - _Philippe Del\u00e9ham_, Oct 26 2006"
+      },
+      {
+        "name": "formula[11]",
+        "value": "a(n) = b(n+1) where b(n) is multiplicative with b(2^e) = -(-1)^e if e>0, b(3^e) = 0^e, b(p^e) = 1 if p == 1 (mod 6), b(p^e) = (-1)^e if p == 5 (mod 6). - _Michael Somos_, Oct 29 2006"
+      },
+      {
+        "name": "formula[12]",
+        "value": "Given g.f. A(x), then, B(x) = x * A(x) satisfies 0 = f(B(x), B(x^2)) where f(u, v) = u^2 - v - 2*u*v * (1 - u). - _Michael Somos_, Oct 29 2006"
+      },
+      {
+        "name": "formula[13]",
+        "value": "a(2*n) = A057078(n), a(2*n+1) = A049347(n)."
+      },
+      {
+        "name": "formula[14]",
+        "value": "a(n) = Sum_{k=0..n} A109466(n,k). - _Philippe Del\u00e9ham_, Nov 14 2006"
+      },
+      {
+        "name": "formula[15]",
+        "value": "a(n) = Sum_{k=0..n} A133607(n,k). - _Philippe Del\u00e9ham_, Dec 30 2007"
+      },
+      {
+        "name": "formula[16]",
+        "value": "a(n) = A128834(n+1). - _Jaume Oliver Lafont_, Dec 05 2008"
+      },
+      {
+        "name": "formula[17]",
+        "value": "a(n) = Sum_{k=0..n} C(n+k+1,2k+1) * (-1)^k. - _Paul Barry_, Jun 03 2009"
+      },
+      {
+        "name": "formula[18]",
+        "value": "a(n) = A101950(n,0) = (-1)^n * A049347(n). - _Philippe Del\u00e9ham_, Feb 10 2012"
+      },
+      {
+        "name": "formula[19]",
+        "value": "a(n) = Product_{k=1..floor(n/2)} 1 - 4*(cos(k*Pi/(n+1)))^2. - _Mircea Merca_, Apr 01 2012"
+      },
+      {
+        "name": "formula[20]",
+        "value": "G.f.: 1 / (1 - x / (1 + x / (1 - x))). - _Michael Somos_, Apr 02 2012"
+      },
+      {
+        "name": "formula[21]",
+        "value": "a(n) = -1 + floor(181/819*10^(n+1)) mod 10. - _Hieronymus Fischer_, Jan 03 2013"
+      },
+      {
+        "name": "formula[22]",
+        "value": "a(n) = -1 + floor(13/14*3^(n+1)) mod 3. - _Hieronymus Fischer_, Jan 04 2013"
+      },
+      {
+        "name": "formula[23]",
+        "value": "a(n) = 1/(1+r2)*(1/r1)^n + 1/(1+r1)*(1/r2)^n, with r1=(1-i*sqrt(3))/2 and r2=(1+i*sqrt(3))/2. - _Ralf Stephan_, Jul 19 2013"
+      },
+      {
+        "name": "formula[24]",
+        "value": "a(n) = ((n+1)^2 mod 3) * (-1)^floor((n+1)/3). - _Wesley Ivan Hurt_, Mar 15 2015"
+      },
+      {
+        "name": "formula[25]",
+        "value": "a(n-1) = n - Sum_{i=1..n-1} i*a(n-i). - _Derek Orr_, Apr 28 2015"
+      },
+      {
+        "name": "formula[26]",
+        "value": "a(n) = S(2*n+1, sqrt(3))/sqrt(3) = S(n, 1) with S(n, x) coefficients given in A049310. The S(n, 1) formula appeared already above. S(2*n, sqrt(3)) = A057079(n). See also a Feb 27 2014 comment above. - _Wolfdieter Lang_, Jan 16 2018"
+      },
+      {
+        "name": "formula[27]",
+        "value": "E.g.f.: sqrt(exp(x)*4/3) * cos(x*sqrt(3/4) - Pi/6). - _Michael Somos_, Jul 05 2018"
+      },
+      {
+        "name": "formula[28]",
+        "value": "a(n) = Determinant(Tri(n)), for n >= 1, with Tri(n) the n X n tridiagonal matrix with entries 1 (a special Toeplitz matrix). - _Wolfdieter Lang_, Sep 20 2019"
+      },
+      {
+        "name": "formula[29]",
+        "value": "a(n) = Product_{k=1..n}(1 + 2*cos(k*Pi/(n+1))). - _Peter Luschny_, Nov 28 2019"
+      }
+    ],
+    "sequence_terms": [
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      0
+    ],
+    "recurrence_fields": [
+      {
+        "name": "formula[1]",
+        "value": "a(n) = a(n-1) - a(n-2), a(0)=1, a(1)=1."
+      }
+    ],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A010892",
+        "label": "A010892"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A010892"
+    },
+    "retrieved_at": "2026-09-03T08:19:52.296854+00:00",
+    "source_revision": "219",
+    "content_hash": "fa03293dbe083f3c9db9c0856c502f8b0b92d82513383614abd49ea428871a58",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A093682",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A093682",
+    "title": "Array T(m,n) by antidiagonals: nonarithmetic-3-progression sequences with simple closed forms.",
+    "description": "The nonarithmetic-3-progression sequences starting with a(1)=1, a(2)=1+3^m or 1+2*3^m, m >= 0, seem to have especially simple 'closed' forms. None of these formulas have been proved, however.",
+    "subject_tags": [
+      "nonn",
+      "tabl"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "T(m, n) = (Sum_{k=1..n-1} (3^A007814(k) + 1)/2) + f(n), with f(n) a P-periodic function, where P <= 2^floor((m+3)/2) (conjectured and checked up to m=13, n=1000)."
+      },
+      {
+        "name": "formula[1]",
+        "value": "The formula implies that T(m, n) = b(n-1) where b(2n) = 3b(n) + p(n), b(2n+1) = 3b(n) + q(n), with p, q sequences generated by rational o.g.f.s."
+      }
+    ],
+    "sequence_terms": [
+      1,
+      2,
+      1,
+      4,
+      3,
+      1,
+      5,
+      4,
+      4,
+      1,
+      10,
+      6,
+      5,
+      7,
+      1,
+      11,
+      10,
+      8,
+      8,
+      10,
+      1,
+      13,
+      12,
+      10,
+      10,
+      11,
+      19,
+      1,
+      14,
+      13,
+      13,
+      11,
+      13,
+      20,
+      28,
+      1,
+      28,
+      15,
+      14,
+      16,
+      14,
+      22,
+      29,
+      55,
+      1,
+      29,
+      28,
+      17,
+      17,
+      20,
+      23,
+      31,
+      56,
+      82,
+      1,
+      31,
+      30,
+      28,
+      20,
+      22,
+      28,
+      32,
+      58,
+      83,
+      163,
+      1,
+      32,
+      31,
+      31,
+      28,
+      23,
+      29,
+      37,
+      59,
+      85
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A093682",
+        "label": "A093682"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A093682"
+    },
+    "retrieved_at": "2026-09-03T08:20:22.942135+00:00",
+    "source_revision": "27",
+    "content_hash": "8d866f8fbebd57bc180da77941c8123d6b62d6cd13627cc002825dd17d2e678a",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A007202",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A007202",
+    "title": "Crystal ball sequence for hexagonal close-packing.",
+    "description": "",
+    "subject_tags": [
+      "nonn",
+      "easy",
+      "nice"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "Nearest integer to (7/8)*( (n+1)^4 - n^4 )."
+      },
+      {
+        "name": "formula[1]",
+        "value": "G.f.: (x^4+10*x^3+20*x^2+10*x+1)/(x-1)^4/(x+1)."
+      },
+      {
+        "name": "formula[2]",
+        "value": "a(n) = 7*(2*n+1)*(2*n^2+2*n+1)/8 +(-1)^n/8. - _R. J. Mathar_, Mar 24 2011"
+      },
+      {
+        "name": "formula[3]",
+        "value": "a(0)=1, a(1)=13, a(2)=57, a(3)=153, a(4)=323, a(n)=3*a(n-1)- 2*a(n-2)- 2*a(n-3)+3*a(n-4)-a(n-5). - _Harvey P. Dale_, Jul 15 2011"
+      },
+      {
+        "name": "formula[4]",
+        "value": "E.g.f.: ((4 + 49*x + 63*x^2 + 14*x^3)*cosh(x) + (3 + 49*x + 63*x^2+ 14*x^3)*sinh(x))/4. - _Stefano Spezia_, Mar 14 2024"
+      }
+    ],
+    "sequence_terms": [
+      1,
+      13,
+      57,
+      153,
+      323,
+      587,
+      967,
+      1483,
+      2157,
+      3009,
+      4061,
+      5333,
+      6847,
+      8623,
+      10683,
+      13047,
+      15737,
+      18773,
+      22177,
+      25969,
+      30171,
+      34803,
+      39887,
+      45443,
+      51493,
+      58057,
+      65157,
+      72813,
+      81047,
+      89879,
+      99331,
+      109423,
+      120177,
+      131613,
+      143753,
+      156617
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A007202",
+        "label": "A007202"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A007202"
+    },
+    "retrieved_at": "2026-09-03T08:19:56.372816+00:00",
+    "source_revision": "59",
+    "content_hash": "34acd85b3772eb08d666df68e07aef13186a40ee21f6ce8d17b1b232f2d88f40",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A078012",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A078012",
+    "title": "a(n) = a(n-1) + a(n-3) for n >= 3, with a(0) = 1, a(1) = a(2) = 0. This recurrence can also be used to define a(n) for n < 0.",
+    "description": "Number of compositions of n into parts >= 3. - _Milan Janjic_, Jun 28 2010",
+    "subject_tags": [
+      "nonn",
+      "easy"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "a(n) = Sum_{i=0..(n-3)/3} binomial(n-3-2*i, i), n >= 1, a(0) = 1."
+      },
+      {
+        "name": "formula[1]",
+        "value": "From _Michael Somos_, May 03 2011: (Start)"
+      },
+      {
+        "name": "formula[2]",
+        "value": "Euler transform of A065417."
+      },
+      {
+        "name": "formula[3]",
+        "value": "G.f.: (1 - x) / (1 - x - x^3)."
+      },
+      {
+        "name": "formula[4]",
+        "value": "a(-n) = A077961(n). a(n+3) = A000930(n)."
+      },
+      {
+        "name": "formula[5]",
+        "value": "a(n+5) = A068921(n). (End)"
+      },
+      {
+        "name": "formula[6]",
+        "value": "a(n+1) = A013979(n-3) + A135851(n) + A107458(n), n >= 3."
+      },
+      {
+        "name": "formula[7]",
+        "value": "G.f.: 1/(1 - Sum_{k>=3} x^k). - _Joerg Arndt_, Aug 13 2012"
+      },
+      {
+        "name": "formula[8]",
+        "value": "G.f.: Q(0)*(1-x)/2, where Q(k) = 1 + 1/(1 - x*(4*k+1 + x^2)/( x*(4*k+3 + x^2) + 1/Q(k+1) )); (continued fraction). - _Sergei N. Gladkovskii_, Sep 08 2013"
+      },
+      {
+        "name": "formula[9]",
+        "value": "0 = -1 + a(n)*(a(n)*(a(n) + a(n+2)) + a(n+1)*(a(n+1) - 3*a(n+2))) + a(n+1)*(+a(n+1)*(+a(n+1) + a(n+2)) + a(n+2)*(-2*a(n+2))) + a(n+2)^3 for all n in Z. - _Michael Somos_, Feb 03 2018"
+      },
+      {
+        "name": "formula[10]",
+        "value": "a(-n) = a(n)*a(n+3) - a(n+1)*a(n+2) for all n in Z. - _Greg Dresden_, May 07 2025"
+      }
+    ],
+    "sequence_terms": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      3,
+      4,
+      6,
+      9,
+      13,
+      19,
+      28,
+      41,
+      60,
+      88,
+      129,
+      189,
+      277,
+      406,
+      595,
+      872,
+      1278,
+      1873,
+      2745,
+      4023,
+      5896,
+      8641,
+      12664,
+      18560,
+      27201,
+      39865,
+      58425,
+      85626,
+      125491,
+      183916,
+      269542,
+      395033,
+      578949,
+      848491,
+      1243524,
+      1822473,
+      2670964,
+      3914488,
+      5736961,
+      8407925
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A078012",
+        "label": "A078012"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A078012"
+    },
+    "retrieved_at": "2026-09-03T08:19:58.251850+00:00",
+    "source_revision": "152",
+    "content_hash": "e672b9f6db6ad1555788264f74a6c0f362d8c28eaeabae66cb765cebb19e8b79",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A007097",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A007097",
+    "title": "Primeth recurrence: a(n+1) = a(n)-th prime.",
+    "description": "A007097(n) = Min {k : A109301(k) = n} = the first k whose rote height is n, the level set leader or minimum inverse function corresponding to A109301. - _Jon Awbrey_, Jun 26 2005",
+    "subject_tags": [
+      "nonn",
+      "hard",
+      "nice"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "A049084(a(n+1)) = a(n). - _Reinhard Zumkeller_, Jul 14 2013"
+      },
+      {
+        "name": "formula[1]",
+        "value": "a(n)/a(n-1) ~ log(a(n)) ~ prime(n). - _Thomas Ordowski_, Mar 26 2015"
+      },
+      {
+        "name": "formula[2]",
+        "value": "a(n) = prime^{[n]}(1), with the prime function prime(k) = A000040(k), with a(0) = 1. See the name and the programs. - _Wolfdieter Lang_, Apr 03 2018"
+      },
+      {
+        "name": "formula[3]",
+        "value": "Sum_{n>=1} 1/a(n) = A292667. - _Amiram Eldar_, Oct 15 2020"
+      }
+    ],
+    "sequence_terms": [
+      1,
+      2,
+      3,
+      5,
+      11,
+      31,
+      127,
+      709,
+      5381,
+      52711,
+      648391,
+      9737333,
+      174440041,
+      3657500101,
+      88362852307,
+      2428095424619,
+      75063692618249,
+      2586559730396077,
+      98552043847093519,
+      4123221751654370051,
+      188272405179937051081,
+      9332039515881088707361,
+      499720579610303128776791,
+      28785866289100396890228041
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A007097",
+        "label": "A007097"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A007097"
+    },
+    "retrieved_at": "2026-09-03T08:20:00.505654+00:00",
+    "source_revision": "212",
+    "content_hash": "00a0c23781b9bd310db92e353d44a91186e27713f4213260baadc76ee7c825d0",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A000012",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A000012",
+    "title": "The simplest sequence of positive numbers: the all 1's sequence.",
+    "description": "Number of ways of writing n as a product of primes.",
+    "subject_tags": [
+      "nonn",
+      "core",
+      "easy",
+      "mult",
+      "cofr",
+      "cons",
+      "tabl"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "a(n) = 1."
+      },
+      {
+        "name": "formula[1]",
+        "value": "G.f.: 1/(1-x)."
+      },
+      {
+        "name": "formula[2]",
+        "value": "E.g.f.: exp(x)."
+      },
+      {
+        "name": "formula[3]",
+        "value": "G.f.: Product_{k>=0} (1 + x^(2^k)). - _Zak Seidov_, Apr 06 2007"
+      },
+      {
+        "name": "formula[4]",
+        "value": "Completely multiplicative with a(p^e) = 1."
+      },
+      {
+        "name": "formula[5]",
+        "value": "Regarded as a square array by antidiagonals, g.f. 1/((1-x)(1-y)), e.g.f. Sum T(n,m) x^n/n! y^m/m! = e^{x+y}, e.g.f. Sum T(n,m) x^n y^m/m! = e^y/(1-x). Regarded as a triangular array, g.f. 1/((1-x)(1-xy)), e.g.f. Sum T(n,m) x^n y^m/m! = e^{xy}/(1-x). - _Franklin T. Adams-Watters_, Feb 06 2006"
+      },
+      {
+        "name": "formula[6]",
+        "value": "Dirichlet g.f.: zeta(s). - _Ilya Gutkovskiy_, Aug 31 2016"
+      },
+      {
+        "name": "formula[7]",
+        "value": "a(n) = Sum_{l=1..n} (-1)^(l+1)*2*cos(Pi*l/(2*n+1)) = 1 identically in n >= 1 (for n=0 one has 0 from the undefined sum). From the Jolley reference, (429) p. 80. Interpretation: consider the n segments between x=0 and the n positive zeros of the Chebyshev polynomials S(2*n, x) (see A049310). Then the sum of the lengths of every other segment starting with the one ending in the largest zero (going from the right to the left) is 1. - _Wolfdieter Lang_, Sep 01 2016"
+      },
+      {
+        "name": "formula[8]",
+        "value": "As a lower triangular matrix, T = M*T^(-1)*M = M*A167374*M, where M(n,k) = (-1)^n A130595(n,k). Note that M = M^(-1). Cf. A118800 and A097805. - _Tom Copeland_, Nov 15 2016"
+      }
+    ],
+    "sequence_terms": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A000012",
+        "label": "A000012"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A000012"
+    },
+    "retrieved_at": "2026-09-03T08:20:02.850156+00:00",
+    "source_revision": "470",
+    "content_hash": "94cdd3e7aa8f9f40a2b3e638a36058a830092cc11348164e9039b400d68f3b93",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A087666",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A087666",
+    "title": "Consider recurrence b(0) = n/3, b(k+1) = b(k)*floor(b(k)); a(n) is the least k such that b(k) is an integer, or -1 if no integer is ever reached.",
+    "description": "It is conjectured that an integer is always reached if the initial value n/3 is >= 2.",
+    "subject_tags": [
+      "nonn"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "a(n)=0 iff n == 0 (mod 3), a(n)==1 iff n == 1 or 2 (mod 3^2), a(n)=2 iff n == 14,22,25,26 (mod 3^3). In general a(n)=m iff n == x (mod 3^m) where x pertains to a set of 2^m distinct elements included in {1,2,...,(3^m)-1}. Conjecture: a(6) + a(7) + a(8) + ... + a(n) = 2n + O(sqrt(n)). - _Benoit Cloitre_, Sep 24 2012"
+      }
+    ],
+    "sequence_terms": [
+      0,
+      3,
+      4,
+      0,
+      1,
+      1,
+      0,
+      3,
+      2,
+      0,
+      3,
+      7,
+      0,
+      1,
+      1,
+      0,
+      2,
+      3,
+      0,
+      2,
+      2,
+      0,
+      1,
+      1,
+      0,
+      5,
+      5,
+      0,
+      5,
+      6,
+      0,
+      1,
+      1,
+      0,
+      9,
+      2,
+      0,
+      8,
+      3,
+      0,
+      1,
+      1,
+      0,
+      2,
+      5,
+      0,
+      2,
+      2,
+      0,
+      1,
+      1,
+      0,
+      3,
+      3,
+      0,
+      6,
+      3,
+      0,
+      1,
+      1,
+      0,
+      4,
+      2,
+      0,
+      6,
+      4,
+      0,
+      1,
+      1,
+      0,
+      2,
+      4,
+      0,
+      2,
+      2,
+      0,
+      1,
+      1,
+      0,
+      6,
+      4,
+      0,
+      3,
+      6,
+      0,
+      1,
+      1,
+      0,
+      3,
+      2,
+      0,
+      3,
+      4,
+      0,
+      1,
+      1,
+      0,
+      2,
+      3,
+      0,
+      2,
+      2,
+      0,
+      1,
+      1,
+      0,
+      4,
+      7,
+      0,
+      6,
+      6,
+      0,
+      1,
+      1,
+      0,
+      5,
+      2,
+      0,
+      4,
+      3,
+      0,
+      1,
+      1,
+      0,
+      2
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A087666",
+        "label": "A087666"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A087666"
+    },
+    "retrieved_at": "2026-09-03T08:20:04.608347+00:00",
+    "source_revision": "27",
+    "content_hash": "12e0cd3666dcebeb0b507e31b8c8cc507a0d78c70d3fc86afb3a3849f0ca1248",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A143628",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A143628",
+    "title": "Define E(n) = Sum_{k >= 0} (-1)^floor(k/3)*k^n/k! for n = 0,1,2,... . Then E(n) is an integral linear combination of E(0), E(1) and E(2). This sequence lists the coefficients of E(0).",
+    "description": "This sequence and its companion sequences A143629 and A143630 may be viewed as generalizations of the Uppuluri-Carpenter numbers (complementary Bell numbers) A000587. Define E(n) = Sum_{k >= 0} (-1)^floor(k/3)*k^n/k! = 0^n/0! + 1^n/1! + 2^n/2! - 3^n/3! - 4^n/4! - 5^n/5! + + + - - - ... for n = 0,1,2,... . It is easy to see that E(n+3) = 3*E(n+2) - 2*E(n+1) - Sum_{i = 0..n} 3^i* binomial(n,i)*E(n-i) for n >= 0. Thus E(n) is an integral linear combination of E(0), E(1) and E(2). Some examples are given below.",
+    "subject_tags": [
+      "easy",
+      "sign"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "Define three sequences A(n), B(n) and C(n) by the relations: A(n+1) = - Sum_{i = 0..n} binomial(n,i)*C(i), B(n+1) = Sum_{i = 0..n} binomial(n,i)*A(i), C(n+1) = Sum_{i = 0..n} binomial(n,i)*B(i), with initial conditions A(0) = 1, B(0) = C(0) = 0. Then a(n) = A(n). The other sequences are B(n) = A143630 and C(n) = A143629. Compare with A143815. Also a(n) = A143629(n) + A000587(n)."
+      },
+      {
+        "name": "formula[1]",
+        "value": "From _Seiichi Manyama_, Oct 15 2022: (Start)"
+      },
+      {
+        "name": "formula[2]",
+        "value": "a(n) = Sum_{k = 0..floor(n/3)} (-1)^k * Stirling2(n,3*k)."
+      },
+      {
+        "name": "formula[3]",
+        "value": "a(n) = ( Bell_n(-1) + Bell_n(-w) + Bell_n(-w^2) )/3, where Bell_n(x) is n-th Bell polynomial and w = exp(2*Pi*i/3). (End)"
+      }
+    ],
+    "sequence_terms": [
+      1,
+      0,
+      0,
+      -1,
+      -6,
+      -25,
+      -89,
+      -280,
+      -700,
+      -380,
+      13452,
+      149831,
+      1214852,
+      8700263,
+      57515640,
+      351296151,
+      1909757620,
+      8017484274,
+      5703377941,
+      -428273438434,
+      -7295220035921,
+      -89868583754993,
+      -970185398785810,
+      -9657428906237364
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A143628",
+        "label": "A143628"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A143628"
+    },
+    "retrieved_at": "2026-09-03T08:20:06.789194+00:00",
+    "source_revision": "23",
+    "content_hash": "647648410b656b135245c5cf59859f649dd3b43973fd5975bbde30f833cf44ae",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A325328",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A325328",
+    "title": "Heinz numbers of finite arithmetic progressions (integer partitions with equal differences).",
+    "description": "The Heinz number of an integer partition (y_1,...,y_k) is prime(y_1)*...*prime(y_k).",
+    "subject_tags": [
+      "nonn"
+    ],
+    "formula_fields": [],
+    "sequence_terms": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      41,
+      43,
+      46,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      58,
+      59,
+      61,
+      62,
+      64,
+      65,
+      67,
+      69,
+      71,
+      73,
+      74,
+      77,
+      79,
+      81,
+      82,
+      83,
+      85,
+      86,
+      87,
+      89,
+      91,
+      93,
+      94,
+      95,
+      97
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A325328",
+        "label": "A325328"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A325328"
+    },
+    "retrieved_at": "2026-09-03T08:20:08.701384+00:00",
+    "source_revision": "12",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A081823",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A081823",
+    "title": "Decimal expansion of the elementary charge e in coulombs (C).",
+    "description": "e is exactly 1.602176634*10^(-19) Coulomb according to the SI definition (effective on May 20, 2019). - _Ralf Steiner_, Dec 29 2018",
+    "subject_tags": [
+      "cons",
+      "nonn",
+      "full",
+      "fini"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "e = 1.602176634*10^(-19) Coulomb, [C = A s]."
+      }
+    ],
+    "sequence_terms": [
+      1,
+      6,
+      0,
+      2,
+      1,
+      7,
+      6,
+      6,
+      3,
+      4
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A081823",
+        "label": "A081823"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A081823"
+    },
+    "retrieved_at": "2026-09-03T08:20:11.072127+00:00",
+    "source_revision": "106",
+    "content_hash": "73f9ce2b47403fca6a091bdb355f739a080a6fca7cd947a4d98fbc7a6c9e55f3",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A198631",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A198631",
+    "title": "Numerators of the rational sequence with e.g.f. 1/(1+exp(-x)).",
+    "description": "Numerators of the row sums of the Euler triangle A060096/A060097.",
+    "subject_tags": [
+      "sign",
+      "easy",
+      "frac"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "a(n) = numerator(sum(E(n,m),m=0..n)), n>=0, with the Euler triangle E(n,m)=A060096(n,m)/A060097(n,m)."
+      },
+      {
+        "name": "formula[1]",
+        "value": "E.g.f.: 2/(1+exp(-x)) (see a comment in  A060096)."
+      },
+      {
+        "name": "formula[2]",
+        "value": "r(n) := sum(E(n,m),m=0..n) = ((-1)^n)*sum(((-1)^m)*m!*S2(n,m)/2^m, m=0..n), n>=0, where S2 are the Stirling numbers of the second kind A048993. From the e.g.f. with y=exp(-x), dx=-y*dy, putting y=1 at the end. - _Wolfdieter Lang_, Nov 03 2011"
+      },
+      {
+        "name": "formula[3]",
+        "value": "a(n) = numerator(euler(n,1)/(2^n-1)) for n > 0. - _Peter Luschny_, Jul 14 2013"
+      },
+      {
+        "name": "formula[4]",
+        "value": "a(n) = numerator(2*(2^n-1)*B(n,1)/n) for n > 0, B(n,x) the Bernoulli polynomials. - _Peter Luschny_, May 24 2014"
+      },
+      {
+        "name": "formula[5]",
+        "value": "Numerators of the Taylor series coefficients 4*(2^(n+1)-1)*B(n+1)/(n+1) for n>0 of 1 + 2 * tanh(x/2) (cf. A000182 and A089171). - _Tom Copeland_, Oct 19 2016"
+      },
+      {
+        "name": "formula[6]",
+        "value": "a(n) = -2*zeta(-n)*A335956(n+1). - _Peter Luschny_, Jul 21 2020"
+      },
+      {
+        "name": "formula[7]",
+        "value": "Conjecture: r(n) = Sum_{k=0..n} A001147(k) * A039755(n, k) * (-1)^k / (k+1) where r(n) = a(n) / A006519(n+1) = (n!) * ([x^n] (2 / (1 + exp(-x)))), for n >= 0. - _Werner Schulte_, Feb 16 2024"
+      }
+    ],
+    "sequence_terms": [
+      1,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -17,
+      0,
+      31,
+      0,
+      -691,
+      0,
+      5461,
+      0,
+      -929569,
+      0,
+      3202291,
+      0,
+      -221930581,
+      0,
+      4722116521,
+      0,
+      -968383680827,
+      0,
+      14717667114151,
+      0,
+      -2093660879252671,
+      0,
+      86125672563201181,
+      0,
+      -129848163681107301953,
+      0,
+      868320396104950823611,
+      0
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A198631",
+        "label": "A198631"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A198631"
+    },
+    "retrieved_at": "2026-09-03T08:20:12.914306+00:00",
+    "source_revision": "90",
+    "content_hash": "ed2cef0e68a70ea17694f7287cbf1901211500d3b3c9897ea2680ba77e0eee6f",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A006171",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A006171",
+    "title": "Number of factorization patterns of polynomials of degree n over integers.",
+    "description": "Number of partitions of n where there are unlimited distinguishable but unlabeled objects of each size. E.g., in splitting 2 into two parts of size 1, we distinguish whether the same object is used for each part. Also number of factorization patterns over rationals, or many other UFDs (but not over real or complex numbers). - _Franklin T. Adams-Watters_, Jun 19 2006",
+    "subject_tags": [
+      "nonn",
+      "nice"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "From _Vladeta Jovovic_, Apr 21 2001: (Start)"
+      },
+      {
+        "name": "formula[1]",
+        "value": "Euler transform of tau(n), tau(n) = the number of divisors of n, cf. A000005."
+      },
+      {
+        "name": "formula[2]",
+        "value": "G.f.: Product_{k>=1} (1 - x^k)^(-tau(k))."
+      },
+      {
+        "name": "formula[3]",
+        "value": "a(n) = 1/n*Sum_{k=1..n} a(n-k)*b(k), n>1, a(0)=1, b(k) = Sum_{d|k} d*tau(d), cf. A060640. (End)"
+      },
+      {
+        "name": "formula[4]",
+        "value": "a(n) = Sum_{<b(i)^k(i)> partition of n} product p(k(i)), where p(n) is the partition function A000041. E.g., for the partition [4,2^3,1^4], the product is p(1)*p(3)*p(4) = 1*3*5 = 15. - _Franklin T. Adams-Watters_, Jun 19 2006"
+      },
+      {
+        "name": "formula[5]",
+        "value": "G.f.: A(x) = exp( Sum_{n>=1} sigma(n)*x^n/(1-x^n)/n ). - _Paul D. Hanna_, Mar 28 2009"
+      },
+      {
+        "name": "formula[6]",
+        "value": "From _Paul D. Hanna_, Oct 19 2011: (Start)"
+      },
+      {
+        "name": "formula[7]",
+        "value": "Logarithmic derivative yields A060640."
+      },
+      {
+        "name": "formula[8]",
+        "value": "G.f.: A(x) = exp( Sum_{n>=1} A060640(n)*x^n/n ), where A060640(n) = Sum_{d|n} d*sigma(n/d). (End)"
+      },
+      {
+        "name": "formula[9]",
+        "value": "G.f.: 1/Product_{n>=1} E(q^n) where E(q) = Product_{n>=1} (1-q^n). - _Joerg Arndt_, Feb 27 2014"
+      },
+      {
+        "name": "formula[10]",
+        "value": "log(a(n)) ~ Pi * sqrt(n*log(n)/3) [Brigham, 1950]. - _Vaclav Kotesovec_, Jan 04 2017"
+      },
+      {
+        "name": "formula[11]",
+        "value": "a(n) ~ exp(Pi*sqrt(n/(3*log(n))) * (log(n) - log(log(n))/2 + gamma + 6*Zeta'(2)/Pi^2 + log(2/Pi) + log(3)/2)) * Pi^(1/4) * (log(n))^(1/8) / (2^(3/4) * 3^(1/8) * n^(5/8)), where gamma is the Euler-Mascheroni constant (A001620) and Zeta'(2) = -0.9375482543158437537... (see A073002) [user Lucia, MathOverflow, 2014]. - _Vaclav Kotesovec_, Jan 05 2017"
+      }
+    ],
+    "sequence_terms": [
+      1,
+      1,
+      3,
+      5,
+      11,
+      17,
+      34,
+      52,
+      94,
+      145,
+      244,
+      370,
+      603,
+      899,
+      1410,
+      2087,
+      3186,
+      4650,
+      6959,
+      10040,
+      14750,
+      21077,
+      30479,
+      43120,
+      61574,
+      86308,
+      121785,
+      169336,
+      236475,
+      326201,
+      451402,
+      618135,
+      848209,
+      1153733,
+      1571063,
+      2123325,
+      2871419,
+      3857569,
+      5182999,
+      6924303
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A006171",
+        "label": "A006171"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A006171"
+    },
+    "retrieved_at": "2026-09-03T08:20:14.895636+00:00",
+    "source_revision": "101",
+    "content_hash": "341dd4d0fce848dc55f7140ba0ff3020e4d89da220f8b0590bd413169cd06030",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A015083",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A015083",
+    "title": "Carlitz-Riordan q-Catalan numbers (recurrence version) for q=2.",
+    "description": "Limit_{n->inf} a(n)/2^((n-1)(n-2)/2) = Product{k>=1} 1/(1-1/2^k) = 3.462746619455... (cf. A065446). - _Paul D. Hanna_, Jan 24 2005",
+    "subject_tags": [
+      "nonn"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "a(n+1) = Sum_{i=0..n} q^i*a(i)*a(n-i) with q=2 and a(0)=1."
+      },
+      {
+        "name": "formula[1]",
+        "value": "G.f. satisfies: A(x) = 1 / (1 - x*A(2*x)) = 1/(1-x/(1-2*x/(1-2^2*x/(1-2^3*x/(1-...))))) (continued fraction). - _Paul D. Hanna_, Jan 24 2005"
+      },
+      {
+        "name": "formula[2]",
+        "value": "G.f. satisfies: A(x) = Sum_{n>=0} Product_{k=0..n-1} 2^k*x*A(2^k*x). - _Paul D. Hanna_, May 17 2010"
+      },
+      {
+        "name": "formula[3]",
+        "value": "a(n) = the upper left term in M^(n-1), M = the infinite square production matrix:"
+      },
+      {
+        "name": "formula[4]",
+        "value": "  1,  2,  0,  0,  0, ..."
+      },
+      {
+        "name": "formula[5]",
+        "value": "  1,  2,  4,  0,  0, ..."
+      },
+      {
+        "name": "formula[6]",
+        "value": "  1,  2,  4,  8,  0, ..."
+      },
+      {
+        "name": "formula[7]",
+        "value": "  1,  2,  4,  8, 16, ..."
+      },
+      {
+        "name": "formula[8]",
+        "value": "  ..."
+      },
+      {
+        "name": "formula[9]",
+        "value": "Also, a(n+1) = sum of top row terms of M^(n-1). Example: top row of M^3 = (17, 34, 56, 64, 0, 0, 0, ...); where a(4) = 17 and a(5) = 171 = (17 + 34 + 56 + 64). - _Gary W. Adamson_, Jul 14 2011"
+      },
+      {
+        "name": "formula[10]",
+        "value": "G.f.: T(0), where T(k) = 1 - x*(2^k)/(x*(2^k) - 1/T(k+1) ); (continued fraction). - _Sergei N. Gladkovskii_, Oct 17 2013"
+      }
+    ],
+    "sequence_terms": [
+      1,
+      1,
+      3,
+      17,
+      171,
+      3113,
+      106419,
+      7035649,
+      915028347,
+      236101213721,
+      121358941877763,
+      124515003203007345,
+      255256125633703622475,
+      1046039978882750301409545,
+      8571252355254982356001107795,
+      140448544236464264647066322058465,
+      4602498820363674769217316088142020635
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A015083",
+        "label": "A015083"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A015083"
+    },
+    "retrieved_at": "2026-09-03T08:20:16.873492+00:00",
+    "source_revision": "86",
+    "content_hash": "6c2897b5de866d73e05616179bc8257eea2017cdea17bcb6e8c7aec9bd51609b",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A326800",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A326800",
+    "title": "Consider the e.g.f. S(x,y) = Sum_{n>=0} Sum_{k=0..n} T(n,k) * x^(2*n-2*k+1) * y^(2*k) / ((2*n-2*k+1)!*(2*k)!) and related functions C(x,y) and D(x,y), as defined in the Formula section. Sequence gives the triangular array of coefficients T(n,k) (n>=0, 0<=k<=n) of S(x,y).",
+    "description": "The e.g.f. S(x,y) is equivalent to the e.g.f. of A326797.",
+    "subject_tags": [
+      "sign",
+      "tabl"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "The e.g.f. Sx = S(x,y) and related functions Cx = C(x,y), Dx = D(x,y), Sy = S(y,x), Cy = C(y,x), and Dy = D(y,x) satisfy the following relations."
+      },
+      {
+        "name": "formula[1]",
+        "value": "DEFINITION."
+      },
+      {
+        "name": "formula[2]",
+        "value": "(1a) Sx =             Integral Cx*Dy + Cy*Dx dx,"
+      },
+      {
+        "name": "formula[3]",
+        "value": "(1b) Cx = sqrt(1/2) - Integral Sx*Dy + Sy*Dx dx,"
+      },
+      {
+        "name": "formula[4]",
+        "value": "(1c) Dx = sqrt(1/2) - Integral Sx*Cy - Sy*Cx dx,"
+      },
+      {
+        "name": "formula[5]",
+        "value": "(2a) Sy =             Integral Cy*Dx + Cx*Dy dy,"
+      },
+      {
+        "name": "formula[6]",
+        "value": "(2b) Cy = sqrt(1/2) - Integral Sy*Dx + Sx*Dy dy,"
+      },
+      {
+        "name": "formula[7]",
+        "value": "(2c) Dy = sqrt(1/2) - Integral Sy*Cx - Sx*Cy dy."
+      },
+      {
+        "name": "formula[8]",
+        "value": "IDENTITIES."
+      },
+      {
+        "name": "formula[9]",
+        "value": "(3a) Dx^2 + Cx^2 + Sx^2 = 1."
+      },
+      {
+        "name": "formula[10]",
+        "value": "(3b) Dy^2 + Cy^2 + Sy^2 = 1."
+      },
+      {
+        "name": "formula[11]",
+        "value": "(4a) Dx*(d/dx Dx) + Cx*(d/dx Cx) + Sx*(d/dx Sx) = 0."
+      },
+      {
+        "name": "formula[12]",
+        "value": "(4b) Dy*(d/dy Dy) + Cy*(d/dy Cy) + Sy*(d/dy Sy) = 0."
+      },
+      {
+        "name": "formula[13]",
+        "value": "(4c) Dy*(d/dx Dx) - Cy*(d/dx Cx) - Sy*(d/dx Sx) = 0."
+      },
+      {
+        "name": "formula[14]",
+        "value": "(4d) Dx*(d/dy Dy) - Cx*(d/dy Cy) - Sx*(d/dy Sy) = 0."
+      },
+      {
+        "name": "formula[15]",
+        "value": "(5a) (Dx*Dy - Cx*Cy - Sx*Sy)^2 + (d/dx Dx)^2 + (d/dx Cx)^2 + (d/dx Sx)^2 = 1."
+      },
+      {
+        "name": "formula[16]",
+        "value": "(5b) (Dx*Dy - Cx*Cy - Sx*Sy)^2 + (d/dy Dy)^2 + (d/dy Cy)^2 + (d/dy Sy)^2 = 1."
+      },
+      {
+        "name": "formula[17]",
+        "value": "RELATED FUNCTIONS."
+      },
+      {
+        "name": "formula[18]",
+        "value": "(6a) SS(x*y) = Dx*Dy - Cx*Cy - Sx*Sy."
+      },
+      {
+        "name": "formula[19]",
+        "value": "(6b) d/dx SS(x*y) = Dx*(d/dx Dy) - Cx*(d/dx Cy) - Sx*(d/dx Sy)."
+      },
+      {
+        "name": "formula[20]",
+        "value": "(6c) d/dy SS(x*y) = Dy*(d/dy Dx) - Cy*(d/dy Cx) - Sy*(d/dy Sx)."
+      },
+      {
+        "name": "formula[21]",
+        "value": "(7a) CC(x*y)^2 = (Cx*Dy + Cy*Dx)^2 + (Sx*Dy + Sy*Dx)^2 + (Sx*Cy - Sy*Cx)^2."
+      },
+      {
+        "name": "formula[22]",
+        "value": "(7b) CC(x*y)^2 = (d/dx Dx)^2 + (d/dx Cx)^2 + (d/dx Sx)^2."
+      },
+      {
+        "name": "formula[23]",
+        "value": "(7c) CC(x*y)^2 = (d/dy Dy)^2 + (d/dy Cy)^2 + (d/dy Sy)^2."
+      },
+      {
+        "name": "formula[24]",
+        "value": "In the above, CC(x) and SS(x) are the e.g.f.s of A326551 and A326552 defined by"
+      },
+      {
+        "name": "formula[25]",
+        "value": "(8a) CC(x*y)^2 + SS(x*y)^2 = 1,"
+      },
+      {
+        "name": "formula[26]",
+        "value": "(8b) SS(x*y) =     Integral CC(x*y) * (Integral CC(x*y) dy) dx,"
+      },
+      {
+        "name": "formula[27]",
+        "value": "(8c) CC(x*y) = 1 - Integral SS(x*y) * (Integral CC(x*y) dy) dx,"
+      },
+      {
+        "name": "formula[28]",
+        "value": "(8d) SS(x*y) = sin( Integral Integral CC(x*y) dx dy ),"
+      },
+      {
+        "name": "formula[29]",
+        "value": "(8e) CC(x*y) = cos( Integral Integral CC(x*y) dx dy )."
+      },
+      {
+        "name": "formula[30]",
+        "value": "DERIVATIVES."
+      },
+      {
+        "name": "formula[31]",
+        "value": "(9a) d/dx Sx =  Cx*Dy + Cy*Dx."
+      }
+    ],
+    "sequence_terms": [
+      1,
+      -1,
+      -1,
+      1,
+      -3,
+      1,
+      -1,
+      15,
+      15,
+      -1,
+      1,
+      -35,
+      145,
+      -35,
+      1,
+      -1,
+      63,
+      -1505,
+      -1505,
+      63,
+      -1,
+      1,
+      -99,
+      5985,
+      -30387,
+      5985,
+      -99,
+      1,
+      -1,
+      143,
+      -16401,
+      539679,
+      539679,
+      -16401,
+      143,
+      -1,
+      1,
+      -195,
+      36465,
+      -3275811,
+      18679617,
+      -3275811,
+      36465,
+      -195,
+      1,
+      -1,
+      255,
+      -70785,
+      12723711,
+      -506849409,
+      -506849409,
+      12723711,
+      -70785,
+      255,
+      -1
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A326800",
+        "label": "A326800"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A326800"
+    },
+    "retrieved_at": "2026-09-03T08:20:18.881810+00:00",
+    "source_revision": "20",
+    "content_hash": "df5500a1feceab419a5a8023e082e43a783260502a037a6dc6782e2678d10bd9",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A162011",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A162011",
+    "title": "A sequence related to the recurrence relations of the right hand columns of the EG1 triangle A162005.",
+    "description": "The recurrence relation RR(n) = 0 of the n-th right hand column can be found with RR(n) = expand( product((1-(2*k-1)^2*z)^(n-k+1),k=1..n),z) = 0 and replacing z^p by a(n-p).",
+    "subject_tags": [
+      "easy",
+      "sign",
+      "tabf"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "RR(n) = expand( product((1-(2*k-1)^2*z)^(n-k+1),k=1..n),z) with n = 1, 2, 3, .. . The coefficients of these polynomials lead to the sequence given above."
+      }
+    ],
+    "sequence_terms": [
+      1,
+      -1,
+      1,
+      -11,
+      19,
+      -9,
+      1,
+      -46,
+      663,
+      -3748,
+      7711,
+      -6606,
+      2025,
+      1,
+      -130,
+      6501,
+      -163160,
+      2236466,
+      -17123340,
+      71497186,
+      -154127320,
+      174334221,
+      -98986050,
+      22325625,
+      1,
+      -295,
+      36729,
+      -2549775,
+      109746165,
+      -3080128275,
+      57713313405,
+      -727045264875
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A162011",
+        "label": "A162011"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A162011"
+    },
+    "retrieved_at": "2026-09-03T08:20:20.906810+00:00",
+    "source_revision": "4",
+    "content_hash": "c2b8f9658ff24553191e4cff6d28a69e9cd7cfc4c70c0ff4db8c716afeee7de8",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A090805",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A090805",
+    "title": "A simple recurrence with one error.",
+    "description": "I included this in the OEIS only because was published on a web page. The explanation is my own - perhaps the original proposer had a different explanation.",
+    "subject_tags": [
+      "nonn",
+      "easy",
+      "dumb"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "a(0) = 1; a(n) = n*(a(n-1) + 1) but make an error if n = 4."
+      },
+      {
+        "name": "formula[1]",
+        "value": "Hans Havermann points out that the first 7 terms could also be produced by the recurrence f[x] = f[x - 1]*(x - 1) + GCD[3*f[x - 1], (x - 1)] with f[1] = 1. (This gives the continuation 1, 2, 6, 21, 85, 430, 2586, 18103, 144825, 1303434, 13034342, ...) But given the nature of the other problems on this quiz, I think my explanation is more likely."
+      }
+    ],
+    "sequence_terms": [
+      1,
+      2,
+      6,
+      21,
+      85,
+      430,
+      2586,
+      18109,
+      144880,
+      1303929,
+      13039300,
+      143432311,
+      1721187744,
+      22375440685,
+      313256169604,
+      4698842544075,
+      75181480705216,
+      1278085171988689,
+      23005533095796420,
+      437105128820131999,
+      8742102576402640000,
+      183584154104455440021,
+      4038851390298019680484
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A090805",
+        "label": "A090805"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A090805"
+    },
+    "retrieved_at": "2026-09-03T08:20:24.910696+00:00",
+    "source_revision": "20",
+    "content_hash": "2fb33d103e4b5f0aa5141c97db6ac9983f439b29a260971f884924f992766341",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A000111",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A000111",
+    "title": "Euler or up/down numbers: e.g.f. sec(x) + tan(x). Also for n >= 2, half the number of alternating permutations on n letters (A001250).",
+    "description": "Number of linear extensions of the \"zig-zag\" poset. See ch. 3, prob. 23 of Stanley. - _Mitch Harris_, Dec 27 2005",
+    "subject_tags": [
+      "nonn",
+      "core",
+      "eigen",
+      "nice",
+      "easy",
+      "changed"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "E.g.f.: (1+sin(x))/cos(x) = tan(x) + sec(x)."
+      },
+      {
+        "name": "formula[1]",
+        "value": "E.g.f. for a(n+1) is 1/(cos(x/2) - sin(x/2))^2 = 1/(1-sin(x)) = d/dx(sec(x) + tan(x))."
+      },
+      {
+        "name": "formula[2]",
+        "value": "E.g.f. A(x) = -log(1-sin(x)), for a(n+1). - _Vladimir Kruchinin_, Aug 09 2010"
+      },
+      {
+        "name": "formula[3]",
+        "value": "O.g.f.: A(x) = 1+x/(1-x-x^2/(1-2*x-3*x^2/(1-3*x-6*x^2/(1-4*x-10*x^2/(1-... -n*x-(n*(n+1)/2)*x^2/(1- ...)))))) (continued fraction). - _Paul D. Hanna_, Jan 17 2006"
+      },
+      {
+        "name": "formula[4]",
+        "value": "E.g.f. A(x) = y satisfies 2y' = 1 + y^2. - _Michael Somos_, Feb 03 2004"
+      },
+      {
+        "name": "formula[5]",
+        "value": "a(n) = P_n(0) + Q_n(0) (see A155100 and A104035), defining Q_{-1} = 0. Cf. A156142."
+      },
+      {
+        "name": "formula[6]",
+        "value": "2*a(n+1) = Sum_{k=0..n} binomial(n, k)*a(k)*a(n-k)."
+      },
+      {
+        "name": "formula[7]",
+        "value": "Asymptotics: a(n) ~ 2^(n+2)*n!/Pi^(n+1). For a proof, see for example Flajolet and Sedgewick."
+      },
+      {
+        "name": "formula[8]",
+        "value": "a(n) = (n-1)*a(n-1) - Sum_{i=2..n-2} (i-1)*E(n-2, n-1-i), where E are the Entringer numbers A008281. - _Jon Perry_, Jun 09 2003"
+      },
+      {
+        "name": "formula[9]",
+        "value": "a(2*k) = (-1)^k euler(2k) and a(2k-1) = (-1)^(k-1)2^(2k)(2^(2k)-1) Bernoulli(2k)/(2k). - C. Ronaldo (aga_new_ac(AT)hotmail.com), Jan 17 2005"
+      },
+      {
+        "name": "formula[10]",
+        "value": "|a(n+1) - 2*a(n)| = A000708(n). - _Philippe Del\u00e9ham_, Jan 13 2007"
+      },
+      {
+        "name": "formula[11]",
+        "value": "a(n) = 2^n|E(n,1/2) + E(n,1)| where E(n,x) are the Euler polynomials. - _Peter Luschny_, Jan 25 2009"
+      },
+      {
+        "name": "formula[12]",
+        "value": "a(n) = 2^(n+2)*n!*S(n+1)/(Pi)^(n+1), where S(n) = Sum_{k = -inf..inf} 1/(4k+1)^n (see the Elkies reference). - _Emeric Deutsch_, Aug 17 2009"
+      },
+      {
+        "name": "formula[13]",
+        "value": "a(n) = i^(n+1) Sum_{k=1..n+1} Sum_{j=0..k} binomial(k,j)(-1)^j (k-2j)^(n+1) (2i)^(-k) k^{-1}. - Ross Tang (ph.tchaa(AT)gmail.com), Jul 28 2010"
+      },
+      {
+        "name": "formula[14]",
+        "value": "a(n) = sum((if evenp(n+k) then (-1)^((n+k)/2)*sum(j!*Stirling2(n,j)*2^(1-j)*(-1)^(n+j-k)*binomial(j-1,k-1),j,k,n) else 0),k,1,n), n>0. - _Vladimir Kruchinin_, Aug 19 2010"
+      },
+      {
+        "name": "formula[15]",
+        "value": "If n==1(mod 4) is prime, then a(n)==1(mod n); if n==3(mod 4) is prime, then a(n)==-1(mod n). - _Vladimir Shevelev_, Aug 31 2010"
+      },
+      {
+        "name": "formula[16]",
+        "value": "For m>=0, a(2^m)==1(mod 2^m); If p is prime, then a(2*p)==1(mod 2*p). - _Vladimir Shevelev_, Sep 03 2010"
+      },
+      {
+        "name": "formula[17]",
+        "value": "From _Peter Bala_, Jan 26 2011: (Start)"
+      },
+      {
+        "name": "formula[18]",
+        "value": "a(n) = A(n,i)/(1+i)^(n-1), where i = sqrt(-1) and {A(n,x)}n>=1 = [1,1+x,1+4*x+x^2,1+11*x+11*x^2+x^3,...] denotes the sequence of Eulerian polynomials."
+      },
+      {
+        "name": "formula[19]",
+        "value": "Equivalently, a(n) = i^(n+1)*Sum_{k=1..n} (-1)^k*k!*Stirling2(n,k) * ((1+i)/2)^(k-1) = i^(n+1)*Sum_{k = 1..n} (-1)^k*((1+i)/2)^(k-1)* Sum_{j = 0..k} (-1)^(k-j)*binomial(k,j)*j^n."
+      },
+      {
+        "name": "formula[20]",
+        "value": "This explicit formula for a(n) can be used to obtain congruence results. For example, for odd prime p, a(p) = (-1)^((p-1)/2) (mod p), as noted by _Vladimir Shevelev_ above."
+      },
+      {
+        "name": "formula[21]",
+        "value": "For the corresponding type B results see A001586. For the corresponding results for plane increasing 0-1-2 trees see A080635."
+      },
+      {
+        "name": "formula[22]",
+        "value": "For generalized Eulerian, Stirling and Bernoulli numbers associated with the zigzag numbers see A145876, A147315 and A185424, respectively. For a recursive triangle to calculate a(n) see A185414."
+      },
+      {
+        "name": "formula[23]",
+        "value": "(End)"
+      },
+      {
+        "name": "formula[24]",
+        "value": "a(n) = I^(n+1)*2*Li_{-n}(-I) for n > 0. Li_{s}(z) is the polylogarithm. - _Peter Luschny_, Jul 29 2011"
+      },
+      {
+        "name": "formula[25]",
+        "value": "a(n) = 2*Sum_{m=0..(n-2)/2} 4^m*(Sum_{i=m..(n-1)/2} (i-(n-1)/2)^(n-1)*binomial(n-2*m-1,i-m)*(-1)^(n-i-1)), n > 1, a(0)=1, a(1)=1. - _Vladimir Kruchinin_, Aug 09 2011"
+      },
+      {
+        "name": "formula[26]",
+        "value": "a(n) = D^(n-1)(1/(1-x)) evaluated at x = 0, where D is the operator sqrt(1-x^2)*d/dx. Cf. A006154. a(n) equals the alternating sum of the nonzero elements of row n-1 of A196776. This leads to a combinatorial interpretation for a(n); for example, a(4*n+2) gives the number of ordered set partitions of 4*n+1 into k odd-sized blocks, k = 1 (mod 4), minus the number of ordered set partitions of 4*n+1 into k odd-sized blocks, k = 3 (mod 4). Cf A002017. - _Peter Bala_, Dec 06 2011"
+      },
+      {
+        "name": "formula[27]",
+        "value": "From _Sergei N. Gladkovskii_, Nov 14 2011 - Dec 23 2013: (Start)"
+      },
+      {
+        "name": "formula[28]",
+        "value": "Continued fractions:"
+      },
+      {
+        "name": "formula[29]",
+        "value": "E.g.f.: tan(x) + sec(x) = 1 + x/U(0); U(k) = 4k+1-x/(2-x/(4k+3+x/(2+x/U(k+1))))."
+      },
+      {
+        "name": "formula[30]",
+        "value": "E.g.f.: for a(n+1) is E(x) = 1/(1-sin(x)) = 1 + x/(1 - x + x^2/G(0)); G(k) = (2*k+2)*(2*k+3)-x^2+(2*k+2)*(2*k+3)*x^2/G(k+1)."
+      },
+      {
+        "name": "formula[31]",
+        "value": "E.g.f.: for a(n+1) is E(x) = 1/(1-sin(x)) = 1/(1 - x/(1 + x^2/G(0))) ; G(k) = 8*k+6-x^2/(1 + (2*k+2)*(2*k+3)/G(k+1))."
+      }
+    ],
+    "sequence_terms": [
+      1,
+      1,
+      1,
+      2,
+      5,
+      16,
+      61,
+      272,
+      1385,
+      7936,
+      50521,
+      353792,
+      2702765,
+      22368256,
+      199360981,
+      1903757312,
+      19391512145,
+      209865342976,
+      2404879675441,
+      29088885112832,
+      370371188237525,
+      4951498053124096,
+      69348874393137901,
+      1015423886506852352,
+      15514534163557086905,
+      246921480190207983616,
+      4087072509293123892361
+    ],
+    "recurrence_fields": [
+      {
+        "name": "formula[8]",
+        "value": "a(n) = (n-1)*a(n-1) - Sum_{i=2..n-2} (i-1)*E(n-2, n-1-i), where E are the Entringer numbers A008281. - _Jon Perry_, Jun 09 2003"
+      }
+    ],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A000111",
+        "label": "A000111"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A000111"
+    },
+    "retrieved_at": "2026-09-03T08:20:27.102185+00:00",
+    "source_revision": "799",
+    "content_hash": "403ddd6777b42beb415ce9359624d5fd4d0bb3e0cd22ec86836c70822dc9d609",
+    "snapshot_path": ""
+  },
+  {
+    "schema_version": "1.0",
+    "math_record_id": "oeis.A001164",
+    "provider_id": "oeis",
+    "record_type": "SEQUENCE",
+    "canonical_locator": "https://oeis.org/A001164",
+    "title": "Stirling's formula: denominators of asymptotic series for Gamma function.",
+    "description": "",
+    "subject_tags": [
+      "nonn",
+      "frac",
+      "nice"
+    ],
+    "formula_fields": [
+      {
+        "name": "formula[0]",
+        "value": "The coefficients c_k have g.f. 1 + Sum_{k >= 1} c_k/z^k = exp( Sum_{k >= 1} B_{2k}/(2k(2k-1)z^(2k-1)) )."
+      },
+      {
+        "name": "formula[1]",
+        "value": "Numerators/denominators: A001163(n)/A001164(n) = (6*n+1)!!/(4^n*(2*n)!) * Sum_{i=0..2*n} Sum_{j=0..i} Sum_{k=0..j} (-1)^k*2^i*k^(2*n+i+j)*C(2*n,i)* C(i,j)*C(j,k)/((2*n+2*i+1)*(2*n+i+j)!), assuming 0^0 = 1 (when n = 0), n!! = A006882(n), C(n,k) = A007318(n,k) are binomial coefficients. - _Vladimir Reshetnikov_, Nov 04 2015"
+      },
+      {
+        "name": "formula[2]",
+        "value": "a(n) = denominator(h(2*n)*doublefactorial(2*n-1)) where h(k) = (h(k-1)/k - Sum_{j=1..k-1} h(k-j)*h(j)/(j+1))/(1+1/(k+1)) and h(0)=1. - _Peter Luschny_, Nov 05 2015"
+      },
+      {
+        "name": "formula[3]",
+        "value": "Let B_n be the Bernoulli number, and define the sequence {c_n} by the recurrence"
+      },
+      {
+        "name": "formula[4]",
+        "value": "c_0 = 1, c_n = (1/n) * Sum_{k=0..n-1} B_{n-k+1}*c_k/(n-k+1) for n > 0. Then a(n) is the denominator of c_n. - _Seiichi Manyama_, Sep 01 2018"
+      }
+    ],
+    "sequence_terms": [
+      1,
+      12,
+      288,
+      51840,
+      2488320,
+      209018880,
+      75246796800,
+      902961561600,
+      86684309913600,
+      514904800886784000,
+      86504006548979712000,
+      13494625021640835072000,
+      9716130015581401251840000,
+      116593560186976815022080000,
+      2798245444487443560529920000,
+      299692087104605205332754432000000,
+      57540880724084199423888850944000000
+    ],
+    "recurrence_fields": [],
+    "variable_metadata": {
+      "n": "nonnegative integer"
+    },
+    "source_refs": [
+      {
+        "locator": "https://oeis.org/A001164",
+        "label": "A001164"
+      }
+    ],
+    "related_record_ids": [],
+    "authority_role": "AUTHORITATIVE_SEQUENCE_DATABASE",
+    "license": {
+      "license_name": "OEIS terms; attribution required",
+      "redistribution": "bounded metadata snapshot"
+    },
+    "attribution": {
+      "required": true,
+      "text": "OEIS A001164"
+    },
+    "retrieved_at": "2026-09-03T08:20:29.035262+00:00",
+    "source_revision": "94",
+    "content_hash": "42189ff4381ea7c013331dcc29f857653477e182fe16e04105accb804122b3c0",
+    "snapshot_path": ""
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "no_eval": true,
+  "no_external_functions": true,
+  "max_delay": 16
+}

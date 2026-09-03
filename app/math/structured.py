@@ -140,8 +140,10 @@ class OEISProvider(StructuredMathProvider):
                 status="CONJECTURAL"
             else: status="EXTRACTED"
             # A formula field can contain prose, but is still provenance-qualified; parser decides later.
+            compact=re.sub(r"\s+","",raw.split("._")[0])
+            structural_recurrence=bool(re.match(r"^([A-Za-z]\w*)\(n\)=.*\1\(n[-+]\d+\)",compact))
             claims.append(StructuredClaimRecord(structured_claim_id=_id("structured", record.math_record_id + field["name"] + raw), math_record_id=record.math_record_id,
-                claim_kind="RECURRENCE" if field["name"] in recurrence_ids else "CLOSED_FORM", raw_formula=raw, raw_context=record.title, formula_field_name=field["name"],
+                claim_kind="RECURRENCE" if field["name"] in recurrence_ids or structural_recurrence else "CLOSED_FORM", raw_formula=raw, raw_context=record.title, formula_field_name=field["name"],
                 variable_bindings=record.variable_metadata, provenance={"provider": record.provider_id, "locator": record.canonical_locator, "revision": record.source_revision or "", "field": "formula", "field_index": field["name"]}, parse_status=status))
         return claims
 

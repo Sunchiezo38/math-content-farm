@@ -1,0 +1,92 @@
+[
+  {
+    "record_id": "oeis.A000124",
+    "raw_formula": "a(n) = a(n-1) + n. E.g.f.:(1 + x + x^2/2)*exp(x). - _Geoffrey Critzer_, Mar 10 2009",
+    "formula_core": "a(n) = a(n-1) + n. E.g.f.:(1 + x + x^2/2)*exp(x). - _Geoffrey Critzer_, Mar 10 2009",
+    "attribution_context_suffix": "",
+    "recurrence_like": true,
+    "closed_form_like": false,
+    "blocker": "NO_PROOFABLE_PAIR"
+  },
+  {
+    "record_id": "oeis.A000124",
+    "raw_formula": "a(n) = 2*a(n-1) - a(n-2) + 1. - _Eric Werley_, Jun 27 2011",
+    "formula_core": "a(n) = 2*a(n-1) - a(n-2) + 1. - _Eric Werley_, Jun 27 2011",
+    "attribution_context_suffix": "",
+    "recurrence_like": true,
+    "closed_form_like": false,
+    "blocker": "NO_PROOFABLE_PAIR"
+  },
+  {
+    "record_id": "oeis.A000124",
+    "raw_formula": "a(n) = 2*a(n-1) - binomial(n-1, 2) and a(0) = 1. - _Armend Shabani_, Mar 10 2017",
+    "formula_core": "a(n) = 2*a(n-1) - binomial(n-1, 2) and a(0) = 1. - _Armend Shabani_, Mar 10 2017",
+    "attribution_context_suffix": "",
+    "recurrence_like": true,
+    "closed_form_like": false,
+    "blocker": "NO_PROOFABLE_PAIR"
+  },
+  {
+    "record_id": "oeis.A000142",
+    "raw_formula": "a(n) = (n-1)*(a(n-1) + a(n-2)), n >= 2. - Matthew J. White, Feb 21 2006",
+    "formula_core": "a(n) = (n-1)*(a(n-1) + a(n-2)), n >= 2. - Matthew J. White, Feb 21 2006",
+    "attribution_context_suffix": "",
+    "recurrence_like": true,
+    "closed_form_like": false,
+    "blocker": "NO_PROOFABLE_PAIR"
+  },
+  {
+    "record_id": "oeis.A000142",
+    "raw_formula": "a(n) = a(n-1)^2/a(n-2) + a(n-1), n >= 2. - _Jaume Oliver Lafont_, Sep 21 2009",
+    "formula_core": "a(n) = a(n-1)^2/a(n-2) + a(n-1), n >= 2. - _Jaume Oliver Lafont_, Sep 21 2009",
+    "attribution_context_suffix": "",
+    "recurrence_like": true,
+    "closed_form_like": false,
+    "blocker": "NO_PROOFABLE_PAIR"
+  },
+  {
+    "record_id": "oeis.A000142",
+    "raw_formula": "a(n) = Gamma(n+1). - _Enrique P\u0413\u00a9rez Herrero_, Sep 21 2009",
+    "formula_core": "a(n) = Gamma(n+1). - _Enrique P\u0413\u00a9rez Herrero_, Sep 21 2009",
+    "attribution_context_suffix": "",
+    "recurrence_like": true,
+    "closed_form_like": false,
+    "blocker": "NO_PROOFABLE_PAIR"
+  },
+  {
+    "record_id": "oeis.A000142",
+    "raw_formula": "a(n) = n*(2*a(n-1) - (n-1)*a(n-2)), n > 1. - _Gary Detlefs_, Sep 16 2010",
+    "formula_core": "a(n) = n*(2*a(n-1) - (n-1)*a(n-2)), n > 1. - _Gary Detlefs_, Sep 16 2010",
+    "attribution_context_suffix": "",
+    "recurrence_like": true,
+    "closed_form_like": false,
+    "blocker": "NO_PROOFABLE_PAIR"
+  },
+  {
+    "record_id": "oeis.A001333",
+    "raw_formula": "a(n) = 2a(n-1) + a(n-2);",
+    "formula_core": "a(n) = 2a(n-1) + a(n-2);",
+    "attribution_context_suffix": "",
+    "recurrence_like": true,
+    "closed_form_like": false,
+    "blocker": "NO_PROOFABLE_PAIR"
+  },
+  {
+    "record_id": "oeis.A001333",
+    "raw_formula": "a(n) = a(n-1) + A052542(n-1), n>1. a(n)/A052542(n) converges to sqrt(1/2). - Mario Catalani (mario.catalani(AT)unito.it), Apr 29 2003",
+    "formula_core": "a(n) = a(n-1) + A052542(n-1), n>1. a(n)/A052542(n) converges to sqrt(1/2). - Mario Catalani (mario.catalani(AT)unito.it), Apr 29 2003",
+    "attribution_context_suffix": "",
+    "recurrence_like": true,
+    "closed_form_like": false,
+    "blocker": "NO_PROOFABLE_PAIR"
+  },
+  {
+    "record_id": "oeis.A110315",
+    "raw_formula": "a(n) = 3a(n-2)-3a(n-4)+a(n-6).",
+    "formula_core": "a(n) = 3a(n-2)-3a(n-4)+a(n-6)",
+    "attribution_context_suffix": "",
+    "recurrence_like": true,
+    "closed_form_like": false,
+    "blocker": ""
+  }
+]
