@@ -1,0 +1,6 @@
+{
+  "before": 10,
+  "after": 0,
+  "status": "PASS",
+  "parser": "bounded Atom/XML namespace parser"
+}

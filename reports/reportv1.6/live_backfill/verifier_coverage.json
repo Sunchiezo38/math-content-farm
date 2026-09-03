@@ -1,0 +1,20 @@
+{
+  "live_research_packets": 59,
+  "central_claims": 59,
+  "normalized": 0,
+  "exact_verified": 0,
+  "specialized_verified": 0,
+  "numeric_only": 0,
+  "ambiguous": 59,
+  "unsupported_syntax": 59,
+  "needs_verifier": 0,
+  "contradicted": 0,
+  "by_category": {
+    "SIMPLE_EXACT_IDENTITY": 7,
+    "UNSUPPORTED_OR_AMBIGUOUS": 42,
+    "GEOMETRIC_RELATION": 4,
+    "ALREADY_VERIFIABLE_PATTERN": 1,
+    "LINEAR_ALGEBRA": 1,
+    "LIMIT_OR_CALCULUS": 4
+  }
+}

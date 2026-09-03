@@ -1,0 +1,474 @@
+[
+  {
+    "phenomenon_id": "phenomenon.live.a9ff9f5da0ba1ad5",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.bc17f99d46cb9f08",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.da8ac2b56664b4a7",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.4265f23547bcdc40",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.289c655ec3d708ad",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.b3e3a5ef9ca6b6d5",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.170edd4761c33a9a",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.9e6b876ff7ca40bc",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.7a761f49a9bf7a72",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.ed2f08b6af8397af",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.ba9a2c72b04fbf3e",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.50e769ee40d05dcb",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.97b78ce8fabc24b2",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.bc1621bdc5446413",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.2b0b81e34c067da3",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.d65f03c3063a663c",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.b92addde122af4b6",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.1bcce8cf46ff3643",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.02503c7a161c24b7",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.8c38283ea5d00db1",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.9aaef38561d5fc1e",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.5ae5dfc126656cad",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.384495ee87d51f6f",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.d82f2d327cebe432",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.a03d93a1793ac0ef",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.7f06a4c401a4b5f3",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.ee827ffa2c8942bf",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.acf4e1596062301e",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.0b41af1899c138ee",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.580cc7d1da5ee877",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.d4a0d90d8feb0d66",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.63c98f72df0fd08a",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.4944cf845f7dca16",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.5c533289505d0df7",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.01b9793b347786fb",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.a6b248b49dd97529",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.a4e0480121ee6ef6",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.692966039624d749",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.754ceccae1394c87",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.c62756f849cec469",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.5764dca4077a3000",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.f89856dd02e5b5d8",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.27e11845aad3d60b",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.6a3b5579035a9597",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.fd68f1083e99bf6b",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.65fbe4375a12d033",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.198c866114c9ba88",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.cbe93afbe1b6b122",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.0924bb952af528fa",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.542b28d469d31bad",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.d2c47db3c399af46",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.a84726c882d89807",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.3f5b0e51db847775",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.81eb3f1cc1f32cb1",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.c854a5a23225ba9a",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.10bc8a7577849722",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.e9ca6f4807459543",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.d5fab33306d231c8",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "phenomenon_id": "phenomenon.live.cab0988010c8799b",
+    "decision": "PLAN_ONLY",
+    "render_path": null,
+    "missing_capabilities": [],
+    "reason": "blocking verifier unavailable",
+    "verification_status": "NEEDS_NORMALIZATION"
+  }
+]

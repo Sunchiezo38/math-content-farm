@@ -1,0 +1,6 @@
+app/cli/__init__.py
+app/idea_miner/http.py
+app/idea_miner/providers.py
+app/math/backfill.py
+app/math/bridge.py
+tests/test_math_verification_bridge_v1.py

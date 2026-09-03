@@ -1,0 +1,25 @@
+{
+  "excluded_fields": [
+    "retrieved_at",
+    "network_metrics"
+  ],
+  "live_hashes": {
+    "director/capability_decisions.json": "1a0b1edd0980e7d28e95edebca6d8aa98ed614b4052ee46e88aac33b2c2f86f0",
+    "director/concept_candidates.json": "e52b82da3d8e7c353943b94f5f578b40eddcc90e483a2330f155816b28e2fa2d",
+    "director/rankings.json": "0b81b36782a819106bd214f814981df1dfeea1be344edfdee9158cc464c8333f",
+    "facts/fact_candidates.json": "39705cf3e82c4ae54d9e9657c96da9c4324540b83c16e5dd51bd1fd675fd1a4b",
+    "facts/grounding_qa.json": "3530ef7c456144a2eb3850a5eb015bceceebfb3816f223d77b268bbad5941148",
+    "phenomena/candidates.json": "1c54ef2b9c49c8a6ce617648491de054f69d1dfae82b8ddf8adf7b322e2c39ef",
+    "research/research_packets.json": "5784ea65a765e12d75f2ffb36b39b986733b08460ff4f846161eb9ca8ebe9835"
+  },
+  "replay_hashes": {
+    "director/capability_decisions.json": "1a0b1edd0980e7d28e95edebca6d8aa98ed614b4052ee46e88aac33b2c2f86f0",
+    "director/concept_candidates.json": "e52b82da3d8e7c353943b94f5f578b40eddcc90e483a2330f155816b28e2fa2d",
+    "director/rankings.json": "0b81b36782a819106bd214f814981df1dfeea1be344edfdee9158cc464c8333f",
+    "facts/fact_candidates.json": "39705cf3e82c4ae54d9e9657c96da9c4324540b83c16e5dd51bd1fd675fd1a4b",
+    "facts/grounding_qa.json": "3530ef7c456144a2eb3850a5eb015bceceebfb3816f223d77b268bbad5941148",
+    "phenomena/candidates.json": "1c54ef2b9c49c8a6ce617648491de054f69d1dfae82b8ddf8adf7b322e2c39ef",
+    "research/research_packets.json": "5784ea65a765e12d75f2ffb36b39b986733b08460ff4f846161eb9ca8ebe9835"
+  },
+  "status": "PASS"
+}

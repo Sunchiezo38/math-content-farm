@@ -1,0 +1,1890 @@
+[
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.670f3d12d1c84814.0",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.670f3d12d1c84814.0"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.670f3d12d1c84814.0"
+    ],
+    "raw_claim": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base ",
+    "normalized_claim_id": "normalized.b1f9f83ebbec0fb9",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.767c9a08abd3e4ba.1",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.767c9a08abd3e4ba.1"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.767c9a08abd3e4ba.1"
+    ],
+    "raw_claim": "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics",
+    "normalized_claim_id": "normalized.88803c0ca1a5e776",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.b634a67c5876bd94.2",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.b634a67c5876bd94.2"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.b634a67c5876bd94.2"
+    ],
+    "raw_claim": "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis",
+    "normalized_claim_id": "normalized.145b8d64619d1ccf",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.7b345c2b743082f3.3",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.7b345c2b743082f3.3"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.7b345c2b743082f3.3"
+    ],
+    "raw_claim": "Lean is a proof assistant and a functional programming language",
+    "normalized_claim_id": "normalized.0db8f344b770c37a",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.dbcc1bbdb736c351.4",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.dbcc1bbdb736c351.4"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.dbcc1bbdb736c351.4"
+    ],
+    "raw_claim": "In geometry, a mylar balloon is a surface of revolution",
+    "normalized_claim_id": "normalized.022889fd820346ac",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.f1dfe78a35a7f6ae.5",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.f1dfe78a35a7f6ae.5"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.f1dfe78a35a7f6ae.5"
+    ],
+    "raw_claim": "In mathematics, when a mathematical phenomenon runs counter to some intuition, then the phenomenon is sometimes called pathological",
+    "normalized_claim_id": "normalized.294cb70bc51c8869",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.1932e0aa7e79c835.6",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.1932e0aa7e79c835.6"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.1932e0aa7e79c835.6"
+    ],
+    "raw_claim": "This list includes well known paradoxes, grouped thematically",
+    "normalized_claim_id": "normalized.6428c5b3a397a368",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.c2e3fe476af480e5.7",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.c2e3fe476af480e5.7"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.c2e3fe476af480e5.7"
+    ],
+    "raw_claim": "Zeno's paradoxes are a series of philosophical arguments presented by the ancient Greek philosopher Zeno of Elea (c",
+    "normalized_claim_id": "normalized.909bd81d09ae099c",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.0a32f15cc2e03a1c.8",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.0a32f15cc2e03a1c.8"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.0a32f15cc2e03a1c.8"
+    ],
+    "raw_claim": "The Gale–Ryser theorem is a result in graph theory and combinatorial matrix theory, two branches of combinatorics",
+    "normalized_claim_id": "normalized.b263406ff8a3082b",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.c5eb3b9f6d75c4d6.9",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.c5eb3b9f6d75c4d6.9"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.c5eb3b9f6d75c4d6.9"
+    ],
+    "raw_claim": "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial",
+    "normalized_claim_id": "normalized.98d6048637f38447",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.e0ce3b0b1ee25fa1.10",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.e0ce3b0b1ee25fa1.10"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.e0ce3b0b1ee25fa1.10"
+    ],
+    "raw_claim": "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplic",
+    "normalized_claim_id": "normalized.b330e1da64a37e05",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.64b5d1fc22ef595b.11",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.64b5d1fc22ef595b.11"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.64b5d1fc22ef595b.11"
+    ],
+    "raw_claim": "In mathematics, specifically in category theory, F-algebras generalize the notion of algebraic structure",
+    "normalized_claim_id": "normalized.ac0f77e6e4cbea92",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.3ca73ee7828e0d1f.12",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.3ca73ee7828e0d1f.12"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.3ca73ee7828e0d1f.12"
+    ],
+    "raw_claim": "Mathematical phenomena can be understood and explored via visualization",
+    "normalized_claim_id": "normalized.291aafa9d596fc87",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.52cac2e7441308ea.13",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.52cac2e7441308ea.13"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.52cac2e7441308ea.13"
+    ],
+    "raw_claim": "List of mathematical art software",
+    "normalized_claim_id": "normalized.21c7132bcb3fb504",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.9e1b593da1cf4f96.14",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.9e1b593da1cf4f96.14"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.9e1b593da1cf4f96.14"
+    ],
+    "raw_claim": "In mathematics, a Cayley graph, also known as a Cayley color graph, Cayley diagram, group diagram, or color group, is a graph that encodes the abstract structure of a group",
+    "normalized_claim_id": "normalized.dea626f06c1d565d",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.8630d72adee5a7cd.15",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.8630d72adee5a7cd.15"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.8630d72adee5a7cd.15"
+    ],
+    "raw_claim": "In mathematics, Paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue",
+    "normalized_claim_id": "normalized.5b05200071aa6f72",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.9c9fc1a0f2046b1f.16",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.9c9fc1a0f2046b1f.16"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.9c9fc1a0f2046b1f.16"
+    ],
+    "raw_claim": "In mathematics, a proof without words (or visual proof) is an illustration of an identity or mathematical statement which can be demonstrated as self-evident by a diagram without a",
+    "normalized_claim_id": "normalized.8f721100a831349f",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.053f6dc04bc43943.17",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.053f6dc04bc43943.17"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.053f6dc04bc43943.17"
+    ],
+    "raw_claim": "The ouroboros () or uroboros () is an ancient symbol depicting a snake or dragon eating its own tail",
+    "normalized_claim_id": "normalized.5e165e65627ce727",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.6d5552af271c57ad.18",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.6d5552af271c57ad.18"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.6d5552af271c57ad.18"
+    ],
+    "raw_claim": "In mathematics, a complex number is an element of a number system that extends the real numbers with a specific element denoted i, called the imaginary unit and satisfying the equa",
+    "normalized_claim_id": "normalized.5b16e310705bf1c1",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.mediawiki.32cbc995ba76d957.19",
+        "source_type": "live",
+        "title": "fact.source.mediawiki.32cbc995ba76d957.19"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.mediawiki.32cbc995ba76d957.19"
+    ],
+    "raw_claim": "An imaginary number is the product of a real number and the imaginary unit i, which is defined by its property i2 = −1",
+    "normalized_claim_id": "normalized.138f02baf138d20a",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.504e72475d54cd13.21",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.504e72475d54cd13.21"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.504e72475d54cd13.21"
+    ],
+    "raw_claim": "What do cones have to do with quadratics? Why is $2$ special?",
+    "normalized_claim_id": "normalized.6d3d134158aa06bc",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.93bb6ef5ad619858.22",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.93bb6ef5ad619858.22"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.93bb6ef5ad619858.22"
+    ],
+    "raw_claim": "Can Euler's identity be extended to quaternions?",
+    "normalized_claim_id": "normalized.bf05378e0f4bf79f",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.82342550f6d56d91.23",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.82342550f6d56d91.23"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.82342550f6d56d91.23"
+    ],
+    "raw_claim": "A new pythagorean proof",
+    "normalized_claim_id": "normalized.0056658363efbc9b",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.b536fd731f025f2e.24",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.b536fd731f025f2e.24"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.b536fd731f025f2e.24"
+    ],
+    "raw_claim": "How many \"prime\" rectangle tilings are there?",
+    "normalized_claim_id": "normalized.dbb786d34298a05b",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.94177bfd6a7e5dd0.25",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.94177bfd6a7e5dd0.25"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.94177bfd6a7e5dd0.25"
+    ],
+    "raw_claim": "What's new in higher dimensions?",
+    "normalized_claim_id": "normalized.5ada24ca87abfdea",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.b28991a2bf424ec1.26",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.b28991a2bf424ec1.26"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.b28991a2bf424ec1.26"
+    ],
+    "raw_claim": "Mathematics for the afterlife",
+    "normalized_claim_id": "normalized.048d77a3afa4521e",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.fcf77e09011678bd.27",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.fcf77e09011678bd.27"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.fcf77e09011678bd.27"
+    ],
+    "raw_claim": "Which one result in mathematics has surprised you the most?",
+    "normalized_claim_id": "normalized.316ea314fcdf0db6",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.3b077edb8ff3d66c.28",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.3b077edb8ff3d66c.28"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.3b077edb8ff3d66c.28"
+    ],
+    "raw_claim": "How do we prove that something is unprovable?",
+    "normalized_claim_id": "normalized.d32f700cde3d0595",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29"
+    ],
+    "raw_claim": "Stirling numbers and harmonic number identities",
+    "normalized_claim_id": "normalized.cc07d59b51e324c0",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.12b1934df6b218a5.30",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.12b1934df6b218a5.30"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.12b1934df6b218a5.30"
+    ],
+    "raw_claim": "the longest loop in a $n \\times n $ square grid",
+    "normalized_claim_id": "normalized.a9f3b918e93210cc",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.69d0b00b2823da4e.31",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.69d0b00b2823da4e.31"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.69d0b00b2823da4e.31"
+    ],
+    "raw_claim": "Collection of surprising identities and equations.",
+    "normalized_claim_id": "normalized.c5fb8e699f6ed0ab",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.fd2aa66f6ea7434b.32",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.fd2aa66f6ea7434b.32"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.fd2aa66f6ea7434b.32"
+    ],
+    "raw_claim": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "normalized_claim_id": "normalized.306e1348c1e86fb4",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.7fd7633b03b22c0e.33",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.7fd7633b03b22c0e.33"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.7fd7633b03b22c0e.33"
+    ],
+    "raw_claim": "Visualizing the 4th dimension.",
+    "normalized_claim_id": "normalized.e991a36d644158d6",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.01f27f3fa0a2f197.34",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.01f27f3fa0a2f197.34"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.01f27f3fa0a2f197.34"
+    ],
+    "raw_claim": "Interesting math-facts that are visually attractive",
+    "normalized_claim_id": "normalized.58dcf63e902b091a",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.1601b073cb292a2c.35",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.1601b073cb292a2c.35"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.1601b073cb292a2c.35"
+    ],
+    "raw_claim": "Examples of patterns that eventually fail",
+    "normalized_claim_id": "normalized.2c56faf931e4b08b",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.0856c568f7d4356e.36",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.0856c568f7d4356e.36"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.0856c568f7d4356e.36"
+    ],
+    "raw_claim": "Fun but serious mathematics books to gift advanced undergraduates.",
+    "normalized_claim_id": "normalized.3e6a5563c2f019c5",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.a00e6fea75812350.37",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.a00e6fea75812350.37"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.a00e6fea75812350.37"
+    ],
+    "raw_claim": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+    "normalized_claim_id": "normalized.a940c821b9988451",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.3284e66468ba3d45.38",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.3284e66468ba3d45.38"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.3284e66468ba3d45.38"
+    ],
+    "raw_claim": "Intuition behind convex functions",
+    "normalized_claim_id": "normalized.d77f4309829b0426",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.stackexchange_math.44476109ea2afaa5.39",
+        "source_type": "live",
+        "title": "fact.source.stackexchange_math.44476109ea2afaa5.39"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.44476109ea2afaa5.39"
+    ],
+    "raw_claim": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+    "normalized_claim_id": "normalized.a174c83f2d4f7a73",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.3a0b1fa52e04520c.40",
+        "source_type": "live",
+        "title": "fact.source.crossref.3a0b1fa52e04520c.40"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.3a0b1fa52e04520c.40"
+    ],
+    "raw_claim": "Ramanujan’s “Most Beautiful Identity”",
+    "normalized_claim_id": "normalized.f1c514c44423ef3c",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.20a77a9dcdb2b1f6.41",
+        "source_type": "live",
+        "title": "fact.source.crossref.20a77a9dcdb2b1f6.41"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.20a77a9dcdb2b1f6.41"
+    ],
+    "raw_claim": "Proofs of the \"Most Beautiful Identity\"",
+    "normalized_claim_id": "normalized.c48420c7425a455f",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.635c9b06f2bfc99c.42",
+        "source_type": "live",
+        "title": "fact.source.crossref.635c9b06f2bfc99c.42"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.635c9b06f2bfc99c.42"
+    ],
+    "raw_claim": "This paper develops a forensic method for evaluating Qur'anic structure claims before they are accepted as evidence of coherence",
+    "normalized_claim_id": "normalized.c2fedd559fe3f715",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.80b3d4ec7571ae2d.43",
+        "source_type": "live",
+        "title": "fact.source.crossref.80b3d4ec7571ae2d.43"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.80b3d4ec7571ae2d.43"
+    ],
+    "raw_claim": "The study of patterns is an integral part of the study of mathematics",
+    "normalized_claim_id": "normalized.f81ab2d518b7852c",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.524c09bf32ef4bd4.44",
+        "source_type": "live",
+        "title": "fact.source.crossref.524c09bf32ef4bd4.44"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.524c09bf32ef4bd4.44"
+    ],
+    "raw_claim": "Abstract We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion",
+    "normalized_claim_id": "normalized.1375fb7d2bb1c8ff",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.ebe2b38911b737bd.45",
+        "source_type": "live",
+        "title": "fact.source.crossref.ebe2b38911b737bd.45"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.ebe2b38911b737bd.45"
+    ],
+    "raw_claim": "This chapter focuses on counterintuitive images and the mechanical arts",
+    "normalized_claim_id": "normalized.4d1a81840a90970d",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.c28b375fabde9de1.46",
+        "source_type": "live",
+        "title": "fact.source.crossref.c28b375fabde9de1.46"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.c28b375fabde9de1.46"
+    ],
+    "raw_claim": "Thomson’s Lamp gives a simple example of a paradox of infinity",
+    "normalized_claim_id": "normalized.95aaed54c417b6ef",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.48df283cd793fd21.47",
+        "source_type": "live",
+        "title": "fact.source.crossref.48df283cd793fd21.47"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.48df283cd793fd21.47"
+    ],
+    "raw_claim": "Ideas, Logic, and Paradox",
+    "normalized_claim_id": "normalized.2fbac5c9e9c99255",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.16693a7149e4e0d4.48",
+        "source_type": "live",
+        "title": "fact.source.crossref.16693a7149e4e0d4.48"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.16693a7149e4e0d4.48"
+    ],
+    "raw_claim": "A Simple Proof of the Upper Bound Theorem",
+    "normalized_claim_id": "normalized.36d60a36f58b1616",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.880b3fe37c2f2a4e.49",
+        "source_type": "live",
+        "title": "fact.source.crossref.880b3fe37c2f2a4e.49"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.880b3fe37c2f2a4e.49"
+    ],
+    "raw_claim": "A New Simple Proof of the Aztec Diamond Theorem",
+    "normalized_claim_id": "normalized.138bdd2c21642410",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.4d76bcd4b2472394.50",
+        "source_type": "live",
+        "title": "fact.source.crossref.4d76bcd4b2472394.50"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.4d76bcd4b2472394.50"
+    ],
+    "raw_claim": "A surprising isomorphism",
+    "normalized_claim_id": "normalized.6a28046736552915",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.4f48073d95e2dc7c.51",
+        "source_type": "live",
+        "title": "fact.source.crossref.4f48073d95e2dc7c.51"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.4f48073d95e2dc7c.51"
+    ],
+    "raw_claim": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+    "normalized_claim_id": "normalized.ba716c14007326df",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.8f1e18312ebea552.52",
+        "source_type": "live",
+        "title": "fact.source.crossref.8f1e18312ebea552.52"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.8f1e18312ebea552.52"
+    ],
+    "raw_claim": "Volume Visualization",
+    "normalized_claim_id": "normalized.23b50e008fbff022",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.daf89705e46cd886.53",
+        "source_type": "live",
+        "title": "fact.source.crossref.daf89705e46cd886.53"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.daf89705e46cd886.53"
+    ],
+    "raw_claim": "Visualization of Complex ODE Solutions",
+    "normalized_claim_id": "normalized.0e68cb08bf423f6b",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.281b8c0f87866da7.54",
+        "source_type": "live",
+        "title": "fact.source.crossref.281b8c0f87866da7.54"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.281b8c0f87866da7.54"
+    ],
+    "raw_claim": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades",
+    "normalized_claim_id": "normalized.84b4133e0d018d71",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.d57747d9cdd2df01.55",
+        "source_type": "live",
+        "title": "fact.source.crossref.d57747d9cdd2df01.55"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.d57747d9cdd2df01.55"
+    ],
+    "raw_claim": "Abstract We present here three graphs, which are the smallest known ones of their kind: a cubic three‐connected planar nontraceable graph, a cubic three‐connected planar graph whic",
+    "normalized_claim_id": "normalized.c687ec8c0de3137f",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.658fb09f6a35d0ff.56",
+        "source_type": "live",
+        "title": "fact.source.crossref.658fb09f6a35d0ff.56"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.658fb09f6a35d0ff.56"
+    ],
+    "raw_claim": "Intuition and Logic",
+    "normalized_claim_id": "normalized.a58d8300d319b16f",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.5576826f8fd2e82c.57",
+        "source_type": "live",
+        "title": "fact.source.crossref.5576826f8fd2e82c.57"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.5576826f8fd2e82c.57"
+    ],
+    "raw_claim": "Figure 1: PULSCAR algorithm visual intuition.",
+    "normalized_claim_id": "normalized.71fefe028a33fc9f",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.a23e6c6c1444838c.58",
+        "source_type": "live",
+        "title": "fact.source.crossref.a23e6c6c1444838c.58"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.a23e6c6c1444838c.58"
+    ],
+    "raw_claim": "Complex Numbers",
+    "normalized_claim_id": "normalized.5f35896a13488777",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  },
+  {
+    "source_documents": [
+      {
+        "accessed_or_snapshot_date": "2026-09-03",
+        "license_or_usage_note": "see source snapshot",
+        "locator": "snapshot",
+        "source_id": "fact.source.crossref.cabfcc6045c8d850.59",
+        "source_type": "live",
+        "title": "fact.source.crossref.cabfcc6045c8d850.59"
+      }
+    ],
+    "source_fact_ids": [
+      "fact.source.crossref.cabfcc6045c8d850.59"
+    ],
+    "raw_claim": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces",
+    "normalized_claim_id": "normalized.d59fb84e96a16056",
+    "normalized_ast": {
+      "lhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      },
+      "relation": "=",
+      "rhs": {
+        "type": "Symbol",
+        "name": "unsupported"
+      }
+    },
+    "assumptions": [],
+    "verifier_route": "UNSUPPORTED",
+    "verifier_evidence": [],
+    "final_status": "NEEDS_NORMALIZATION"
+  }
+]

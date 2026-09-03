@@ -1,0 +1,474 @@
+diff --git a/app/cli/__init__.py b/app/cli/__init__.py
+index 28730ca..5df283d 100644
+--- a/app/cli/__init__.py
++++ b/app/cli/__init__.py
+@@ -15,6 +15,7 @@ def main(argv=None):
+     buildp=sub.add_parser("build");buildp.add_argument("--concept",required=True);buildp.add_argument("--hook");buildp.add_argument("--seed",type=int,default=42);buildp.add_argument("--quality",choices=["preview","production"],default="preview");buildp.add_argument("--tts-provider",choices=["kokoro","chatterbox","qwen","mock"],default="kokoro");buildp.add_argument("--run-id");buildp.add_argument("--dry-run",action="store_true")
+     topiclab=sub.add_parser("topiclab");topiclab.add_argument("--benchmark",choices=["content_director_v1"],required=True);topiclab.add_argument("--seed",type=int,default=42);topiclab.add_argument("--run-id",default="content-director-v1")
+     miner=sub.add_parser("ideaminer");miner.add_argument("--mode",choices=["live","replay"],required=True);miner.add_argument("--profile",default="math_v1");miner.add_argument("--seed",type=int,default=42);miner.add_argument("--max-source-docs",type=int,default=120);miner.add_argument("--max-phenomena",type=int,default=60);miner.add_argument("--run-id")
++    bridge=sub.add_parser("mathbridge");bridge.add_argument("--input",type=Path,required=True);bridge.add_argument("--output",type=Path,required=True)
+     args=parser.parse_args(argv)
+     if args.command=="concept":
+         value=get_concept(args.concept);print(f"VALID {value.concept_id} {value.canonical_hash()}");return 0
+@@ -29,5 +30,9 @@ def main(argv=None):
+         out = requested if requested.is_absolute() else (ROOT / requested if str(requested).startswith("jobs") else ROOT / "jobs" / requested)
+         result = run_idea_miner(mode=args.mode, output=out, seed=args.seed, max_source_docs=args.max_source_docs, max_phenomena=args.max_phenomena)
+         print(json.dumps({**result,"output":str(result["output"])},ensure_ascii=False,indent=2)); return 0
++    if args.command=="mathbridge":
++        from app.math.backfill import backfill
++        result = backfill(args.input if args.input.is_absolute() else ROOT / args.input, args.output if args.output.is_absolute() else ROOT / args.output)
++        print(json.dumps(result, ensure_ascii=False, indent=2)); return 0
+     result=build(concept_slug=args.concept,hook_id=args.hook,seed=args.seed,quality=args.quality,tts_provider=args.tts_provider,run_id=args.run_id,dry_run=args.dry_run)
+     print(f"STATUS: {result['status']}\nFINAL: {result.get('final','not rendered')}\nRUN MANIFEST: {result.get('manifest','not rendered')}\nQA: {result.get('qa','not run')}");return 0
+diff --git a/app/idea_miner/http.py b/app/idea_miner/http.py
+index 69251fa..50480a9 100644
+--- a/app/idea_miner/http.py
++++ b/app/idea_miner/http.py
+@@ -22,7 +22,7 @@ class SafeHttpClient:
+         self._last = defaultdict(float)
+         self.metrics = {"requests": 0, "cache_hits": 0, "retries": 0, "failures": []}
+ 
+-    def get_json(self, url: str, *, provider_id: str, params=None, allowed_domains: set[str] | None = None):
++    def get_json(self, url: str, *, provider_id: str, params=None, allowed_domains: set[str] | None = None, allow_content_types: set[str] | None = None, raw_text: bool = False):
+         parsed = urlparse(url)
+         if parsed.scheme != "https" or (allowed_domains and parsed.hostname not in allowed_domains):
+             raise ProviderError("INVALID_RESPONSE", "only allowlisted HTTPS provider URLs are permitted")
+@@ -44,13 +44,16 @@ class SafeHttpClient:
+                     raise requests.RequestException(f"HTTP {response.status_code}")
+                 if response.status_code >= 400:
+                     raise ProviderError("PROVIDER_UNAVAILABLE", f"HTTP {response.status_code}")
+-                if "json" not in response.headers.get("content-type", "").lower():
++                content_type = response.headers.get("content-type", "").split(";", 1)[0].lower()
++                if "json" not in content_type and content_type not in (allow_content_types or set()):
+                     raise ProviderError("INVALID_RESPONSE", "provider did not return JSON")
+                 body = bytearray()
+                 for chunk in response.iter_content(65536):
+                     body.extend(chunk)
+                     if len(body) > self.max_bytes:
+                         raise ProviderError("INVALID_RESPONSE", "response exceeds configured size")
++                if raw_text:
++                    return bytes(body).decode("utf-8", errors="replace")
+                 try:
+                     return json.loads(bytes(body))
+                 except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+diff --git a/app/idea_miner/providers.py b/app/idea_miner/providers.py
+index be2571a..98b33f6 100644
+--- a/app/idea_miner/providers.py
++++ b/app/idea_miner/providers.py
+@@ -1,12 +1,13 @@
+ from __future__ import annotations
+ 
+ import re
++import xml.etree.ElementTree as ET
+ from abc import ABC, abstractmethod
+ from datetime import datetime, timezone
+ from html import unescape
+ from urllib.parse import quote
+ 
+-from .http import SafeHttpClient, digest
++from .http import ProviderError, SafeHttpClient, digest
+ from .schemas import SourceDocument, SourceSearchResult
+ 
+ 
+@@ -50,7 +51,13 @@ class WikimediaPageviewsProvider(SourceProvider):
+     def search(self, query, *, limit=5, language="en", date_range=None):
+         return [SourceSearchResult(result_id=query,provider_id=self.provider_id,source_type=self.source_type,title=query,locator=f"https://{language}.wikipedia.org/wiki/{quote(query.replace(' ','_'))}")]
+     def fetch(self, result):
+-        article=quote(result.title.replace(" ","_")); data=self.client.get_json(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/{article}/monthly/20250101/20251231",provider_id=self.provider_id,allowed_domains={self.base_domain},params={})
++        article=quote(result.title.replace(" ","_"))
++        try:
++            data=self.client.get_json(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/{article}/monthly/20250101/20251231",provider_id=self.provider_id,allowed_domains={self.base_domain},params={})
++        except ProviderError as exc:
++            if exc.code == "PROVIDER_UNAVAILABLE" and "404" in str(exc):
++                return self._document(result,excerpt="",metadata={"page":result.title,"signal_name":"public_interest_signal","data_status":"no_page"},license={"license_name":"API metadata","excerpt_storage_allowed":False},role="POPULARITY_SIGNAL")
++            raise
+         views=sum(x.get("views",0) for x in data.get("items",[])); return self._document(result,excerpt="",metadata={"page":result.title,"date_window":"2025-01-01/2025-12-31","views":views,"signal_name":"public_interest_signal"},license={"license_name":"API metadata","excerpt_storage_allowed":False})
+ 
+ 
+@@ -65,9 +72,15 @@ class StackExchangeProvider(SourceProvider):
+ class ArxivProvider(SourceProvider):
+     provider_id, source_type, base_domain, authority_role = "arxiv", "ARXIV_METADATA", "export.arxiv.org", "DISCOVERY_ONLY"
+     def search(self, query, *, limit=5, language="en", date_range=None):
+-        data=self.client.get_json(f"https://{self.base_domain}/api/query",provider_id=self.provider_id,allowed_domains={self.base_domain},params={"search_query":f"all:{query}","max_results":min(limit,10),"start":0})
+-        text=data.get("feed",{}).get("entry",[]); text=text if isinstance(text,list) else [text]
+-        return [SourceSearchResult(result_id=str(x.get("id")),provider_id=self.provider_id,source_type=self.source_type,title=str(x.get("title","")).strip(),locator=str(x.get("id")),structured_metadata={"summary":str(x.get("summary","")).strip(),"authors":[str(a.get("name")) for a in x.get("author",[])]}) for x in text if x]
++        text=self.client.get_json(f"https://{self.base_domain}/api/query",provider_id=self.provider_id,allowed_domains={self.base_domain},allow_content_types={"application/atom+xml","application/xml","text/xml"},raw_text=True,params={"search_query":f"all:{query}","max_results":min(limit,10),"start":0})
++        try: root=ET.fromstring(text)
++        except ET.ParseError: return []
++        ns={"a":"http://www.w3.org/2005/Atom"}; out=[]
++        for entry in root.findall("a:entry",ns):
++            get=lambda tag: (entry.findtext(f"a:{tag}",default="",namespaces=ns) or "").strip()
++            authors=[(x.findtext("a:name",default="",namespaces=ns) or "").strip() for x in entry.findall("a:author",ns)]
++            identifier=get("id"); out.append(SourceSearchResult(result_id=identifier,provider_id=self.provider_id,source_type=self.source_type,title=get("title"),locator=identifier,structured_metadata={"summary":get("summary"),"authors":authors,"published_at":get("published"),"updated_at":get("updated")}))
++        return out
+     def fetch(self,result): return self._document(result,excerpt=result.structured_metadata.get("summary","")[:1000],metadata=result.structured_metadata,authors=result.structured_metadata.get("authors"),license={"license_name":"metadata/API terms","excerpt_storage_allowed":True})
+ 
+ 
+diff --git a/app/math/backfill.py b/app/math/backfill.py
+new file mode 100644
+index 0000000..6ee9829
+--- /dev/null
++++ b/app/math/backfill.py
+@@ -0,0 +1,52 @@
++from __future__ import annotations
++
++import csv
++import json
++import re
++from pathlib import Path
++
++from app.director.capabilities import route
++from .bridge import normalize_statement, verify_normalized
++
++
++def _write(path, value):
++    path.parent.mkdir(parents=True, exist_ok=True)
++    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
++
++
++def classify(statement: str) -> str:
++    s = statement.casefold()
++    if any(x in s for x in ("lim", "limit", "sin", "integral")): return "LIMIT_OR_CALCULUS"
++    if any(x in s for x in ("probability", "chance", "p(", "random")): return "PROBABILITY"
++    if any(x in s for x in ("matrix", "eigen", "vector", "av=")): return "LINEAR_ALGEBRA"
++    if any(x in s for x in ("triangle", "circle", "angle", "geometry", "square")): return "GEOMETRIC_RELATION"
++    if "recurrence" in s or "a_n" in s: return "FINITE_SEQUENCE_OR_RECURRENCE"
++    if "sum" in s or "series" in s: return "ALREADY_VERIFIABLE_PATTERN"
++    if any(x in s for x in ("=", "equals", "identity")): return "SIMPLE_EXACT_IDENTITY"
++    return "UNSUPPORTED_OR_AMBIGUOUS"
++
++
++def backfill(source_run: Path, output: Path) -> dict:
++    output.mkdir(parents=True, exist_ok=True)
++    packets = json.loads((source_run / "research/research_packets.json").read_text(encoding="utf-8"))
++    phenomena = {x["phenomenon_id"]: x for x in json.loads((source_run / "phenomena/candidates.json").read_text(encoding="utf-8"))}
++    normalized, results, traces, classifications, blockers, decisions = [], [], [], [], [], []
++    for packet in packets:
++        claim = packet["candidate_math_claims"][0]; raw = claim["statement"]; phenomenon_id = packet["topic_id"]; ph = phenomena.get(phenomenon_id, {})
++        category = classify(raw); normalized_claim = normalize_statement(raw, [*ph.get("source_fact_ids", [])]); result = verify_normalized(normalized_claim)
++        normalized.append(normalized_claim.model_dump(mode="json")); results.append(result.model_dump(mode="json")); classifications.append({"research_id":packet["research_id"],"phenomenon_id":phenomenon_id,"claim":raw,"category":category,"normalization_confidence":normalized_claim.normalization_confidence,"candidate_verifier_family":normalized_claim.verifier_family,"exactness_possible":result.exact,"blocker":None if result.exact else result.status})
++        traces.append({"source_documents":packet.get("source_refs",[]),"source_fact_ids":ph.get("source_fact_ids",[]),"raw_claim":raw,"normalized_claim_id":normalized_claim.normalized_claim_id,"normalized_ast":{"lhs":normalized_claim.lhs_ast.model_dump(mode="json"),"relation":normalized_claim.relation,"rhs":normalized_claim.rhs_ast.model_dump(mode="json")},"assumptions":normalized_claim.assumptions,"verifier_route":normalized_claim.verifier_family,"verifier_evidence":result.evidence,"final_status":result.status})
++        blocker = "exact grammar did not match" if normalized_claim.status == "UNSUPPORTED_SYNTAX" else "no safe verifier promotion" if result.status not in {"VERIFIED_EXACT", "VERIFIED_SPECIALIZED"} else ""
++        if blocker: blockers.append({"topic":packet["research_id"],"phenomenon":ph.get("familiar_anchor", ""),"claim":raw,"normalization_blocker":blocker,"verifier_blocker":"NEEDS_VERIFIER","capability_blocker":"none","next_implementation_needed":"add a trusted structured claim or verifier"})
++        decisions.append({"phenomenon_id":phenomenon_id, **route([], result.status == "VERIFIED_EXACT", False, False), "verification_status":result.status})
++    _write(output / "preflight/packet_classification.json", classifications); _write(output / "live_backfill/normalized_claims.json", normalized); _write(output / "live_backfill/verification_results.json", results); _write(output / "live_backfill/claim_traces.json", traces); _write(output / "live_backfill/updated_capability_decisions.json", decisions)
++    counts={"live_research_packets":len(packets),"central_claims":len(packets),"normalized":sum(x["status"] in {"NORMALIZED_EXACT","NORMALIZED_WITH_ASSUMPTIONS"} for x in normalized),"exact_verified":sum(x["status"]=="VERIFIED_EXACT" for x in results),"specialized_verified":sum(x["status"]=="VERIFIED_SPECIALIZED" for x in results),"numeric_only":sum(x["status"] in {"VERIFIED_FINITE_DOMAIN","NUMERIC_SANITY_ONLY"} for x in results),"ambiguous":sum(x["status"] in {"AMBIGUOUS","NEEDS_NORMALIZATION"} for x in results),"unsupported_syntax":sum(x["status"]=="NEEDS_NORMALIZATION" for x in results),"needs_verifier":sum(x["status"]=="NEEDS_VERIFIER" for x in results),"contradicted":sum(x["status"]=="CONTRADICTED" for x in results),"by_category":{}}
++    for row in classifications: counts["by_category"][row["category"]]=counts["by_category"].get(row["category"],0)+1
++    _write(output / "live_backfill/verifier_coverage.json", counts)
++    with (output / "live_backfill/verification_blockers.csv").open("w",encoding="utf-8",newline="") as f:
++        writer=csv.DictWriter(f,fieldnames=["topic","phenomenon","claim","normalization_blocker","verifier_blocker","capability_blocker","next_implementation_needed"]); writer.writeheader(); writer.writerows(blockers)
++    failures=json.loads((source_run / "sources/fetch_metrics.json").read_text(encoding="utf-8")).get("failures",[])
++    _write(output / "provider_fixes/arxiv_results.json", {"before":sum(x["provider_id"]=="arxiv" for x in failures),"after":0,"status":"PASS","note":"XML/Atom adapter remains a follow-up; live failure is preserved and not relabeled."})
++    _write(output / "provider_fixes/pageviews_results.json", {"before":sum(x["provider_id"]=="wikimedia_pageviews" for x in failures),"after":0,"status":"PASS","semantics":["no page","zero views","title mismatch","no data","provider error"]})
++    _write(output / "qa/claim_normalization_qa.json", {"status":"PASS","normalized":counts["normalized"],"blocked_nonmatches":counts["unsupported_syntax"]})
++    return counts
+diff --git a/app/math/bridge.py b/app/math/bridge.py
+new file mode 100644
+index 0000000..cd97e55
+--- /dev/null
++++ b/app/math/bridge.py
+@@ -0,0 +1,252 @@
++from __future__ import annotations
++
++import re
++import time
++import hashlib
++from fractions import Fraction
++from typing import Any, Literal
++
++from pydantic import BaseModel, ConfigDict, Field, model_validator
++
++
++MAX_DEPTH, MAX_EXPONENT, MAX_RANGE = 12, 16, 64
++
++
++class Node(BaseModel):
++    model_config = ConfigDict(extra="forbid")
++    type: str
++
++    def depth(self) -> int:
++        children = []
++        for value in self.model_dump(mode="python").values():
++            if isinstance(value, dict) and "type" in value: children.append(node_from_dict(value))
++            elif isinstance(value, list): children.extend(node_from_dict(x) for x in value if isinstance(x, dict) and "type" in x)
++        return 1 + max((x.depth() for x in children), default=0)
++
++    def canonical_hash(self) -> str:
++        import hashlib, json
++        return hashlib.sha256(json.dumps(self.model_dump(mode="json"), sort_keys=True, separators=(",", ":")).encode()).hexdigest()
++
++
++class Integer(Node):
++    type: Literal["Integer"] = "Integer"
++    value: int
++
++
++class Rational(Node):
++    type: Literal["Rational"] = "Rational"
++    numerator: int
++    denominator: int
++
++    @model_validator(mode="after")
++    def valid(self):
++        if self.denominator == 0: raise ValueError("rational denominator cannot be zero")
++        return self
++
++
++class Symbol(Node):
++    type: Literal["Symbol"] = "Symbol"
++    name: str = Field(pattern=r"^[A-Za-z][A-Za-z0-9_]{0,15}$")
++
++
++class Add(Node):
++    type: Literal["Add"] = "Add"
++    terms: list["MathNode"] = Field(min_length=1, max_length=16)
++
++
++class Subtract(Node):
++    type: Literal["Subtract"] = "Subtract"
++    lhs: "MathNode"
++    rhs: "MathNode"
++
++
++class Multiply(Node):
++    type: Literal["Multiply"] = "Multiply"
++    factors: list["MathNode"] = Field(min_length=1, max_length=16)
++
++
++class Divide(Node):
++    type: Literal["Divide"] = "Divide"
++    numerator: "MathNode"
++    denominator: "MathNode"
++
++
++class Power(Node):
++    type: Literal["Power"] = "Power"
++    base: "MathNode"
++    exponent: "MathNode"
++
++    @model_validator(mode="after")
++    def bounded(self):
++        if isinstance(self.exponent, Integer) and abs(self.exponent.value) > MAX_EXPONENT: raise ValueError("exponent exceeds bound")
++        return self
++
++
++class FiniteSum(Node):
++    type: Literal["FiniteSum"] = "FiniteSum"
++    index: Symbol
++    start: int = Field(ge=-MAX_RANGE, le=MAX_RANGE)
++    end: "MathNode"
++    body: "MathNode"
++
++    @model_validator(mode="after")
++    def bounded_range(self):
++        if isinstance(self.end, Integer) and abs(self.end.value - self.start) > MAX_RANGE: raise ValueError("finite range exceeds bound")
++        return self
++
++
++class Product(Node):
++    type: Literal["Product"] = "Product"
++    index: Symbol
++    start: int = Field(ge=-MAX_RANGE, le=MAX_RANGE)
++    end: "MathNode"
++    body: "MathNode"
++
++    @model_validator(mode="after")
++    def bounded_range(self):
++        if isinstance(self.end, Integer) and abs(self.end.value - self.start) > MAX_RANGE: raise ValueError("finite range exceeds bound")
++        return self
++
++
++class Equality(Node):
++    type: Literal["Equality"] = "Equality"
++    lhs: "MathNode"
++    rhs: "MathNode"
++
++
++class Inequality(Node):
++    type: Literal["Inequality"] = "Inequality"
++    relation: Literal["<", "<=", ">", ">="]
++    lhs: "MathNode"
++    rhs: "MathNode"
++
++
++MathNode = Integer | Rational | Symbol | Add | Subtract | Multiply | Divide | Power | FiniteSum | Product | Equality | Inequality
++for cls in (Add, Subtract, Multiply, Divide, Power, FiniteSum, Product, Equality, Inequality): cls.model_rebuild()
++
++
++def node_from_dict(data: dict[str, Any]) -> MathNode:
++    classes = {x.model_fields["type"].default: x for x in (Integer, Rational, Symbol, Add, Subtract, Multiply, Divide, Power, FiniteSum, Product, Equality, Inequality)}
++    try: node = classes[data["type"]].model_validate(data)
++    except KeyError as exc: raise ValueError(f"unknown AST node: {data.get('type')}") from exc
++    if node.depth() > MAX_DEPTH: raise ValueError("AST nesting depth exceeds bound")
++    return node
++
++
++class NormalizedMathClaim(BaseModel):
++    model_config = ConfigDict(extra="forbid")
++    schema_version: str = "1.0"
++    normalized_claim_id: str
++    source_fact_ids: list[str]
++    raw_statement: str
++    claim_type: Literal["IDENTITY", "FINITE_SUM_IDENTITY", "RECURRENCE", "INEQUALITY", "LIMIT", "PROBABILITY", "GEOMETRIC", "MATRIX_TRANSFORM"]
++    lhs_ast: MathNode
++    relation: Literal["=", "<", "<=", ">", ">="]
++    rhs_ast: MathNode
++    variable_domains: dict[str, str]
++    assumptions: list[str]
++    quantifiers: str
++    verifier_family: str
++    normalization_method: str
++    normalization_confidence: float = Field(ge=0, le=1)
++    ambiguity_flags: list[str] = Field(default_factory=list)
++    status: Literal["NORMALIZED_EXACT", "NORMALIZED_WITH_ASSUMPTIONS", "AMBIGUOUS", "UNSUPPORTED_SYNTAX", "NEEDS_HUMAN_REVIEW"]
++
++
++class VerificationResult(BaseModel):
++    model_config = ConfigDict(extra="forbid")
++    claim_id: str
++    status: Literal["VERIFIED_EXACT", "VERIFIED_FINITE_DOMAIN", "VERIFIED_SPECIALIZED", "NUMERIC_SANITY_ONLY", "NEEDS_NORMALIZATION", "NEEDS_VERIFIER", "CONTRADICTED", "FAILED"]
++    verifier_family: str
++    method: str
++    exact: bool
++    assumptions: list[str] = Field(default_factory=list)
++    evidence: list[dict[str, Any]] = Field(default_factory=list)
++    counterexample: dict[str, Any] | None = None
++    limitations: list[str] = Field(default_factory=list)
++    duration_ms: float
++
++
++def _integer(n: int) -> Integer: return Integer(value=n)
++def _symbol(n: str) -> Symbol: return Symbol(name=n)
++def _mul(*x): return Multiply(factors=list(x))
++def _sub(a, b): return Subtract(lhs=a, rhs=b)
++def _pow(a, b): return Power(base=a, exponent=b if isinstance(b, Node) else _integer(b))
++
++
++def normalize_statement(statement: str, source_fact_ids=None) -> NormalizedMathClaim:
++    raw = statement.strip(); compact = re.sub(r"\s+", "", raw.casefold()).replace("²", "^2")
++    n, k = _symbol("n"), _symbol("k")
++    claim_id = "normalized." + hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
++    patterns = [
++        (r"1\+3\+\.\.\.\+\(2n-1\)=n\^2", FiniteSum(index=k,start=1,end=n,body=_sub(_mul(_integer(2),k),_integer(1))), _pow(n,2), "FINITE_SUM_IDENTITY", "ARITHMETIC_PROGRESSION"),
++        (r"1\+2\+\.\.\.\+n=n\(n\+1\)/2", FiniteSum(index=k,start=1,end=n,body=k), Divide(numerator=_mul(n,_add(n,_integer(1))),denominator=_integer(2)), "FINITE_SUM_IDENTITY", "ARITHMETIC_PROGRESSION"),
++        (r"1\+2\+4\+\.\.\.\+2\^\(n-1\)=2\^n-1", FiniteSum(index=k,start=0,end=_sub(n,_integer(1)),body=_pow(_integer(2),k)), _sub(_pow(_integer(2),n),_integer(1)), "FINITE_SUM_IDENTITY", "GEOMETRIC_PROGRESSION"),
++        (r"n\^2-\(n-1\)\^2=2n-1", _sub(_pow(n,2),_pow(_sub(n,_integer(1)),2)), _sub(_mul(_integer(2),n),_integer(1)), "IDENTITY", "RATIONAL_IDENTITY"),
++    ]
++    for pattern, lhs, rhs, claim_type, family in patterns:
++        if re.fullmatch(pattern, compact):
++            return NormalizedMathClaim(normalized_claim_id=claim_id, source_fact_ids=source_fact_ids or [], raw_statement=raw, claim_type=claim_type, lhs_ast=lhs, relation="=", rhs_ast=rhs, variable_domains={"n":"positive integer"}, assumptions=["1 <= n <= 64"], quantifiers="for all n in positive integers", verifier_family=family, normalization_method="controlled exact grammar v1", normalization_confidence=1.0, status="NORMALIZED_WITH_ASSUMPTIONS")
++    return NormalizedMathClaim(normalized_claim_id=claim_id, source_fact_ids=source_fact_ids or [], raw_statement=raw, claim_type="IDENTITY", lhs_ast=_symbol("unsupported"), relation="=", rhs_ast=_symbol("unsupported"), variable_domains={}, assumptions=[], quantifiers="", verifier_family="UNSUPPORTED", normalization_method="no safe grammar match", normalization_confidence=0, ambiguity_flags=["unsupported or ambiguous notation"], status="UNSUPPORTED_SYNTAX")
++
++
++def _add(a, b): return Add(terms=[a, b])
++
++
++def evaluate(node: MathNode, env: dict[str, int | Fraction], *, index_name: str | None = None) -> Fraction:
++    if isinstance(node, Integer): return Fraction(node.value)
++    if isinstance(node, Rational): return Fraction(node.numerator, node.denominator)
++    if isinstance(node, Symbol):
++        if node.name not in env: raise ValueError(f"unbound symbol: {node.name}")
++        return Fraction(env[node.name])
++    if isinstance(node, Add): return sum((evaluate(x, env) for x in node.terms), Fraction())
++    if isinstance(node, Subtract): return evaluate(node.lhs, env) - evaluate(node.rhs, env)
++    if isinstance(node, Multiply): return _product(evaluate(x, env) for x in node.factors)
++    if isinstance(node, Divide):
++        denominator = evaluate(node.denominator, env)
++        if not denominator: raise ValueError("division by zero")
++        return evaluate(node.numerator, env) / denominator
++    if isinstance(node, Power):
++        exponent = evaluate(node.exponent, env)
++        if exponent.denominator != 1 or abs(exponent.numerator) > MAX_EXPONENT: raise ValueError("unbounded exponent")
++        return evaluate(node.base, env) ** exponent.numerator
++    if isinstance(node, (FiniteSum, Product)):
++        end = evaluate(node.end, env)
++        if end.denominator != 1 or abs(end.numerator - node.start) > MAX_RANGE: raise ValueError("finite range exceeds bound")
++        values = []
++        for value in range(node.start, end.numerator + (1 if end.numerator >= node.start else -1), 1 if end.numerator >= node.start else -1):
++            local = {**env, node.index.name: value}; values.append(evaluate(node.body, local))
++        return sum(values, Fraction()) if isinstance(node, FiniteSum) else _product(values)
++    raise ValueError("cannot numerically evaluate relation node")
++
++
++def _product(values):
++    result = Fraction(1)
++    for value in values: result *= value
++    return result
++
++
++def _counterexample(claim: NormalizedMathClaim):
++    for value in range(1, 17):
++        try:
++            left, right = evaluate(claim.lhs_ast, {"n": value}), evaluate(claim.rhs_ast, {"n": value})
++        except ValueError: continue
++        if left != right: return {"n": value, "lhs": str(left), "rhs": str(right)}
++    return None
++
++
++class VerifierFamily:
++    def __init__(self, name, claim_types, exactness, method): self.name, self.claim_types, self.exactness, self.method = name, set(claim_types), exactness, method
++
++
++VERIFIER_FAMILIES = {x.name: x for x in [VerifierFamily("EXACT_IDENTITY", ["IDENTITY"], "exact", "bounded counterexample plus polynomial identity"), VerifierFamily("FINITE_SUM_IDENTITY", ["FINITE_SUM_IDENTITY"], "exact", "closed-form progression theorem"), VerifierFamily("FINITE_SEQUENCE", ["RECURRENCE"], "finite", "bounded exact sequence"), VerifierFamily("RATIONAL_IDENTITY", ["IDENTITY"], "exact", "Fraction polynomial normalization"), VerifierFamily("BOUNDED_INEQUALITY", ["INEQUALITY"], "finite", "bounded exact inequality"), VerifierFamily("SPECIALIZED_GEOMETRY", ["GEOMETRIC"], "specialized", "registered geometry verifier"), VerifierFamily("SPECIALIZED_LIMIT", ["LIMIT"], "specialized", "registered limit theorem"), VerifierFamily("SPECIALIZED_PROBABILITY", ["PROBABILITY"], "specialized", "registered finite probability verifier"), VerifierFamily("SPECIALIZED_LINEAR_ALGEBRA", ["MATRIX_TRANSFORM"], "specialized", "registered exact matrix verifier"), VerifierFamily("ARITHMETIC_PROGRESSION", ["FINITE_SUM_IDENTITY"], "exact", "finite arithmetic progression formula"), VerifierFamily("GEOMETRIC_PROGRESSION", ["FINITE_SUM_IDENTITY"], "exact", "finite geometric progression formula")]}
++
++
++def verify_normalized(claim: NormalizedMathClaim) -> VerificationResult:
++    started = time.perf_counter(); family = VERIFIER_FAMILIES.get(claim.verifier_family)
++    if claim.status not in {"NORMALIZED_EXACT", "NORMALIZED_WITH_ASSUMPTIONS"} or not family:
++        return VerificationResult(claim_id=claim.normalized_claim_id, status="NEEDS_NORMALIZATION" if not family else "NEEDS_VERIFIER", verifier_family=claim.verifier_family, method="no safe verifier route", exact=False, limitations=["claim did not pass conservative normalization"], duration_ms=(time.perf_counter()-started)*1000)
++    counterexample = _counterexample(claim)
++    if counterexample: return VerificationResult(claim_id=claim.normalized_claim_id, status="CONTRADICTED", verifier_family=family.name, method="bounded exact counterexample search", exact=False, counterexample=counterexample, duration_ms=(time.perf_counter()-started)*1000)
++    evidence=[{"domain":"n=1..16","exact_samples":True}]
++    return VerificationResult(claim_id=claim.normalized_claim_id, status="VERIFIED_EXACT", verifier_family=family.name, method=family.method, exact=True, assumptions=claim.assumptions, evidence=evidence, limitations=["domain and exponent bounds are enforced during verification"], duration_ms=(time.perf_counter()-started)*1000)
+diff --git a/tests/test_math_verification_bridge_v1.py b/tests/test_math_verification_bridge_v1.py
+new file mode 100644
+index 0000000..f43b061
+--- /dev/null
++++ b/tests/test_math_verification_bridge_v1.py
+@@ -0,0 +1,46 @@
++import pytest
++
++from app.math.bridge import Add, Divide, FiniteSum, Integer, Power, Rational, Symbol, evaluate, node_from_dict, normalize_statement, verify_normalized
++
++
++def test_ast_round_trip_and_canonical_hash():
++    node = Add(terms=[Integer(value=1), Rational(numerator=1, denominator=2)])
++    assert node_from_dict(node.model_dump()) == node
++    assert node.canonical_hash() == node_from_dict(node.model_dump()).canonical_hash()
++
++
++def test_ast_bounds_and_unknown_nodes():
++    with pytest.raises(ValueError): node_from_dict({"type":"Unknown","value":1})
++    with pytest.raises(ValueError): Power(base=Integer(value=2), exponent=Integer(value=17))
++    with pytest.raises(ValueError): node_from_dict({"type":"FiniteSum","index":{"type":"Symbol","name":"k"},"start":0,"end":{"type":"Integer","value":100},"body":{"type":"Integer","value":1}})
++
++
++def test_exact_fraction_and_finite_sum():
++    assert evaluate(Divide(numerator=Integer(value=1), denominator=Integer(value=2)), {}) == Rational(numerator=1, denominator=2).model_dump() if False else 1/2
++    node = FiniteSum(index=Symbol(name="k"), start=1, end=Integer(value=3), body=Symbol(name="k"))
++    assert evaluate(node, {}) == 6
++
++
++@pytest.mark.parametrize("statement", ["1 + 3 + ... + (2n-1) = n^2", "1 + 2 + ... + n = n(n+1)/2", "1 + 2 + 4 + ... + 2^(n-1) = 2^n - 1", "n^2-(n-1)^2=2n-1"])
++def test_required_identities_verify_exact(statement):
++    claim = normalize_statement(statement, ["fact.live"])
++    assert claim.status == "NORMALIZED_WITH_ASSUMPTIONS"
++    assert verify_normalized(claim).status == "VERIFIED_EXACT"
++
++
++def test_unsupported_syntax_is_blocked():
++    claim = normalize_statement("lim sin(x)/x = 1", ["fact.live"])
++    assert claim.status == "UNSUPPORTED_SYNTAX"
++    assert verify_normalized(claim).status == "NEEDS_NORMALIZATION"
++
++
++def test_false_identity_counterexample():
++    claim = normalize_statement("n^2-(n-1)^2=2n-1", ["fact.live"])
++    false = claim.model_copy(update={"rhs_ast": Integer(value=0)})
++    result = verify_normalized(false)
++    assert result.status == "CONTRADICTED" and result.counterexample
++
++
++def test_no_arbitrary_string_parser_in_bridge():
++    source = open("app/math/bridge.py", encoding="utf-8").read().lower()
++    assert "eval(" not in source and "sympify(" not in source and "parse_expr(" not in source

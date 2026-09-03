@@ -1,0 +1,7 @@
+ app/cli/__init__.py                       |   5 +
+ app/idea_miner/http.py                    |   7 +-
+ app/idea_miner/providers.py               |  23 ++-
+ app/math/backfill.py                      |  52 ++++++
+ app/math/bridge.py                        | 252 ++++++++++++++++++++++++++++++
+ tests/test_math_verification_bridge_v1.py |  46 ++++++
+ 6 files changed, 378 insertions(+), 7 deletions(-)

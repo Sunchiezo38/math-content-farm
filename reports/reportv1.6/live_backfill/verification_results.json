@@ -1,0 +1,828 @@
+[
+  {
+    "claim_id": "normalized.b1f9f83ebbec0fb9",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.001900014467537403
+  },
+  {
+    "claim_id": "normalized.88803c0ca1a5e776",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.001100008375942707
+  },
+  {
+    "claim_id": "normalized.145b8d64619d1ccf",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000600004568696022
+  },
+  {
+    "claim_id": "normalized.0db8f344b770c37a",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.022889fd820346ac",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.0004999455995857716
+  },
+  {
+    "claim_id": "normalized.294cb70bc51c8869",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.00039994483813643456
+  },
+  {
+    "claim_id": "normalized.6428c5b3a397a368",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.909bd81d09ae099c",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.b263406ff8a3082b",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.98d6048637f38447",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.b330e1da64a37e05",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.ac0f77e6e4cbea92",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.291aafa9d596fc87",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.21c7132bcb3fb504",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.dea626f06c1d565d",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.5b05200071aa6f72",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.8f721100a831349f",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000600004568696022
+  },
+  {
+    "claim_id": "normalized.5e165e65627ce727",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.5b16e310705bf1c1",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.138f02baf138d20a",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000500003807246685
+  },
+  {
+    "claim_id": "normalized.6d3d134158aa06bc",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.00039994483813643456
+  },
+  {
+    "claim_id": "normalized.bf05378e0f4bf79f",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.0056658363efbc9b",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.dbb786d34298a05b",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000500003807246685
+  },
+  {
+    "claim_id": "normalized.5ada24ca87abfdea",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.00029994407668709755
+  },
+  {
+    "claim_id": "normalized.048d77a3afa4521e",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.316ea314fcdf0db6",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.d32f700cde3d0595",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.cc07d59b51e324c0",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.a9f3b918e93210cc",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.c5fb8e699f6ed0ab",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.00029994407668709755
+  },
+  {
+    "claim_id": "normalized.306e1348c1e86fb4",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.e991a36d644158d6",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.58dcf63e902b091a",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.2c56faf931e4b08b",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.3e6a5563c2f019c5",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.a940c821b9988451",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.d77f4309829b0426",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.a174c83f2d4f7a73",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.f1c514c44423ef3c",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.c48420c7425a455f",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.c2fedd559fe3f715",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000500003807246685
+  },
+  {
+    "claim_id": "normalized.f81ab2d518b7852c",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.00039994483813643456
+  },
+  {
+    "claim_id": "normalized.1375fb7d2bb1c8ff",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.4d1a81840a90970d",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.95aaed54c417b6ef",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.2fbac5c9e9c99255",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.36d60a36f58b1616",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.138bdd2c21642410",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.6a28046736552915",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.ba716c14007326df",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.23b50e008fbff022",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000500003807246685
+  },
+  {
+    "claim_id": "normalized.0e68cb08bf423f6b",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.84b4133e0d018d71",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  },
+  {
+    "claim_id": "normalized.c687ec8c0de3137f",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.a58d8300d319b16f",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.71fefe028a33fc9f",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000500003807246685
+  },
+  {
+    "claim_id": "normalized.5f35896a13488777",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000300002284348011
+  },
+  {
+    "claim_id": "normalized.d59fb84e96a16056",
+    "status": "NEEDS_NORMALIZATION",
+    "verifier_family": "UNSUPPORTED",
+    "method": "no safe verifier route",
+    "exact": false,
+    "assumptions": [],
+    "evidence": [],
+    "counterexample": null,
+    "limitations": [
+      "claim did not pass conservative normalization"
+    ],
+    "duration_ms": 0.000400003045797348
+  }
+]

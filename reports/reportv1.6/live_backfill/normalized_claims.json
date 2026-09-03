@@ -1,0 +1,1654 @@
+[
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.b1f9f83ebbec0fb9",
+    "source_fact_ids": [
+      "fact.source.mediawiki.670f3d12d1c84814.0"
+    ],
+    "raw_statement": "In mathematics, Euler's identity (also known as Euler's equation) is the equality e i π + 1 = 0 {\\displaystyle e^{i\\pi }+1=0} where e {\\displaystyle e} is Euler's number, the base",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.88803c0ca1a5e776",
+    "source_fact_ids": [
+      "fact.source.mediawiki.767c9a08abd3e4ba.1"
+    ],
+    "raw_statement": "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.145b8d64619d1ccf",
+    "source_fact_ids": [
+      "fact.source.mediawiki.b634a67c5876bd94.2"
+    ],
+    "raw_statement": "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.0db8f344b770c37a",
+    "source_fact_ids": [
+      "fact.source.mediawiki.7b345c2b743082f3.3"
+    ],
+    "raw_statement": "Lean is a proof assistant and a functional programming language",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.022889fd820346ac",
+    "source_fact_ids": [
+      "fact.source.mediawiki.dbcc1bbdb736c351.4"
+    ],
+    "raw_statement": "In geometry, a mylar balloon is a surface of revolution",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.294cb70bc51c8869",
+    "source_fact_ids": [
+      "fact.source.mediawiki.f1dfe78a35a7f6ae.5"
+    ],
+    "raw_statement": "In mathematics, when a mathematical phenomenon runs counter to some intuition, then the phenomenon is sometimes called pathological",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.6428c5b3a397a368",
+    "source_fact_ids": [
+      "fact.source.mediawiki.1932e0aa7e79c835.6"
+    ],
+    "raw_statement": "This list includes well known paradoxes, grouped thematically",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.909bd81d09ae099c",
+    "source_fact_ids": [
+      "fact.source.mediawiki.c2e3fe476af480e5.7"
+    ],
+    "raw_statement": "Zeno's paradoxes are a series of philosophical arguments presented by the ancient Greek philosopher Zeno of Elea (c",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.b263406ff8a3082b",
+    "source_fact_ids": [
+      "fact.source.mediawiki.0a32f15cc2e03a1c.8"
+    ],
+    "raw_statement": "The Gale–Ryser theorem is a result in graph theory and combinatorial matrix theory, two branches of combinatorics",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.98d6048637f38447",
+    "source_fact_ids": [
+      "fact.source.mediawiki.c5eb3b9f6d75c4d6.9"
+    ],
+    "raw_statement": "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.b330e1da64a37e05",
+    "source_fact_ids": [
+      "fact.source.mediawiki.e0ce3b0b1ee25fa1.10"
+    ],
+    "raw_statement": "In mathematics, a ring is an algebraic structure consisting of a set with two binary operations typically called addition and multiplication and denoted like addition and multiplic",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.ac0f77e6e4cbea92",
+    "source_fact_ids": [
+      "fact.source.mediawiki.64b5d1fc22ef595b.11"
+    ],
+    "raw_statement": "In mathematics, specifically in category theory, F-algebras generalize the notion of algebraic structure",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.291aafa9d596fc87",
+    "source_fact_ids": [
+      "fact.source.mediawiki.3ca73ee7828e0d1f.12"
+    ],
+    "raw_statement": "Mathematical phenomena can be understood and explored via visualization",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.21c7132bcb3fb504",
+    "source_fact_ids": [
+      "fact.source.mediawiki.52cac2e7441308ea.13"
+    ],
+    "raw_statement": "List of mathematical art software",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.dea626f06c1d565d",
+    "source_fact_ids": [
+      "fact.source.mediawiki.9e1b593da1cf4f96.14"
+    ],
+    "raw_statement": "In mathematics, a Cayley graph, also known as a Cayley color graph, Cayley diagram, group diagram, or color group, is a graph that encodes the abstract structure of a group",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.5b05200071aa6f72",
+    "source_fact_ids": [
+      "fact.source.mediawiki.8630d72adee5a7cd.15"
+    ],
+    "raw_statement": "In mathematics, Paley graphs are undirected graphs constructed from the members of a suitable finite field by connecting pairs of elements that differ by a quadratic residue",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.8f721100a831349f",
+    "source_fact_ids": [
+      "fact.source.mediawiki.9c9fc1a0f2046b1f.16"
+    ],
+    "raw_statement": "In mathematics, a proof without words (or visual proof) is an illustration of an identity or mathematical statement which can be demonstrated as self-evident by a diagram without a",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.5e165e65627ce727",
+    "source_fact_ids": [
+      "fact.source.mediawiki.053f6dc04bc43943.17"
+    ],
+    "raw_statement": "The ouroboros () or uroboros () is an ancient symbol depicting a snake or dragon eating its own tail",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.5b16e310705bf1c1",
+    "source_fact_ids": [
+      "fact.source.mediawiki.6d5552af271c57ad.18"
+    ],
+    "raw_statement": "In mathematics, a complex number is an element of a number system that extends the real numbers with a specific element denoted i, called the imaginary unit and satisfying the equa",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.138f02baf138d20a",
+    "source_fact_ids": [
+      "fact.source.mediawiki.32cbc995ba76d957.19"
+    ],
+    "raw_statement": "An imaginary number is the product of a real number and the imaginary unit i, which is defined by its property i2 = −1",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.6d3d134158aa06bc",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.504e72475d54cd13.21"
+    ],
+    "raw_statement": "What do cones have to do with quadratics? Why is $2$ special?",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.bf05378e0f4bf79f",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.93bb6ef5ad619858.22"
+    ],
+    "raw_statement": "Can Euler's identity be extended to quaternions?",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.0056658363efbc9b",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.82342550f6d56d91.23"
+    ],
+    "raw_statement": "A new pythagorean proof",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.dbb786d34298a05b",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.b536fd731f025f2e.24"
+    ],
+    "raw_statement": "How many \"prime\" rectangle tilings are there?",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.5ada24ca87abfdea",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.94177bfd6a7e5dd0.25"
+    ],
+    "raw_statement": "What's new in higher dimensions?",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.048d77a3afa4521e",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.b28991a2bf424ec1.26"
+    ],
+    "raw_statement": "Mathematics for the afterlife",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.316ea314fcdf0db6",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.fcf77e09011678bd.27"
+    ],
+    "raw_statement": "Which one result in mathematics has surprised you the most?",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.d32f700cde3d0595",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.3b077edb8ff3d66c.28"
+    ],
+    "raw_statement": "How do we prove that something is unprovable?",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.cc07d59b51e324c0",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.2d82d43ad8e6b7ea.29"
+    ],
+    "raw_statement": "Stirling numbers and harmonic number identities",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.a9f3b918e93210cc",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.12b1934df6b218a5.30"
+    ],
+    "raw_statement": "the longest loop in a $n \\times n $ square grid",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.c5fb8e699f6ed0ab",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.69d0b00b2823da4e.31"
+    ],
+    "raw_statement": "Collection of surprising identities and equations.",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.306e1348c1e86fb4",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.fd2aa66f6ea7434b.32"
+    ],
+    "raw_statement": "Proof that $\\det (AB) = \\det (A) \\det (B)$ without explicit expression for $\\det$",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.e991a36d644158d6",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.7fd7633b03b22c0e.33"
+    ],
+    "raw_statement": "Visualizing the 4th dimension.",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.58dcf63e902b091a",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.01f27f3fa0a2f197.34"
+    ],
+    "raw_statement": "Interesting math-facts that are visually attractive",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.2c56faf931e4b08b",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.1601b073cb292a2c.35"
+    ],
+    "raw_statement": "Examples of patterns that eventually fail",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.3e6a5563c2f019c5",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.0856c568f7d4356e.36"
+    ],
+    "raw_statement": "Fun but serious mathematics books to gift advanced undergraduates.",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.a940c821b9988451",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.a00e6fea75812350.37"
+    ],
+    "raw_statement": "The Best of Dover Books (a.k.a the best cheap mathematical texts)",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.d77f4309829b0426",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.3284e66468ba3d45.38"
+    ],
+    "raw_statement": "Intuition behind convex functions",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.a174c83f2d4f7a73",
+    "source_fact_ids": [
+      "fact.source.stackexchange_math.44476109ea2afaa5.39"
+    ],
+    "raw_statement": "Integers $n$ such that $i(i+1)(i+2) \\cdots (i+n)$ is real or pure imaginary",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.f1c514c44423ef3c",
+    "source_fact_ids": [
+      "fact.source.crossref.3a0b1fa52e04520c.40"
+    ],
+    "raw_statement": "Ramanujan’s “Most Beautiful Identity”",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.c48420c7425a455f",
+    "source_fact_ids": [
+      "fact.source.crossref.20a77a9dcdb2b1f6.41"
+    ],
+    "raw_statement": "Proofs of the \"Most Beautiful Identity\"",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.c2fedd559fe3f715",
+    "source_fact_ids": [
+      "fact.source.crossref.635c9b06f2bfc99c.42"
+    ],
+    "raw_statement": "This paper develops a forensic method for evaluating Qur'anic structure claims before they are accepted as evidence of coherence",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.f81ab2d518b7852c",
+    "source_fact_ids": [
+      "fact.source.crossref.80b3d4ec7571ae2d.43"
+    ],
+    "raw_statement": "The study of patterns is an integral part of the study of mathematics",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.1375fb7d2bb1c8ff",
+    "source_fact_ids": [
+      "fact.source.crossref.524c09bf32ef4bd4.44"
+    ],
+    "raw_statement": "Abstract We investigate the dynamics of a variable-geometry Atwood machine in which the angle of the supporting rope evolves during the motion",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.4d1a81840a90970d",
+    "source_fact_ids": [
+      "fact.source.crossref.ebe2b38911b737bd.45"
+    ],
+    "raw_statement": "This chapter focuses on counterintuitive images and the mechanical arts",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.95aaed54c417b6ef",
+    "source_fact_ids": [
+      "fact.source.crossref.c28b375fabde9de1.46"
+    ],
+    "raw_statement": "Thomson’s Lamp gives a simple example of a paradox of infinity",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.2fbac5c9e9c99255",
+    "source_fact_ids": [
+      "fact.source.crossref.48df283cd793fd21.47"
+    ],
+    "raw_statement": "Ideas, Logic, and Paradox",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.36d60a36f58b1616",
+    "source_fact_ids": [
+      "fact.source.crossref.16693a7149e4e0d4.48"
+    ],
+    "raw_statement": "A Simple Proof of the Upper Bound Theorem",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.138bdd2c21642410",
+    "source_fact_ids": [
+      "fact.source.crossref.880b3fe37c2f2a4e.49"
+    ],
+    "raw_statement": "A New Simple Proof of the Aztec Diamond Theorem",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.6a28046736552915",
+    "source_fact_ids": [
+      "fact.source.crossref.4d76bcd4b2472394.50"
+    ],
+    "raw_statement": "A surprising isomorphism",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.ba716c14007326df",
+    "source_fact_ids": [
+      "fact.source.crossref.4f48073d95e2dc7c.51"
+    ],
+    "raw_statement": "The (not so) surprising longevity of identity politics: contemporary challenges of the state-society compact in Central Eastern Europe",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.23b50e008fbff022",
+    "source_fact_ids": [
+      "fact.source.crossref.8f1e18312ebea552.52"
+    ],
+    "raw_statement": "Volume Visualization",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.0e68cb08bf423f6b",
+    "source_fact_ids": [
+      "fact.source.crossref.daf89705e46cd886.53"
+    ],
+    "raw_statement": "Visualization of Complex ODE Solutions",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.84b4133e0d018d71",
+    "source_fact_ids": [
+      "fact.source.crossref.281b8c0f87866da7.54"
+    ],
+    "raw_statement": "Additional literature for more interesting discussion on graph theory/networks in sediment cascades",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.c687ec8c0de3137f",
+    "source_fact_ids": [
+      "fact.source.crossref.d57747d9cdd2df01.55"
+    ],
+    "raw_statement": "Abstract We present here three graphs, which are the smallest known ones of their kind: a cubic three‐connected planar nontraceable graph, a cubic three‐connected planar graph whic",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.a58d8300d319b16f",
+    "source_fact_ids": [
+      "fact.source.crossref.658fb09f6a35d0ff.56"
+    ],
+    "raw_statement": "Intuition and Logic",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.71fefe028a33fc9f",
+    "source_fact_ids": [
+      "fact.source.crossref.5576826f8fd2e82c.57"
+    ],
+    "raw_statement": "Figure 1: PULSCAR algorithm visual intuition.",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.5f35896a13488777",
+    "source_fact_ids": [
+      "fact.source.crossref.a23e6c6c1444838c.58"
+    ],
+    "raw_statement": "Complex Numbers",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  },
+  {
+    "schema_version": "1.0",
+    "normalized_claim_id": "normalized.d59fb84e96a16056",
+    "source_fact_ids": [
+      "fact.source.crossref.cabfcc6045c8d850.59"
+    ],
+    "raw_statement": "Rotation numbers of Hamiltonian isotopies in complex\n\t\t\t\tprojective spaces",
+    "claim_type": "IDENTITY",
+    "lhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "relation": "=",
+    "rhs_ast": {
+      "type": "Symbol",
+      "name": "unsupported"
+    },
+    "variable_domains": {},
+    "assumptions": [],
+    "quantifiers": "",
+    "verifier_family": "UNSUPPORTED",
+    "normalization_method": "no safe grammar match",
+    "normalization_confidence": 0.0,
+    "ambiguity_flags": [
+      "unsupported or ambiguous notation"
+    ],
+    "status": "UNSUPPORTED_SYNTAX"
+  }
+]
