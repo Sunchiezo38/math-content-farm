@@ -1,0 +1,302 @@
+[
+  {
+    "oeis_id": "oeis.A060548",
+    "title": "a(n) is the number of D3-symmetric patterns that may be formed with a top-down equilateral triangular arrangement of closely packed black and white cells satisfying the local matching rule of Pascal's triangle modulo 2, where n is the number of cells in each edge of the arrangement. The matching rule is such that any elementary top-down triangle of three neighboring cells in the arrangement contains either one or three white cells.",
+    "keywords": [
+      "easy",
+      "nice",
+      "nonn"
+    ],
+    "formula_count": 7,
+    "recurrence_candidates": 2,
+    "closed_form_candidates": 5,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A010892",
+    "title": "Inverse of 6th cyclotomic polynomial. A period 6 sequence.",
+    "keywords": [
+      "sign",
+      "easy"
+    ],
+    "formula_count": 30,
+    "recurrence_candidates": 1,
+    "closed_form_candidates": 29,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A093682",
+    "title": "Array T(m,n) by antidiagonals: nonarithmetic-3-progression sequences with simple closed forms.",
+    "keywords": [
+      "nonn",
+      "tabl"
+    ],
+    "formula_count": 2,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 2,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A007202",
+    "title": "Crystal ball sequence for hexagonal close-packing.",
+    "keywords": [
+      "nonn",
+      "easy",
+      "nice"
+    ],
+    "formula_count": 5,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 5,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A078012",
+    "title": "a(n) = a(n-1) + a(n-3) for n >= 3, with a(0) = 1, a(1) = a(2) = 0. This recurrence can also be used to define a(n) for n < 0.",
+    "keywords": [
+      "nonn",
+      "easy"
+    ],
+    "formula_count": 11,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 11,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A007097",
+    "title": "Primeth recurrence: a(n+1) = a(n)-th prime.",
+    "keywords": [
+      "nonn",
+      "hard",
+      "nice"
+    ],
+    "formula_count": 4,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 4,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A000012",
+    "title": "The simplest sequence of positive numbers: the all 1's sequence.",
+    "keywords": [
+      "nonn",
+      "core",
+      "easy",
+      "mult",
+      "cofr",
+      "cons",
+      "tabl"
+    ],
+    "formula_count": 9,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 9,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A087666",
+    "title": "Consider recurrence b(0) = n/3, b(k+1) = b(k)*floor(b(k)); a(n) is the least k such that b(k) is an integer, or -1 if no integer is ever reached.",
+    "keywords": [
+      "nonn"
+    ],
+    "formula_count": 1,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 1,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A143628",
+    "title": "Define E(n) = Sum_{k >= 0} (-1)^floor(k/3)*k^n/k! for n = 0,1,2,... . Then E(n) is an integral linear combination of E(0), E(1) and E(2). This sequence lists the coefficients of E(0).",
+    "keywords": [
+      "easy",
+      "sign"
+    ],
+    "formula_count": 4,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 4,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A325328",
+    "title": "Heinz numbers of finite arithmetic progressions (integer partitions with equal differences).",
+    "keywords": [
+      "nonn"
+    ],
+    "formula_count": 0,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 0,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A081823",
+    "title": "Decimal expansion of the elementary charge e in coulombs (C).",
+    "keywords": [
+      "cons",
+      "nonn",
+      "full",
+      "fini"
+    ],
+    "formula_count": 1,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 1,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A198631",
+    "title": "Numerators of the rational sequence with e.g.f. 1/(1+exp(-x)).",
+    "keywords": [
+      "sign",
+      "easy",
+      "frac"
+    ],
+    "formula_count": 8,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 8,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A006171",
+    "title": "Number of factorization patterns of polynomials of degree n over integers.",
+    "keywords": [
+      "nonn",
+      "nice"
+    ],
+    "formula_count": 12,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 12,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A015083",
+    "title": "Carlitz-Riordan q-Catalan numbers (recurrence version) for q=2.",
+    "keywords": [
+      "nonn"
+    ],
+    "formula_count": 11,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 11,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A326800",
+    "title": "Consider the e.g.f. S(x,y) = Sum_{n>=0} Sum_{k=0..n} T(n,k) * x^(2*n-2*k+1) * y^(2*k) / ((2*n-2*k+1)!*(2*k)!) and related functions C(x,y) and D(x,y), as defined in the Formula section. Sequence gives the triangular array of coefficients T(n,k) (n>=0, 0<=k<=n) of S(x,y).",
+    "keywords": [
+      "sign",
+      "tabl"
+    ],
+    "formula_count": 32,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 32,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A162011",
+    "title": "A sequence related to the recurrence relations of the right hand columns of the EG1 triangle A162005.",
+    "keywords": [
+      "easy",
+      "sign",
+      "tabf"
+    ],
+    "formula_count": 1,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 1,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A090805",
+    "title": "A simple recurrence with one error.",
+    "keywords": [
+      "nonn",
+      "easy",
+      "dumb"
+    ],
+    "formula_count": 2,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 2,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A000111",
+    "title": "Euler or up/down numbers: e.g.f. sec(x) + tan(x). Also for n >= 2, half the number of alternating permutations on n letters (A001250).",
+    "keywords": [
+      "nonn",
+      "core",
+      "eigen",
+      "nice",
+      "easy",
+      "changed"
+    ],
+    "formula_count": 32,
+    "recurrence_candidates": 1,
+    "closed_form_candidates": 31,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  },
+  {
+    "oeis_id": "oeis.A001164",
+    "title": "Stirling's formula: denominators of asymptotic series for Gamma function.",
+    "keywords": [
+      "nonn",
+      "frac",
+      "nice"
+    ],
+    "formula_count": 5,
+    "recurrence_candidates": 0,
+    "closed_form_candidates": 5,
+    "compatible_pair": false,
+    "exact_proof_blocker": "NO_COMPATIBLE_PAIR",
+    "visual_potential": "recurrence dependency graph",
+    "novelty": "unknown"
+  }
+]
