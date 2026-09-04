@@ -1,4 +1,8 @@
 .env
+.local/
+.secrets/
+token*.json
+client_secret*.json
 .venv/
 venv/
 __pycache__/

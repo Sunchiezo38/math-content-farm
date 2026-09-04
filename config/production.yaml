@@ -1,0 +1,6 @@
+daily_target: 2
+tts_provider: qwen_clone
+quality: production
+upload: true
+publication_mode: private
+creative_threshold: 0.72
