@@ -26,15 +26,20 @@ def classify_recurrence(raw:str):
     for sign,coef,delay in re.findall(r'([+-]?)(?:(\d+(?:/\d+)?)\*?)?'+re.escape(name)+r'\(n-(\d+)\)',rhs):
         c=Fraction(coef or 1); terms.append(((-1 if sign=='-' else 1)*c,int(delay)))
     rebuilt=''.join((('+' if c>=0 else '-')+(('' if abs(c)==1 else str(abs(c))+'*')+name+'(n-'+str(d)+')')) for c,d in terms).lstrip('+')
-    return (name,terms) if terms and rebuilt.replace('*','')==rhs.replace('*','') else None
+    remainder=rhs
+    for c,d in terms:
+      atom=(('' if abs(c)==1 else str(abs(c))+'*')+name+'(n-'+str(d)+')')
+      remainder=remainder.replace(('+' if c>=0 else '-')+atom,'',1).replace(atom if c>=0 else '', '',1)
+    remainder=remainder.strip('+') or '0'
+    return (name,terms,remainder) if terms and re.fullmatch(r'[0-9n+\-*/^()]+',remainder) else None
 
 def recurrence_spec(claim:StructuredClaimRecord,record:MathRecord):
     if claim.parse_status=='CONJECTURAL': return None
     parsed=classify_recurrence(claim.raw_formula)
     if not parsed:return None
-    name,terms=parsed; order=max(d for _,d in terms); initials=[InitialCondition(index=i,value=x,provenance='PROVIDER_SEQUENCE_VALUE') for i,x in enumerate(record.sequence_terms[:order])]
+    name,terms,inhom=parsed; order=max(d for _,d in terms); initials=[InitialCondition(index=i,value=x,provenance='PROVIDER_SEQUENCE_VALUE') for i,x in enumerate(record.sequence_terms[:order])]
     status='SAFE_PARSED' if len(initials)==order else 'INSUFFICIENT_INITIAL_CONDITIONS'
-    return RecurrenceSpec(recurrence_id='recurrence.'+hid(claim.structured_claim_id),source_claim_ids=[claim.structured_claim_id],sequence_name=name,rhs_terms=[RecurrenceTerm(coefficient=c,delay=d) for c,d in terms],domain_start=order,initial_conditions=initials,recurrence_order=order,max_delay=order,status=status)
+    return RecurrenceSpec(recurrence_id='recurrence.'+hid(claim.structured_claim_id),source_claim_ids=[claim.structured_claim_id],sequence_name=name,rhs_terms=[RecurrenceTerm(coefficient=c,delay=d) for c,d in terms],inhomogeneous_term=inhom,domain_start=order,initial_conditions=initials,recurrence_order=order,max_delay=order,status=status)
 
 def poly_degree(node:MathNode):
     if isinstance(node,(Integer,Rational)):return 0
@@ -51,7 +56,8 @@ def poly_degree(node:MathNode):
     return 99
 
 def prove(bundle:SequenceProofBundle):
-    spec=bundle.recurrence_spec; ast=node_from_dict(bundle.closed_form_claim['rhs_ast']); degree=poly_degree(ast)
+    spec=bundle.recurrence_spec; ast=node_from_dict(bundle.closed_form_claim['rhs_ast']); degree=poly_degree(ast); inhom=_closed_form_claim('a(n)='+spec.inhomogeneous_term,bundle.math_record_id)
+    if not inhom:return {'status':'NEEDS_VERIFIER','exact':False,'reason':'unsupported inhomogeneous term'}
     if spec.status!='SAFE_PARSED' or degree>12:return {'status':'NEEDS_VERIFIER','exact':False,'reason':'unsupported recurrence or non-polynomial closed form'}
     # The residual is a polynomial of degree <= degree.  Checking degree+1
     # exact points is the polynomial identity theorem, not sequence sampling.
@@ -62,7 +68,7 @@ def prove(bundle:SequenceProofBundle):
     starts=[spec.domain_start, spec.domain_start+1] if alternating else [spec.domain_start]
     for start in starts:
       for n in range(start,start+(2 if alternating else 1)*(degree+1),2 if alternating else 1):
-        lhs=evaluate(ast,{'n':n}); rhs=sum((t.coefficient*evaluate(ast,{'n':n-t.delay}) for t in spec.rhs_terms),Fraction())
+        lhs=evaluate(ast,{'n':n}); rhs=sum((t.coefficient*evaluate(ast,{'n':n-t.delay}) for t in spec.rhs_terms),Fraction()) + evaluate(inhom.rhs_ast,{'n':n})
         if lhs!=rhs:return {'status':'CONTRADICTED','exact':False,'counterexample':{'n':n,'lhs':str(lhs),'rhs':str(rhs)}}
     for initial in spec.initial_conditions:
         if evaluate(ast,{'n':initial.index}) != initial.value:return {'status':'CONTRADICTED','exact':False,'counterexample':{'n':initial.index,'initial':initial.value}}

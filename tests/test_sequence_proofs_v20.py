@@ -13,3 +13,8 @@ def test_polynomial_recurrence_uniqueness_proof_and_wrong_initial_fails():
     r=OEISProvider().normalize_record(payload()); b=bundles(r,OEISProvider().extract_structured_claims(r))[0]
     assert prove(b)['status']=='VERIFIED_EXACT'
     bad=r.model_copy(update={'sequence_terms':[1,0,0,0,0,0]}); b=bundles(bad,OEISProvider().extract_structured_claims(bad))[0]; assert prove(b)['status']=='CONTRADICTED'
+
+def test_inhomogeneous_polynomial_recurrence_is_exact():
+    p={'number':999998,'name':'generic','data':'0,1,3,6,10','formula':['a(n) = a(n-1) + n','a(n) = n*(n+1)/2'],'keyword':'nonn'}
+    r=OEISProvider().normalize_record(p); b=bundles(r,OEISProvider().extract_structured_claims(r))[0]
+    assert prove(b)['status']=='VERIFIED_EXACT'

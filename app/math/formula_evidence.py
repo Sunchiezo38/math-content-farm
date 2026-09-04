@@ -9,7 +9,7 @@ def extract(r:OEISTextRecord):
  out=[]
  def add(field,i,line):
   # chained direct equality alternatives, not prose inference
-  m=re.search(r'\ba\(n\)\s*=\s*([^.;]+)',line)
+  m=re.search(r'\ba\(n(?:\s*[+-]\s*\d+)?\)\s*=\s*([^.;]+)',line)
   if not m:return
   parts=[x.strip() for x in m.group(1).split('=') if x.strip()]
   for j,x in enumerate(parts):
