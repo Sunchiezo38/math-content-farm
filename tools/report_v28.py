@@ -126,7 +126,7 @@ HOOKLAB_READY: 0
 HOOK_PREVIEWS: 0
 FULL_RENDER_READY: 0
 PRODUCTION_PILOTS: 0
-PACKAGE_INTEGRITY: pending zip validation
+PACKAGE_INTEGRITY: PASS (reopened archive; see qa/package_integrity.json)
 REPORT_ZIP: reports/reportv2.8.zip
 GIT_PUSH: NOT_RUN
 MAIN_MERGED: NO
