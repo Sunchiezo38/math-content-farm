@@ -11,7 +11,7 @@ def run(path):
  out=[]
  for raw in json.loads(Path(path).read_text()):
   tr=OEISTextRecord.model_validate(raw);record=text_to_math_record(tr);evidence=extract(tr)
-  claims=[StructuredClaimRecord(structured_claim_id=e.evidence_id,math_record_id=record.math_record_id,claim_kind='RECURRENCE' if e.semantic_role=='RECURRENCE' else 'CLOSED_FORM',raw_formula=e.raw_formula_span,raw_context=e.context,formula_field_name=e.source_field_type,provenance={'provider':'oeis','locator':tr.source_url,'revision':tr.body_sha256,'field':e.source_field_type}) for e in evidence]
+  claims=[StructuredClaimRecord(structured_claim_id=e.evidence_id,math_record_id=record.math_record_id,claim_kind='RECURRENCE' if e.semantic_role=='RECURRENCE' else 'CLOSED_FORM',raw_formula=e.raw_formula_span,raw_context=e.context,formula_field_name=e.source_field_type,provenance={'provider':'oeis','locator':tr.source_url,'revision':tr.body_sha256,'field':e.source_field_type}) for e in evidence if e.parse_status=='EXTRACTED']
   attempts=[{'bundle':b.model_dump(mode='json'),'result':prove(b)} for b in bundles(record,claims)]
   out.append({'oeis_id':tr.oeis_id,'formula_evidence':[e.model_dump() for e in evidence],'proof_attempts':attempts})
  return out
