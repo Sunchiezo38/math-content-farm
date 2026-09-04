@@ -1,0 +1,20 @@
+0b85b02 feat: extract cross-field oeis formula evidence
+3c93e89 feat: continue text candidates through hydration
+5ae2f58 docs: add oeis text transport report
+ba27e15 feat: add official oeis text machine transport
+b04b7cf docs: record oeis transport probe matrix
+6e40aa5 docs: add oeis transport recovery report
+0bbd074 feat: add oeis transport snapshot bridge
+52a4cd4 fix: add oeis query calibration
+f22f639 fix: calibrate official oeis search queries
+82db0f0 feat: add proofable sequence discovery
+0b01f3d feat: prove alternating oeis recurrence forms
+7302981 docs: add sequence proof bridge report
+4117462 test: correct recurrence proof fixture
+e19d5ac feat: add linear recurrence proof bridge
+062a562 docs: add authoritative formula source report
+63b1b26 feat: add structured math record ingestion
+b3157ec docs: package formula corpus report
+4b09278 feat: add formula corpus claim harvesting
+0af3fa8 docs: package structured math extraction report
+ce44099 feat: add structured math claim extraction

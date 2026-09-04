@@ -1,0 +1,157 @@
+[
+  {
+    "path": "reportv2.7/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/acquisition/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/content/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/git/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/preflight/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/proof/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/qa/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/review/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/source_snapshot/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/README_FOR_REVIEW.txt",
+    "size": 68,
+    "sha256": "ee6d6be93bb9cdc0eb80686749b795ae073cc4228c397b0f1ea158dba18881ec"
+  },
+  {
+    "path": "reportv2.7/REPORT.md",
+    "size": 1049,
+    "sha256": "eaa853542387c6b88222e18150c4bd339f7a8fe58c288ebe9f8d9e74f9da4643"
+  },
+  {
+    "path": "reportv2.7/acquisition/batch1_formula_evidence.json",
+    "size": 153170,
+    "sha256": "50df308f54bfd8648cbe882b893a25873f864441658c2d5744109af4c67c0a3e"
+  },
+  {
+    "path": "reportv2.7/acquisition/batch1_hydrated_records.json",
+    "size": 1552390,
+    "sha256": "26161570b9a792273b5aa0eb39ddeb8d836a4149bf87edf5146a65598d547bdc"
+  },
+  {
+    "path": "reportv2.7/git/diff.patch",
+    "size": 6886,
+    "sha256": "e415f5283a12acb361edda9f57c4d5e3469f589560dd485713ce5685fe2d2caa"
+  },
+  {
+    "path": "reportv2.7/git/log.txt",
+    "size": 1022,
+    "sha256": "c00dff0f121fcc6954b8e1656827e8b05fe0d94b4eab091cc6075f6f777272b7"
+  },
+  {
+    "path": "reportv2.7/git/status.txt",
+    "size": 24,
+    "sha256": "beba7f98a4d6757be465a9f8e52d2befca2b4449673565b5a139b44e15a8c3cf"
+  },
+  {
+    "path": "reportv2.7/preflight/batch1_record_outcomes.csv",
+    "size": 293,
+    "sha256": "2926b954da193b53e3ac4822464aa504acb7fef03c8cf1313f842e83cdc06c41"
+  },
+  {
+    "path": "reportv2.7/preflight/V26_REVIEW_FAILURE_AUDIT.md",
+    "size": 104,
+    "sha256": "fa6e13af2aeba3f2479e71a0842d8f44789ee69c1b122aa432dd29ee39ba5c64"
+  },
+  {
+    "path": "reportv2.7/proof/formula_relation_graphs.json",
+    "size": 6865,
+    "sha256": "9b56ee96ea54fd4b08de406888e0d7238ef6ede858654b95b64f7af351fc640b"
+  },
+  {
+    "path": "reportv2.7/proof/formula_semantics_audit.json",
+    "size": 153170,
+    "sha256": "50df308f54bfd8648cbe882b893a25873f864441658c2d5744109af4c67c0a3e"
+  },
+  {
+    "path": "reportv2.7/proof/proof_blocker_matrix.csv",
+    "size": 50,
+    "sha256": "35b0125eeda8155aabd5eb3c7329e147b0cbbee9295cfdac9ffe4e01f018c7b5"
+  },
+  {
+    "path": "reportv2.7/proof/proof_bundles.json",
+    "size": 4,
+    "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+  },
+  {
+    "path": "reportv2.7/proof/proof_results.json",
+    "size": 4,
+    "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+  },
+  {
+    "path": "reportv2.7/qa/tests.txt",
+    "size": 721,
+    "sha256": "e76e82d69857cc5d27094ba526687cfe0723a895ee1a048728640448f7ba2087"
+  },
+  {
+    "path": "reportv2.7/source_snapshot/app/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/source_snapshot/tests/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/source_snapshot/tools/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/source_snapshot/app/math/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reportv2.7/source_snapshot/app/math/formula_evidence.py",
+    "size": 1550,
+    "sha256": "6d5010edb5b90bf1a794f92193d95bb7dce34bc8a875431f918f0c6e9c1eb4fb"
+  },
+  {
+    "path": "reportv2.7/source_snapshot/tests/test_formula_evidence_v27.py",
+    "size": 387,
+    "sha256": "1c7cb7fa0a5cede2d72f4c02651e365d8056c40f7d271885ec2c8bc1debcc2eb"
+  },
+  {
+    "path": "reportv2.7/source_snapshot/tools/report_v27.py",
+    "size": 4307,
+    "sha256": "40e9bd0b7da94059733d3b61547e8a483418cb2fcf7013ba101b51bce046e8ff"
+  }
+]
