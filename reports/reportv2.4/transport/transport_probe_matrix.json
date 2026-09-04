@@ -1,0 +1,7 @@
+[
+  {"client":"DNS","proxy_mode":"default","url":"oeis.org","status":"resolved","body_bytes":0,"error_kind":"HEALTHY","error_message_safe":"A and AAAA records resolved"},
+  {"client":"TCP","proxy_mode":"default","url":"oeis.org:443","status":"connected","body_bytes":0,"error_kind":"HEALTHY","error_message_safe":"Test-NetConnection succeeded"},
+  {"client":"curl.exe","proxy_mode":"default","url":"https://oeis.org/","status":200,"content_type":"text/html; charset=utf-8","body_bytes":0,"error_kind":"HEALTHY","error_message_safe":null},
+  {"client":"curl.exe","proxy_mode":"default","url":"https://oeis.org/search?q=recurrence&fmt=json","status":200,"content_type":"application/json","body_bytes":4,"body_preview":"null","error_kind":"JSON_PARSE_FAILURE","error_message_safe":"JSON value is null; no OEIS result envelope"},
+  {"client":"requests/project","proxy_mode":"default","url":"https://oeis.org/search?q=recurrence&fmt=json","status":200,"content_type":"application/json","body_bytes":4,"body_preview":"null","error_kind":"JSON_PARSE_FAILURE","error_message_safe":"client returned JSON null; converted to typed CLIENT_LIBRARY_BUG compatibility result"}
+]

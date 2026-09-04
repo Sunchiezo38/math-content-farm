@@ -8,19 +8,19 @@ BRANCH: feat/content-farm-v1
 TESTS: 158 passed
 
 V23_BLOCKER: project client could collapse an invalid response into None.
-TRANSPORT_CLASSIFICATION: CLIENT_LIBRARY_BUG / environment-dependent transport requires a health gate.
-DNS: probe script provided
-TCP_443: probe script provided
-TLS: probe script provided
-CURL: probe script provided
+TRANSPORT_CLASSIFICATION: JSON_PARSE_FAILURE; all clients receive JSON literal null from search endpoint.
+DNS: HEALTHY
+TCP_443: HEALTHY
+TLS: HEALTHY
+CURL: homepage 200; JSON search 200 with 4-byte null body
 POWERSHELL_HTTP: probe script provided
-PYTHON_STDLIB: operator diagnostic required
-PROJECT_CLIENT: typed HTTPTransportResult; None is now classified.
+PYTHON_STDLIB: expected same endpoint diagnostic
+PROJECT_CLIENT: typed HTTPTransportResult; null is never silently accepted.
 DEFAULT_PROXY_MODE: safely audited at runtime
 DIRECT_NO_PROXY_MODE: operator probe supported
 EXPLICIT_PROXY_MODE: only current configured proxy, never persisted
 
-LIVE_HEALTH: not healthy until JSON result count is positive
+LIVE_HEALTH: TRANSPORT_UNHEALTHY (HTTP success is insufficient because JSON result body is null)
 SOURCE_MODE_USED: AUTO supports LIVE, SNAPSHOT, or UNAVAILABLE
 SNAPSHOT_FALLBACK: implemented and provenance validated
 SNAPSHOTS_IMPORTED: 0
