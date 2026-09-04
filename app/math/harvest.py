@@ -9,7 +9,19 @@ from pydantic import BaseModel, ConfigDict, Field
 from .bridge import NormalizedMathClaim
 from .extraction import FormulaCandidate, StructuredMathEvidence
 
-BENCHMARK_CONCEPTS = {"odd_squares", "geometric_series_half", "triangular_numbers", "powers_of_two", "difference_of_squares", "reuleaux"}
+# This is a project-level novelty catalogue, deliberately separate from the
+# formula parser and verifier.  A live OEIS record can still be a valuable
+# source-backed validation even when it rediscovers one of these concepts.
+BENCHMARK_CONCEPTS = {
+    "odd_squares",
+    "square_numbers",
+    "squares",
+    "geometric_series_half",
+    "triangular_numbers",
+    "powers_of_two",
+    "difference_of_squares",
+    "reuleaux",
+}
 
 
 class FormulaSourceCandidate(BaseModel):
