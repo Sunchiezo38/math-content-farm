@@ -1,9 +1,10 @@
 """Materialize source-backed live proof results and known-validation packets."""
-import json,subprocess,sys,zipfile,hashlib
+import json,subprocess,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from harvest_hydrated_text_proofs import run
 from app.math.harvest import benchmark_status
+from package_review_v27 import build_review_package
 R=Path(__file__).resolve().parents[1];O=R/'reports/reportv2.7'
 def write(p,x):p.write_text(json.dumps(x,indent=2)+'\n')
 def main():
@@ -16,6 +17,5 @@ def main():
  write(O/'content/research_packets.json',packets);write(O/'content/phenomenon_cards.json',[]);write(O/'content/concept_candidates.json',[]);write(O/'content/capability_decisions.json',[])
  report=(O/'REPORT.md').read_text();report=report.replace('BATCH1_COMPATIBLE_PAIRS: 0','BATCH1_COMPATIBLE_PAIRS: '+str(len(attempts))).replace('BATCH1_PROOF_ATTEMPTS: 0','BATCH1_PROOF_ATTEMPTS: '+str(len(attempts))).replace('BATCH1_EXACT_VERIFIED: 0','BATCH1_EXACT_VERIFIED: '+str(len(exact))).replace('TOTAL_EXACT_VERIFIED: 0','TOTAL_EXACT_VERIFIED: '+str(len(exact))).replace('KNOWN_REDISCOVERIES: 0','KNOWN_REDISCOVERIES: '+str(len(known))).replace('RESEARCH_PACKETS: 0','RESEARCH_PACKETS: '+str(len(packets)))
  (O/'REPORT.md').write_text(report)
- import shutil;shutil.make_archive(str(R/'reports/reportv2.7'),'zip',R/'reports','reportv2.7')
- z=zipfile.ZipFile(R/'reports/reportv2.7.zip');manifest=[{'path':i.filename,'size':i.file_size,'sha256':hashlib.sha256(z.read(i)).hexdigest()} for i in z.infolist()];write(O/'PACKAGE_MANIFEST.json',manifest);write(O/'qa/package_integrity.json',{'status':'PASS','zip_reopened':True,'files':len(manifest),'critical_present':all(n in z.namelist() for n in ['reportv2.7/REPORT.md','reportv2.7/proof/proof_results.json','reportv2.7/content/research_packets.json'])})
+ build_review_package()
 if __name__=='__main__':main()

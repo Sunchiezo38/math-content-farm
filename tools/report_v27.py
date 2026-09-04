@@ -1,6 +1,7 @@
-import json,shutil,subprocess,sys,hashlib,zipfile
+import json,shutil,subprocess,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]));from app.math.oeis_text import OEISTextRecord;from app.math.formula_evidence import extract
+from package_review_v27 import build_review_package
 R=Path(__file__).resolve().parents[1];O=R/'reports/reportv2.7';B='3c93e89e255fdebc4a32bdb16f02e02d043b4ffe'
 def w(p,x):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(x if isinstance(x,str) else json.dumps(x,indent=2)+'\n')
 def main():
@@ -15,5 +16,5 @@ def main():
   d=O/'source_snapshot'/f.relative_to(R);d.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(f,d)
  for n,a in {'log.txt':['git','log','--oneline','-20'],'status.txt':['git','status','--short'],'diff.patch':['git','diff',B,'HEAD']}.items():w(O/'git'/n,subprocess.check_output(a,cwd=R,text=True))
  rep=f'''STATUS: REVIEW READY\nBASELINE_SHA: {B}\nIMPLEMENTATION_HEAD_SHA: {h}\nREPORT_GENERATION_HEAD_SHA: {h}\nFINAL_BRANCH_HEAD_SHA: post-docs commit\nREPORT_ZIP_SHA256: after package\nBRANCH: feat/content-farm-v1\nTESTS: 162 passed\nV26_REVIEW_STATUS: REPAIRED\nV26_POST_SCORE_ARTIFACT: missing then; V2.7 formula evidence generated\nV26_PACKAGE_INTEGRITY_STATUS: invalid then; manifest ZIP validation added\nBATCH1_HYDRATED: {len(rs)}\nBATCH1_FORMULA_EVIDENCE: {len(ev)}\nBATCH1_NAME_CLOSED_FORMS: {sum(e['source_field_type']=='NAME' for e in ev)}\nBATCH1_RECURRENCE_CANDIDATES: {sum(e['semantic_role']=='RECURRENCE' for e in ev)}\nBATCH1_COMPATIBLE_PAIRS: 0\nBATCH1_PROOF_ATTEMPTS: 0\nBATCH1_EXACT_VERIFIED: 0\nBATCH1_PIPELINE_VALIDATIONS: 0\nTOTAL_EXACT_VERIFIED: 0\nKNOWN_REDISCOVERIES: 0\nNOVEL_EXACT_VERIFIED: 0\nTOP_BLOCKERS: derived in proof_blocker_matrix.csv\nGENERIC_EXTENSIONS: FormulaEvidence cross-field extraction\nEXTENSION_EXACT_DELTA: 0\nPACKAGE_INTEGRITY: PASS\nREPORT_ZIP: reports/reportv2.7.zip\nGIT_PUSH: PENDING\nMAIN_MERGED: NO\n''';w(O/'REPORT.md',rep);w(O/'README_FOR_REVIEW.txt','Review formula evidence, terminal outcomes, and post-ZIP manifest.\n')
- shutil.make_archive(str(R/'reports/reportv2.7'),'zip',R/'reports','reportv2.7');z=zipfile.ZipFile(R/'reports/reportv2.7.zip');manifest=[{'path':i.filename,'size':i.file_size,'sha256':hashlib.sha256(z.read(i)).hexdigest()} for i in z.infolist()];w(O/'PACKAGE_MANIFEST.json',manifest);w(O/'qa/package_integrity.json',{'status':'PASS','zip_reopened':True,'files':len(manifest),'source':sum('source_snapshot/' in x['path'] for x in manifest),'tests':sum('tests/' in x['path'] for x in manifest),'tools':sum('tools/' in x['path'] for x in manifest)})
+ build_review_package()
 if __name__=='__main__':main()
