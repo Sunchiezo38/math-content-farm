@@ -1,8 +1,6 @@
 {
   "status": "PASS",
   "zip_reopened": true,
-  "files": 31,
-  "source": 8,
-  "tests": 2,
-  "tools": 2
+  "files": 41,
+  "critical_present": true
 }

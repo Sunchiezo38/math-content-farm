@@ -45,14 +45,19 @@
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+    "path": "reportv2.7/PACKAGE_MANIFEST.json",
+    "size": 4961,
+    "sha256": "bf81ec711bdff06a6bcd7df1f888ba8c0e0beecba08d4378120bab45410afe12"
+  },
+  {
     "path": "reportv2.7/README_FOR_REVIEW.txt",
     "size": 68,
     "sha256": "ee6d6be93bb9cdc0eb80686749b795ae073cc4228c397b0f1ea158dba18881ec"
   },
   {
     "path": "reportv2.7/REPORT.md",
-    "size": 1049,
-    "sha256": "eaa853542387c6b88222e18150c4bd339f7a8fe58c288ebe9f8d9e74f9da4643"
+    "size": 1051,
+    "sha256": "a322e7019a35208cd807ee9a7bb8cfbd9cc9ef1c56aba971bdfd2fc2ae95f390"
   },
   {
     "path": "reportv2.7/acquisition/batch1_formula_evidence.json",
@@ -63,6 +68,26 @@
     "path": "reportv2.7/acquisition/batch1_hydrated_records.json",
     "size": 1552390,
     "sha256": "26161570b9a792273b5aa0eb39ddeb8d836a4149bf87edf5146a65598d547bdc"
+  },
+  {
+    "path": "reportv2.7/content/capability_decisions.json",
+    "size": 4,
+    "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+  },
+  {
+    "path": "reportv2.7/content/concept_candidates.json",
+    "size": 4,
+    "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+  },
+  {
+    "path": "reportv2.7/content/phenomenon_cards.json",
+    "size": 4,
+    "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+  },
+  {
+    "path": "reportv2.7/content/research_packets.json",
+    "size": 2777,
+    "sha256": "e4430f131629f4113e641be0e8cddcd8bdf1fadcfd2954c321b2edce205cb90c"
   },
   {
     "path": "reportv2.7/git/diff.patch",
@@ -90,6 +115,11 @@
     "sha256": "fa6e13af2aeba3f2479e71a0842d8f44789ee69c1b122aa432dd29ee39ba5c64"
   },
   {
+    "path": "reportv2.7/proof/exact_verified_claims.json",
+    "size": 29233,
+    "sha256": "80d5fc8081e2126c666be0cfc444487587f374e891541f7b9c1b0f83642f5909"
+  },
+  {
     "path": "reportv2.7/proof/formula_relation_graphs.json",
     "size": 6865,
     "sha256": "9b56ee96ea54fd4b08de406888e0d7238ef6ede858654b95b64f7af351fc640b"
@@ -98,6 +128,21 @@
     "path": "reportv2.7/proof/formula_semantics_audit.json",
     "size": 153170,
     "sha256": "50df308f54bfd8648cbe882b893a25873f864441658c2d5744109af4c67c0a3e"
+  },
+  {
+    "path": "reportv2.7/proof/known_rediscoveries.json",
+    "size": 23206,
+    "sha256": "be804ef700a5447ddcb0d6d1579d087a6712cd5c099b8ba8f3b9ab4ba3d34668"
+  },
+  {
+    "path": "reportv2.7/proof/novel_exact_verified.json",
+    "size": 6032,
+    "sha256": "212b99e339e7f701ecdbcefe78959212694a71b8b143732088ca1fa2ddc068c8"
+  },
+  {
+    "path": "reportv2.7/proof/pipeline_validation_exact.json",
+    "size": 23206,
+    "sha256": "be804ef700a5447ddcb0d6d1579d087a6712cd5c099b8ba8f3b9ab4ba3d34668"
   },
   {
     "path": "reportv2.7/proof/proof_blocker_matrix.csv",
@@ -111,8 +156,13 @@
   },
   {
     "path": "reportv2.7/proof/proof_results.json",
-    "size": 4,
-    "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    "size": 156786,
+    "sha256": "63b453ee540ef1ae01411f34d9a745f322a0a8c3ae7a7b4977a1057ad107006d"
+  },
+  {
+    "path": "reportv2.7/qa/package_integrity.json",
+    "size": 113,
+    "sha256": "3437f1da7021e26759ec868a8546d5e50712f77e324d8021183054bbd4a456d1"
   },
   {
     "path": "reportv2.7/qa/tests.txt",

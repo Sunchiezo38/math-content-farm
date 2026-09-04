@@ -70,5 +70,5 @@ def claim_signature(claim: NormalizedMathClaim) -> str:
 
 
 def benchmark_status(title: str, claim: NormalizedMathClaim | None = None) -> str:
-    text = title.casefold().replace("-", "_")
+    text = re.sub(r"\W+", "_", title.casefold()).strip("_")
     return "KNOWN_CONCEPT_REDISCOVERY" if any(x in text for x in BENCHMARK_CONCEPTS) else "NOVEL_CANDIDATE"

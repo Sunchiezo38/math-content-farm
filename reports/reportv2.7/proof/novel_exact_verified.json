@@ -1,0 +1,206 @@
+[
+  {
+    "oeis_id": "A000290",
+    "bundle": {
+      "math_record_id": "oeis.A000290",
+      "recurrence_claim_id": "fe.1b6c9da193f176a9",
+      "closed_form_claim_id": "fe.990bed429392ff84",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.23a5c31f8ca49f40",
+        "source_claim_ids": [
+          "fe.1b6c9da193f176a9"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "2",
+            "delay": 1
+          },
+          {
+            "coefficient": "-1",
+            "delay": 2
+          }
+        ],
+        "inhomogeneous_term": "2",
+        "domain_start": 2,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 0,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 1,
+            "value": 1,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 2,
+        "max_delay": 2,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.1ad0f04c728d7524",
+        "source_fact_ids": [
+          "oeis.A000290"
+        ],
+        "raw_statement": "a(n) = n^2",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Power",
+          "base": {
+            "type": "Symbol",
+            "name": "n"
+          },
+          "exponent": {
+            "type": "Integer",
+            "value": 2
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 0,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 1,
+          "value": 1,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "The squares: a(n) = n^2.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
+      "initial_conditions": 2,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": null
+    },
+    "novelty_status": "NOVEL_CANDIDATE"
+  },
+  {
+    "oeis_id": "A000290",
+    "bundle": {
+      "math_record_id": "oeis.A000290",
+      "recurrence_claim_id": "fe.8cdf8558c84315d3",
+      "closed_form_claim_id": "fe.990bed429392ff84",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.83a50e9836043513",
+        "source_claim_ids": [
+          "fe.8cdf8558c84315d3"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "1",
+            "delay": 1
+          }
+        ],
+        "inhomogeneous_term": "2*n-1",
+        "domain_start": 1,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 0,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 1,
+        "max_delay": 1,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.1ad0f04c728d7524",
+        "source_fact_ids": [
+          "oeis.A000290"
+        ],
+        "raw_statement": "a(n) = n^2",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Power",
+          "base": {
+            "type": "Symbol",
+            "name": "n"
+          },
+          "exponent": {
+            "type": "Integer",
+            "value": 2
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 0,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "The squares: a(n) = n^2.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
+      "initial_conditions": 1,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": null
+    },
+    "novelty_status": "NOVEL_CANDIDATE"
+  }
+]

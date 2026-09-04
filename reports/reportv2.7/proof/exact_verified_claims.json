@@ -1,0 +1,989 @@
+[
+  {
+    "oeis_id": "A000217",
+    "bundle": {
+      "math_record_id": "oeis.A000217",
+      "recurrence_claim_id": "fe.49ad2a0b265aa9d5",
+      "closed_form_claim_id": "fe.b07a0c985df0ae16",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.49744a861e848fb4",
+        "source_claim_ids": [
+          "fe.49ad2a0b265aa9d5"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "1",
+            "delay": 2
+          }
+        ],
+        "inhomogeneous_term": "2*n-1",
+        "domain_start": 2,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 0,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 1,
+            "value": 1,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 2,
+        "max_delay": 2,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.ea4dc0a10037fead",
+        "source_fact_ids": [
+          "oeis.A000217"
+        ],
+        "raw_statement": "a(n) = n*(n+1)/2",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Divide",
+          "numerator": {
+            "type": "Multiply",
+            "factors": [
+              {
+                "type": "Symbol",
+                "name": "n"
+              },
+              {
+                "type": "Add",
+                "terms": [
+                  {
+                    "type": "Symbol",
+                    "name": "n"
+                  },
+                  {
+                    "type": "Integer",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "denominator": {
+            "type": "Integer",
+            "value": 2
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 0,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 1,
+          "value": 1,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
+      "initial_conditions": 2,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": null
+    },
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY"
+  },
+  {
+    "oeis_id": "A000217",
+    "bundle": {
+      "math_record_id": "oeis.A000217",
+      "recurrence_claim_id": "fe.49ad2a0b265aa9d5",
+      "closed_form_claim_id": "fe.e6ad56fa85aa6d83",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.49744a861e848fb4",
+        "source_claim_ids": [
+          "fe.49ad2a0b265aa9d5"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "1",
+            "delay": 2
+          }
+        ],
+        "inhomogeneous_term": "2*n-1",
+        "domain_start": 2,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 0,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 1,
+            "value": 1,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 2,
+        "max_delay": 2,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.7b510667f81b1f0f",
+        "source_fact_ids": [
+          "oeis.A000217"
+        ],
+        "raw_statement": "a(n) = ((n+1)^3 - n^3 - 1)/6",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Divide",
+          "numerator": {
+            "type": "Subtract",
+            "lhs": {
+              "type": "Subtract",
+              "lhs": {
+                "type": "Power",
+                "base": {
+                  "type": "Add",
+                  "terms": [
+                    {
+                      "type": "Symbol",
+                      "name": "n"
+                    },
+                    {
+                      "type": "Integer",
+                      "value": 1
+                    }
+                  ]
+                },
+                "exponent": {
+                  "type": "Integer",
+                  "value": 3
+                }
+              },
+              "rhs": {
+                "type": "Power",
+                "base": {
+                  "type": "Symbol",
+                  "name": "n"
+                },
+                "exponent": {
+                  "type": "Integer",
+                  "value": 3
+                }
+              }
+            },
+            "rhs": {
+              "type": "Integer",
+              "value": 1
+            }
+          },
+          "denominator": {
+            "type": "Integer",
+            "value": 6
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 0,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 1,
+          "value": 1,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
+      "initial_conditions": 2,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": null
+    },
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY"
+  },
+  {
+    "oeis_id": "A000217",
+    "bundle": {
+      "math_record_id": "oeis.A000217",
+      "recurrence_claim_id": "fe.82727941f6311d01",
+      "closed_form_claim_id": "fe.b07a0c985df0ae16",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.2053dcdefef06148",
+        "source_claim_ids": [
+          "fe.82727941f6311d01"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "2",
+            "delay": 1
+          },
+          {
+            "coefficient": "-1",
+            "delay": 2
+          }
+        ],
+        "inhomogeneous_term": "1",
+        "domain_start": 2,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 0,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 1,
+            "value": 1,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 2,
+        "max_delay": 2,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.ea4dc0a10037fead",
+        "source_fact_ids": [
+          "oeis.A000217"
+        ],
+        "raw_statement": "a(n) = n*(n+1)/2",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Divide",
+          "numerator": {
+            "type": "Multiply",
+            "factors": [
+              {
+                "type": "Symbol",
+                "name": "n"
+              },
+              {
+                "type": "Add",
+                "terms": [
+                  {
+                    "type": "Symbol",
+                    "name": "n"
+                  },
+                  {
+                    "type": "Integer",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "denominator": {
+            "type": "Integer",
+            "value": 2
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 0,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 1,
+          "value": 1,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
+      "initial_conditions": 2,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": null
+    },
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY"
+  },
+  {
+    "oeis_id": "A000217",
+    "bundle": {
+      "math_record_id": "oeis.A000217",
+      "recurrence_claim_id": "fe.82727941f6311d01",
+      "closed_form_claim_id": "fe.e6ad56fa85aa6d83",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.2053dcdefef06148",
+        "source_claim_ids": [
+          "fe.82727941f6311d01"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "2",
+            "delay": 1
+          },
+          {
+            "coefficient": "-1",
+            "delay": 2
+          }
+        ],
+        "inhomogeneous_term": "1",
+        "domain_start": 2,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 0,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 1,
+            "value": 1,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 2,
+        "max_delay": 2,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.7b510667f81b1f0f",
+        "source_fact_ids": [
+          "oeis.A000217"
+        ],
+        "raw_statement": "a(n) = ((n+1)^3 - n^3 - 1)/6",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Divide",
+          "numerator": {
+            "type": "Subtract",
+            "lhs": {
+              "type": "Subtract",
+              "lhs": {
+                "type": "Power",
+                "base": {
+                  "type": "Add",
+                  "terms": [
+                    {
+                      "type": "Symbol",
+                      "name": "n"
+                    },
+                    {
+                      "type": "Integer",
+                      "value": 1
+                    }
+                  ]
+                },
+                "exponent": {
+                  "type": "Integer",
+                  "value": 3
+                }
+              },
+              "rhs": {
+                "type": "Power",
+                "base": {
+                  "type": "Symbol",
+                  "name": "n"
+                },
+                "exponent": {
+                  "type": "Integer",
+                  "value": 3
+                }
+              }
+            },
+            "rhs": {
+              "type": "Integer",
+              "value": 1
+            }
+          },
+          "denominator": {
+            "type": "Integer",
+            "value": 6
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 0,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 1,
+          "value": 1,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
+      "initial_conditions": 2,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": null
+    },
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY"
+  },
+  {
+    "oeis_id": "A000217",
+    "bundle": {
+      "math_record_id": "oeis.A000217",
+      "recurrence_claim_id": "fe.908a16f1921c3ae0",
+      "closed_form_claim_id": "fe.b07a0c985df0ae16",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.5a81ae760d5cd9be",
+        "source_claim_ids": [
+          "fe.908a16f1921c3ae0"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "1",
+            "delay": 1
+          }
+        ],
+        "inhomogeneous_term": "n",
+        "domain_start": 1,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 0,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 1,
+        "max_delay": 1,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.ea4dc0a10037fead",
+        "source_fact_ids": [
+          "oeis.A000217"
+        ],
+        "raw_statement": "a(n) = n*(n+1)/2",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Divide",
+          "numerator": {
+            "type": "Multiply",
+            "factors": [
+              {
+                "type": "Symbol",
+                "name": "n"
+              },
+              {
+                "type": "Add",
+                "terms": [
+                  {
+                    "type": "Symbol",
+                    "name": "n"
+                  },
+                  {
+                    "type": "Integer",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "denominator": {
+            "type": "Integer",
+            "value": 2
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 0,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
+      "initial_conditions": 1,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": null
+    },
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY"
+  },
+  {
+    "oeis_id": "A000217",
+    "bundle": {
+      "math_record_id": "oeis.A000217",
+      "recurrence_claim_id": "fe.908a16f1921c3ae0",
+      "closed_form_claim_id": "fe.e6ad56fa85aa6d83",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.5a81ae760d5cd9be",
+        "source_claim_ids": [
+          "fe.908a16f1921c3ae0"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "1",
+            "delay": 1
+          }
+        ],
+        "inhomogeneous_term": "n",
+        "domain_start": 1,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 0,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 1,
+        "max_delay": 1,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.7b510667f81b1f0f",
+        "source_fact_ids": [
+          "oeis.A000217"
+        ],
+        "raw_statement": "a(n) = ((n+1)^3 - n^3 - 1)/6",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Divide",
+          "numerator": {
+            "type": "Subtract",
+            "lhs": {
+              "type": "Subtract",
+              "lhs": {
+                "type": "Power",
+                "base": {
+                  "type": "Add",
+                  "terms": [
+                    {
+                      "type": "Symbol",
+                      "name": "n"
+                    },
+                    {
+                      "type": "Integer",
+                      "value": 1
+                    }
+                  ]
+                },
+                "exponent": {
+                  "type": "Integer",
+                  "value": 3
+                }
+              },
+              "rhs": {
+                "type": "Power",
+                "base": {
+                  "type": "Symbol",
+                  "name": "n"
+                },
+                "exponent": {
+                  "type": "Integer",
+                  "value": 3
+                }
+              }
+            },
+            "rhs": {
+              "type": "Integer",
+              "value": 1
+            }
+          },
+          "denominator": {
+            "type": "Integer",
+            "value": 6
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 0,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
+      "initial_conditions": 1,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": null
+    },
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY"
+  },
+  {
+    "oeis_id": "A000290",
+    "bundle": {
+      "math_record_id": "oeis.A000290",
+      "recurrence_claim_id": "fe.1b6c9da193f176a9",
+      "closed_form_claim_id": "fe.990bed429392ff84",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.23a5c31f8ca49f40",
+        "source_claim_ids": [
+          "fe.1b6c9da193f176a9"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "2",
+            "delay": 1
+          },
+          {
+            "coefficient": "-1",
+            "delay": 2
+          }
+        ],
+        "inhomogeneous_term": "2",
+        "domain_start": 2,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 0,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 1,
+            "value": 1,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 2,
+        "max_delay": 2,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.1ad0f04c728d7524",
+        "source_fact_ids": [
+          "oeis.A000290"
+        ],
+        "raw_statement": "a(n) = n^2",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Power",
+          "base": {
+            "type": "Symbol",
+            "name": "n"
+          },
+          "exponent": {
+            "type": "Integer",
+            "value": 2
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 0,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 1,
+          "value": 1,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "The squares: a(n) = n^2.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
+      "initial_conditions": 2,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": null
+    },
+    "novelty_status": "NOVEL_CANDIDATE"
+  },
+  {
+    "oeis_id": "A000290",
+    "bundle": {
+      "math_record_id": "oeis.A000290",
+      "recurrence_claim_id": "fe.8cdf8558c84315d3",
+      "closed_form_claim_id": "fe.990bed429392ff84",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.83a50e9836043513",
+        "source_claim_ids": [
+          "fe.8cdf8558c84315d3"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "1",
+            "delay": 1
+          }
+        ],
+        "inhomogeneous_term": "2*n-1",
+        "domain_start": 1,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 0,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 1,
+        "max_delay": 1,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.1ad0f04c728d7524",
+        "source_fact_ids": [
+          "oeis.A000290"
+        ],
+        "raw_statement": "a(n) = n^2",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Power",
+          "base": {
+            "type": "Symbol",
+            "name": "n"
+          },
+          "exponent": {
+            "type": "Integer",
+            "value": 2
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 0,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "The squares: a(n) = n^2.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
+      "initial_conditions": 1,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": null
+    },
+    "novelty_status": "NOVEL_CANDIDATE"
+  }
+]
