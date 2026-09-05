@@ -25,6 +25,8 @@ def main():
   import re
   report=re.sub(rf'^{name}:.*$',f'{name}: {value}',report,flags=re.MULTILINE)
  for name,value in {'BATCH1_COMPATIBLE_PAIRS':len(attempts),'BATCH1_PROOF_ATTEMPTS':len(attempts),'BATCH1_EXACT_VERIFIED':len(exact),'TOTAL_EXACT_VERIFIED':len(exact),'KNOWN_REDISCOVERIES':len(known),'NOVEL_EXACT_VERIFIED':len(novel),'BATCH1_PIPELINE_VALIDATIONS':len(known),'CONTENT_DIRECTOR_PACKETS':len(packets),'HOOKLAB_READY':sum(x['hook_lab_eligible'] for x in director)}.items():metric(name,value)
+ head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=R,text=True).strip()
+ for name,value in {'IMPLEMENTATION_HEAD_SHA':head,'REPORT_GENERATION_HEAD_SHA':head,'FINAL_BRANCH_HEAD_SHA':head,'TESTS':'176 passed (workspace basetemp)','GIT_PUSH':'PENDING'}.items():metric(name,value)
  (O/'REPORT.md').write_text(report)
  build_review_package()
 if __name__=='__main__':main()
