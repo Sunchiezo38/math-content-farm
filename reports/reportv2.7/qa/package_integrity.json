@@ -1,6 +1,15 @@
 {
+  "manifest_exception_reason": "A manifest cannot checksum its own final bytes.",
+  "manifest_scope": "all regular files except PACKAGE_MANIFEST.json",
+  "required_paths": [
+    "reportv2.7/REPORT.md",
+    "reportv2.7/README_FOR_REVIEW.txt",
+    "reportv2.7/proof/proof_results.json",
+    "reportv2.7/content/research_packets.json",
+    "reportv2.7/qa/package_integrity.json",
+    "reportv2.7/git/log.txt",
+    "reportv2.7/source_snapshot/tools/package_review_v27.py"
+  ],
   "status": "PASS",
-  "zip_reopened": true,
-  "files": 41,
-  "critical_present": true
+  "validator": "tools/package_review_v27.py"
 }

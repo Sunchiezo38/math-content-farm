@@ -1,3 +1,17 @@
+a5810b0 fix: record proof refresh execution metadata
+c896e2d feat: add production launch voice and publisher path
+1389cf9 feat: materialize exact proof content routes
+126c27f docs: report V2.8 archive validation
+527b8b5 feat: add cross-field sequence proof bundles
+d77c8ea fix: make V2.7 review package reproducible
+7af8def feat: route exact sequence proofs to content review
+9e77aaf fix: preserve OEIS formula index semantics
+1d8e1e4 feat: bound two-stage sequence acquisition
+96f922d feat: add generic sequence visual affordances
+5812459 feat: classify live proof validations
+dd8d275 feat: harvest hydrated text proof bundles
+6d4b109 feat: verify inhomogeneous polynomial recurrences
+fa091cb docs: add live proof harvest report
 0b85b02 feat: extract cross-field oeis formula evidence
 3c93e89 feat: continue text candidates through hydration
 5ae2f58 docs: add oeis text transport report
@@ -14,7 +28,3 @@ f22f639 fix: calibrate official oeis search queries
 e19d5ac feat: add linear recurrence proof bridge
 062a562 docs: add authoritative formula source report
 63b1b26 feat: add structured math record ingestion
-b3157ec docs: package formula corpus report
-4b09278 feat: add formula corpus claim harvesting
-0af3fa8 docs: package structured math extraction report
-ce44099 feat: add structured math claim extraction

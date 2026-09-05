@@ -1,90 +1,475 @@
 [
   {
-    "research_id": "research.live.A000217",
-    "source_oeis_id": "A000217",
-    "verification": "RECURRENCE_CLOSED_FORM_UNIQUENESS",
-    "novelty": "KNOWN_CONCEPT_REDISCOVERY",
-    "first_terms": "provider-backed",
+    "schema_version": "1.0",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "canonical_name": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "plain_language_summary": "The recurrence generates the same sequence described by the closed form.",
+    "verified_facts": [
+      {
+        "schema_version": "1.0",
+        "fact_id": "fact.sequence.bfb405fb3d3d92d3",
+        "statement": "A deterministic recurrence and the supplied initial values uniquely determine the source-backed closed form.",
+        "source_ref_ids": [
+          "source.c279e1729aaf11fc"
+        ],
+        "confidence": 1.0,
+        "verification_type": "RECURRENCE_CLOSED_FORM_UNIQUENESS"
+      }
+    ],
+    "candidate_math_claims": [
+      {
+        "claim_id": "claim.sequence.a62618d12fb1817a",
+        "statement": "a(n) = n*(n+1)/2",
+        "verifier_id": "recurrence_closed_form_uniqueness",
+        "blocking": true
+      }
+    ],
+    "definitions": [
+      "recurrence",
+      "closed form",
+      "initial values"
+    ],
+    "prerequisites": [
+      "substitution into a formula"
+    ],
+    "misconceptions": [
+      "matching a few terms alone is not a proof"
+    ],
+    "surprising_observations": [
+      "One local rule can determine an entire sequence when its initial values are fixed."
+    ],
     "visual_affordances": [
-      "finite-difference layers",
-      "recurrence vs closed-form comparison"
-    ]
+      "recurrence versus closed-form comparison",
+      "sequence term timeline"
+    ],
+    "possible_proofs": [
+      "exact recurrence residual plus uniqueness"
+    ],
+    "source_refs": [
+      {
+        "schema_version": "1.0",
+        "source_id": "source.c279e1729aaf11fc",
+        "title": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+        "source_type": "OEIS_SEQUENCE_RECORD",
+        "locator": "oeis.A000217",
+        "license_or_usage_note": "Formula provenance retained in the proof bundle; no external asset required.",
+        "accessed_or_snapshot_date": "not-recorded-in-proof-bundle",
+        "notes": "Both recurrence and closed-form claim identifiers are retained for review."
+      }
+    ],
+    "copyright_notes": [
+      "No external copyrighted asset required."
+    ],
+    "uncertainty_notes": [
+      "Known project concept; not counted as a novel live claim."
+    ],
+    "status": "verified"
   },
   {
-    "research_id": "research.live.A000217",
-    "source_oeis_id": "A000217",
-    "verification": "RECURRENCE_CLOSED_FORM_UNIQUENESS",
-    "novelty": "KNOWN_CONCEPT_REDISCOVERY",
-    "first_terms": "provider-backed",
+    "schema_version": "1.0",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "canonical_name": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "plain_language_summary": "The recurrence generates the same sequence described by the closed form.",
+    "verified_facts": [
+      {
+        "schema_version": "1.0",
+        "fact_id": "fact.sequence.bfb405fb3d3d92d3",
+        "statement": "A deterministic recurrence and the supplied initial values uniquely determine the source-backed closed form.",
+        "source_ref_ids": [
+          "source.c279e1729aaf11fc"
+        ],
+        "confidence": 1.0,
+        "verification_type": "RECURRENCE_CLOSED_FORM_UNIQUENESS"
+      }
+    ],
+    "candidate_math_claims": [
+      {
+        "claim_id": "claim.sequence.23fcba754dea1b45",
+        "statement": "a(n) = ((n+1)^3 - n^3 - 1)/6",
+        "verifier_id": "recurrence_closed_form_uniqueness",
+        "blocking": true
+      }
+    ],
+    "definitions": [
+      "recurrence",
+      "closed form",
+      "initial values"
+    ],
+    "prerequisites": [
+      "substitution into a formula"
+    ],
+    "misconceptions": [
+      "matching a few terms alone is not a proof"
+    ],
+    "surprising_observations": [
+      "One local rule can determine an entire sequence when its initial values are fixed."
+    ],
     "visual_affordances": [
-      "finite-difference layers",
-      "recurrence vs closed-form comparison"
-    ]
+      "recurrence versus closed-form comparison",
+      "sequence term timeline"
+    ],
+    "possible_proofs": [
+      "exact recurrence residual plus uniqueness"
+    ],
+    "source_refs": [
+      {
+        "schema_version": "1.0",
+        "source_id": "source.c279e1729aaf11fc",
+        "title": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+        "source_type": "OEIS_SEQUENCE_RECORD",
+        "locator": "oeis.A000217",
+        "license_or_usage_note": "Formula provenance retained in the proof bundle; no external asset required.",
+        "accessed_or_snapshot_date": "not-recorded-in-proof-bundle",
+        "notes": "Both recurrence and closed-form claim identifiers are retained for review."
+      }
+    ],
+    "copyright_notes": [
+      "No external copyrighted asset required."
+    ],
+    "uncertainty_notes": [
+      "Known project concept; not counted as a novel live claim."
+    ],
+    "status": "verified"
   },
   {
-    "research_id": "research.live.A000217",
-    "source_oeis_id": "A000217",
-    "verification": "RECURRENCE_CLOSED_FORM_UNIQUENESS",
-    "novelty": "KNOWN_CONCEPT_REDISCOVERY",
-    "first_terms": "provider-backed",
+    "schema_version": "1.0",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "canonical_name": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "plain_language_summary": "The recurrence generates the same sequence described by the closed form.",
+    "verified_facts": [
+      {
+        "schema_version": "1.0",
+        "fact_id": "fact.sequence.4ef8f480397cd5ed",
+        "statement": "A deterministic recurrence and the supplied initial values uniquely determine the source-backed closed form.",
+        "source_ref_ids": [
+          "source.c279e1729aaf11fc"
+        ],
+        "confidence": 1.0,
+        "verification_type": "RECURRENCE_CLOSED_FORM_UNIQUENESS"
+      }
+    ],
+    "candidate_math_claims": [
+      {
+        "claim_id": "claim.sequence.a62618d12fb1817a",
+        "statement": "a(n) = n*(n+1)/2",
+        "verifier_id": "recurrence_closed_form_uniqueness",
+        "blocking": true
+      }
+    ],
+    "definitions": [
+      "recurrence",
+      "closed form",
+      "initial values"
+    ],
+    "prerequisites": [
+      "substitution into a formula"
+    ],
+    "misconceptions": [
+      "matching a few terms alone is not a proof"
+    ],
+    "surprising_observations": [
+      "One local rule can determine an entire sequence when its initial values are fixed."
+    ],
     "visual_affordances": [
-      "finite-difference layers",
-      "recurrence vs closed-form comparison"
-    ]
+      "recurrence versus closed-form comparison",
+      "sequence term timeline"
+    ],
+    "possible_proofs": [
+      "exact recurrence residual plus uniqueness"
+    ],
+    "source_refs": [
+      {
+        "schema_version": "1.0",
+        "source_id": "source.c279e1729aaf11fc",
+        "title": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+        "source_type": "OEIS_SEQUENCE_RECORD",
+        "locator": "oeis.A000217",
+        "license_or_usage_note": "Formula provenance retained in the proof bundle; no external asset required.",
+        "accessed_or_snapshot_date": "not-recorded-in-proof-bundle",
+        "notes": "Both recurrence and closed-form claim identifiers are retained for review."
+      }
+    ],
+    "copyright_notes": [
+      "No external copyrighted asset required."
+    ],
+    "uncertainty_notes": [
+      "Known project concept; not counted as a novel live claim."
+    ],
+    "status": "verified"
   },
   {
-    "research_id": "research.live.A000217",
-    "source_oeis_id": "A000217",
-    "verification": "RECURRENCE_CLOSED_FORM_UNIQUENESS",
-    "novelty": "KNOWN_CONCEPT_REDISCOVERY",
-    "first_terms": "provider-backed",
+    "schema_version": "1.0",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "canonical_name": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "plain_language_summary": "The recurrence generates the same sequence described by the closed form.",
+    "verified_facts": [
+      {
+        "schema_version": "1.0",
+        "fact_id": "fact.sequence.4ef8f480397cd5ed",
+        "statement": "A deterministic recurrence and the supplied initial values uniquely determine the source-backed closed form.",
+        "source_ref_ids": [
+          "source.c279e1729aaf11fc"
+        ],
+        "confidence": 1.0,
+        "verification_type": "RECURRENCE_CLOSED_FORM_UNIQUENESS"
+      }
+    ],
+    "candidate_math_claims": [
+      {
+        "claim_id": "claim.sequence.23fcba754dea1b45",
+        "statement": "a(n) = ((n+1)^3 - n^3 - 1)/6",
+        "verifier_id": "recurrence_closed_form_uniqueness",
+        "blocking": true
+      }
+    ],
+    "definitions": [
+      "recurrence",
+      "closed form",
+      "initial values"
+    ],
+    "prerequisites": [
+      "substitution into a formula"
+    ],
+    "misconceptions": [
+      "matching a few terms alone is not a proof"
+    ],
+    "surprising_observations": [
+      "One local rule can determine an entire sequence when its initial values are fixed."
+    ],
     "visual_affordances": [
-      "finite-difference layers",
-      "recurrence vs closed-form comparison"
-    ]
+      "recurrence versus closed-form comparison",
+      "sequence term timeline"
+    ],
+    "possible_proofs": [
+      "exact recurrence residual plus uniqueness"
+    ],
+    "source_refs": [
+      {
+        "schema_version": "1.0",
+        "source_id": "source.c279e1729aaf11fc",
+        "title": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+        "source_type": "OEIS_SEQUENCE_RECORD",
+        "locator": "oeis.A000217",
+        "license_or_usage_note": "Formula provenance retained in the proof bundle; no external asset required.",
+        "accessed_or_snapshot_date": "not-recorded-in-proof-bundle",
+        "notes": "Both recurrence and closed-form claim identifiers are retained for review."
+      }
+    ],
+    "copyright_notes": [
+      "No external copyrighted asset required."
+    ],
+    "uncertainty_notes": [
+      "Known project concept; not counted as a novel live claim."
+    ],
+    "status": "verified"
   },
   {
-    "research_id": "research.live.A000217",
-    "source_oeis_id": "A000217",
-    "verification": "RECURRENCE_CLOSED_FORM_UNIQUENESS",
-    "novelty": "KNOWN_CONCEPT_REDISCOVERY",
-    "first_terms": "provider-backed",
+    "schema_version": "1.0",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "canonical_name": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "plain_language_summary": "The recurrence generates the same sequence described by the closed form.",
+    "verified_facts": [
+      {
+        "schema_version": "1.0",
+        "fact_id": "fact.sequence.4f724c608ba9e1af",
+        "statement": "A deterministic recurrence and the supplied initial values uniquely determine the source-backed closed form.",
+        "source_ref_ids": [
+          "source.c279e1729aaf11fc"
+        ],
+        "confidence": 1.0,
+        "verification_type": "RECURRENCE_CLOSED_FORM_UNIQUENESS"
+      }
+    ],
+    "candidate_math_claims": [
+      {
+        "claim_id": "claim.sequence.a62618d12fb1817a",
+        "statement": "a(n) = n*(n+1)/2",
+        "verifier_id": "recurrence_closed_form_uniqueness",
+        "blocking": true
+      }
+    ],
+    "definitions": [
+      "recurrence",
+      "closed form",
+      "initial values"
+    ],
+    "prerequisites": [
+      "substitution into a formula"
+    ],
+    "misconceptions": [
+      "matching a few terms alone is not a proof"
+    ],
+    "surprising_observations": [
+      "One local rule can determine an entire sequence when its initial values are fixed."
+    ],
     "visual_affordances": [
-      "finite-difference layers",
-      "recurrence vs closed-form comparison"
-    ]
+      "recurrence versus closed-form comparison",
+      "sequence term timeline",
+      "recurrence dependency arrows"
+    ],
+    "possible_proofs": [
+      "exact recurrence residual plus uniqueness"
+    ],
+    "source_refs": [
+      {
+        "schema_version": "1.0",
+        "source_id": "source.c279e1729aaf11fc",
+        "title": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+        "source_type": "OEIS_SEQUENCE_RECORD",
+        "locator": "oeis.A000217",
+        "license_or_usage_note": "Formula provenance retained in the proof bundle; no external asset required.",
+        "accessed_or_snapshot_date": "not-recorded-in-proof-bundle",
+        "notes": "Both recurrence and closed-form claim identifiers are retained for review."
+      }
+    ],
+    "copyright_notes": [
+      "No external copyrighted asset required."
+    ],
+    "uncertainty_notes": [
+      "Known project concept; not counted as a novel live claim."
+    ],
+    "status": "verified"
   },
   {
-    "research_id": "research.live.A000217",
-    "source_oeis_id": "A000217",
-    "verification": "RECURRENCE_CLOSED_FORM_UNIQUENESS",
-    "novelty": "KNOWN_CONCEPT_REDISCOVERY",
-    "first_terms": "provider-backed",
+    "schema_version": "1.0",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "canonical_name": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "plain_language_summary": "The recurrence generates the same sequence described by the closed form.",
+    "verified_facts": [
+      {
+        "schema_version": "1.0",
+        "fact_id": "fact.sequence.4f724c608ba9e1af",
+        "statement": "A deterministic recurrence and the supplied initial values uniquely determine the source-backed closed form.",
+        "source_ref_ids": [
+          "source.c279e1729aaf11fc"
+        ],
+        "confidence": 1.0,
+        "verification_type": "RECURRENCE_CLOSED_FORM_UNIQUENESS"
+      }
+    ],
+    "candidate_math_claims": [
+      {
+        "claim_id": "claim.sequence.23fcba754dea1b45",
+        "statement": "a(n) = ((n+1)^3 - n^3 - 1)/6",
+        "verifier_id": "recurrence_closed_form_uniqueness",
+        "blocking": true
+      }
+    ],
+    "definitions": [
+      "recurrence",
+      "closed form",
+      "initial values"
+    ],
+    "prerequisites": [
+      "substitution into a formula"
+    ],
+    "misconceptions": [
+      "matching a few terms alone is not a proof"
+    ],
+    "surprising_observations": [
+      "One local rule can determine an entire sequence when its initial values are fixed."
+    ],
     "visual_affordances": [
-      "finite-difference layers",
-      "recurrence vs closed-form comparison"
-    ]
+      "recurrence versus closed-form comparison",
+      "sequence term timeline",
+      "recurrence dependency arrows"
+    ],
+    "possible_proofs": [
+      "exact recurrence residual plus uniqueness"
+    ],
+    "source_refs": [
+      {
+        "schema_version": "1.0",
+        "source_id": "source.c279e1729aaf11fc",
+        "title": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+        "source_type": "OEIS_SEQUENCE_RECORD",
+        "locator": "oeis.A000217",
+        "license_or_usage_note": "Formula provenance retained in the proof bundle; no external asset required.",
+        "accessed_or_snapshot_date": "not-recorded-in-proof-bundle",
+        "notes": "Both recurrence and closed-form claim identifiers are retained for review."
+      }
+    ],
+    "copyright_notes": [
+      "No external copyrighted asset required."
+    ],
+    "uncertainty_notes": [
+      "Known project concept; not counted as a novel live claim."
+    ],
+    "status": "verified"
   },
   {
-    "research_id": "research.live.A000290",
-    "source_oeis_id": "A000290",
-    "verification": "RECURRENCE_CLOSED_FORM_UNIQUENESS",
-    "novelty": "NOVEL_CANDIDATE",
-    "first_terms": "provider-backed",
+    "schema_version": "1.0",
+    "research_id": "research.sequence.eba4344163247a0e",
+    "topic_id": "topic.sequence.eba4344163247a0e",
+    "canonical_name": "The squares: a(n) = n^2.",
+    "plain_language_summary": "The recurrence generates the same sequence described by the closed form.",
+    "verified_facts": [
+      {
+        "schema_version": "1.0",
+        "fact_id": "fact.sequence.34f197dd68c98792",
+        "statement": "A deterministic recurrence and the supplied initial values uniquely determine the source-backed closed form.",
+        "source_ref_ids": [
+          "source.eba4344163247a0e"
+        ],
+        "confidence": 1.0,
+        "verification_type": "RECURRENCE_CLOSED_FORM_UNIQUENESS"
+      }
+    ],
+    "candidate_math_claims": [
+      {
+        "claim_id": "claim.sequence.4d031e564eb652d9",
+        "statement": "a(n) = n^2",
+        "verifier_id": "recurrence_closed_form_uniqueness",
+        "blocking": true
+      }
+    ],
+    "definitions": [
+      "recurrence",
+      "closed form",
+      "initial values"
+    ],
+    "prerequisites": [
+      "substitution into a formula"
+    ],
+    "misconceptions": [
+      "matching a few terms alone is not a proof"
+    ],
+    "surprising_observations": [
+      "One local rule can determine an entire sequence when its initial values are fixed."
+    ],
     "visual_affordances": [
+      "recurrence versus closed-form comparison",
+      "sequence term timeline",
       "finite-difference layers",
-      "recurrence vs closed-form comparison"
-    ]
-  },
-  {
-    "research_id": "research.live.A000290",
-    "source_oeis_id": "A000290",
-    "verification": "RECURRENCE_CLOSED_FORM_UNIQUENESS",
-    "novelty": "NOVEL_CANDIDATE",
-    "first_terms": "provider-backed",
-    "visual_affordances": [
-      "finite-difference layers",
-      "recurrence vs closed-form comparison"
-    ]
+      "staircase accumulation"
+    ],
+    "possible_proofs": [
+      "exact recurrence residual plus uniqueness"
+    ],
+    "source_refs": [
+      {
+        "schema_version": "1.0",
+        "source_id": "source.eba4344163247a0e",
+        "title": "The squares: a(n) = n^2.",
+        "source_type": "OEIS_SEQUENCE_RECORD",
+        "locator": "oeis.A000290",
+        "license_or_usage_note": "Formula provenance retained in the proof bundle; no external asset required.",
+        "accessed_or_snapshot_date": "not-recorded-in-proof-bundle",
+        "notes": "Both recurrence and closed-form claim identifiers are retained for review."
+      }
+    ],
+    "copyright_notes": [
+      "No external copyrighted asset required."
+    ],
+    "uncertainty_notes": [
+      "Known project concept; not counted as a novel live claim."
+    ],
+    "status": "verified"
   }
 ]

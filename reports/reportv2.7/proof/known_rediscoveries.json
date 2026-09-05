@@ -3,13 +3,13 @@
     "oeis_id": "A000217",
     "bundle": {
       "math_record_id": "oeis.A000217",
-      "recurrence_claim_id": "fe.49ad2a0b265aa9d5",
-      "closed_form_claim_id": "fe.b07a0c985df0ae16",
+      "recurrence_claim_id": "fe.832f2053bf3e27f4",
+      "closed_form_claim_id": "fe.b49ecb6b1ec9fc6a",
       "recurrence_spec": {
         "schema_version": "1.0",
-        "recurrence_id": "recurrence.49744a861e848fb4",
+        "recurrence_id": "recurrence.d11292ae564d9f59",
         "source_claim_ids": [
-          "fe.49ad2a0b265aa9d5"
+          "fe.832f2053bf3e27f4"
         ],
         "sequence_name": "a",
         "index_symbol": "n",
@@ -126,13 +126,13 @@
     "oeis_id": "A000217",
     "bundle": {
       "math_record_id": "oeis.A000217",
-      "recurrence_claim_id": "fe.49ad2a0b265aa9d5",
-      "closed_form_claim_id": "fe.e6ad56fa85aa6d83",
+      "recurrence_claim_id": "fe.832f2053bf3e27f4",
+      "closed_form_claim_id": "fe.0d27371dc0e082ad",
       "recurrence_spec": {
         "schema_version": "1.0",
-        "recurrence_id": "recurrence.49744a861e848fb4",
+        "recurrence_id": "recurrence.d11292ae564d9f59",
         "source_claim_ids": [
-          "fe.49ad2a0b265aa9d5"
+          "fe.832f2053bf3e27f4"
         ],
         "sequence_name": "a",
         "index_symbol": "n",
@@ -268,13 +268,13 @@
     "oeis_id": "A000217",
     "bundle": {
       "math_record_id": "oeis.A000217",
-      "recurrence_claim_id": "fe.82727941f6311d01",
-      "closed_form_claim_id": "fe.b07a0c985df0ae16",
+      "recurrence_claim_id": "fe.bca1984d73e60d70",
+      "closed_form_claim_id": "fe.b49ecb6b1ec9fc6a",
       "recurrence_spec": {
         "schema_version": "1.0",
-        "recurrence_id": "recurrence.2053dcdefef06148",
+        "recurrence_id": "recurrence.5741f2668ce4faa2",
         "source_claim_ids": [
-          "fe.82727941f6311d01"
+          "fe.bca1984d73e60d70"
         ],
         "sequence_name": "a",
         "index_symbol": "n",
@@ -395,13 +395,13 @@
     "oeis_id": "A000217",
     "bundle": {
       "math_record_id": "oeis.A000217",
-      "recurrence_claim_id": "fe.82727941f6311d01",
-      "closed_form_claim_id": "fe.e6ad56fa85aa6d83",
+      "recurrence_claim_id": "fe.bca1984d73e60d70",
+      "closed_form_claim_id": "fe.0d27371dc0e082ad",
       "recurrence_spec": {
         "schema_version": "1.0",
-        "recurrence_id": "recurrence.2053dcdefef06148",
+        "recurrence_id": "recurrence.5741f2668ce4faa2",
         "source_claim_ids": [
-          "fe.82727941f6311d01"
+          "fe.bca1984d73e60d70"
         ],
         "sequence_name": "a",
         "index_symbol": "n",
@@ -541,13 +541,13 @@
     "oeis_id": "A000217",
     "bundle": {
       "math_record_id": "oeis.A000217",
-      "recurrence_claim_id": "fe.908a16f1921c3ae0",
-      "closed_form_claim_id": "fe.b07a0c985df0ae16",
+      "recurrence_claim_id": "fe.e8a13c434bb47897",
+      "closed_form_claim_id": "fe.b49ecb6b1ec9fc6a",
       "recurrence_spec": {
         "schema_version": "1.0",
-        "recurrence_id": "recurrence.5a81ae760d5cd9be",
+        "recurrence_id": "recurrence.ad9d6d248aad758b",
         "source_claim_ids": [
-          "fe.908a16f1921c3ae0"
+          "fe.e8a13c434bb47897"
         ],
         "sequence_name": "a",
         "index_symbol": "n",
@@ -654,13 +654,13 @@
     "oeis_id": "A000217",
     "bundle": {
       "math_record_id": "oeis.A000217",
-      "recurrence_claim_id": "fe.908a16f1921c3ae0",
-      "closed_form_claim_id": "fe.e6ad56fa85aa6d83",
+      "recurrence_claim_id": "fe.e8a13c434bb47897",
+      "closed_form_claim_id": "fe.0d27371dc0e082ad",
       "recurrence_spec": {
         "schema_version": "1.0",
-        "recurrence_id": "recurrence.5a81ae760d5cd9be",
+        "recurrence_id": "recurrence.ad9d6d248aad758b",
         "source_claim_ids": [
-          "fe.908a16f1921c3ae0"
+          "fe.e8a13c434bb47897"
         ],
         "sequence_name": "a",
         "index_symbol": "n",
@@ -777,6 +777,115 @@
       "exact": true,
       "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
       "initial_conditions": 1,
+      "theorem": "deterministic recurrence plus required initial values is unique",
+      "alternating_residual_q": null
+    },
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY"
+  },
+  {
+    "oeis_id": "A000290",
+    "bundle": {
+      "math_record_id": "oeis.A000290",
+      "recurrence_claim_id": "fe.45e184c3f8275da5",
+      "closed_form_claim_id": "fe.77e134b61db46415",
+      "recurrence_spec": {
+        "schema_version": "1.0",
+        "recurrence_id": "recurrence.3de03594893d2da2",
+        "source_claim_ids": [
+          "fe.45e184c3f8275da5"
+        ],
+        "sequence_name": "a",
+        "index_symbol": "n",
+        "lhs_index": "n",
+        "rhs_terms": [
+          {
+            "coefficient": "2",
+            "delay": 1
+          },
+          {
+            "coefficient": "-1",
+            "delay": 2
+          }
+        ],
+        "inhomogeneous_term": "2",
+        "domain_start": 2,
+        "assumptions": [],
+        "initial_conditions": [
+          {
+            "index": 0,
+            "value": 0,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          },
+          {
+            "index": 1,
+            "value": 1,
+            "provenance": "PROVIDER_SEQUENCE_VALUE"
+          }
+        ],
+        "recurrence_order": 2,
+        "max_delay": 2,
+        "parser_method": "controlled linear recurrence v1",
+        "confidence": 1.0,
+        "status": "SAFE_PARSED"
+      },
+      "closed_form_claim": {
+        "schema_version": "1.0",
+        "normalized_claim_id": "normalized.1ad0f04c728d7524",
+        "source_fact_ids": [
+          "oeis.A000290"
+        ],
+        "raw_statement": "a(n) = n^2",
+        "claim_type": "IDENTITY",
+        "lhs_ast": {
+          "type": "Symbol",
+          "name": "sequence_value"
+        },
+        "relation": "=",
+        "rhs_ast": {
+          "type": "Power",
+          "base": {
+            "type": "Symbol",
+            "name": "n"
+          },
+          "exponent": {
+            "type": "Integer",
+            "value": 2
+          }
+        },
+        "variable_domains": {
+          "n": "nonnegative integer"
+        },
+        "assumptions": [
+          "provider formula field"
+        ],
+        "quantifiers": "for n in the provider sequence domain",
+        "verifier_family": "SEQUENCE_CLOSED_FORM",
+        "normalization_method": "structured arithmetic closed-form grammar v1",
+        "normalization_confidence": 1.0,
+        "ambiguity_flags": [],
+        "status": "NORMALIZED_WITH_ASSUMPTIONS"
+      },
+      "initial_conditions": [
+        {
+          "index": 0,
+          "value": 0,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        },
+        {
+          "index": 1,
+          "value": 1,
+          "provenance": "PROVIDER_SEQUENCE_VALUE"
+        }
+      ],
+      "source_context": "The squares: a(n) = n^2.",
+      "proof_status": "PENDING",
+      "rejection_reasons": []
+    },
+    "result": {
+      "status": "VERIFIED_EXACT",
+      "exact": true,
+      "method": "RECURRENCE_CLOSED_FORM_UNIQUENESS; polynomial residual identity theorem",
+      "initial_conditions": 2,
       "theorem": "deterministic recurrence plus required initial values is unique",
       "alternating_residual_q": null
     },

@@ -1,1 +1,244 @@
-[]
+[
+  {
+    "schema_version": "1.0",
+    "phenomenon_id": "phenomenon.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "one_sentence_phenomenon": "The recurrence generates the same sequence described by the closed form.",
+    "familiar_anchor": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "surprising_observation": "One local rule can determine an entire sequence when its initial values are fixed.",
+    "central_question": "Why do the local recurrence and global formula agree for every valid index?",
+    "visual_mechanism": "recurrence versus closed-form comparison",
+    "causal_mechanism": "The recurrence residual vanishes exactly and the initial values select one solution.",
+    "payoff": "The visual follows the proof structure rather than a fitted pattern.",
+    "prerequisite_floor": "introductory",
+    "mathematical_depth": "recurrence uniqueness",
+    "visualizability": 0.6,
+    "silent_explainability": 0.75,
+    "proof_compactness": 0.9,
+    "novelty_notes": "KNOWN_CONCEPT_REDISCOVERY",
+    "source_fact_ids": [
+      "fact.sequence.bfb405fb3d3d92d3"
+    ],
+    "candidate_claim_ids": [
+      "claim.sequence.a62618d12fb1817a"
+    ],
+    "capability_tags": [
+      "NUMBER_LABELS",
+      "SEQUENCE_ESCALATION",
+      "EQUATION_TRANSFORM"
+    ],
+    "risk_flags": [
+      "KNOWN_PROJECT_CONCEPT"
+    ],
+    "seed": 0
+  },
+  {
+    "schema_version": "1.0",
+    "phenomenon_id": "phenomenon.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "one_sentence_phenomenon": "The recurrence generates the same sequence described by the closed form.",
+    "familiar_anchor": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "surprising_observation": "One local rule can determine an entire sequence when its initial values are fixed.",
+    "central_question": "Why do the local recurrence and global formula agree for every valid index?",
+    "visual_mechanism": "recurrence versus closed-form comparison",
+    "causal_mechanism": "The recurrence residual vanishes exactly and the initial values select one solution.",
+    "payoff": "The visual follows the proof structure rather than a fitted pattern.",
+    "prerequisite_floor": "introductory",
+    "mathematical_depth": "recurrence uniqueness",
+    "visualizability": 0.6,
+    "silent_explainability": 0.75,
+    "proof_compactness": 0.9,
+    "novelty_notes": "KNOWN_CONCEPT_REDISCOVERY",
+    "source_fact_ids": [
+      "fact.sequence.bfb405fb3d3d92d3"
+    ],
+    "candidate_claim_ids": [
+      "claim.sequence.23fcba754dea1b45"
+    ],
+    "capability_tags": [
+      "NUMBER_LABELS",
+      "SEQUENCE_ESCALATION",
+      "EQUATION_TRANSFORM"
+    ],
+    "risk_flags": [
+      "KNOWN_PROJECT_CONCEPT"
+    ],
+    "seed": 0
+  },
+  {
+    "schema_version": "1.0",
+    "phenomenon_id": "phenomenon.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "one_sentence_phenomenon": "The recurrence generates the same sequence described by the closed form.",
+    "familiar_anchor": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "surprising_observation": "One local rule can determine an entire sequence when its initial values are fixed.",
+    "central_question": "Why do the local recurrence and global formula agree for every valid index?",
+    "visual_mechanism": "recurrence versus closed-form comparison",
+    "causal_mechanism": "The recurrence residual vanishes exactly and the initial values select one solution.",
+    "payoff": "The visual follows the proof structure rather than a fitted pattern.",
+    "prerequisite_floor": "introductory",
+    "mathematical_depth": "recurrence uniqueness",
+    "visualizability": 0.6,
+    "silent_explainability": 0.75,
+    "proof_compactness": 0.9,
+    "novelty_notes": "KNOWN_CONCEPT_REDISCOVERY",
+    "source_fact_ids": [
+      "fact.sequence.4ef8f480397cd5ed"
+    ],
+    "candidate_claim_ids": [
+      "claim.sequence.a62618d12fb1817a"
+    ],
+    "capability_tags": [
+      "NUMBER_LABELS",
+      "SEQUENCE_ESCALATION",
+      "EQUATION_TRANSFORM"
+    ],
+    "risk_flags": [
+      "KNOWN_PROJECT_CONCEPT"
+    ],
+    "seed": 0
+  },
+  {
+    "schema_version": "1.0",
+    "phenomenon_id": "phenomenon.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "one_sentence_phenomenon": "The recurrence generates the same sequence described by the closed form.",
+    "familiar_anchor": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "surprising_observation": "One local rule can determine an entire sequence when its initial values are fixed.",
+    "central_question": "Why do the local recurrence and global formula agree for every valid index?",
+    "visual_mechanism": "recurrence versus closed-form comparison",
+    "causal_mechanism": "The recurrence residual vanishes exactly and the initial values select one solution.",
+    "payoff": "The visual follows the proof structure rather than a fitted pattern.",
+    "prerequisite_floor": "introductory",
+    "mathematical_depth": "recurrence uniqueness",
+    "visualizability": 0.6,
+    "silent_explainability": 0.75,
+    "proof_compactness": 0.9,
+    "novelty_notes": "KNOWN_CONCEPT_REDISCOVERY",
+    "source_fact_ids": [
+      "fact.sequence.4ef8f480397cd5ed"
+    ],
+    "candidate_claim_ids": [
+      "claim.sequence.23fcba754dea1b45"
+    ],
+    "capability_tags": [
+      "NUMBER_LABELS",
+      "SEQUENCE_ESCALATION",
+      "EQUATION_TRANSFORM"
+    ],
+    "risk_flags": [
+      "KNOWN_PROJECT_CONCEPT"
+    ],
+    "seed": 0
+  },
+  {
+    "schema_version": "1.0",
+    "phenomenon_id": "phenomenon.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "one_sentence_phenomenon": "The recurrence generates the same sequence described by the closed form.",
+    "familiar_anchor": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "surprising_observation": "One local rule can determine an entire sequence when its initial values are fixed.",
+    "central_question": "Why do the local recurrence and global formula agree for every valid index?",
+    "visual_mechanism": "recurrence versus closed-form comparison",
+    "causal_mechanism": "The recurrence residual vanishes exactly and the initial values select one solution.",
+    "payoff": "The visual follows the proof structure rather than a fitted pattern.",
+    "prerequisite_floor": "introductory",
+    "mathematical_depth": "recurrence uniqueness",
+    "visualizability": 0.8,
+    "silent_explainability": 0.75,
+    "proof_compactness": 0.9,
+    "novelty_notes": "KNOWN_CONCEPT_REDISCOVERY",
+    "source_fact_ids": [
+      "fact.sequence.4f724c608ba9e1af"
+    ],
+    "candidate_claim_ids": [
+      "claim.sequence.a62618d12fb1817a"
+    ],
+    "capability_tags": [
+      "NUMBER_LABELS",
+      "SEQUENCE_ESCALATION",
+      "EQUATION_TRANSFORM"
+    ],
+    "risk_flags": [
+      "KNOWN_PROJECT_CONCEPT"
+    ],
+    "seed": 0
+  },
+  {
+    "schema_version": "1.0",
+    "phenomenon_id": "phenomenon.sequence.c279e1729aaf11fc",
+    "topic_id": "topic.sequence.c279e1729aaf11fc",
+    "research_id": "research.sequence.c279e1729aaf11fc",
+    "one_sentence_phenomenon": "The recurrence generates the same sequence described by the closed form.",
+    "familiar_anchor": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+1)/2 = 0 + 1 + 2 + ... + n.",
+    "surprising_observation": "One local rule can determine an entire sequence when its initial values are fixed.",
+    "central_question": "Why do the local recurrence and global formula agree for every valid index?",
+    "visual_mechanism": "recurrence versus closed-form comparison",
+    "causal_mechanism": "The recurrence residual vanishes exactly and the initial values select one solution.",
+    "payoff": "The visual follows the proof structure rather than a fitted pattern.",
+    "prerequisite_floor": "introductory",
+    "mathematical_depth": "recurrence uniqueness",
+    "visualizability": 0.8,
+    "silent_explainability": 0.75,
+    "proof_compactness": 0.9,
+    "novelty_notes": "KNOWN_CONCEPT_REDISCOVERY",
+    "source_fact_ids": [
+      "fact.sequence.4f724c608ba9e1af"
+    ],
+    "candidate_claim_ids": [
+      "claim.sequence.23fcba754dea1b45"
+    ],
+    "capability_tags": [
+      "NUMBER_LABELS",
+      "SEQUENCE_ESCALATION",
+      "EQUATION_TRANSFORM"
+    ],
+    "risk_flags": [
+      "KNOWN_PROJECT_CONCEPT"
+    ],
+    "seed": 0
+  },
+  {
+    "schema_version": "1.0",
+    "phenomenon_id": "phenomenon.sequence.eba4344163247a0e",
+    "topic_id": "topic.sequence.eba4344163247a0e",
+    "research_id": "research.sequence.eba4344163247a0e",
+    "one_sentence_phenomenon": "The recurrence generates the same sequence described by the closed form.",
+    "familiar_anchor": "The squares: a(n) = n^2.",
+    "surprising_observation": "One local rule can determine an entire sequence when its initial values are fixed.",
+    "central_question": "Why do the local recurrence and global formula agree for every valid index?",
+    "visual_mechanism": "recurrence versus closed-form comparison",
+    "causal_mechanism": "The recurrence residual vanishes exactly and the initial values select one solution.",
+    "payoff": "The visual follows the proof structure rather than a fitted pattern.",
+    "prerequisite_floor": "introductory",
+    "mathematical_depth": "recurrence uniqueness",
+    "visualizability": 0.8,
+    "silent_explainability": 0.75,
+    "proof_compactness": 0.9,
+    "novelty_notes": "KNOWN_CONCEPT_REDISCOVERY",
+    "source_fact_ids": [
+      "fact.sequence.34f197dd68c98792"
+    ],
+    "candidate_claim_ids": [
+      "claim.sequence.4d031e564eb652d9"
+    ],
+    "capability_tags": [
+      "NUMBER_LABELS",
+      "SEQUENCE_ESCALATION",
+      "EQUATION_TRANSFORM",
+      "GRID_CELLS",
+      "LAYER_ASSEMBLY",
+      "STACKED_BARS",
+      "AREA_ACCUMULATION"
+    ],
+    "risk_flags": [
+      "KNOWN_PROJECT_CONCEPT"
+    ],
+    "seed": 0
+  }
+]

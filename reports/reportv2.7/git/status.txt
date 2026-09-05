@@ -1,1 +1,22 @@
- M tools/report_v27.py
+ M app/audio/qwen_clone.py
+ M reports/reportv2.7.zip
+ M reports/reportv2.7/PACKAGE_MANIFEST.json
+ M reports/reportv2.7/REPORT.md
+ M reports/reportv2.7/content/capability_decisions.json
+ M reports/reportv2.7/content/phenomenon_cards.json
+ M reports/reportv2.7/content/research_packets.json
+ M reports/reportv2.7/git/log.txt
+ M reports/reportv2.7/git/status.txt
+ M reports/reportv2.7/proof/exact_verified_claims.json
+ M reports/reportv2.7/proof/known_rediscoveries.json
+ M reports/reportv2.7/proof/novel_exact_verified.json
+ M reports/reportv2.7/proof/pipeline_validation_exact.json
+ M reports/reportv2.7/proof/proof_results.json
+ M reports/reportv2.7/qa/package_integrity.json
+ M reports/reportv2.7/source_snapshot/app/math/formula_evidence.py
+ M reports/reportv2.7/source_snapshot/tests/test_formula_evidence_v27.py
+ M reports/reportv2.7/source_snapshot/tools/report_v27.py
+?? .test-tmp/
+?? "fresh renders"
+?? test-tmp-final/
+?? test-tmp-verify/

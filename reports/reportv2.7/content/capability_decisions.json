@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "oeis_id": "A000217",
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY",
+    "decision": {
+      "decision": "HOOKLAB_READY_ONLY",
+      "render_path": null,
+      "missing_capabilities": [],
+      "reason": "preview capabilities available but no full render path"
+    },
+    "hook_lab_eligible": false,
+    "hook_lab_blocker": "KNOWN_OR_NON_NOVEL"
+  },
+  {
+    "oeis_id": "A000217",
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY",
+    "decision": {
+      "decision": "HOOKLAB_READY_ONLY",
+      "render_path": null,
+      "missing_capabilities": [],
+      "reason": "preview capabilities available but no full render path"
+    },
+    "hook_lab_eligible": false,
+    "hook_lab_blocker": "KNOWN_OR_NON_NOVEL"
+  },
+  {
+    "oeis_id": "A000217",
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY",
+    "decision": {
+      "decision": "HOOKLAB_READY_ONLY",
+      "render_path": null,
+      "missing_capabilities": [],
+      "reason": "preview capabilities available but no full render path"
+    },
+    "hook_lab_eligible": false,
+    "hook_lab_blocker": "KNOWN_OR_NON_NOVEL"
+  },
+  {
+    "oeis_id": "A000217",
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY",
+    "decision": {
+      "decision": "HOOKLAB_READY_ONLY",
+      "render_path": null,
+      "missing_capabilities": [],
+      "reason": "preview capabilities available but no full render path"
+    },
+    "hook_lab_eligible": false,
+    "hook_lab_blocker": "KNOWN_OR_NON_NOVEL"
+  },
+  {
+    "oeis_id": "A000217",
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY",
+    "decision": {
+      "decision": "HOOKLAB_READY_ONLY",
+      "render_path": null,
+      "missing_capabilities": [],
+      "reason": "preview capabilities available but no full render path"
+    },
+    "hook_lab_eligible": false,
+    "hook_lab_blocker": "KNOWN_OR_NON_NOVEL"
+  },
+  {
+    "oeis_id": "A000217",
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY",
+    "decision": {
+      "decision": "HOOKLAB_READY_ONLY",
+      "render_path": null,
+      "missing_capabilities": [],
+      "reason": "preview capabilities available but no full render path"
+    },
+    "hook_lab_eligible": false,
+    "hook_lab_blocker": "KNOWN_OR_NON_NOVEL"
+  },
+  {
+    "oeis_id": "A000290",
+    "novelty_status": "KNOWN_CONCEPT_REDISCOVERY",
+    "decision": {
+      "decision": "HOOKLAB_READY_ONLY",
+      "render_path": null,
+      "missing_capabilities": [],
+      "reason": "preview capabilities available but no full render path"
+    },
+    "hook_lab_eligible": false,
+    "hook_lab_blocker": "KNOWN_OR_NON_NOVEL"
+  }
+]
