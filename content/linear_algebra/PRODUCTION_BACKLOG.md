@@ -21,6 +21,7 @@
 | LA00-01 | Сценарий и режиссёрский план на 5 минут | `lectures/LA00_why_linear_algebra.md` | готово |
 | LA00-02 | Проверить примеры и формулировки | `lectures/LA00_math_verification.md` | в очереди |
 | LA00-03 | Storyboard и черновой 16:9 render | `jobs/la00_intro/...` | после проверки |
+| LA00-04 | Блочная спецификация и независимая сборка | `LONGFORM_PIPELINE.md` | готово |
 
 ## Приоритет P1 — сделать long-form конвейер
 
