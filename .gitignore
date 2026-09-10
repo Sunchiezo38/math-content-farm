@@ -24,6 +24,12 @@ jobs/*/raw_manim.mp4
 jobs/*/final.mp4
 jobs/*/review_frames/
 media/
+courses/*/*/blocks/*/media/
+courses/*/*/blocks/*/*.mp4
+courses/*/*/blocks/*/*.log
+courses/*/*/blocks/*/script.json
+courses/*/*/blocks/*/review_frames*/
+courses/*/*/blocks/*/final_review/
 videos/
 results/
 reports/*
